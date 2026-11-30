@@ -84,7 +84,7 @@ test('bidirectional internal links connect family, products hub, HW parts hub, a
   assert.ok(productsHtml.includes('href="/en/bajaj-tvs-engines-parts/bajaj-boxer-bm150-complete-engine"'));
   assert.ok(hwPartsHtml.includes('href="/en/cg-engine/hw300-water-cooled-engine"'));
   assert.ok(hw300Html.includes('href="/en/engine-parts/hw-series"'));
-  assert.ok(hw300Html.includes('Water-cooled w/ fins · 20-roller clutch'));
+  assert.ok(hw300Html.includes('Water-cooled w/ fins · 20-roller one-way starter clutch'));
   assert.ok(hw300Html.includes('PN: Match by Model / BOM'));
   const cg200Html = read('en/cg-engine/cg200-air-cooled-engine.html');
   assert.ok(cg200Html.includes('Natural air-cooled · Manual wet multi-plate'));

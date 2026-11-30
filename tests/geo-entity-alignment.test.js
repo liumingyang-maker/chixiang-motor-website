@@ -132,7 +132,7 @@ test('noindex product utility keeps family claims within approved boundaries', (
   const hw = between(utility, "'hanwei': {", "'efi-water': {");
   assert.match(hw, /HW Water Series Heavy-Duty Water-Cooled Engine/);
   assert.match(hw, /1\.5 L/);
-  assert.match(hw, /20-roller clutch/i);
+  assert.match(hw, /20-roller one-way starter clutch/i);
   assert.match(hw, /high-output magneto/i);
   assert.match(hw, /forward transmission/i);
   assert.doesNotMatch(hw, /18[- ]pole|no slipping|eliminates overheating|reverse gear included/i);
@@ -248,4 +248,47 @@ test('all horizontal owner pages use the existing WebP hero asset', () => {
     assert.match(html, /chixiang-cx-horizontal-110-125-electric-start-engine-02\.webp/i, `${file}:webp`);
     assert.doesNotMatch(html, /chixiang-horizontal-electric-start-02\.png/i, `${file}:missing-png`);
   }
+});
+
+test('all 6 active export languages enforce single-entity SSOT, defect warranty, relocation + dual patents, YouTube links, and clean terminology', () => {
+  const langs = ['en', 'fr', 'es', 'pt', 'ru', 'ar'];
+  const htmlFiles = [];
+  function walkHtml(dir) {
+    for (const entry of fs.readdirSync(path.join(root, dir), { withFileTypes: true })) {
+      const rel = `${dir}/${entry.name}`;
+      if (entry.isDirectory()) walkHtml(rel);
+      else if (entry.name.endsWith('.html')) htmlFiles.push(rel);
+    }
+  }
+  langs.forEach(walkHtml);
+  assert.ok(htmlFiles.length >= 200, `expected 200+ public HTML files, got ${htmlFiles.length}`);
+
+  const globalBanned = /Dexie|Chide|德谐|驰德|designated export division|division export désignée|división de exportación designada|divisão de exportação designada|قسم التصدير المعتمد|Approved factory facts|Approved product family information|Approved family configurations|confirm per approved factory spec|60-day warranty|60 Days After Destination Port Arrival|garantie de 60 jours|garantie 60 jours|garantía de 60 días|garantía por 60 días|garantia de 60 dias|гарантия 60 дней|ضمان 60 يوماً|ضمان الـ 60 يوماً|International 5-speed/i;
+  for (const rel of htmlFiles) {
+    const html = read(rel);
+    assert.doesNotMatch(html, globalBanned, `${rel}: leaked banned/stale entity or warranty phrase`);
+    if (rel.startsWith('fr/')) {
+      assert.doesNotMatch(html, /\bCB125\b|Centre de preuves/, `${rel}: stale FR badge or Evidence phrasing`);
+    }
+    if (rel.startsWith('ru/')) {
+      assert.doesNotMatch(html, /водянк|обкатк|Центр доказательств|Центре доказательств/i, `${rel}: informal RU term present`);
+    }
+  }
+
+  for (const lang of langs) {
+    const about = read(`${lang}/about.html`);
+    assert.match(about, /Baishiyi|Байшии|بايشي/i, `${lang}/about.html: missing Baishiyi relocation history`);
+    assert.match(about, /CN221406869U/, `${lang}/about.html: missing patent CN221406869U`);
+    assert.match(about, /CN221435312U/, `${lang}/about.html: missing patent CN221435312U`);
+    assert.match(about, /href="https:\/\/www\.youtube\.com\/@chixiangmotor"/, `${lang}/about.html: missing clickable YouTube link`);
+
+    const evidence = read(`${lang}/evidence.html`);
+    assert.match(evidence, /CN221406869U/, `${lang}/evidence.html: missing patent CN221406869U`);
+    assert.match(evidence, /CN221435312U/, `${lang}/evidence.html: missing patent CN221435312U`);
+    assert.match(evidence, /href="https:\/\/www\.youtube\.com\/@chixiangmotor"/, `${lang}/evidence.html: missing clickable YouTube link`);
+  }
+
+  const hlx = read('en/bajaj-tvs-engines-parts/tvs-hlx-150-complete-engine.html');
+  assert.match(hlx, /CX-TVS-HLX150-ENG/);
+  assert.match(hlx, /124\.53 cc.*spare parts only|HLX 125.*(?:spare parts|Parts only)/is);
 });

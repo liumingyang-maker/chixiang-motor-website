@@ -27,7 +27,7 @@
       "weight": "31.3 kg",
       "sku": "CX-CG200-AC",
       "vehicle_context": "CG200 (CX163FML) 197.0 cc Air-Cooled Motorcycle & Utility Engine",
-      "quick_verdict": "The CHIXIANG CG200 (CX163FML) delivers 197.0 cc actual displacement (63.5 × 62.2 mm) with 10 kW @ 7,500 rpm and 13.5 N·m @ 6,500 rpm in a 31.3 kg, 380 × 355 × 500 mm air-cooled package. Built for high-mileage commuter motorcycles and light utility platforms, it ships under 50-unit mixed-container MOQ on FOB Guangzhou terms.",
+      "quick_verdict": "The CHIXIANG CG200 (CX163FML) delivers 197.0 cc actual displacement (63.5 × 62.2 mm) with 10 kW @ 7,500 rpm and 13.5 N·m @ 6,500 rpm in a 31.3 kg net in a 380 × 355 × 500 mm export carton export carton. Built for high-mileage commuter motorcycles and light utility platforms, it ships under 50-unit mixed-container MOQ on FOB Guangzhou terms.",
       "gallery_images": [
         {
           "src": "images/cg-air-cooled/chixiang-cg150-cg200-ohv-air-cooled-engine-front-view.webp",
@@ -222,7 +222,7 @@
         },
         {
           "q": "What is the difference between air-cooled CG200 and water-cooled CG200SB?",
-          "a": "Both share a 63.5 × 62.2 mm bore and stroke (197.0 cc), but the CG200 uses natural air cooling (31.3 kg, 380 × 355 × 500 mm) for lower complexity and lighter commuter or utility builds, whereas the CG200SB uses liquid cooling (425 × 385 × 530 mm, 10.5 kW / 15.0 N·m) for sustained heavy-load cargo duty."
+          "a": "Both share a 63.5 × 62.2 mm bore and stroke (197.0 cc), but the CG200 uses natural air cooling (31.3 kg net in a 380 × 355 × 500 mm export carton) for lower complexity and lighter commuter or utility builds, whereas the CG200SB uses liquid cooling (425 × 385 × 530 mm, 10.5 kW / 15.0 N·m) for sustained heavy-load cargo duty."
         },
         {
           "q": "Can CG200 engines be ordered with a balance shaft or reverse gearbox?",
@@ -234,7 +234,7 @@
         },
         {
           "q": "Are engine mounting dimensions and warranty terms provided?",
-          "a": "Yes. Factory installation dimension drawings are supplied with your quotation so your engineering team can verify frame lugs, output shaft spline, and wiring plugs. Every engine undergoes 100% pre-shipment hot and cold bench testing and carries a 60-day warranty after destination port arrival for verified manufacturing or assembly defects."
+          "a": "Yes. Factory installation dimension drawings are supplied with your quotation so your engineering team can verify frame lugs, output shaft spline, and wiring plugs. Every engine undergoes 100% pre-shipment hot and cold bench testing and is covered against verified manufacturing or assembly defects under the executed sales contract / Proforma Invoice warranty (serial no. + photo/video: next-order parts, credit note, or negotiated courier)."
         }
       ],
       "seo": {
@@ -257,7 +257,7 @@
       "torque": "21 N·m @ 4,500 rpm",
       "compression": "10.4 : 1",
       "cooling": "Water-cooled with cooling fins",
-      "cooling_clutch": "Water-cooled w/ fins · 20-roller clutch",
+      "cooling_clutch": "Water-cooled w/ fins · 20-roller one-way starter clutch",
       "transmission": "Standard 5-speed forward transmission (compatible with external reverse gearboxes)",
       "starting": "Electric / kick start",
       "clutch": "Manual wet multi-plate clutch",
@@ -270,7 +270,7 @@
       "weight": "39 kg",
       "sku": "CX-HW300-WC",
       "vehicle_context": "HW300 (300cc Class · 275.3 mL) Heavy-Duty Water-Cooled Cargo-Tricycle Engine",
-      "quick_verdict": "The CHIXIANG HW300 (300cc Class) delivers 275.3 mL actual displacement (74 × 64 mm) with 12.5 kW @ 6,500 rpm and 21 N·m @ 4,500 rpm in a 39 kg, 425 × 385 × 530 mm heavy-duty water-cooled package. Equipped with a 1.5 L oil sump, 20-roller clutch, and high-output magneto, it shares ~80% core parts commonality with HW250.",
+      "quick_verdict": "The CHIXIANG HW300 (300cc Class) delivers 275.3 mL actual displacement (74 × 64 mm) with 12.5 kW @ 6,500 rpm and 21 N·m @ 4,500 rpm in a 39 kg net in a 425 × 385 × 530 mm export carton. Equipped with a 1.5 L oil sump, 20-roller one-way starter clutch, and high-output DC magneto, it shares ~80% core parts commonality with HW250.",
       "gallery_images": [
         {
           "src": "images/hw-water-cooled/chixiang-hw300-water-cooled-cargo-tricycle-engine-front-view.webp",
@@ -343,7 +343,7 @@
       "mounting_interface_notes": [
         {
           "label": "Chassis Mounting & Footprint",
-          "detail": "425 × 385 × 530 mm overall package. Confirm cargo-tricycle cradle spacing and front/rear engine hanger bolts before production."
+          "detail": "425 × 385 × 530 mm export carton footprint. Confirm cargo-tricycle cradle spacing and front/rear engine hanger bolts before production."
         },
         {
           "label": "External Reverse Gearbox Spline",
@@ -415,7 +415,7 @@
         {
           "title": "CG250SB vs HW250 vs HW300 Cargo-Tricycle Buyer Guide",
           "url": "/en/hw250-hw300-vs-cg250-water-cooled-cargo-tricycle-engine",
-          "description": "Compare thermal margin, 1.5 L sump, 20-roller clutch, and ~80% parts commonality."
+          "description": "Compare thermal margin, 1.5 L sump, 20-roller one-way starter clutch, and ~80% parts commonality."
         },
         {
           "title": "CG & HW Water-Cooled Family Specification Matrix",
@@ -444,7 +444,7 @@
         },
         {
           "q": "Which spare parts are shared between HW250 and HW300?",
-          "a": "Approximately 80% of core assemblies—including left/right crankcases, 20-roller clutches, 5-speed transmission shafts, water pumps, high-output DC magnetos, and fastener kits—are shared across HW250 and HW300, reducing distributor spare-parts inventory capital."
+          "a": "Approximately 80% of core assemblies—including left/right crankcases, 20-roller one-way starter clutches, 5-speed transmission shafts, water pumps, high-output DC magnetos, and fastener kits—are shared across HW250 and HW300, reducing distributor spare-parts inventory capital."
         },
         {
           "q": "Does the HW300 include a built-in reverse gear?",
@@ -452,12 +452,12 @@
         },
         {
           "q": "Can I consolidate HW300 complete engines with HW service kits in one container?",
-          "a": "Yes. Standard wholesale MOQ is 50 complete engines (mixed HW200–HW350 and CG/CB models supported), and factory-matched HW service kits or core assemblies can be loaded in the same container under FOB Guangzhou terms (~10 working days regular lead time, 60-day post-arrival warranty)."
+          "a": "Yes. Standard wholesale MOQ is 50 complete engines (mixed HW200–HW350 and CG/CB models supported), and factory-matched HW service kits or core assemblies can be loaded in the same container under FOB Guangzhou terms (~10 working days regular lead time; manufacturing-defect warranty per executed sales contract / PI with next-order parts, credit note, or courier options)."
         }
       ],
       "seo": {
         "title": "HW300 Water-Cooled 300cc Class Cargo-Tricycle Engine | CHIXIANG MOTOR",
-        "description": "Heavy-duty HW300 (300cc Class, 275.3 mL actual) water-cooled cargo-tricycle engine: 74 × 64 mm, 12.5 kW, 21 N·m, 1.5 L oil sump, 20-roller clutch, ~80% HW250/HW300 parts commonality.",
+        "description": "Heavy-duty HW300 (300cc Class, 275.3 mL actual) water-cooled cargo-tricycle engine: 74 × 64 mm, 12.5 kW, 21 N·m, 1.5 L oil sump, 20-roller one-way starter clutch, ~80% HW250/HW300 parts commonality.",
         "h1": "HW300 Water-Cooled Heavy-Duty Cargo-Tricycle Engine (300cc Class)"
       }
     },
@@ -652,7 +652,7 @@
           "description": "Review 380 × 355 × 500 mm carton sizing, palletization, and container mixing rules."
         },
         {
-          "title": "Chongqing Factory QA, Bench Testing & 60-Day Warranty",
+          "title": "Chongqing Factory QA, Bench Testing & Manufacturing-Defect Warranty",
           "url": "/en/chongqing-motorcycle-engine-factory-qa-dyno-testing-warranty",
           "description": "Verify 100% pre-shipment bench testing and post-arrival warranty terms."
         }
@@ -676,7 +676,7 @@
         },
         {
           "q": "What is the MOQ and mixed-loading policy for CG150?",
-          "a": "Standard wholesale MOQ is 50 complete engines, supporting mixed loading with CG200, CB, horizontal, or water-cooled engines plus overhaul kits under FOB Guangzhou terms (~10 working days regular lead time, 60-day post-arrival warranty)."
+          "a": "Standard wholesale MOQ is 50 complete engines, supporting mixed loading with CG200, CB, horizontal, or water-cooled engines plus overhaul kits under FOB Guangzhou terms (~10 working days regular lead time; manufacturing-defect warranty per executed sales contract / PI with next-order parts, credit note, or courier options)."
         }
       ],
       "seo": {
@@ -741,7 +741,7 @@
         {
           "item": "Base Water-Cooled Architecture",
           "standard": "CG250SB vertical water-cooled engine assembly (70 × 64 mm, 246.3 cc)",
-          "optional": "Upgrade path to HW250 / HW300 for 1.5 L sump and 20-roller clutch"
+          "optional": "Upgrade path to HW250 / HW300 for 1.5 L sump and 20-roller one-way starter clutch"
         },
         {
           "item": "Transmission & Reverse",
@@ -894,7 +894,7 @@
         },
         {
           "q": "When should a buyer choose CG250SB vs HW250 or HW300?",
-          "a": "Choose CG250SB (32.9 kg gross package) for mainstream cargo-tricycle builds prioritizing lighter dry weight and lower unit cost; choose HW250 or HW300 for sustained extreme payloads requiring a 1.5 L oil sump, 20-roller clutch, and ~80% HW250/HW300 spare-parts commonality."
+          "a": "Choose CG250SB (32.9 kg gross package) for mainstream cargo-tricycle builds prioritizing lighter dry weight and lower unit cost; choose HW250 or HW300 for sustained extreme payloads requiring a 1.5 L oil sump, 20-roller one-way starter clutch, and ~80% HW250/HW300 spare-parts commonality."
         },
         {
           "q": "Is reverse gear standard on the CG250SB?",
@@ -906,7 +906,7 @@
         },
         {
           "q": "What are the MOQ, lead time, and warranty terms for CG250SB?",
-          "a": "Standard MOQ is 50 complete engines (mixed models and water-cooled service kits supported), regular lead time is ~10 working days under FOB Guangzhou terms, and every unit includes 100% pre-shipment hot/cold bench testing plus a 60-day post-arrival warranty."
+          "a": "Standard MOQ is 50 complete engines (mixed models and water-cooled service kits supported), regular lead time is ~10 working days under FOB Guangzhou terms, and every unit includes 100% pre-shipment hot/cold bench testing and manufacturing-defect warranty per formal sales contract / PI (serial no. + photo/video: next-order replacement, credit note, or courier dispatch)."
         }
       ],
       "seo": {

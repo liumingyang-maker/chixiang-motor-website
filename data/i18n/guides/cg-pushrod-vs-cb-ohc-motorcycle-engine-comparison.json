@@ -57,15 +57,79 @@
             "Sur les marchés d'Afrique francophone (Abidjan, Douala, Cotonou, Dakar), les importateurs arbitrent régulièrement entre notre <a href=\"{cg}\">gamme CG à tiges de culbuteurs</a> et notre <a href=\"{cb}\">gamme CB OHC à chaîne</a>. Les deux architectures utilisent une boîte 5 vitesses à prise constante, mais diffèrent par leur courbe de couple, leur encombrement vertical et leur maintenance en atelier."
           ],
           "table": {
-            "headers": ["Palier", "Modèle & Architecture", "Cylindrée réelle & Cotes", "Puissance nominale", "Couple max.", "Rapport volumétrique", "Poids net & Carton"],
+            "headers": [
+              "Palier",
+              "Modèle & Architecture",
+              "Cylindrée réelle & Cotes",
+              "Puissance nominale",
+              "Couple max.",
+              "Rapport volumétrique",
+              "Poids net & Carton"
+            ],
             "rows": [
-              ["125 cc Entrée", "CG125 (Tiges OHV)", "124 cc (56,5 × 49,5 mm)", "7,5 kW @ 8 000 tr/min", "8,6 N·m @ 7 000 tr/min", "9,2:1", "31 kg (380 × 355 × 500 mm)"],
-              ["150 cc", "CG150 (Tiges OHV)", "149 cc (62 × 49,5 mm)", "8,5 kW @ 8 000 tr/min", "10 N·m @ 7 500 tr/min", "9,2:1", "31,05 kg (380 × 355 × 500 mm)"],
-              ["150 cc", "CB150 (Chaîne OHC)", "149 cc (Arbre à cames en tête)", "8,2 kW @ 8 500 tr/min", "10,5 N·m @ 7 000 tr/min", "Selon fiche modèle", "29 kg (385 × 355 × 452 mm)"],
-              ["200 cc", "CG200 (Tiges OHV)", "197 cc (63,5 × 62,2 mm)", "10 kW @ 7 500 tr/min", "13,5 N·m @ 6 500 tr/min", "8,5–9,3:1", "31,3 kg (380 × 355 × 500 mm)"],
-              ["200 cc", "CB200-C (Chaîne OHC)", "197 cc (Arbre à cames en tête)", "10,2 kW @ 7 000 tr/min", "13,5 N·m @ 6 000 tr/min", "Selon fiche modèle", "31 kg (385 × 355 × 452 mm)"],
-              ["250 cc", "CG250 (Tiges OHV)", "229,5 cc (67 × 65 mm)", "10,5 kW @ 7 000 tr/min", "16,5 N·m @ 5 000 tr/min", "8,7:1", "32 kg (380 × 355 × 500 mm)"],
-              ["250 cc", "CB250 (Chaîne OHC)", "223 cc (Arbre à cames en tête)", "12 kW @ 7 000 tr/min", "17,5 N·m @ 5 500 tr/min", "Selon fiche modèle", "31 kg (385 × 355 × 452 mm)"]
+              [
+                "125 cc Entrée",
+                "CG125 (Tiges OHV)",
+                "124 cc (56,5 × 49,5 mm)",
+                "7,5 kW @ 8 000 tr/min",
+                "8,6 N·m @ 7 000 tr/min",
+                "9,2:1",
+                "31 kg (380 × 355 × 500 mm)"
+              ],
+              [
+                "150 cc",
+                "CG150 (Tiges OHV)",
+                "149 cc (62 × 49,5 mm)",
+                "8,5 kW @ 8 000 tr/min",
+                "10 N·m @ 7 500 tr/min",
+                "9,2:1",
+                "31,05 kg (380 × 355 × 500 mm)"
+              ],
+              [
+                "150 cc",
+                "CB150 (Chaîne OHC)",
+                "149 cc (Arbre à cames en tête)",
+                "8,2 kW @ 8 500 tr/min",
+                "10,5 N·m @ 7 000 tr/min",
+                "Selon fiche modèle",
+                "29 kg (385 × 355 × 452 mm)"
+              ],
+              [
+                "200 cc",
+                "CG200 (Tiges OHV)",
+                "197 cc (63,5 × 62,2 mm)",
+                "10 kW @ 7 500 tr/min",
+                "13,5 N·m @ 6 500 tr/min",
+                "8,5–9,3:1",
+                "31,3 kg (380 × 355 × 500 mm)"
+              ],
+              [
+                "200 cc",
+                "CB200-C (Chaîne OHC)",
+                "197 cc (Arbre à cames en tête)",
+                "10,2 kW @ 7 000 tr/min",
+                "13,5 N·m @ 6 000 tr/min",
+                "Selon fiche modèle",
+                "31 kg (385 × 355 × 452 mm)"
+              ],
+              [
+                "250 cc",
+                "CG250 (Tiges OHV)",
+                "229,5 cc (67 × 65 mm)",
+                "10,5 kW @ 7 000 tr/min",
+                "16,5 N·m @ 5 000 tr/min",
+                "8,7:1",
+                "32 kg (380 × 355 × 500 mm)"
+              ],
+              [
+                "250 cc",
+                "CB250 (Chaîne OHC)",
+                "223 cc (Arbre à cames en tête)",
+                "12 kW @ 7 000 tr/min",
+                "17,5 N·m @ 5 500 tr/min",
+                "Selon fiche modèle",
+                "31 kg (385 × 355 × 452 mm)"
+              ]
             ]
           },
           "subheadings": [
@@ -94,7 +158,7 @@
             "<strong>Hauteur et fixations châssis</strong> : Comparez l'encombrement carton (500 mm CG vs 452 mm CB), les pattes supérieures de culasse, l'entraxe des goujons carter et l'angle d'échappement sur vos cadres avant lancement.",
             "<strong>Rapport volumétrique & essence locale</strong> : La gamme CG Air couvre 8,5–9,3:1 (CG200) à 9,2:1 (CG125/150) pour s'adapter aux indices d'octane locaux.",
             "<strong>Boîte 5 vitesses & faisceau</strong> : Précisez sur votre BOM la séquence internationale (1-N-2-3-4-5) ou rotative, le pignon de sortie et les connecteurs du faisceau CDI.",
-            "<strong>Conditions d'usine vérifiées</strong> : Fabriqué à Hangu (Chongqing ; expérience depuis 2003, enregistré en 2007 ; capacité 10 000+ unités/mois) avec test au banc chaud/froid à 100 % et double laboratoire (<a href=\"{evidence}\">Centre de preuves</a>). MOQ 50 moteurs en commande mixte, délai ~10 jours ouvrables FOB Guangzhou, garantie 60 jours après arrivée."
+            "<strong>Conditions d'usine vérifiées</strong> : Fabriqué à Hangu (Chongqing ; expérience depuis 2003, enregistré en 2007 ; capacité 10 000+ unités/mois) avec test au banc chaud/froid à 100 % et double laboratoire (<a href=\"{evidence}\">Qualité et certifications</a>). MOQ 50 moteurs en commande mixte, délai ~10 jours ouvrables FOB Guangzhou, garantie défauts de fabrication selon contrat / PI."
           ]
         }
       ],
@@ -125,7 +189,7 @@
         },
         {
           "q": "Quels sont le MOQ, le délai et la garantie pour une commande mixte CG + CB ?",
-          "a": "MOQ standard de 50 moteurs complets (panachage CG/CB et pièces autorisé), délai régulier ~10 jours ouvrables FOB Guangzhou, et garantie 60 jours après arrivée au port sur numéro de série et preuve photo/vidéo avec pièces expédiées au conteneur suivant."
+          "a": "MOQ standard de 50 moteurs complets (panachage CG/CB et pièces autorisé), délai régulier ~10 jours ouvrables FOB Guangzhou, et garantie défauts de fabrication selon contrat / PI sur numéro de série et preuve photo/vidéo avec pièces expédiées au conteneur suivant."
         }
       ],
       "ctaCard": {
@@ -149,15 +213,79 @@
             "Al importar motores 4 tiempos enfriados por aire para ensamblaje o reposición en Perú y Colombia, los compradores comparan nuestra <a href=\"{cg}\">línea CG varillera</a> contra nuestra <a href=\"{cb}\">línea CB cadenillera</a>. Ambas usan caja de 5 velocidades, pero su tren de válvulas define el torque, el peso neto y la altura de montaje."
           ],
           "table": {
-            "headers": ["Cilindrada", "Modelo y Arquitectura", "Cilindrada real y Medidas", "Potencia nominal", "Torque máximo", "Compresión", "Peso neto y Embalaje"],
+            "headers": [
+              "Cilindrada",
+              "Modelo y Arquitectura",
+              "Cilindrada real y Medidas",
+              "Potencia nominal",
+              "Torque máximo",
+              "Compresión",
+              "Peso neto y Embalaje"
+            ],
             "rows": [
-              ["125 cc Entrada", "CG125 (Varillero OHV)", "124 cc (56.5 × 49.5 mm)", "7.5 kW @ 8,000 rpm", "8.6 N·m @ 7,000 rpm", "9.2:1", "31 kg (380 × 355 × 500 mm)"],
-              ["150 cc", "CG150 (Varillero OHV)", "149 cc (62 × 49.5 mm)", "8.5 kW @ 8,000 rpm", "10 N·m @ 7,500 rpm", "9.2:1", "31.05 kg (380 × 355 × 500 mm)"],
-              ["150 cc", "CB150 (Cadenillero OHC)", "149 cc (Árbol en culata)", "8.2 kW @ 8,500 rpm", "10.5 N·m @ 7,000 rpm", "Según ficha modelo", "29 kg (385 × 355 × 452 mm)"],
-              ["200 cc", "CG200 (Varillero OHV)", "197 cc (63.5 × 62.2 mm)", "10 kW @ 7,500 rpm", "13.5 N·m @ 6,500 rpm", "8.5–9.3:1", "31.3 kg (380 × 355 × 500 mm)"],
-              ["200 cc", "CB200-C (Cadenillero OHC)", "197 cc (Árbol en culata)", "10.2 kW @ 7,000 rpm", "13.5 N·m @ 6,000 rpm", "Según ficha modelo", "31 kg (385 × 355 × 452 mm)"],
-              ["250 cc", "CG250 (Varillero OHV)", "229.5 cc (67 × 65 mm)", "10.5 kW @ 7,000 rpm", "16.5 N·m @ 5,000 rpm", "8.7:1", "32 kg (380 × 355 × 500 mm)"],
-              ["250 cc", "CB250 (Cadenillero OHC)", "223 cc (Árbol en culata)", "12 kW @ 7,000 rpm", "17.5 N·m @ 5,500 rpm", "Según ficha modelo", "31 kg (385 × 355 × 452 mm)"]
+              [
+                "125 cc Entrada",
+                "CG125 (Varillero OHV)",
+                "124 cc (56.5 × 49.5 mm)",
+                "7.5 kW @ 8,000 rpm",
+                "8.6 N·m @ 7,000 rpm",
+                "9.2:1",
+                "31 kg (380 × 355 × 500 mm)"
+              ],
+              [
+                "150 cc",
+                "CG150 (Varillero OHV)",
+                "149 cc (62 × 49.5 mm)",
+                "8.5 kW @ 8,000 rpm",
+                "10 N·m @ 7,500 rpm",
+                "9.2:1",
+                "31.05 kg (380 × 355 × 500 mm)"
+              ],
+              [
+                "150 cc",
+                "CB150 (Cadenillero OHC)",
+                "149 cc (Árbol en culata)",
+                "8.2 kW @ 8,500 rpm",
+                "10.5 N·m @ 7,000 rpm",
+                "Según ficha modelo",
+                "29 kg (385 × 355 × 452 mm)"
+              ],
+              [
+                "200 cc",
+                "CG200 (Varillero OHV)",
+                "197 cc (63.5 × 62.2 mm)",
+                "10 kW @ 7,500 rpm",
+                "13.5 N·m @ 6,500 rpm",
+                "8.5–9.3:1",
+                "31.3 kg (380 × 355 × 500 mm)"
+              ],
+              [
+                "200 cc",
+                "CB200-C (Cadenillero OHC)",
+                "197 cc (Árbol en culata)",
+                "10.2 kW @ 7,000 rpm",
+                "13.5 N·m @ 6,000 rpm",
+                "Según ficha modelo",
+                "31 kg (385 × 355 × 452 mm)"
+              ],
+              [
+                "250 cc",
+                "CG250 (Varillero OHV)",
+                "229.5 cc (67 × 65 mm)",
+                "10.5 kW @ 7,000 rpm",
+                "16.5 N·m @ 5,000 rpm",
+                "8.7:1",
+                "32 kg (380 × 355 × 500 mm)"
+              ],
+              [
+                "250 cc",
+                "CB250 (Cadenillero OHC)",
+                "223 cc (Árbol en culata)",
+                "12 kW @ 7,000 rpm",
+                "17.5 N·m @ 5,500 rpm",
+                "Según ficha modelo",
+                "31 kg (385 × 355 × 452 mm)"
+              ]
             ]
           },
           "subheadings": [
@@ -186,7 +314,7 @@
             "<strong>Altura y anclajes del cuadro</strong>: Verifique 500 mm (CG) vs 452 mm (CB), soporte superior de culata, pernos inferiores y ángulo de escape.",
             "<strong>Compresión y octanaje</strong>: Las relaciones CG (8.5–9.3:1 en CG200; 8.7:1 en CG250) se adaptan a gasolinas estándar regionales.",
             "<strong>Caja y arnés</strong>: Confirme secuencia internacional (1-N-2-3-4-5) o rotativa, piñón de salida y pines de CDI en su Orden de Compra.",
-            "<strong>Respaldo fabril</strong>: Producido en Hangu, Chongqing (experiencia desde 2003, registrada en 2007; 10,000+ unidades/mes) con prueba 100 % en banco frío/caliente (<a href=\"{evidence}\">Centro de Evidencia</a>). MOQ 50 unidades mixtas, plazo ~10 días hábiles FOB Guangzhou y garantía de 60 días."
+            "<strong>Respaldo fabril</strong>: Producido en Hangu, Chongqing (experiencia desde 2003, registrada en 2007; 10,000+ unidades/mes) con prueba 100 % en banco frío/caliente (<a href=\"{evidence}\">Centro de Evidencia</a>). MOQ 50 unidades mixtas, plazo ~10 días hábiles FOB Guangzhou y garantía por defectos de fabricación según contrato / PI."
           ]
         }
       ],
@@ -217,7 +345,7 @@
         },
         {
           "q": "¿Cuál es el MOQ, plazo de entrega y garantía para pedidos mixtos?",
-          "a": "MOQ de 50 motores completos combinando CG, CB y repuestos; plazo habitual ~10 días hábiles FOB Guangzhou; garantía de 60 días tras arribo a puerto con reposición gratuita en el siguiente contenedor previa verificación por serie y foto/video."
+          "a": "MOQ de 50 motores completos combinando CG, CB y repuestos; plazo habitual ~10 días hábiles FOB Guangzhou; garantía por defectos de fabricación según contrato / PI tras arribo a puerto con reposición gratuita en el siguiente contenedor previa verificación por serie y foto/video."
         }
       ],
       "ctaCard": {
@@ -241,15 +369,79 @@
             "Ao importar motores 4 tempos refrigerados a ar, distribuidores comparam nossa <a href=\"{cg}\">linha CG de vareta</a> com a <a href=\"{cb}\">linha CB OHC</a>. Ambas utilizam câmbio de 5 marchas, mas a arquitetura do comando define peso, altura e entrega de torque."
           ],
           "table": {
-            "headers": ["Faixa", "Modelo & Arquitetura", "Cilindrada real & Medidas", "Potência", "Torque máx.", "Compressão", "Peso líquido & Caixa"],
+            "headers": [
+              "Faixa",
+              "Modelo & Arquitetura",
+              "Cilindrada real & Medidas",
+              "Potência",
+              "Torque máx.",
+              "Compressão",
+              "Peso líquido & Caixa"
+            ],
             "rows": [
-              ["125 cc Entrada", "CG125 (Vareta OHV)", "124 cc (56,5 × 49,5 mm)", "7,5 kW @ 8.000 rpm", "8,6 N·m @ 7.000 rpm", "9,2:1", "31 kg (380 × 355 × 500 mm)"],
-              ["150 cc", "CG150 (Vareta OHV)", "149 cc (62 × 49,5 mm)", "8,5 kW @ 8.000 rpm", "10 N·m @ 7.500 rpm", "9,2:1", "31,05 kg (380 × 355 × 500 mm)"],
-              ["150 cc", "CB150 (Corrente OHC)", "149 cc (Comando no cabeçote)", "8,2 kW @ 8.500 rpm", "10,5 N·m @ 7.000 rpm", "Conforme modelo", "29 kg (385 × 355 × 452 mm)"],
-              ["200 cc", "CG200 (Vareta OHV)", "197 cc (63,5 × 62,2 mm)", "10 kW @ 7.500 rpm", "13,5 N·m @ 6.500 rpm", "8,5–9,3:1", "31,3 kg (380 × 355 × 500 mm)"],
-              ["200 cc", "CB200-C (Corrente OHC)", "197 cc (Comando no cabeçote)", "10,2 kW @ 7.000 rpm", "13,5 N·m @ 6.000 rpm", "Conforme modelo", "31 kg (385 × 355 × 452 mm)"],
-              ["250 cc", "CG250 (Vareta OHV)", "229,5 cc (67 × 65 mm)", "10,5 kW @ 7.000 rpm", "16,5 N·m @ 5.000 rpm", "8,7:1", "32 kg (380 × 355 × 500 mm)"],
-              ["250 cc", "CB250 (Corrente OHC)", "223 cc (Comando no cabeçote)", "12 kW @ 7.000 rpm", "17,5 N·m @ 5.500 rpm", "Conforme modelo", "31 kg (385 × 355 × 452 mm)"]
+              [
+                "125 cc Entrada",
+                "CG125 (Vareta OHV)",
+                "124 cc (56,5 × 49,5 mm)",
+                "7,5 kW @ 8.000 rpm",
+                "8,6 N·m @ 7.000 rpm",
+                "9,2:1",
+                "31 kg (380 × 355 × 500 mm)"
+              ],
+              [
+                "150 cc",
+                "CG150 (Vareta OHV)",
+                "149 cc (62 × 49,5 mm)",
+                "8,5 kW @ 8.000 rpm",
+                "10 N·m @ 7.500 rpm",
+                "9,2:1",
+                "31,05 kg (380 × 355 × 500 mm)"
+              ],
+              [
+                "150 cc",
+                "CB150 (Corrente OHC)",
+                "149 cc (Comando no cabeçote)",
+                "8,2 kW @ 8.500 rpm",
+                "10,5 N·m @ 7.000 rpm",
+                "Conforme modelo",
+                "29 kg (385 × 355 × 452 mm)"
+              ],
+              [
+                "200 cc",
+                "CG200 (Vareta OHV)",
+                "197 cc (63,5 × 62,2 mm)",
+                "10 kW @ 7.500 rpm",
+                "13,5 N·m @ 6.500 rpm",
+                "8,5–9,3:1",
+                "31,3 kg (380 × 355 × 500 mm)"
+              ],
+              [
+                "200 cc",
+                "CB200-C (Corrente OHC)",
+                "197 cc (Comando no cabeçote)",
+                "10,2 kW @ 7.000 rpm",
+                "13,5 N·m @ 6.000 rpm",
+                "Conforme modelo",
+                "31 kg (385 × 355 × 452 mm)"
+              ],
+              [
+                "250 cc",
+                "CG250 (Vareta OHV)",
+                "229,5 cc (67 × 65 mm)",
+                "10,5 kW @ 7.000 rpm",
+                "16,5 N·m @ 5.000 rpm",
+                "8,7:1",
+                "32 kg (380 × 355 × 500 mm)"
+              ],
+              [
+                "250 cc",
+                "CB250 (Corrente OHC)",
+                "223 cc (Comando no cabeçote)",
+                "12 kW @ 7.000 rpm",
+                "17,5 N·m @ 5.500 rpm",
+                "Conforme modelo",
+                "31 kg (385 × 355 × 452 mm)"
+              ]
             ]
           },
           "subheadings": [
@@ -277,7 +469,7 @@
           "bullets": [
             "<strong>Geometria do quadro</strong>: Confirme altura da caixa (500 mm CG vs 452 mm CB), suportes superiores, furação inferior e ângulo do escapamento.",
             "<strong>Combustível e transmissão</strong>: Verifique taxa de compressão (8,5–9,3:1 CG), sequência de marchas (1-N-2-3-4-5 ou rotativa), pinhão e pinagem do CDI.",
-            "<strong>Padrão industrial</strong>: Produzido em Chongqing (experiência desde 2003, registrada em 2007; 10.000+ unidades/mês) com bancada 100 % frio/quente (<a href=\"{evidence}\">Centro de Evidências</a>). MOQ 50 unidades mistas, ~10 dias úteis FOB Guangzhou, garantia de 60 dias pós-chegada."
+            "<strong>Padrão industrial</strong>: Produzido em Chongqing (experiência desde 2003, registrada em 2007; 10.000+ unidades/mês) com bancada 100 % frio/quente (<a href=\"{evidence}\">Centro de Evidências</a>). MOQ 50 unidades mistas, ~10 dias úteis FOB Guangzhou, garantia contra defeitos de fabricação conforme contrato / PI."
           ]
         }
       ],
@@ -308,7 +500,7 @@
         },
         {
           "q": "Qual o MOQ, prazo e garantia para pedidos mistos CG e CB?",
-          "a": "MOQ de 50 motores completos (modelos mistos e peças), prazo padrão ~10 dias úteis FOB Guangzhou e garantia de 60 dias após chegada ao porto mediante número de série e foto/vídeo."
+          "a": "MOQ de 50 motores completos (modelos mistos e peças), prazo padrão ~10 dias úteis FOB Guangzhou e garantia conforme contrato / PI após chegada ao porto mediante número de série e foto/vídeo."
         }
       ],
       "ctaCard": {
@@ -332,15 +524,79 @@
             "При оптовых заказах моторов воздушного охлаждения дистрибьюторы РФ и СНГ сравнивают <a href=\"{cg}\">штанговую серию CG</a> и <a href=\"{cb}\">цепную серию CB OHC</a>. Обе серии оснащены 5-ступенчатой КПП, но привод клапанов задаёт разные кривые момента, вес и габариты."
           ],
           "table": {
-            "headers": ["Класс", "Модель и привод ГРМ", "Факт. объём и ЦПГ", "Мощность", "Крутящий момент", "Степень сжатия", "Масса и упаковка"],
+            "headers": [
+              "Класс",
+              "Модель и привод ГРМ",
+              "Факт. объём и ЦПГ",
+              "Мощность",
+              "Крутящий момент",
+              "Степень сжатия",
+              "Масса и упаковка"
+            ],
             "rows": [
-              ["125 см³", "CG125 (Штанговый OHV)", "124 см³ (56,5 × 49,5 мм)", "7,5 кВт @ 8 000 об/мин", "8,6 Н·м @ 7 000 об/мин", "9,2:1", "31 кг (380 × 355 × 500 мм)"],
-              ["150 см³", "CG150 (Штанговый OHV)", "149 см³ (62 × 49,5 мм)", "8,5 кВт @ 8 000 об/мин", "10 Н·м @ 7 500 об/мин", "9,2:1", "31,05 кг (380 × 355 × 500 мм)"],
-              ["150 см³", "CB150 (Цепной OHC)", "149 см³ (верхний распредвал)", "8,2 кВт @ 8 500 об/мин", "10,5 Н·м @ 7 000 об/мин", "По спецификации", "29 кг (385 × 355 × 452 мм)"],
-              ["200 см³", "CG200 (Штанговый OHV)", "197 см³ (63,5 × 62,2 мм)", "10 кВт @ 7 500 об/мин", "13,5 Н·м @ 6 500 об/мин", "8,5–9,3:1", "31,3 кг (380 × 355 × 500 мм)"],
-              ["200 см³", "CB200-C (Цепной OHC)", "197 см³ (верхний распредвал)", "10,2 кВт @ 7 000 об/мин", "13,5 Н·м @ 6 000 об/мин", "По спецификации", "31 кг (385 × 355 × 452 мм)"],
-              ["250 см³", "CG250 (Штанговый OHV)", "229,5 см³ (67 × 65 мм)", "10,5 кВт @ 7 000 об/мин", "16,5 Н·м @ 5 000 об/мин", "8,7:1", "32 кг (380 × 355 × 500 мм)"],
-              ["250 см³", "CB250 (Цепной OHC)", "223 см³ (верхний распредвал)", "12 кВт @ 7 000 об/мин", "17,5 Н·м @ 5 500 об/мин", "По спецификации", "31 кг (385 × 355 × 452 мм)"]
+              [
+                "125 см³",
+                "CG125 (Штанговый OHV)",
+                "124 см³ (56,5 × 49,5 мм)",
+                "7,5 кВт @ 8 000 об/мин",
+                "8,6 Н·м @ 7 000 об/мин",
+                "9,2:1",
+                "31 кг (380 × 355 × 500 мм)"
+              ],
+              [
+                "150 см³",
+                "CG150 (Штанговый OHV)",
+                "149 см³ (62 × 49,5 мм)",
+                "8,5 кВт @ 8 000 об/мин",
+                "10 Н·м @ 7 500 об/мин",
+                "9,2:1",
+                "31,05 кг (380 × 355 × 500 мм)"
+              ],
+              [
+                "150 см³",
+                "CB150 (Цепной OHC)",
+                "149 см³ (верхний распредвал)",
+                "8,2 кВт @ 8 500 об/мин",
+                "10,5 Н·м @ 7 000 об/мин",
+                "По спецификации",
+                "29 кг (385 × 355 × 452 мм)"
+              ],
+              [
+                "200 см³",
+                "CG200 (Штанговый OHV)",
+                "197 см³ (63,5 × 62,2 мм)",
+                "10 кВт @ 7 500 об/мин",
+                "13,5 Н·м @ 6 500 об/мин",
+                "8,5–9,3:1",
+                "31,3 кг (380 × 355 × 500 мм)"
+              ],
+              [
+                "200 см³",
+                "CB200-C (Цепной OHC)",
+                "197 см³ (верхний распредвал)",
+                "10,2 кВт @ 7 000 об/мин",
+                "13,5 Н·м @ 6 000 об/мин",
+                "По спецификации",
+                "31 кг (385 × 355 × 452 мм)"
+              ],
+              [
+                "250 см³",
+                "CG250 (Штанговый OHV)",
+                "229,5 см³ (67 × 65 мм)",
+                "10,5 кВт @ 7 000 об/мин",
+                "16,5 Н·м @ 5 000 об/мин",
+                "8,7:1",
+                "32 кг (380 × 355 × 500 мм)"
+              ],
+              [
+                "250 см³",
+                "CB250 (Цепной OHC)",
+                "223 см³ (верхний распредвал)",
+                "12 кВт @ 7 000 об/мин",
+                "17,5 Н·м @ 5 500 об/мин",
+                "По спецификации",
+                "31 кг (385 × 355 × 452 мм)"
+              ]
             ]
           },
           "subheadings": [
@@ -368,7 +624,7 @@
           "bullets": [
             "<strong>Посадка в раму</strong>: Учтите разницу по высоте короба (500 мм CG против 452 мм CB), верхние уши крепления ГБЦ, нижние кронштейны и угол выхлопа.",
             "<strong>Степень сжатия и КПП</strong>: Степень сжатия CG (8,5–9,3:1) адаптирована под разное качество бензина; согласуйте схему КПП (1-N-2-3-4-5 или круговая) и шлиц ведущей звезды.",
-            "<strong>Условия завода</strong>: Производство в Ханьгу, Чунцин (опыт с 2003 г., регистрация 2007 г., 10 000+ шт./мес) со 100 % холодной/горячей обкаткой (<a href=\"{evidence}\">Центр доказательств</a>). MOQ 50 моторов, срок ~10 раб. дней FOB Гуанчжоу, гарантия 60 дней после порта."
+            "<strong>Условия завода</strong>: Производство в Ханьгу, Чунцин (опыт с 2003 г., регистрация 2007 г., 10 000+ шт./мес) со 100 % холодной/горячими стендовыми испытаниями (<a href=\"{evidence}\">Качество и документы</a>). MOQ 50 моторов, срок ~10 раб. дней FOB Гуанчжоу, гарантия на заводской брак по контракту / PI."
           ]
         }
       ],
@@ -399,12 +655,12 @@
         },
         {
           "q": "Каковы MOQ, сроки и гарантия на смешанный заказ CG + CB?",
-          "a": "MOQ 50 комплектных двигателей (возможен микс CG, CB и запчастей), срок готовности ~10 рабочих дней FOB Гуанчжоу, гарантия 60 дней после прибытия в порт по фото/видео и серийному номеру."
+          "a": "MOQ 50 комплектных двигателей (возможен микс CG, CB и запчастей), срок готовности ~10 рабочих дней FOB Гуанчжоу, гарантия по контракту / PI в порт по фото/видео и серийному номеру."
         }
       ],
       "ctaCard": {
         "title": "Запросить габаритные чертежи или расчёт микс-контейнера CG / CB",
-        "body": "Укажите нужные кубатуры, схему переключения КПП и порт назначения — подготовим инвойс FOB Гуанчжоу.",
+        "body": "Укажите нужные кубатуры, схему переключения КПП и порт назначения — подготовим инвойс FOB Гуанчжоу (включая подготовку под ж/д и автодоставку сборных грузов).",
         "primaryBtn": "Запросить расчёт",
         "secondaryBtn": "Проверить заводские отчёты"
       }
@@ -423,15 +679,79 @@
             "عند استيراد محركات 4 أشواط تبريد هواء، يقارن تجار التوفيقية والشرق الأوسط بين <a href=\"{cg}\">فئة الأسياخ CG</a> و<a href=\"{cb}\">فئة الكاتينة CB OHC</a>. تعتمد الفئتان على ناقل حركة 5 سرعات، لكن نظام الصبابات يحدد منحنى العزم والوزن وارتفاع المحرك."
           ],
           "table": {
-            "headers": ["الفئة", "الطراز والنظام", "السعة الفعلية والأبعاد", "القدرة المقننة", "أقصى عزم", "نسبة الانضغاط", "الوزن الصافي وأبعاد الكرتون"],
+            "headers": [
+              "الفئة",
+              "الطراز والنظام",
+              "السعة الفعلية والأبعاد",
+              "القدرة المقننة",
+              "أقصى عزم",
+              "نسبة الانضغاط",
+              "الوزن الصافي وأبعاد الكرتون"
+            ],
             "rows": [
-              ["125 سي سي", "CG125 (أسياخ OHV)", "124 سي سي (56.5 × 49.5 مم)", "7.5 كيلوواط @ 8,000 لفة", "8.6 نيوتن·متر @ 7,000 لفة", "9.2:1", "31 كجم (380 × 355 × 500 مم)"],
-              ["150 سي سي", "CG150 (أسياخ OHV)", "149 سي سي (62 × 49.5 مم)", "8.5 كيلوواط @ 8,000 لفة", "10 نيوتن·متر @ 7,500 لفة", "9.2:1", "31.05 كجم (380 × 355 × 500 مم)"],
-              ["150 سي سي", "CB150 (كاتينة OHC)", "149 سي سي (كامات علوي)", "8.2 كيلوواط @ 8,500 لفة", "10.5 نيوتن·متر @ 7,000 لفة", "حسب الطراز", "29 كجم (385 × 355 × 452 مم)"],
-              ["200 سي سي", "CG200 (أسياخ OHV)", "197 سي سي (63.5 × 62.2 مم)", "10 كيلوواط @ 7,500 لفة", "13.5 نيوتن·متر @ 6,500 لفة", "8.5–9.3:1", "31.3 كجم (380 × 355 × 500 مم)"],
-              ["200 سي سي", "CB200-C (كاتينة OHC)", "197 سي سي (كامات علوي)", "10.2 كيلوواط @ 7,000 لفة", "13.5 نيوتن·متر @ 6,000 لفة", "حسب الطراز", "31 كجم (385 × 355 × 452 مم)"],
-              ["250 سي سي", "CG250 (أسياخ OHV)", "229.5 سي سي (67 × 65 مم)", "10.5 كيلوواط @ 7,000 لفة", "16.5 نيوتن·متر @ 5,000 لفة", "8.7:1", "32 كجم (380 × 355 × 500 مم)"],
-              ["250 سي سي", "CB250 (كاتينة OHC)", "223 سي سي (كامات علوي)", "12 كيلوواط @ 7,000 لفة", "17.5 نيوتن·متر @ 5,500 لفة", "حسب الطراز", "31 كجم (385 × 355 × 452 مم)"]
+              [
+                "125 سي سي",
+                "CG125 (أسياخ OHV)",
+                "124 سي سي (56.5 × 49.5 مم)",
+                "7.5 كيلوواط @ 8,000 لفة",
+                "8.6 نيوتن·متر @ 7,000 لفة",
+                "9.2:1",
+                "31 كجم (380 × 355 × 500 مم)"
+              ],
+              [
+                "150 سي سي",
+                "CG150 (أسياخ OHV)",
+                "149 سي سي (62 × 49.5 مم)",
+                "8.5 كيلوواط @ 8,000 لفة",
+                "10 نيوتن·متر @ 7,500 لفة",
+                "9.2:1",
+                "31.05 كجم (380 × 355 × 500 مم)"
+              ],
+              [
+                "150 سي سي",
+                "CB150 (كاتينة OHC)",
+                "149 سي سي (كامات علوي)",
+                "8.2 كيلوواط @ 8,500 لفة",
+                "10.5 نيوتن·متر @ 7,000 لفة",
+                "حسب الطراز",
+                "29 كجم (385 × 355 × 452 مم)"
+              ],
+              [
+                "200 سي سي",
+                "CG200 (أسياخ OHV)",
+                "197 سي سي (63.5 × 62.2 مم)",
+                "10 كيلوواط @ 7,500 لفة",
+                "13.5 نيوتن·متر @ 6,500 لفة",
+                "8.5–9.3:1",
+                "31.3 كجم (380 × 355 × 500 مم)"
+              ],
+              [
+                "200 سي سي",
+                "CB200-C (كاتينة OHC)",
+                "197 سي سي (كامات علوي)",
+                "10.2 كيلوواط @ 7,000 لفة",
+                "13.5 نيوتن·متر @ 6,000 لفة",
+                "حسب الطراز",
+                "31 كجم (385 × 355 × 452 مم)"
+              ],
+              [
+                "250 سي سي",
+                "CG250 (أسياخ OHV)",
+                "229.5 سي سي (67 × 65 مم)",
+                "10.5 كيلوواط @ 7,000 لفة",
+                "16.5 نيوتن·متر @ 5,000 لفة",
+                "8.7:1",
+                "32 كجم (380 × 355 × 500 مم)"
+              ],
+              [
+                "250 سي سي",
+                "CB250 (كاتينة OHC)",
+                "223 سي سي (كامات علوي)",
+                "12 كيلوواط @ 7,000 لفة",
+                "17.5 نيوتن·متر @ 5,500 لفة",
+                "حسب الطراز",
+                "31 كجم (385 × 355 × 452 مم)"
+              ]
             ]
           },
           "subheadings": [
@@ -460,7 +780,7 @@
             "<strong>الأبعاد وقواعد التثبيت</strong>: تأكد من الارتفاع (500 مم للـ CG مقابل 452 مم للـ CB) وقواعد وش السلندر وزاوية الشكمان قبل التصنيع.",
             "<strong>نسبة الانضغاط ونوع الوقود</strong>: نسب انضغاط CG (8.5–9.3:1) تناسب تفاوت درجات البنزين المحلية.",
             "<strong>الجير والضفيرة</strong>: حدد نظام النقل (1-N-2-3-4-5 أو دوّار) ومقاس الترس وفيش CDI في الفاتورة.",
-            "<strong>معايير المصنع</strong>: إنتاج هانغو، تشونغتشينغ (خبرة منذ 2003، مسجلة 2007، +10,000 وحدة/شهر) مع اختبار 100% بارد وساخن (<a href=\"{evidence}\">مركز الأدلة</a>). حد أدنى 50 وحدة مختلطة، تجهيز ~10 أيام عمل FOB قوانغتشو، ضمان 60 يوماً بعد الوصول."
+            "<strong>معايير المصنع</strong>: إنتاج هانغو، تشونغتشينغ (خبرة منذ 2003، مسجلة 2007، +10,000 وحدة/شهر) مع اختبار 100% بارد وساخن (<a href=\"{evidence}\">مركز الأدلة</a>). حد أدنى 50 وحدة مختلطة، تجهيز ~10 أيام عمل FOB قوانغتشو، ضمان عيوب التصنيع وفق العقد / PI بعد الوصول."
           ]
         }
       ],
@@ -491,7 +811,7 @@
         },
         {
           "q": "ما هي شروط الحد الأدنى ومدة التجهيز والضمان لطلبات CG و CB المختلطة؟",
-          "a": "الحد الأدنى 50 محركاً كاملاً (مع إمكانية خلط الفئات وقطع الغيار)، التجهيز نحو 10 أيام عمل FOB قوانغتشو، والضمان 60 يوماً بعد الوصول للميناء عبر الرقم التسلسلي والصور أو الفيديو."
+          "a": "الحد الأدنى 50 محركاً كاملاً (مع إمكانية خلط الفئات وقطع الغيار)، التجهيز نحو 10 أيام عمل FOB قوانغتشو، والضمان عيوب التصنيع وفق العقد / PI عبر الرقم التسلسلي والصور أو الفيديو."
         }
       ],
       "ctaCard": {

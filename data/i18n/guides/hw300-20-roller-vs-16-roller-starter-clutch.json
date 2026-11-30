@@ -69,11 +69,31 @@
             "Heavy cargo tricycles running 246.3–300.3 mL water-cooled engines experience sharp compression kickback during hot restarts. Increasing roller count increases simultaneous contact surfaces across the raceway:"
           ],
           "table": {
-            "headers": ["Design Variant", "Engagement Contact Points", "Start-Up Load Distribution (250/300cc)", "Typical Platform & Duty Cycle"],
+            "headers": [
+              "Design Variant",
+              "Engagement Contact Points",
+              "Start-Up Load Distribution (250/300cc)",
+              "Typical Platform & Duty Cycle"
+            ],
             "rows": [
-              ["20-Roller One-Way Starter Clutch", "20 sprag/roller contact points", "Distributes cranking shock across 20 elements against high-compression kickback (e.g., HW300 275.3 mL, 10.4 : 1)", "Heavy-duty HW250 / HW300 cargo-tricycle engines in frequent stop-start delivery fleets"],
-              ["16-Roller One-Way Clutch", "16 roller contact points", "Moderate per-roller contact stress under repeated hot restarts compared with 20-roller hubs", "Mid-load 200–250cc utility engines and select older Chongqing aftermarket patterns"],
-              ["Legacy 3-Roller Type", "3 large spring-plunger rollers", "Concentrates entire starter torque onto 3 points; prone to localized raceway brinelling on heavy loads", "Lighter legacy commuter motorcycles and small-displacement platforms"]
+              [
+                "20-Roller One-Way Starter Clutch",
+                "20 sprag/roller contact points",
+                "Distributes cranking shock across 20 elements against high-compression kickback (e.g., HW300 275.3 mL, 10.4 : 1)",
+                "Heavy-duty HW250 / HW300 cargo-tricycle engines in frequent stop-start delivery fleets"
+              ],
+              [
+                "16-Roller One-Way Clutch",
+                "16 roller contact points",
+                "Moderate per-roller contact stress under repeated hot restarts compared with 20-roller hubs",
+                "Mid-load 200–250cc utility engines and select older Chongqing aftermarket patterns"
+              ],
+              [
+                "Legacy 3-Roller Type",
+                "3 large spring-plunger rollers",
+                "Concentrates entire starter torque onto 3 points; prone to localized raceway brinelling on heavy loads",
+                "Lighter legacy commuter motorcycles and small-displacement platforms"
+              ]
             ]
           },
           "bullets": [
@@ -83,12 +103,32 @@
         {
           "heading": "3. Workshop 4-Symptom Diagnostic Table (Starter Clutch Slipping vs. Gear Clash)",
           "table": {
-            "headers": ["Observed Symptom", "Probable Root Cause", "Workshop Inspection & Corrective Action"],
+            "headers": [
+              "Observed Symptom",
+              "Probable Root Cause",
+              "Workshop Inspection & Corrective Action"
+            ],
             "rows": [
-              ["Electric starter spins fast, crank does not turn (freewheeling starter / slipping)", "Worn rollers/sprags, fatigued retention springs, or sludged oil preventing lock-up", "Remove flywheel, inspect roller flats and spring tension, clean oil passages, and replace worn clutch hub"],
-              ["Sharp metallic clunk or gear-clash noise on start button press", "Chipped starter driven gear teeth, damaged intermediate idler gear, or brinelled inner race", "Inspect starter driven gear, reduction idler teeth, and outer race grooves before fitting a new unit"],
-              ["Starter clutch slips hot but catches intermittently when cold", "Out-of-round raceway wear combined with thinned high-temperature oil viscosity", "Verify 1.5 L oil grade/change interval and inspect mating raceway diameter for ovality"],
-              ["New starter clutch fails again shortly after replacement", "Stepped wear left on the mating starter driven gear hub chewing into new rollers", "Always check the mating starter gear raceway surface—replace starter clutch and driven gear together when stepped"]
+              [
+                "Electric starter spins fast, crank does not turn (freewheeling starter / slipping)",
+                "Worn rollers/sprags, fatigued retention springs, or sludged oil preventing lock-up",
+                "Remove flywheel, inspect roller flats and spring tension, clean oil passages, and replace worn clutch hub"
+              ],
+              [
+                "Sharp metallic clunk or gear-clash noise on start button press",
+                "Chipped starter driven gear teeth, damaged intermediate idler gear, or brinelled inner race",
+                "Inspect starter driven gear, reduction idler teeth, and outer race grooves before fitting a new unit"
+              ],
+              [
+                "Starter clutch slips hot but catches intermittently when cold",
+                "Out-of-round raceway wear combined with thinned high-temperature oil viscosity",
+                "Verify 1.5 L oil grade/change interval and inspect mating raceway diameter for ovality"
+              ],
+              [
+                "New starter clutch fails again shortly after replacement",
+                "Stepped wear left on the mating starter driven gear hub chewing into new rollers",
+                "Always check the mating starter gear raceway surface—replace starter clutch and driven gear together when stepped"
+              ]
             ]
           }
         },
@@ -121,7 +161,7 @@
       "faqTitle": "Frequently Asked Questions (20-Roller Starter Clutch)",
       "faqs": [
         {
-          "q": "Is the 20-roller clutch on HW300 the main driving clutch for shifting gears?",
+          "q": "Is the 20-roller one-way starter clutch on HW300 the main driving clutch for shifting gears?",
           "a": "No. The 20-roller assembly is the one-way starter clutch that cranks the engine from the electric starter and then disengages. Gear shifting and road torque are handled by the separate manual wet multi-plate primary clutch."
         },
         {
@@ -144,9 +184,21 @@
         "secondaryBtn": "Evidence Center"
       },
       "relatedCards": [
-        { "title": "HW300 Water-Cooled Engine (275.3 mL)", "desc": "View split Primary Clutch vs Starter Clutch engineering specs and bundle options.", "href": "{hw300}" },
-        { "title": "HW200–HW350 Spare Parts Catalog", "desc": "Browse hw-20-roller-clutch-assembly and ~80% interchangeable bottom-end kits.", "href": "{hw-series}" },
-        { "title": "LCL & 20GP / 40HQ Mixed Container Guide", "desc": "Optimize sea freight by filling upper 20GP/40HQ space with high-margin HW parts.", "href": "{loading}" }
+        {
+          "title": "HW300 Water-Cooled Engine (275.3 mL)",
+          "desc": "View split Primary Clutch vs Starter Clutch engineering specs and bundle options.",
+          "href": "{hw300}"
+        },
+        {
+          "title": "HW200–HW350 Spare Parts Catalog",
+          "desc": "Browse hw-20-roller-clutch-assembly and ~80% interchangeable bottom-end kits.",
+          "href": "{hw-series}"
+        },
+        {
+          "title": "LCL & 20GP / 40HQ Mixed Container Guide",
+          "desc": "Optimize sea freight by filling upper 20GP/40HQ space with high-margin HW parts.",
+          "href": "{loading}"
+        }
       ]
     },
     "fr": {
@@ -173,11 +225,31 @@
             "Sous forte compression sur tricycles 250/300cc (246,3–300,3 mL), le retour de compression au démarrage à chaud sollicite fortement la piste de verrouillage :"
           ],
           "table": {
-            "headers": ["Architecture", "Points d'appui", "Répartition du couple au démarrage (250/300cc)", "Application typique"],
+            "headers": [
+              "Architecture",
+              "Points d'appui",
+              "Répartition du couple au démarrage (250/300cc)",
+              "Application typique"
+            ],
             "rows": [
-              ["Roue libre de démarreur à 20 galets", "20 points de contact", "Répartit l'à-coup de compression élevé (ex. HW300 275,3 mL, 10,4 : 1) sur 20 galets", "Moteurs tricycles lourds HW250 / HW300 en livraisons urbaines et côtes"],
-              ["Roue libre à 16 galets", "16 points de contact", "Contrainte unitaire plus élevée par galet lors des redémarrages répétés à chaud", "Utilitaires 200–250cc intermédiaires et certaines séries antérieures"],
-              ["Modèle classique à 3 galets", "3 galets sur ressorts", "Concentre tout l'effort sur 3 zones, favorisant le marquage de la piste sous charge lourde", "Petites cylindrées légères ou anciennes architectures"]
+              [
+                "Roue libre de démarreur à 20 galets",
+                "20 points de contact",
+                "Répartit l'à-coup de compression élevé (ex. HW300 275,3 mL, 10,4 : 1) sur 20 galets",
+                "Moteurs tricycles lourds HW250 / HW300 en livraisons urbaines et côtes"
+              ],
+              [
+                "Roue libre à 16 galets",
+                "16 points de contact",
+                "Contrainte unitaire plus élevée par galet lors des redémarrages répétés à chaud",
+                "Utilitaires 200–250cc intermédiaires et certaines séries antérieures"
+              ],
+              [
+                "Modèle classique à 3 galets",
+                "3 galets sur ressorts",
+                "Concentre tout l'effort sur 3 zones, favorisant le marquage de la piste sous charge lourde",
+                "Petites cylindrées légères ou anciennes architectures"
+              ]
             ]
           },
           "bullets": [
@@ -187,12 +259,32 @@
         {
           "heading": "3. Tableau de diagnostic atelier (4 pannes fréquentes)",
           "table": {
-            "headers": ["Symptôme constaté à l'atelier", "Cause probable", "Contrôle & action corrective"],
+            "headers": [
+              "Symptôme constaté à l'atelier",
+              "Cause probable",
+              "Contrôle & action corrective"
+            ],
             "rows": [
-              ["Le démarreur tourne dans le vide / patine sans entraîner le moteur", "Galets usés, ressorts détendus ou boues d'huile bloquant les rampes", "Déposer le volant, vérifier méplats sur galets et tension des ressorts, nettoyer et remplacer l'ensemble usé"],
-              ["Claquement métallique sec ou bruit d'engrenage au démarrage", "Dents du pignon de démarreur ébréchées ou piste interne rayée", "Contrôler pignon d'entraînement, pignon intermédiaire et piste avant remontage"],
-              ["Patine surtout moteur chaud mais accroche encore à froid", "Ovalisation de la piste conjuguée à une huile trop fluide à haute température", "Vérifier vidange / viscosité dans le carter 1,5 L et contrôler l'état de la piste accouplée"],
-              ["Récidive rapide peu après remplacement de la roue libre seule", "Piste du pignon fou déjà creusée « en marche d'escalier », usant les galets neufs", "Toujours contrôler le pignon d'entraînement associé et remplacer la paire si la piste est creusée"]
+              [
+                "Le démarreur tourne dans le vide / patine sans entraîner le moteur",
+                "Galets usés, ressorts détendus ou boues d'huile bloquant les rampes",
+                "Déposer le volant, vérifier méplats sur galets et tension des ressorts, nettoyer et remplacer l'ensemble usé"
+              ],
+              [
+                "Claquement métallique sec ou bruit d'engrenage au démarrage",
+                "Dents du pignon de démarreur ébréchées ou piste interne rayée",
+                "Contrôler pignon d'entraînement, pignon intermédiaire et piste avant remontage"
+              ],
+              [
+                "Patine surtout moteur chaud mais accroche encore à froid",
+                "Ovalisation de la piste conjuguée à une huile trop fluide à haute température",
+                "Vérifier vidange / viscosité dans le carter 1,5 L et contrôler l'état de la piste accouplée"
+              ],
+              [
+                "Récidive rapide peu après remplacement de la roue libre seule",
+                "Piste du pignon fou déjà creusée « en marche d'escalier », usant les galets neufs",
+                "Toujours contrôler le pignon d'entraînement associé et remplacer la paire si la piste est creusée"
+              ]
             ]
           }
         },
@@ -245,12 +337,24 @@
         "title": "Envoyer photo de l'ancienne pièce + nombre de dents pour vérification BOM",
         "body": "Transmettez une photo de votre volant, le nombre de dents du pignon et la quantité souhaitée sur WhatsApp ou via notre formulaire export.",
         "primaryBtn": "Vérifier compatibilité & prix",
-        "secondaryBtn": "Centre de preuves"
+        "secondaryBtn": "Qualité et certifications"
       },
       "relatedCards": [
-        { "title": "Moteur complet HW300 à eau (275,3 mL)", "desc": "Voir la fiche séparant embrayage principal et roue libre de démarreur.", "href": "{hw300}" },
-        { "title": "Catalogue pièces HW200–HW350", "desc": "Commander hw-20-roller-clutch-assembly et kits bas moteur partagés.", "href": "{hw-series}" },
-        { "title": "Guide chargement LCL & 20 pieds / 40HQ", "desc": "Compléter le haut de conteneur avec des pièces HW rentables.", "href": "{loading}" }
+        {
+          "title": "Moteur complet HW300 à eau (275,3 mL)",
+          "desc": "Voir la fiche séparant embrayage principal et roue libre de démarreur.",
+          "href": "{hw300}"
+        },
+        {
+          "title": "Catalogue pièces HW200–HW350",
+          "desc": "Commander hw-20-roller-clutch-assembly et kits bas moteur partagés.",
+          "href": "{hw-series}"
+        },
+        {
+          "title": "Guide chargement LCL & 20 pieds / 40HQ",
+          "desc": "Compléter le haut de conteneur avec des pièces HW rentables.",
+          "href": "{loading}"
+        }
       ]
     },
     "es": {
@@ -274,11 +378,31 @@
         {
           "heading": "2. Comparativa estructural: 20 rodillos vs. 16 rodillos vs. 3 rodillos",
           "table": {
-            "headers": ["Diseño", "Puntos de contacto", "Reparto de torque en encendido (250/300cc)", "Uso habitual"],
+            "headers": [
+              "Diseño",
+              "Puntos de contacto",
+              "Reparto de torque en encendido (250/300cc)",
+              "Uso habitual"
+            ],
             "rows": [
-              ["Embrague unidireccional de 20 rodillos", "20 puntos de apoyo", "Distribuye mejor el golpe de compresión elevada (ej. HW300 275.3 mL, 10.4 : 1) al arrancar", "Cargueros pesados HW250 / HW300 de trabajo diario intenso"],
-              ["Embrague unidireccional de 16 rodillos", "16 puntos de apoyo", "Mayor presión unitaria por rodillo en reencendidos frecuentes en caliente", "Utilidades 200–250cc de carga media y plataformas anteriores"],
-              ["Tipo clásico de 3 rodillos", "3 rodillos con resorte", "Concentra la fuerza en solo 3 puntos; susceptible a picado de pista bajo carga pesada", "Motos ligeras de menor cilindrada"]
+              [
+                "Embrague unidireccional de 20 rodillos",
+                "20 puntos de apoyo",
+                "Distribuye mejor el golpe de compresión elevada (ej. HW300 275.3 mL, 10.4 : 1) al arrancar",
+                "Cargueros pesados HW250 / HW300 de trabajo diario intenso"
+              ],
+              [
+                "Embrague unidireccional de 16 rodillos",
+                "16 puntos de apoyo",
+                "Mayor presión unitaria por rodillo en reencendidos frecuentes en caliente",
+                "Utilidades 200–250cc de carga media y plataformas anteriores"
+              ],
+              [
+                "Tipo clásico de 3 rodillos",
+                "3 rodillos con resorte",
+                "Concentra la fuerza en solo 3 puntos; susceptible a picado de pista bajo carga pesada",
+                "Motos ligeras de menor cilindrada"
+              ]
             ]
           },
           "bullets": [
@@ -288,12 +412,32 @@
         {
           "heading": "3. Diagnóstico rápido de 4 fallas en taller",
           "table": {
-            "headers": ["Síntoma en el carguero", "Causa probable", "Revisión y solución recomendada"],
+            "headers": [
+              "Síntoma en el carguero",
+              "Causa probable",
+              "Revisión y solución recomendada"
+            ],
             "rows": [
-              ["El arranque patina / gira en vacío sin mover el cigüeñal", "Rodillos desgastados, resortes vencidos o suciedad de aceite trabando los rodillos", "Desmontar volante, revisar caras de rodillos y resortes, limpiar conductos y reemplazar el cuerpo dañado"],
-              ["Golpe metálico seco o choque de dientes al pulsar arranque", "Dientes dañados en piñón de arranque, engranaje loco o pista interior marcada", "Inspeccionar dientes del engranaje acoplado, intermedio y ranuras de pista antes de armar"],
-              ["El arranque patina en caliente y a veces engancha en frío", "Ovalamiento de pista sumado a baja viscosidad del aceite a alta temperatura", "Confirmar cambio/grado de aceite (1.5 L) y medir desgaste de la pista acoplada"],
-              ["El bendix nuevo vuelve a dañarse al poco tiempo", "Se cambió solo el bendix dejando el engranaje acoplado con escalón de desgaste", "Revisar siempre la pista del engranaje impulsado; si tiene escalón, cambiar el juego completo"]
+              [
+                "El arranque patina / gira en vacío sin mover el cigüeñal",
+                "Rodillos desgastados, resortes vencidos o suciedad de aceite trabando los rodillos",
+                "Desmontar volante, revisar caras de rodillos y resortes, limpiar conductos y reemplazar el cuerpo dañado"
+              ],
+              [
+                "Golpe metálico seco o choque de dientes al pulsar arranque",
+                "Dientes dañados en piñón de arranque, engranaje loco o pista interior marcada",
+                "Inspeccionar dientes del engranaje acoplado, intermedio y ranuras de pista antes de armar"
+              ],
+              [
+                "El arranque patina en caliente y a veces engancha en frío",
+                "Ovalamiento de pista sumado a baja viscosidad del aceite a alta temperatura",
+                "Confirmar cambio/grado de aceite (1.5 L) y medir desgaste de la pista acoplada"
+              ],
+              [
+                "El bendix nuevo vuelve a dañarse al poco tiempo",
+                "Se cambió solo el bendix dejando el engranaje acoplado con escalón de desgaste",
+                "Revisar siempre la pista del engranaje impulsado; si tiene escalón, cambiar el juego completo"
+              ]
             ]
           }
         },
@@ -346,9 +490,21 @@
         "secondaryBtn": "Centro de Evidencia"
       },
       "relatedCards": [
-        { "title": "Motor carguero HW300 (275.3 mL)", "desc": "Especificaciones completas separando embrague principal y de arranque.", "href": "{hw300}" },
-        { "title": "Catálogo de repuestos HW200–HW350", "desc": "Ver hw-20-roller-clutch-assembly y conjuntos compartidos (~80 %).", "href": "{hw-series}" },
-        { "title": "Guía de cubicaje LCL y 20GP / 40HQ", "desc": "Combine motores pesados y repuestos en el mismo contenedor.", "href": "{loading}" }
+        {
+          "title": "Motor carguero HW300 (275.3 mL)",
+          "desc": "Especificaciones completas separando embrague principal y de arranque.",
+          "href": "{hw300}"
+        },
+        {
+          "title": "Catálogo de repuestos HW200–HW350",
+          "desc": "Ver hw-20-roller-clutch-assembly y conjuntos compartidos (~80 %).",
+          "href": "{hw-series}"
+        },
+        {
+          "title": "Guía de cubicaje LCL y 20GP / 40HQ",
+          "desc": "Combine motores pesados y repuestos en el mismo contenedor.",
+          "href": "{loading}"
+        }
       ]
     },
     "pt": {
@@ -369,11 +525,31 @@
         {
           "heading": "2. Comparativo estrutural: 20 roletes vs. 16 roletes vs. 3 roletes",
           "table": {
-            "headers": ["Construção", "Pontos de engate", "Distribuição de torque na partida (250/300cc)", "Aplicação típica"],
+            "headers": [
+              "Construção",
+              "Pontos de engate",
+              "Distribuição de torque na partida (250/300cc)",
+              "Aplicação típica"
+            ],
             "rows": [
-              ["Placa de partida 20 roletes", "20 pontos de apoio", "Distribui melhor o contragolpe de alta compressão (ex.: HW300 275,3 mL, 10,4 : 1)", "Triciclos de carga pesados HW250 / HW300 em uso severo"],
-              ["Placa de partida 16 roletes", "16 pontos de apoio", "Carga maior por rolete em repartidas a quente frequentes", "Utilitários 200–250cc de carga moderada e lotes antigos"],
-              ["Tipo tradicional 3 roletes", "3 roletes com mola", "Concentra todo esforço em 3 pontos, propenso a marcar a pista sob carga pesada", "Motos leves de baixa cilindrada"]
+              [
+                "Placa de partida 20 roletes",
+                "20 pontos de apoio",
+                "Distribui melhor o contragolpe de alta compressão (ex.: HW300 275,3 mL, 10,4 : 1)",
+                "Triciclos de carga pesados HW250 / HW300 em uso severo"
+              ],
+              [
+                "Placa de partida 16 roletes",
+                "16 pontos de apoio",
+                "Carga maior por rolete em repartidas a quente frequentes",
+                "Utilitários 200–250cc de carga moderada e lotes antigos"
+              ],
+              [
+                "Tipo tradicional 3 roletes",
+                "3 roletes com mola",
+                "Concentra todo esforço em 3 pontos, propenso a marcar a pista sob carga pesada",
+                "Motos leves de baixa cilindrada"
+              ]
             ]
           },
           "bullets": [
@@ -383,12 +559,32 @@
         {
           "heading": "3. Diagnóstico rápido de 4 sintomas na oficina",
           "table": {
-            "headers": ["Sintoma observado", "Causa provável", "Inspeção e correção recomendada"],
+            "headers": [
+              "Sintoma observado",
+              "Causa provável",
+              "Inspeção e correção recomendada"
+            ],
             "rows": [
-              ["Motor de partida gira em falso (partida patinando) sem girar o motor", "Roletes gastos, molas cansadas ou borra de óleo travando o engate", "Remover magneto, conferir roletes/molas, limpar galerias e substituir conjunto desgastado"],
-              ["Estalo metálico forte ou batida seca ao apertar a partida", "Dentes danificados na engrenagem de partida, intermediária ou pista marcada", "Checar engrenagem movida, engrenagem intermediária e pista antes de montar peça nova"],
-              ["Partida patinando a quente e pegando às vezes a frio", "Pista ovalizada combinada com queda de viscosidade do óleo quente", "Verificar troca/viscosidade do óleo (1,5 L) e conferir circularidade da pista"],
-              ["Placa nova volta a quebrar em pouco tempo", "Troca isolada mantendo a engrenagem antiga com degrau de desgaste na pista", "Inspecionar sempre a pista da engrenagem movida e trocar o par quando houver degrau"]
+              [
+                "Motor de partida gira em falso (partida patinando) sem girar o motor",
+                "Roletes gastos, molas cansadas ou borra de óleo travando o engate",
+                "Remover magneto, conferir roletes/molas, limpar galerias e substituir conjunto desgastado"
+              ],
+              [
+                "Estalo metálico forte ou batida seca ao apertar a partida",
+                "Dentes danificados na engrenagem de partida, intermediária ou pista marcada",
+                "Checar engrenagem movida, engrenagem intermediária e pista antes de montar peça nova"
+              ],
+              [
+                "Partida patinando a quente e pegando às vezes a frio",
+                "Pista ovalizada combinada com queda de viscosidade do óleo quente",
+                "Verificar troca/viscosidade do óleo (1,5 L) e conferir circularidade da pista"
+              ],
+              [
+                "Placa nova volta a quebrar em pouco tempo",
+                "Troca isolada mantendo a engrenagem antiga com degrau de desgaste na pista",
+                "Inspecionar sempre a pista da engrenagem movida e trocar o par quando houver degrau"
+              ]
             ]
           }
         },
@@ -441,9 +637,21 @@
         "secondaryBtn": "Centro de Evidências"
       },
       "relatedCards": [
-        { "title": "Motor HW300 refrigerado a água (275,3 mL)", "desc": "Ficha técnica com separação entre embreagem principal e de partida.", "href": "{hw300}" },
-        { "title": "Catálogo de peças HW200–HW350", "desc": "Ver hw-20-roller-clutch-assembly e peças compartilhadas (~80 %).", "href": "{hw-series}" },
-        { "title": "Guia LCL & contêiner 20GP / 40HQ", "desc": "Otimize o frete incluindo peças HW no topo da carga.", "href": "{loading}" }
+        {
+          "title": "Motor HW300 refrigerado a água (275,3 mL)",
+          "desc": "Ficha técnica com separação entre embreagem principal e de partida.",
+          "href": "{hw300}"
+        },
+        {
+          "title": "Catálogo de peças HW200–HW350",
+          "desc": "Ver hw-20-roller-clutch-assembly e peças compartilhadas (~80 %).",
+          "href": "{hw-series}"
+        },
+        {
+          "title": "Guia LCL & contêiner 20GP / 40HQ",
+          "desc": "Otimize o frete incluindo peças HW no topo da carga.",
+          "href": "{loading}"
+        }
       ]
     },
     "ru": {
@@ -464,11 +672,31 @@
         {
           "heading": "2. Сравнение конструкции: 20 роликов против 16 и классических 3 роликов",
           "table": {
-            "headers": ["Тип муфты", "Число точек контакта", "Распределение нагрузки при запуске 250/300cc", "Типичная эксплуатация"],
+            "headers": [
+              "Тип муфты",
+              "Число точек контакта",
+              "Распределение нагрузки при запуске 250/300cc",
+              "Типичная эксплуатация"
+            ],
             "rows": [
-              ["Обгонная муфта стартера 20 роликов", "20 контактных роликов", "Распределяет пусковой момент высокой компрессии (HW300 275,3 мл, 10,4 : 1) на 20 точек", "Тяжёлые грузовые трициклы HW250 / HW300 с частыми остановками и пусками"],
-              ["Обгонная муфта 16 роликов", "16 контактных роликов", "Выше удельная нагрузка на ролик при частых горячих запусках", "Средненагруженные 200–250cc платформы и часть старых серий"],
-              ["Классическая 3-роликовая", "3 подпружиненных ролика", "Вся нагрузка на 3 точки — высокий риск наклёпа обоймы под большой кубатурой", "Лёгкие малокубатурные мотоциклы"]
+              [
+                "Обгонная муфта стартера 20 роликов",
+                "20 контактных роликов",
+                "Распределяет пусковой момент высокой компрессии (HW300 275,3 мл, 10,4 : 1) на 20 точек",
+                "Тяжёлые грузовые трициклы HW250 / HW300 с частыми остановками и пусками"
+              ],
+              [
+                "Обгонная муфта 16 роликов",
+                "16 контактных роликов",
+                "Выше удельная нагрузка на ролик при частых горячих запусках",
+                "Средненагруженные 200–250cc платформы и часть старых серий"
+              ],
+              [
+                "Классическая 3-роликовая",
+                "3 подпружиненных ролика",
+                "Вся нагрузка на 3 точки — высокий риск наклёпа обоймы под большой кубатурой",
+                "Лёгкие малокубатурные мотоциклы"
+              ]
             ]
           },
           "bullets": [
@@ -478,12 +706,32 @@
         {
           "heading": "3. Быстрая диагностика 4 симптомов неисправности",
           "table": {
-            "headers": ["Симптом в сервисе", "Вероятная причина", "Проверка и устранение"],
+            "headers": [
+              "Симптом в сервисе",
+              "Вероятная причина",
+              "Проверка и устранение"
+            ],
             "rows": [
-              ["Стартер прокручивается вхолостую, коленвал не крутится", "Износ роликов, просадка пружин или закоксовка грязным маслом", "Снять ротор, осмотреть ролики и пружины, промыть каналы и заменить изношенную муфту"],
-              ["Металлический удар или треск шестерён при нажатии кнопки пуска", "Сколы зубьев шестерни стартера, промежуточной шестерни или канавки на обойме", "Осмотреть зубья большой шестерни стартера, паразитной шестерни и внутреннюю обойму"],
-              ["На горячую стартер пробуксовывает, на холодную схватывает", "Овальный износ дорожки качения и падение вязкости горячего масла", "Проверить интервал/вязкость масла (1,5 л) и замерить биение ответной шейки шестерни"],
-              ["После замены только муфты поломка быстро повторяется", "На старой ответной шестерне осталась «ступенька» износа, разбивающая новые ролики", "Обязательно проверять дорожку ответной шестерни — при ступеньке менять комплектом"]
+              [
+                "Стартер прокручивается вхолостую, коленвал не крутится",
+                "Износ роликов, просадка пружин или закоксовка грязным маслом",
+                "Снять ротор, осмотреть ролики и пружины, промыть каналы и заменить изношенную муфту"
+              ],
+              [
+                "Металлический удар или треск шестерён при нажатии кнопки пуска",
+                "Сколы зубьев шестерни стартера, промежуточной шестерни или канавки на обойме",
+                "Осмотреть зубья большой шестерни стартера, паразитной шестерни и внутреннюю обойму"
+              ],
+              [
+                "На горячую стартер пробуксовывает, на холодную схватывает",
+                "Овальный износ дорожки качения и падение вязкости горячего масла",
+                "Проверить интервал/вязкость масла (1,5 л) и замерить биение ответной шейки шестерни"
+              ],
+              [
+                "После замены только муфты поломка быстро повторяется",
+                "На старой ответной шестерне осталась «ступенька» износа, разбивающая новые ролики",
+                "Обязательно проверять дорожку ответной шестерни — при ступеньке менять комплектом"
+              ]
             ]
           }
         },
@@ -531,14 +779,26 @@
       ],
       "ctaCard": {
         "title": "Отправьте фото старой детали и число зубьев для проверки",
-        "body": "Пришлите фото стороны ротора, число зубьев ответной шестерни и нужную партию через форму или WhatsApp для сверки по BOM и расчёта FOB Гуанчжоу.",
+        "body": "Пришлите фото стороны ротора, число зубьев ответной шестерни и нужную партию через форму или WhatsApp для сверки по BOM и расчёта FOB Гуанчжоу (включая подготовку под ж/д и автодоставку сборных грузов).",
         "primaryBtn": "Отправить образец на расчёт",
-        "secondaryBtn": "Центр доказательств"
+        "secondaryBtn": "Качество и документы"
       },
       "relatedCards": [
-        { "title": "Водяной двигатель HW300 (275,3 мл)", "desc": "Карточка модели с разделением основного сцепления и муфты стартера.", "href": "{hw300}" },
-        { "title": "Каталог запчастей HW200–HW350", "desc": "Узел hw-20-roller-clutch-assembly и взаимозаменяемые детали (~80 %).", "href": "{hw-series}" },
-        { "title": "Расчёт загрузки LCL и 20GP / 40HQ", "desc": "Добавьте расходники HW в верхний ярус без переплаты за фрахт.", "href": "{loading}" }
+        {
+          "title": "Водяной двигатель HW300 (275,3 мл)",
+          "desc": "Карточка модели с разделением основного сцепления и муфты стартера.",
+          "href": "{hw300}"
+        },
+        {
+          "title": "Каталог запчастей HW200–HW350",
+          "desc": "Узел hw-20-roller-clutch-assembly и взаимозаменяемые детали (~80 %).",
+          "href": "{hw-series}"
+        },
+        {
+          "title": "Расчёт загрузки LCL и 20GP / 40HQ",
+          "desc": "Добавьте расходники HW в верхний ярус без переплаты за фрахт.",
+          "href": "{loading}"
+        }
       ]
     },
     "ar": {
@@ -559,11 +819,31 @@
         {
           "heading": "2. مقارنة فنية: <bdi dir=\"ltr\">20</bdi> بليه مقابل <bdi dir=\"ltr\">16</bdi> بليه مقابل <bdi dir=\"ltr\">3</bdi> بليات قديمة",
           "table": {
-            "headers": ["التصميم", "نقاط التعشيق", "توزيع حمل التشغيل (<bdi dir=\"ltr\">250/300cc</bdi>)", "الاستخدام الشائع"],
+            "headers": [
+              "التصميم",
+              "نقاط التعشيق",
+              "توزيع حمل التشغيل (<bdi dir=\"ltr\">250/300cc</bdi>)",
+              "الاستخدام الشائع"
+            ],
             "rows": [
-              ["فلام / كلاتش مارش <bdi dir=\"ltr\">20</bdi> بليه", "20 نقطة تلامس", "يوزع صدمة الانضغاط العالي (<bdi dir=\"ltr\">HW300 275.3 mL</bdi>، <bdi dir=\"ltr\">10.4 : 1</bdi>) على 20 نقطة", "تروسيكلات الشحن الثقيلة <bdi dir=\"ltr\">HW250 / HW300</bdi> في العمل المتواصل"],
-              ["فلام مارش <bdi dir=\"ltr\">16</bdi> بليه", "16 نقطة تلامس", "إجهاد أعلى على البلية الواحدة عند تكرار التشغيل والمحرك ساخن", "فئات <bdi dir=\"ltr\">200–250cc</bdi> المتوسطة وبعض الموديلات الأقدم"],
-              ["النوع التقليدي <bdi dir=\"ltr\">3</bdi> بليات", "3 بليات بسوست", "يركز كامل العزم على 3 نقاط مما يعرض المسار للتآكل مع الأحمال الثقيلة", "الموتوسيكلات الخفيفة ذات السعات الصغيرة"]
+              [
+                "فلام / كلاتش مارش <bdi dir=\"ltr\">20</bdi> بليه",
+                "20 نقطة تلامس",
+                "يوزع صدمة الانضغاط العالي (<bdi dir=\"ltr\">HW300 275.3 mL</bdi>، <bdi dir=\"ltr\">10.4 : 1</bdi>) على 20 نقطة",
+                "تروسيكلات الشحن الثقيلة <bdi dir=\"ltr\">HW250 / HW300</bdi> في العمل المتواصل"
+              ],
+              [
+                "فلام مارش <bdi dir=\"ltr\">16</bdi> بليه",
+                "16 نقطة تلامس",
+                "إجهاد أعلى على البلية الواحدة عند تكرار التشغيل والمحرك ساخن",
+                "فئات <bdi dir=\"ltr\">200–250cc</bdi> المتوسطة وبعض الموديلات الأقدم"
+              ],
+              [
+                "النوع التقليدي <bdi dir=\"ltr\">3</bdi> بليات",
+                "3 بليات بسوست",
+                "يركز كامل العزم على 3 نقاط مما يعرض المسار للتآكل مع الأحمال الثقيلة",
+                "الموتوسيكلات الخفيفة ذات السعات الصغيرة"
+              ]
             ]
           },
           "bullets": [
@@ -573,12 +853,32 @@
         {
           "heading": "3. جدول التشخيص السريع بالورشة (مشكلة المارش بيفوت والأعطال الشائعة)",
           "table": {
-            "headers": ["العَرَض بالورشة", "السبب المحتمل", "الفحص والإجراء الصحيح"],
+            "headers": [
+              "العَرَض بالورشة",
+              "السبب المحتمل",
+              "الفحص والإجراء الصحيح"
+            ],
             "rows": [
-              ["المارش بيفوت ويدور على الفاضي بدون تدوير الموتور", "تآكل البليات، ضعف السوست، أو ترسبات زيت قديم تعيق التعشيق", "فك المغناطيسة، فحص البليات والسوست وتنظيف مسار الزيت وتبديل الفلام التالف"],
-              ["طرقعة معدنية أو تكسير أسنان لحظة الدوارة", "تآكل أسنان ترس المارش الكبير أو الترس الوسيط أو تحزيز المسار الداخلي", "مراجعة أسنان ترس المارش والترس الوسيط ومجرى الفلام قبل التركيب"],
-              ["المارش بيفوت والموتور ساخن ويلقط أحياناً وهو بارد", "تآكل بيضاوي بالمسار مع خفة لزوجة الزيت تحت الحرارة العالية", "التأكد من تغيير/لزوجة الزيت (<bdi dir=\"ltr\">1.5 L</bdi>) وفحص استدارة مجرى الترس المقابل"],
-              ["تلف الفلام الجديد سريعاً بعد تركيبه منفرداً", "وجود «درجة» تآكل بمسار ترس المارش القديم تتلف البليات الجديدة فوراً", "فحص مسار ترس المارش المقابل دائماً وتبديل الطقم معاً عند وجود تآكل ظاهر"]
+              [
+                "المارش بيفوت ويدور على الفاضي بدون تدوير الموتور",
+                "تآكل البليات، ضعف السوست، أو ترسبات زيت قديم تعيق التعشيق",
+                "فك المغناطيسة، فحص البليات والسوست وتنظيف مسار الزيت وتبديل الفلام التالف"
+              ],
+              [
+                "طرقعة معدنية أو تكسير أسنان لحظة الدوارة",
+                "تآكل أسنان ترس المارش الكبير أو الترس الوسيط أو تحزيز المسار الداخلي",
+                "مراجعة أسنان ترس المارش والترس الوسيط ومجرى الفلام قبل التركيب"
+              ],
+              [
+                "المارش بيفوت والموتور ساخن ويلقط أحياناً وهو بارد",
+                "تآكل بيضاوي بالمسار مع خفة لزوجة الزيت تحت الحرارة العالية",
+                "التأكد من تغيير/لزوجة الزيت (<bdi dir=\"ltr\">1.5 L</bdi>) وفحص استدارة مجرى الترس المقابل"
+              ],
+              [
+                "تلف الفلام الجديد سريعاً بعد تركيبه منفرداً",
+                "وجود «درجة» تآكل بمسار ترس المارش القديم تتلف البليات الجديدة فوراً",
+                "فحص مسار ترس المارش المقابل دائماً وتبديل الطقم معاً عند وجود تآكل ظاهر"
+              ]
             ]
           }
         },
@@ -631,9 +931,21 @@
         "secondaryBtn": "مركز الأدلة"
       },
       "relatedCards": [
-        { "title": "محرك التروسيكل <bdi dir=\"ltr\">HW300 (275.3 mL)</bdi>", "desc": "صفحة المواصفات بعد فصل الدبرياج الرئيسي عن فلام المارش.", "href": "{hw300}" },
-        { "title": "كتالوج قطع غيار <bdi dir=\"ltr\">HW200–HW350</bdi>", "desc": "تفاصيل <bdi dir=\"ltr\">hw-20-roller-clutch-assembly</bdi> والقطع المشتركة.", "href": "{hw-series}" },
-        { "title": "دليل حساب شحن <bdi dir=\"ltr\">LCL</bdi> و<bdi dir=\"ltr\">20GP / 40HQ</bdi>", "desc": "استفد من المساحة الفارغة بالحاوية لشحن قطع غيار <bdi dir=\"ltr\">HW</bdi>.", "href": "{loading}" }
+        {
+          "title": "محرك التروسيكل <bdi dir=\"ltr\">HW300 (275.3 mL)</bdi>",
+          "desc": "صفحة المواصفات بعد فصل الدبرياج الرئيسي عن فلام المارش.",
+          "href": "{hw300}"
+        },
+        {
+          "title": "كتالوج قطع غيار <bdi dir=\"ltr\">HW200–HW350</bdi>",
+          "desc": "تفاصيل <bdi dir=\"ltr\">hw-20-roller-clutch-assembly</bdi> والقطع المشتركة.",
+          "href": "{hw-series}"
+        },
+        {
+          "title": "دليل حساب شحن <bdi dir=\"ltr\">LCL</bdi> و<bdi dir=\"ltr\">20GP / 40HQ</bdi>",
+          "desc": "استفد من المساحة الفارغة بالحاوية لشحن قطع غيار <bdi dir=\"ltr\">HW</bdi>.",
+          "href": "{loading}"
+        }
       ]
     }
   }

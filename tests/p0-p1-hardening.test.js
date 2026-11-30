@@ -87,7 +87,10 @@ test('all 16 public English pages enforce unified nav, footer, entity schema, an
     assert.ok(!mnavMatch[0].includes('/en/product-detail?series='), `${rel}: mobile-nav still links legacy product-detail`);
 
     assert.ok(html.includes('<footer class="footer">'), `${rel}: missing footer`);
-    assert.ok(html.includes("designated export division"), `${rel}: missing footer export division note`);
+    assert.ok(
+      html.includes('formal sales contract') && !html.includes('designated export division'),
+      `${rel}: footer must use single-entity contract wording without designated export division`
+    );
     assert.ok(!html.includes('13140229441'), `${rel}: outdated phone number present`);
     assert.ok(!html.includes('8,000+'), `${rel}: stale 8,000+ capacity claim present`);
     assert.ok(!html.includes('>8K<'), `${rel}: stale 8K capacity badge present`);
@@ -231,7 +234,10 @@ test('localized homepages avoid untranslated English trust-wall strings and publ
     assert.ok(text.includes('50'), `${file}: missing 50-unit MOQ`);
     assert.ok(text.includes('10 working days'), `${file}: missing 10 working days lead time`);
     assert.ok(text.includes('FOB Guangzhou'), `${file}: missing FOB Guangzhou default`);
-    assert.ok(text.includes('60-day'), `${file}: missing 60-day warranty`);
+    assert.ok(
+      /manufacturing-defect warranty/i.test(text) && !/60-day warranty/i.test(text),
+      `${file}: must state contract/PI manufacturing-defect warranty instead of rigid 60-day warranty`
+    );
   }
   for (const file of ['en/index.html', 'en/about.html', 'en/evidence.html', 'zh-cn/evidence.html', 'llms.txt']) {
     const text = read(file);

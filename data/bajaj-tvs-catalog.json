@@ -356,22 +356,22 @@
       "brand": "tvs",
       "supply_scope": "engines-and-parts",
       "detail_product_id": "tvs-hlx-150-complete-engine",
-      "model_name_en": "TVS HLX 150 / HLX 125 (Ecothrust Utility)",
-      "model_name_zh": "TVS HLX 150 / HLX 125 商用两轮主力（东非/西非/拉美）",
-      "displacement_cc": "147.49 cc (57.0 × 57.8 mm) / 124.53 cc",
-      "engine_code": "HLX 150 / 125 Ecothrust",
-      "summary_en": "Fast-growing commercial commuter & boda-boda platform in East Africa, West Africa, and Latin America: single-cylinder 4-stroke natural air-cooled Ecothrust engine (HLX 150: 147.49 cc, 57.0 × 57.8 mm, 8.9 kW / 11.93 HP @ 7,500 rpm, 12.3 N·m @ 5,000 rpm, 9.7:1, 4-speed or 5-speed wet multi-plate clutch). Supplied as complete assemblies and core aftermarket parts. Built to OEM-equivalent displacement, bore × stroke, and mounting dimensions.",
-      "summary_zh": "东非、西非及拉美近年增速最快的商用两轮平台：单缸四冲程风冷 Ecothrust 节能高扭平台（HLX 150 排量 147.49 cc，缸径×行程 57.0×57.8 mm，最大功率 8.9 kW / 11.93 HP @ 7,500 rpm，最大扭矩 12.3 N·m @ 5,000 rpm；HLX 125 排量 124.53 cc，4/5 挡常啮合湿式多片离合器）。支持整机及中箱体/边盖/曲轴/缸头供货。 按原厂同等排量、缸径×行程及车架安装尺寸制造。",
+      "model_name_en": "TVS HLX 150 (Complete Engine & Spares) / HLX 125 (Parts Only)",
+      "model_name_zh": "TVS HLX 150（整机及配件）/ HLX 125（仅配件）商用两轮主力",
+      "displacement_cc": "HLX 150: 147.49 cc (57.0 × 57.8 mm, OEM ref.) · HLX 125 parts: 124.53 cc",
+      "engine_code": "HLX 150 (5G/4G Complete & Parts) · HLX 125 (Parts Only)",
+      "summary_en": "Fast-growing commercial commuter & boda-boda platform in East Africa, West Africa, and Latin America: complete aftermarket replacement engine CX-TVS-HLX150-ENG targets the HLX 150 platform (OEM reference benchmark: 147.49 cc, 57.0 × 57.8 mm, 8.9 kW / 11.93 HP @ 7,500 rpm, 12.3 N·m @ 5,000 rpm, 9.7:1, 4-speed or 5-speed wet multi-plate clutch). TVS HLX 125 (124.53 cc, 4-speed) is supplied as aftermarket spare parts only (no complete HLX 125 engine SKU currently listed). Built to OEM-equivalent dimensional fitment; final supplied unit specs are verified per pre-shipment bench inspection and PI.",
+      "summary_zh": "东非、西非及拉美主力商用两轮平台：整机 SKU CX-TVS-HLX150-ENG 专项适配 HLX 150 平台（原厂适配参考数据：147.49 cc，57.0×57.8 mm，8.9 kW / 11.93 HP @ 7,500 rpm，12.3 N·m @ 5,000 rpm，4/5 挡湿式多片离合器）；TVS HLX 125（124.53 cc，4 挡）目前仅供应售后配件，暂不挂牌整机总成。实际交付参数以出厂检测与 PI 确认为准。",
       "core_parts": [
         {
-          "part_name_en": "Complete Replacement Engine Assembly (HLX 150 / HLX 125)",
-          "part_name_zh": "TVS HLX 150 / 125 整机总成（Ecothrust 平台）",
+          "part_name_en": "Complete Replacement Engine Assembly — TVS HLX 150 Only",
+          "part_name_zh": "TVS HLX 150 专用整机总成（147.49 cc 参考平台）",
           "category": "complete-engines",
           "chixiang_pn": "CX-TVS-HLX150-ENG",
-          "oem_ref": "OEM-Spec Equivalent",
-          "material_spec": "147.49 cc (57.0 × 57.8 mm) · 4/5-Speed · Export ready",
-          "notes_en": "Specify 147.49 cc (HLX 150) vs 124.53 cc (HLX 125) and 4G vs 5G gearbox.",
-          "notes_zh": "请确认 HLX 150（147.49 cc）或 HLX 125（124.53 cc）及 4 挡 / 5 挡版本。"
+          "oem_ref": "OEM-Spec Equivalent (HLX 150)",
+          "material_spec": "HLX 150 (147.49 cc ref. · 57.0 × 57.8 mm) · 4/5-Speed · Export ready",
+          "notes_en": "Supplied strictly for TVS HLX 150 (specify 4G vs 5G HLX 150X gearbox). TVS HLX 125 (124.53 cc) is aftermarket spare parts only.",
+          "notes_zh": "仅对应 TVS HLX 150 整机替换（确认 4 挡或 5 挡 HLX 150X）；HLX 125 仅供应售后配件。"
         },
         {
           "part_name_en": "Left & Right Middle Crankcases (HLX 150 / 125)",
@@ -882,7 +882,7 @@
           },
           {
             "q": "What testing and warranty apply to BM150 replacement engines?",
-            "a": "Every complete engine undergoes 100% pre-shipment hot and cold bench testing in Chongqing (~10 working days regular lead time, FOB Guangzhou) and carries a 60-day warranty after destination port arrival for verified manufacturing or assembly defects."
+            "a": "Every complete engine undergoes 100% pre-shipment hot and cold bench testing in Chongqing (~10 working days regular lead time, FOB Guangzhou) and carries a manufacturing-defect warranty per executed sales contract / Proforma Invoice (verified via serial number + photo/video: settled via next-order parts, credit note, or negotiated courier)."
           }
         ]
       },
@@ -989,11 +989,11 @@
     },
     {
       "id": "tvs-hlx-150-complete-engine",
-      "name_en": "Complete Replacement Engine for TVS HLX 150 / HLX 125 (147.49 cc Ecothrust)",
-      "name_zh": "适配 TVS HLX 150 / HLX 125 发动机总成（147.49 cc Ecothrust 平台）",
+      "name_en": "Complete Replacement Engine for TVS HLX 150 (147.49 cc Ref. · HLX 125 Parts Only)",
+      "name_zh": "适配 TVS HLX 150 独立售后替换整机（HLX 125 仅供应售后配件）",
       "part_number": "CX-TVS-HLX150-ENG",
       "oem_part_numbers": [
-        "TVS HLX 150 / 125 Ecothrust"
+        "TVS HLX 150 Ecothrust (HLX 125: aftermarket spare parts only)"
       ],
       "category": "complete-engines",
       "subcategory": "",
@@ -1003,15 +1003,15 @@
       ],
       "models": [
         {
-          "name": "TVS HLX 150 / HLX 125",
+          "name": "TVS HLX 150 (Complete Replacement Engine)",
           "versions": [
-            "HLX 150 (147.49 cc, 4-Speed / 5-Speed HLX 150X)",
-            "HLX 125 (124.53 cc)"
+            "HLX 150 (OEM ref.: 147.49 cc, 4-Speed / 5-Speed HLX 150X)",
+            "TVS HLX 125 (124.53 cc, 4-Speed): Aftermarket spare parts supply only (Parts only)"
           ]
         }
       ],
       "engine_codes": [
-        "HLX 150 / 125 Ecothrust"
+        "HLX 150 (CX-TVS-HLX150-ENG)"
       ],
       "photos": [],
       "delivery_form": "assembly",
@@ -1019,32 +1019,32 @@
         "engine_type": {
           "label_en": "Engine Type",
           "label_zh": "发动机类型",
-          "value": "Single-cylinder, 4-stroke, natural air-cooled, Ecothrust long-stroke platform"
+          "value": "Single-cylinder, 4-stroke, natural air-cooled aftermarket replacement for TVS HLX 150 (HLX 125 supplied as parts only)"
         },
         "displacement": {
-          "label_en": "OEM Reference Displacement",
-          "label_zh": "对标原厂排量",
-          "value": "147.49 cc (HLX 150) / 124.53 cc (HLX 125)"
+          "label_en": "OEM Reference Benchmark Displacement",
+          "label_zh": "原厂车型适配参考排量",
+          "value": "147.49 cc (HLX 150 OEM reference benchmark; HLX 125 124.53 cc spare parts only; final delivered unit specs confirmed per pre-shipment inspection & PI)"
         },
         "bore_stroke": {
-          "label_en": "Bore × Stroke (HLX 150)",
-          "label_zh": "缸径 × 行程（HLX 150）",
-          "value": "57.0 × 57.8 mm"
+          "label_en": "OEM Reference Bore × Stroke (HLX 150)",
+          "label_zh": "原厂适配参考缸径 × 行程（HLX 150）",
+          "value": "57.0 × 57.8 mm (OEM reference benchmark)"
         },
         "compression_ratio": {
-          "label_en": "Compression Ratio",
-          "label_zh": "压缩比",
-          "value": "9.7 ± 0.3 : 1"
+          "label_en": "OEM Reference Compression Ratio",
+          "label_zh": "原厂参考压缩比",
+          "value": "9.7 ± 0.3 : 1 (OEM reference benchmark)"
         },
         "max_power": {
-          "label_en": "Max Net Power (HLX 150 OEM)",
-          "label_zh": "最大净功率（HLX 150 原厂标准）",
-          "value": "8.9 kW (11.93 HP) @ 7,500 rpm"
+          "label_en": "Max Net Power (OEM Reference Benchmark)",
+          "label_zh": "最大净功率（原厂车型适配参考）",
+          "value": "8.9 kW (11.93 HP) @ 7,500 rpm (HLX 150 OEM reference benchmark; delivered assembly confirmed per factory bench test)"
         },
         "max_torque": {
-          "label_en": "Max Net Torque (HLX 150 OEM)",
-          "label_zh": "最大净扭矩（HLX 150 原厂标准）",
-          "value": "12.3 N·m @ 5,000 rpm"
+          "label_en": "Max Net Torque (OEM Reference Benchmark)",
+          "label_zh": "最大净扭矩（原厂车型适配参考）",
+          "value": "12.3 N·m @ 5,000 rpm (HLX 150 OEM reference benchmark; delivered assembly confirmed per factory bench test)"
         },
         "clutch_transmission": {
           "label_en": "Clutch & Transmission",

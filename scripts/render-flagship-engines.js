@@ -323,7 +323,7 @@ function renderEnEnginePage(engine, hwLocales) {
           { '@type': 'PropertyValue', name: 'Starter Clutch', value: engine.starter_clutch }
         ]
       : [{ '@type': 'PropertyValue', name: 'Clutch Type', value: engine.clutch }]),
-    { '@type': 'PropertyValue', name: 'Dimensions & Weight', value: engine.dimensions_weight }
+    { '@type': 'PropertyValue', name: 'Export Carton & Net Weight', value: engine.dimensions_weight }
   ];
   if (engine.oil_capacity) specProps.push({ '@type': 'PropertyValue', name: 'Oil Capacity', value: engine.oil_capacity });
   if (engine.carburetor) specProps.push({ '@type': 'PropertyValue', name: 'Carburetor', value: engine.carburetor });
@@ -359,7 +359,7 @@ function renderEnEnginePage(engine, hwLocales) {
         ]
       : [['Clutch Type', engine.clutch]]),
     ['Ignition System', engine.ignition],
-    ['Dimensions & Weight', engine.dimensions_weight]
+    ['Export Carton & Net Weight', engine.dimensions_weight]
   ];
   if (engine.oil_capacity) specRows.push(['Oil Capacity', engine.oil_capacity]);
   if (engine.carburetor) specRows.push(['Carburetor Specification', engine.carburetor]);
@@ -498,7 +498,7 @@ ${renderNavbar('en', engine.slug, 'products', quoteHref)}
         <h2 class="section-title">Same-Series Model Comparison</h2>
         <div class="responsive-table-wrap" tabindex="0" style="margin-top:1.5rem;">
           <table class="specs-table catalog-spec-table">
-            <thead><tr><th>Model</th><th>Nominal Class</th><th>Actual Displacement</th><th>Bore × Stroke</th><th>Max Power</th><th>Max Torque</th><th>Weight</th><th>Dimensions</th></tr></thead>
+            <thead><tr><th>Model</th><th>Nominal Class</th><th>Actual Displacement</th><th>Bore × Stroke</th><th>Max Power</th><th>Max Torque</th><th>Net Weight</th><th>Export Carton</th></tr></thead>
             <tbody>
             ${comparisonRowsHtml}
             </tbody>
@@ -551,8 +551,8 @@ ${renderNavbar('en', engine.slug, 'products', quoteHref)}
             <p>Standard 50-unit MOQ supports mixed engine models and service kits in one container (~10 working days regular lead time, FOB Guangzhou). <a href="/en/motorcycle-engine-export-packaging-moq-50-mixed-loading-guide">Packaging &amp; MOQ Guide &rarr;</a></p>
           </div>
           <div class="feature-item" style="text-align:left;">
-            <h3>60-Day Post-Arrival Warranty</h3>
-            <p>Verified manufacturing or assembly defects within 60 days after destination port arrival receive free replacement parts shipped with your next scheduled container upon serial number and photo/video verification.</p>
+            <h3>Manufacturing-Defect Warranty &amp; Remedies</h3>
+            <p>Verified manufacturing or assembly defects are covered under the warranty period agreed in your formal sales contract / Proforma Invoice (verified via engine serial number + photos/videos), with flexible settlement by agreement: next-order replacement parts, credit note, or direct courier dispatch.</p>
           </div>
         </div>
         <h3 style="margin-top:2rem;">Related Engineering &amp; Procurement Guides</h3>

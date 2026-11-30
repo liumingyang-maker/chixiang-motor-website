@@ -28,17 +28,17 @@ const routes = [
 const locales = {
   en: {
     labels: {
-      approvedHeading: 'Approved product family information', model: 'Model', nominal: 'Nominal class',
+      approvedHeading: 'Engine Series & Specifications', model: 'Model', nominal: 'Nominal class',
       actual: 'Actual displacement', boreStroke: 'Bore × stroke', maxPower: 'Max power', maxTorque: 'Max torque',
       compression: 'Compression ratio', netWeight: 'Net weight', grossWeight: 'Gross weight (pkg)',
-      dimensions: 'Overall dimensions', packageDimensions: 'Package dimensions', cooling: 'Cooling', start: 'Starting method',
+      dimensions: 'Overall dimensions', packageDimensions: 'Export carton dimensions', cooling: 'Cooling', start: 'Starting method',
       starterPosition: 'Electric-starter position', clutch: 'Clutch', gears: 'Transmission', options: 'Supplemental options',
       marketReference: 'Market/search reference', applications: 'Applications', checklist: 'Information needed for quotation',
-      familyOptions: 'Approved family configurations', parts: 'Parts categories', category: 'Category', examples: 'Examples',
+      familyOptions: 'Engine Configurations & Options', parts: 'Parts categories', category: 'Category', examples: 'Examples',
       related: 'Related product and company pages', faq: 'FAQ', contact: 'Send an inquiry', products: 'All products',
       about: 'About the factory', email: 'Email sales', carburetor: 'Carburetor',
       hwHeading: 'HW Water Heavy-Duty Specifications (200–350 cc)',
-      hwNote: 'Single-cylinder, 4-stroke vertical water-cooled architecture with cooling fins, 1.5 L oil capacity, 20-roller clutch, and high-output DC magneto. Pressure-splash lubrication, CDI ignition, electric/kick start, manual wet multi-plate clutch. Standard 5-speed forward transmission (compatible with external reverse gearboxes).',
+      hwNote: 'Single-cylinder, 4-stroke vertical water-cooled architecture with cooling fins, 1.5 L oil capacity, 20-roller one-way starter clutch, and high-output DC magneto. Pressure-splash lubrication, CDI ignition, electric/kick start, manual wet multi-plate clutch. Standard 5-speed forward transmission (compatible with external reverse gearboxes).',
       horizontalCatalogHeading: 'Catalog & Reference Horizontal Specifications (110–150 cc)',
       horizontalCatalogNote: '110/125/130 specs reflect the owner catalog (10° inclined OHC four-stroke, AC CDI ignition, automatic wet multi-plate clutch, 4-speed constant mesh; note CX152FMH-5B (130) is the catalog designation for the 54 × 54 mm square-bore 123.67 ml class); 140 cc (CX1P56FMJ) and 150 cc (CX1P60FMJ) reflect standard YX-class reference metrics (manual or semi-automatic clutch; CX1P60FMJ uses an internal cylinder-head oil circuit with no external oil radiator).',
       packingScopeHeading: 'Standard Export Packing & Accessory Scope',
@@ -68,9 +68,9 @@ const locales = {
     },
     marketNote: 'YX names are Russian-market search and selection references. These CX engines are manufactured by CHIXIANG MOTOR; YX is not the product brand or manufacturer.',
     familyCards: [
-      ['CG balance-shaft configuration', 'For motorcycle applications, a balance shaft helps reduce single-cylinder vibration and improve running smoothness, with international 5-speed, rotary, or built-in reverse gearboxes tailored to the platform.'],
+      ['CG balance-shaft configuration', 'For motorcycle applications, a balance shaft helps reduce single-cylinder vibration and improve running smoothness, with 5-speed (1-N-2-3-4-5), rotary, or built-in reverse gearboxes tailored to the platform.'],
       ['Tsunami water-cooled family', 'A strengthened CG water-cooled family featuring dual cooling fins and enlarged sump oil capacity for sustained heavy-duty thermal stability in cargo-tricycle and utility platforms.'],
-      ['HW Water heavy-duty family', 'A heavy-duty CG water-cooled upgrade with cooling fins, 1.5 L oil capacity, heavy-duty internal parts, a 20-roller clutch and a high-output magneto. Standard 5-speed forward transmission (compatible with external reverse gearboxes).'],
+      ['HW Water heavy-duty family', 'A heavy-duty CG water-cooled upgrade with cooling fins, 1.5 L oil capacity, heavy-duty internal parts, a 20-roller one-way starter clutch and a high-output magneto. Standard 5-speed forward transmission (compatible with external reverse gearboxes).'],
       ['Automatic-clutch water-cooled family', 'Available only in CG150 and CG175 classes, with automatic centrifugal clutch. It is a separate family from built-in-reverse configurations.']
     ],
     partsCategories: [
@@ -93,14 +93,14 @@ const locales = {
     partsMatrixRows: [
       ['Horizontal CX (110–150 cc)', 'Cylinder set, head, clutch plates, magneto stator, 4-speed shafts, starter/shift shafts, AC CDI', 'Nominal/actual cc, bore size, manual vs. automatic/semi-auto clutch, upper/lower starter mount'],
       ['CG Air-Cooled (125–250 cc)', 'Cylinder & piston kit, pushrod/rocker head, 5-speed shafts, crankshaft, magneto, oil pump', 'Exact model code (CG125–CG250), bore × stroke, wristpin diameter, balance-shaft option'],
-      ['CG Water & HW (150–350 cc)', 'Water-cooled cylinder/head, 20-roller clutch (HW), high-output DC magneto, valves, gaskets, PZ30-matched parts', 'Standard SB vs. HW series, output shaft/spline, magneto plug pins, presence or absence of reverse gear'],
+      ['CG Water & HW (150–350 cc)', 'Water-cooled cylinder/head, 20-roller one-way starter clutch (HW), high-output DC magneto, valves, gaskets, PZ30-matched parts', 'Standard SB vs. HW series, output shaft/spline, magneto plug pins, presence or absence of reverse gear'],
       ['CB Series (150–250 cc)', 'OHC chain-driven cylinder head, timing chain & tensioner, 5-speed transmission, crankshaft, clutch', 'Exact model (CB150 / CB200-C / CB250), displacement (149 / 197 / 223 cc), electrical connector style']
     ],
-    partsMatrixNote: 'Parts can be consolidated into mixed container orders alongside complete engines (MOQ 50 engines / mixed-order support, ~10 working days regular lead time, FOB Guangzhou or major Chinese ports, 60-day warranty after destination port arrival).',
+    partsMatrixNote: 'Parts can be consolidated into mixed container orders alongside complete engines (MOQ 50 engines / mixed-order support, ~10 working days regular lead time, FOB Guangzhou or major Chinese ports, manufacturing-defect warranty per executed sales contract / Proforma Invoice (verified via serial number + photo/video: settled via next-order replacement, credit note, or negotiated courier dispatch).',
     faq: {
       engine: [
         ['How do you verify frame & driveline fitment?', 'Provide your target model and vehicle setup to verify four core engineering interfaces: mounting lug spacing, output-shaft spline teeth, magneto pole count, and international vs. rotary shift pattern.'],
-        ['What OEM/ODM configurations are available?', 'Custom crankcase branding, export carton packaging, starting method, clutch type, and gear pattern (international 5-speed, rotary, or reverse options) are supported from 50-unit wholesale orders.'],
+        ['What OEM/ODM configurations are available?', 'Custom crankcase branding, export carton packaging, starting method, clutch type, and gear pattern (5-speed (1-N-2-3-4-5), rotary, or reverse options) are supported from 50-unit wholesale orders.'],
         ['Can matching spare parts ship with engines?', 'Yes. Cylinder kits, heads, clutches, crankcases, and electrical parts ship consolidated in the same mixed container as complete engines.']
       ],
       parts: [
@@ -113,13 +113,13 @@ const locales = {
   },
   es: {
     labels: {
-      approvedHeading: 'Información aprobada de la familia de productos', model: 'Modelo', nominal: 'Clase nominal',
+      approvedHeading: 'Especificaciones técnicas de la serie', model: 'Modelo', nominal: 'Clase nominal',
       actual: 'Cilindrada real', boreStroke: 'Diámetro × carrera', maxPower: 'Potencia máx.', maxTorque: 'Torque máx.',
       compression: 'Compresión', netWeight: 'Peso neto', grossWeight: 'Peso bruto (empaque)',
-      dimensions: 'Dimensiones', packageDimensions: 'Dimensiones de empaque', cooling: 'Refrigeración', start: 'Arranque',
+      dimensions: 'Dimensiones', packageDimensions: 'Dimensiones caja exportación', cooling: 'Refrigeración', start: 'Arranque',
       starterPosition: 'Posición del arranque eléctrico', clutch: 'Embrague', gears: 'Transmisión', options: 'Opciones adicionales',
       marketReference: 'Referencia de mercado/búsqueda', applications: 'Aplicaciones', checklist: 'Información necesaria para cotizar',
-      familyOptions: 'Configuraciones de familia aprobadas', parts: 'Categorías de repuestos', category: 'Categoría', examples: 'Ejemplos',
+      familyOptions: 'Configuraciones disponibles', parts: 'Categorías de repuestos', category: 'Categoría', examples: 'Ejemplos',
       related: 'Páginas relacionadas de productos y empresa', faq: 'Preguntas frecuentes', contact: 'Enviar una consulta', products: 'Todos los productos',
       about: 'Acerca de la fábrica', email: 'Enviar correo a ventas', carburetor: 'Carburador',
       hwHeading: 'Especificaciones HW Water de servicio pesado (200–350 cc)',
@@ -181,7 +181,7 @@ const locales = {
       ['CG Agua y HW (150–350 cc)', 'Cilindro/culata refrigerados por agua, embrague de 20 rodillos (HW), magneto de alta salida, válvulas y juntas', 'Serie SB estándar vs. HW pesado, eje de salida/estrías, conector de magneto y configuración de reversa'],
       ['Serie CB (150–250 cc)', 'Culata OHC por cadena, cadena de distribución y tensor, caja de 5 velocidades, cigüeñal y embrague', 'Modelo exacto (CB150 / CB200-C / CB250), cilindrada (149 / 197 / 223 cc) y tipo de conectores']
     ],
-    partsMatrixNote: 'Los repuestos pueden consolidarse en contenedores mixtos junto con motores completos (pedidos mayoristas desde 50 motores mixtos, plazo habitual ~10 días hábiles, FOB Guangzhou o principales puertos de China, garantía de 60 días desde la llegada al puerto de destino).',
+    partsMatrixNote: 'Los repuestos pueden consolidarse en contenedores mixtos junto con motores completos (pedidos mayoristas desde 50 motores mixtos, plazo habitual ~10 días hábiles, FOB Guangzhou o principales puertos de China, garantía por defectos de fabricación conforme a contrato/PI (con serie y foto/video: reposición en siguiente pedido, nota de crédito o courier acordado).',
     faq: {
       engine: [
         ['¿Cómo verifican la compatibilidad con el chasis y transmisión?', 'Verificamos cuatro interfaces técnicas clave: distancia entre soportes de montaje, estrías del eje de salida, polos del magneto y patrón de cambios (internacional o rotativo).'],
@@ -198,13 +198,13 @@ const locales = {
   },
   pt: {
     labels: {
-      approvedHeading: 'Informações aprovadas da família de produtos', model: 'Modelo', nominal: 'Classe nominal',
+      approvedHeading: 'Especificações técnicas da série', model: 'Modelo', nominal: 'Classe nominal',
       actual: 'Cilindrada real', boreStroke: 'Diâmetro × curso', maxPower: 'Potência máx.', maxTorque: 'Torque máx.',
       compression: 'Compressão', netWeight: 'Peso líquido', grossWeight: 'Peso bruto (embalagem)',
-      dimensions: 'Dimensões', packageDimensions: 'Dimensões da embalagem', cooling: 'Refrigeração', start: 'Partida',
+      dimensions: 'Dimensões', packageDimensions: 'Dimensões caixa exportação', cooling: 'Refrigeração', start: 'Partida',
       starterPosition: 'Posição da partida elétrica', clutch: 'Embreagem', gears: 'Transmissão', options: 'Opções adicionais',
       marketReference: 'Referência de mercado/pesquisa', applications: 'Aplicações', checklist: 'Informações necessárias para cotação',
-      familyOptions: 'Configurações de família aprovadas', parts: 'Categorias de peças', category: 'Categoria', examples: 'Exemplos',
+      familyOptions: 'Configurações disponíveis', parts: 'Categorias de peças', category: 'Categoria', examples: 'Exemplos',
       related: 'Páginas relacionadas de produtos e empresa', faq: 'Perguntas frequentes', contact: 'Enviar consulta', products: 'Todos os produtos',
       about: 'Sobre a fábrica', email: 'Enviar e-mail para vendas', carburetor: 'Carburador',
       hwHeading: 'Especificações HW Water para serviço pesado (200–350 cc)',
@@ -266,7 +266,7 @@ const locales = {
       ['CG Água e HW (150–350 cc)', 'Cilindro/cabeçote refrigerados a água, embreagem 20 roletes (HW), magneto de alta saída, válvulas', 'Linha SB padrão vs. HW pesada, eixo de saída/estrias, conector do magneto e presença de marcha à ré'],
       ['Série CB (150–250 cc)', 'Cabeçote OHC por corrente, corrente de comando e tensor, câmbio de 5 marchas e embreagem', 'Modelo exato (CB150 / CB200-C / CB250), cilindrada (149 / 197 / 223 cc) e conectores elétricos']
     ],
-    partsMatrixNote: 'As peças podem ser consolidadas no mesmo contêiner com motores completos (MOQ de 50 motores com modelos mistos, prazo padrão ~10 dias úteis, FOB Guangzhou ou principais portos da China, garantia de 60 dias após a chegada ao porto de destino).',
+    partsMatrixNote: 'As peças podem ser consolidadas no mesmo contêiner com motores completos (MOQ de 50 motores com modelos mistos, prazo padrão ~10 dias úteis, FOB Guangzhou ou principais portos da China, garantia contra defeitos de fabricação conforme contrato/PI (série + foto/vídeo: reposição em novo pedido, crédito ou envio expresso negociado).',
     faq: {
       engine: [
         ['Como verificam o encaixe no chassi e transmissão?', 'Verificamos quatro parâmetros técnicos: distância dos coxins de fixação, estrias do eixo de saída, polos do magneto e padrão de marchas (internacional ou rotativo).'],
@@ -283,13 +283,13 @@ const locales = {
   },
   ru: {
     labels: {
-      approvedHeading: 'Подтверждённая информация о семействе', model: 'Модель', nominal: 'Номинальный класс',
+      approvedHeading: 'Технические характеристики серии', model: 'Модель', nominal: 'Номинальный класс',
       actual: 'Фактический объём', boreStroke: 'Диаметр × ход', maxPower: 'Макс. мощность', maxTorque: 'Макс. крутящий момент',
       compression: 'Степень сжатия', netWeight: 'Вес нетто', grossWeight: 'Вес брутто (упак.)',
-      dimensions: 'Габариты', packageDimensions: 'Габариты упаковки', cooling: 'Охлаждение', start: 'Запуск',
+      dimensions: 'Габариты', packageDimensions: 'Габариты экспортного короба', cooling: 'Охлаждение', start: 'Запуск',
       starterPosition: 'Положение электростартера', clutch: 'Сцепление', gears: 'Коробка передач', options: 'Дополнительные варианты',
       marketReference: 'Рыночное/поисковое обозначение', applications: 'Применение', checklist: 'Данные для расчёта предложения',
-      familyOptions: 'Подтверждённые конфигурации семейства', parts: 'Категории запчастей', category: 'Категория', examples: 'Примеры',
+      familyOptions: 'Доступные конфигурации', parts: 'Категории запчастей', category: 'Категория', examples: 'Примеры',
       related: 'Связанные страницы продукции и компании', faq: 'Частые вопросы', contact: 'Отправить запрос', products: 'Вся продукция',
       about: 'О заводе', email: 'Написать в отдел продаж', carburetor: 'Карбюратор',
       hwHeading: 'Характеристики серии HW Water повышенной прочности (200–350 см³)',
@@ -351,7 +351,7 @@ const locales = {
       ['CG водяные и HW (150–350 cc)', 'Цилиндр/головка водяного охлаждения, 20-роликовая муфта (HW), магнето повышенной мощности, клапаны', 'Стандартная серия SB или тяжёлая HW, выходной вал/шлицы, разъём магнето, наличие встроенного реверса'],
       ['Серия CB (150–250 cc)', 'Верхневальная головка OHC, цепь ГРМ и натяжитель, 5-ст. КПП, коленвал и сцепление', 'Точная модель (CB150 / CB200-C / CB250), объём (149 / 197 / 223 cc) и тип разъёмов']
     ],
-    partsMatrixNote: 'Запчасти можно объединять в смешанный контейнер с комплектными двигателями (MOQ от 50 двигателей разных моделей, стандартный срок ~10 рабочих дней, FOB Гуанчжоу или другие порты Китая, гарантия 60 дней после прибытия в порт назначения).',
+    partsMatrixNote: 'Запчасти можно объединять в смешанный контейнер с комплектными двигателями (MOQ от 50 двигателей разных моделей, стандартный срок ~10 рабочих дней, FOB Гуанчжоу или другие порты Китая, возможна подготовка под ж/д и автодоставку сборных грузов; гарантия на заводской брак по контракту/PI — по серийному номеру и фото/видео: замена в следующем заказе, взаимозачёт Credit Note или экспресс-доставка).',
     faq: {
       engine: [
         ['Как проверяется совместимость с рамой и трансмиссией?', 'Сверяем четыре ключевых инженерных параметра: межосевое расстояние креплений, число шлицов выходного вала, число катушек магнето и схему КПП (международная или круговая).'],
@@ -368,13 +368,13 @@ const locales = {
   },
   ar: {
     labels: {
-      approvedHeading: 'معلومات معتمدة عن عائلة المنتج', model: 'الطراز', nominal: 'الفئة الاسمية',
+      approvedHeading: 'المواصفات الفنية للسلسلة', model: 'الطراز', nominal: 'الفئة الاسمية',
       actual: 'السعة الفعلية', boreStroke: 'القطر × الشوط', maxPower: 'أقصى قدرة', maxTorque: 'أقصى عزم',
       compression: 'نسبة الانضغاط', netWeight: 'الوزن الصافي', grossWeight: 'الوزن الإجمالي (التغليف)',
-      dimensions: 'الأبعاد', packageDimensions: 'أبعاد التغليف', cooling: 'التبريد', start: 'طريقة التشغيل',
+      dimensions: 'الأبعاد', packageDimensions: 'أبعاد كرتون التصدير', cooling: 'التبريد', start: 'طريقة التشغيل',
       starterPosition: 'موضع بادئ التشغيل الكهربائي', clutch: 'القابض', gears: 'ناقل الحركة', options: 'خيارات إضافية',
       marketReference: 'مرجع السوق/البحث', applications: 'الاستخدامات', checklist: 'المعلومات المطلوبة لعرض السعر',
-      familyOptions: 'تكوينات عائلة معتمدة', parts: 'فئات قطع الغيار', category: 'الفئة', examples: 'أمثلة',
+      familyOptions: 'التكوينات المتاحة', parts: 'فئات قطع الغيار', category: 'الفئة', examples: 'أمثلة',
       related: 'صفحات المنتجات والشركة ذات الصلة', faq: 'الأسئلة الشائعة', contact: 'إرسال استفسار', products: 'جميع المنتجات',
       about: 'عن المصنع', email: 'مراسلة المبيعات', carburetor: 'المكربن',
       hwHeading: 'مواصفات سلسلة HW Water للخدمة الشاقة (200–350 سم³)',
@@ -436,7 +436,7 @@ const locales = {
       ['CG المبردة بالماء وHW (150–350 سم³)', 'أسطوانة ورأس تبريد مائي وقابض 20 بكرة (HW) ومغناطيس عالي الخرج وصمامات', 'سلسلة SB القياسية مقابل HW الشاقة وعمود الخرج وأطراف قابس المغناطيس وخيار الرجوع'],
       ['سلسلة CB (150–250 سم³)', 'رأس أسطوانة OHC بجنزير وجنزير التوقيت والشداد وناقل 5 سرعات وعمود مرفق', 'الطراز الدقيق (CB150 / CB200-C / CB250) والسعة (149 / 197 / 223 سم³) ونوع المقابس']
     ],
-    partsMatrixNote: 'يمكن تجميع قطع الغيار في نفس الحاوية المختلطة مع المحركات الكاملة (الحد الأدنى للطلب 50 محركاً بطرازات مختلطة، مدة التجهيز ~10 أيام عمل، FOB قوانغتشو أو الموانئ الصينية الرئيسية، وضمان 60 يوماً بعد الوصول إلى ميناء الوجهة).',
+    partsMatrixNote: 'يمكن تجميع قطع الغيار في نفس الحاوية المختلطة مع المحركات الكاملة (الحد الأدنى للطلب 50 محركاً بطرازات مختلطة، مدة التجهيز ~10 أيام عمل، FOB قوانغتشو أو الموانئ الصينية الرئيسية، وضمان عيوب التصنيع وفق العقد والفاتورة المبدئية PI — بالرقم التسلسلي والصور/الفيديو مع إمكانية التعويض في الطلب التالي أو خصم الرصيد أو الشحن السريع المتفق عليه).',
     faq: {
       engine: [
         ['كيف يتم التحقق من توافق الهيكل وناقل الحركة؟', 'نتحقق من أربعة معايير هندسية أساسية: أبعاد نقاط التثبيت، عدد أسنان عمود الخرج، عدد أقطاب المغناطيس، ونمط التبديل (دولي أو دائري).'],
@@ -453,10 +453,10 @@ const locales = {
   },
   fr: {
     labels: {
-      approvedHeading: 'Spécifications techniques approuvées', model: 'Modèle', nominal: 'Classe nominale',
+      approvedHeading: 'Spécifications techniques de la gamme', model: 'Modèle', nominal: 'Classe nominale',
       actual: 'Cylindrée réelle', boreStroke: 'Alésage × course', maxPower: 'Puissance max.', maxTorque: 'Couple max.',
       compression: 'Compression', netWeight: 'Poids net', grossWeight: 'Poids brut (colis)',
-      dimensions: 'Dimensions', packageDimensions: 'Dimensions colis', cooling: 'Refroidissement', start: 'Démarrage',
+      dimensions: 'Dimensions', packageDimensions: 'Dimensions colis export', cooling: 'Refroidissement', start: 'Démarrage',
       starterPosition: 'Position du démarreur électrique', clutch: 'Embrayage', gears: 'Transmission', options: 'Options complémentaires',
       marketReference: 'Référence marché', applications: 'Applications', checklist: 'Informations requises pour le devis',
       familyOptions: 'Architectures et configurations disponibles', parts: 'Catégories de pièces', category: 'Catégorie', examples: 'Exemples',
@@ -521,7 +521,7 @@ const locales = {
       ['CG Eau & HW200–350 (150–350 cc)', 'Kit de réfection moteur refroidi par eau, culasse, embrayage 20 rouleaux, magnéto CC, joints, PZ30', 'Série standard SB vs série lourde HW, cannelures arbre sortie, connecteur, marche arrière'],
       ['Série CB OHC (150–250 cc)', 'Culasse OHC à distribution par chaîne, chaîne et tendeur, boîte 5 vitesses, vilebrequin, embrayage', 'Modèle exact (CB150 / CB200-C / CB250), cylindrée (149 / 197 / 223 cc), faisceau électrique']
     ],
-    partsMatrixNote: 'Les pièces détachées se consolident en commande mixte de plusieurs modèles avec les moteurs complets (MOQ 50 moteurs complets pour la commande mixte, délai ~10 jours ouvrables, FOB Guangzhou vers Abidjan / Douala / Cotonou / Dakar, garantie 60 jours après arrivée).',
+    partsMatrixNote: 'Les pièces détachées se consolident en commande mixte de plusieurs modèles avec les moteurs complets (MOQ 50 moteurs complets pour la commande mixte, délai ~10 jours ouvrables, FOB Guangzhou vers Abidjan / Douala / Cotonou / Dakar, garantie défauts de fabrication selon contrat/PI — numéro de série + photo/vidéo : remplacement au lot suivant, avoir / Credit Note ou envoi express convenu).',
     faq: {
       cg: [
         ['Quelle est la différence entre un moteur CG à tiges de culbuteurs et un moteur CB ?', 'Le moteur CG à tiges de culbuteurs privilégie le couple à bas régime, la simplicité mécanique et l\'entretien sur le terrain (moto commerciale et tricycle cargo), tandis que le moteur CB à arbre à cames en tête (distribution par chaîne) est destiné aux motos routières ou tout-terrain à plus haut régime.'],
@@ -542,7 +542,7 @@ const locales = {
       parts: [
         ['Comment identifier précisément les pièces détachées moteur sans erreur ?', 'Fournissez le code moteur (ou référence Chixiang / référence OEM à titre d\'identification), l\'alésage × course et le nombre de broches du faisceau électrique.'],
         ['Peut-on grouper pièces HW200–HW350, pièces Jakarta et pièces adaptables Bajaj / TVS ?', 'Oui. En commande mixte de plusieurs modèles dès 50 moteurs ou en lots pièces dédiés, nous consolidons pièces CG/CB/HW et pièces adaptables Bajaj/TVS dans le même conteneur FOB Guangzhou.'],
-        ['Quels documents export et garantie s\'appliquent ?', 'Facture commerciale, liste de colisage et relevé de séries moteur fournis ; le suivi BSC / BESC est coordonné par votre transitaire. Garantie 60 jours après arrivée au port sur pièces validées.']
+        ['Quels documents export et garantie s\'appliquent ?', 'Facture commerciale, liste de colisage et relevé de séries moteur fournis ; le suivi BSC / BESC est coordonné par votre transitaire. Garantie défauts de fabrication selon contrat de vente / PI sur pièces validées (lot suivant, avoir Credit Note ou envoi express).']
       ]
     },
     paths: { products: '/fr/products', about: '/fr/about', contact: '/fr/contact', email: 'mailto:chixiangmotor@163.com' }

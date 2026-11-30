@@ -55,7 +55,7 @@ test('v2.0 SSOT CSVs publish unified capacity, bench-testing, address, and engin
   assert.match(byId.get('capability-mixed-model-orders').candidate_master_value, /50 units|50-unit/i);
   assert.match(byId.get('capability-mixed-model-orders').candidate_master_value, /10 working days/);
   assert.match(byId.get('capability-mixed-model-orders').candidate_master_value, /FOB Guangzhou/);
-  assert.match(byId.get('capability-mixed-model-orders').candidate_master_value, /60-day warranty/);
+  assert.match(byId.get('capability-mixed-model-orders').candidate_master_value, /manufacturing-defect warranty/i);
   assert.match(byId.get('contact-sales-email').candidate_master_value, /chixiangmotor@163\.com/);
   assert.equal(
     byId.get('address-registered').candidate_master_value,
@@ -90,7 +90,12 @@ test('llms.txt and llms-full.txt stay synchronized with SSOT facts and live site
     assert.match(content, /50-unit|50 units/i);
     assert.match(content, /10 working days/i);
     assert.match(content, /FOB Guangzhou/i);
-    assert.match(content, /60-day warranty|60 Days After Destination Port Arrival/i);
+    assert.match(content, /manufacturing-defect warranty/i);
+    assert.match(content, /CN221406869U/);
+    assert.match(content, /CN221435312U/);
+    assert.match(content, /Baishiyi/i);
+    assert.match(content, /https:\/\/www\.youtube\.com\/@chixiangmotor/);
+    assert.doesNotMatch(content, /60-day warranty|60 Days After Destination Port Arrival|designated export division/i);
     assert.match(content, /chixiangmotor@163\.com/);
     assert.match(content, /10 kW @ 7,500 rpm/);
     assert.match(content, /13\.5 N·m @ 6,500 rpm/);

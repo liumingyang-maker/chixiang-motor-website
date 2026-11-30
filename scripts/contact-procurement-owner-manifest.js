@@ -78,7 +78,7 @@ const locales = {
       { label: 'MOQ', value: '50 units minimum order (mixed loading across available engine models supported)' },
       { label: 'Standard Lead Time', value: 'Approx. 10 working days for standard configurations after order confirmation' },
       { label: 'Trade Terms & Ports', value: 'Default FOB Guangzhou; other major Chinese export ports supported per buyer logistics requirements' },
-      { label: 'After-Sales & Warranty', value: '60-day warranty after arrival at the destination port covering verified manufacturing or assembly defects (requires engine serial number and photo/video evidence; confirmed replacement parts are supplied free of charge with your next scheduled container, excluding normal wear items or improper lubrication/coolant/installation)' }
+      { label: 'After-Sales & Warranty', value: 'Warranty covers verified manufacturing or assembly defects per executed formal sales contract / Proforma Invoice (accounting for reasonable customs clearance and arrival inspection windows; requires engine serial number and photo/video evidence). Confirmed claims are settled by mutual agreement via: (1) free replacement parts in your next order, (2) invoice credit note deduction, or (3) direct courier dispatch of verified replacement parts (excluding normal wear or improper lubrication/coolant/installation).' }
     ],
     channelHeading: 'Supplemental contact channels',
     formHeading: 'Procurement inquiry form',
@@ -103,7 +103,7 @@ const locales = {
     },
     selectProduct: 'Select a product family',
     selectApplication: 'Select an application',
-    channels: { email: 'Email', wechat: 'WeChat', whatsapp: 'WhatsApp', phone: 'Phone' },
+    channels: { email: 'Email', wechat: 'WeChat', whatsapp: 'WhatsApp', phone: 'Phone', youtube: 'YouTube Factory Channel' },
     channelOrder: ['email', 'wechat', 'whatsapp', 'phone'],
     wechatQrAlt: 'CHIXIANG MOTOR WeChat QR code',
     actions: { submit: 'Send procurement inquiry', form: 'Inquiry form', email: 'Email' },
@@ -138,7 +138,7 @@ const locales = {
       { label: 'Pedido mínimo (MOQ)', value: '50 unidades (se admite carga mixta entre los modelos disponibles)' },
       { label: 'Plazo de despacho habitual', value: 'Aprox. 10 días hábiles para configuraciones estándar tras confirmar el pedido' },
       { label: 'Puerto FOB', value: 'FOB Guangzhou por defecto; otros puertos principales de China disponibles según requerimiento logístico del comprador' },
-      { label: 'Garantía y repuestos posventa', value: 'Garantía de 60 días desde la llegada al puerto de destino por defectos verificados de fabricación o ensamblaje (requiere número de serie del motor y foto/video; los repuestos confirmados se envían sin costo en su próximo contenedor programado, excluyendo desgaste normal o uso indebido sin aceite/refrigerante o mala instalación)' }
+      { label: 'Garantía y repuestos posventa', value: 'Garantía por defectos verificados de fabricación o ensamblaje conforme al contrato formal de venta / Proforma Invoice (incluye ventana razonable de desaduanaje e inspección; requiere número de serie y foto/video). Las reclamaciones validadas se resuelven de mutuo acuerdo mediante: (1) reposición sin costo en el siguiente pedido, (2) nota de crédito / descuento en factura (Credit Note), o (3) envío directo por courier (excluye desgaste normal o mala instalación/lubricación).' }
     ],
     channelHeading: 'Canales de contacto complementarios',
     formHeading: 'Formulario de consulta de compras',
@@ -163,7 +163,7 @@ const locales = {
     },
     selectProduct: 'Seleccione una familia de productos',
     selectApplication: 'Seleccione una aplicación',
-    channels: { email: 'Email', wechat: 'WeChat', whatsapp: 'WhatsApp', phone: 'Teléfono' },
+    channels: { email: 'Email', wechat: 'WeChat', whatsapp: 'WhatsApp', phone: 'Teléfono', youtube: 'Canal oficial YouTube' },
     channelOrder: ['email', 'whatsapp', 'wechat', 'phone'],
     wechatQrAlt: 'Código QR de WeChat de CHIXIANG MOTOR',
     actions: { submit: 'Enviar consulta de compras', form: 'Formulario', email: 'Email' },
@@ -198,7 +198,7 @@ const locales = {
       { label: 'Pedido mínimo (MOQ)', value: '50 unidades (aceitamos carregamento misto entre modelos de motores disponíveis)' },
       { label: 'Prazo padrão de embarque', value: 'Aprox. 10 dias úteis para configurações padrão após confirmação do pedido' },
       { label: 'Termos e porto FOB', value: 'Padrão FOB Guangzhou; outros principais portos chineses de exportação atendidos conforme necessidade do comprador' },
-      { label: 'Garantia e reposição de peças', value: 'Garantia de 60 dias após a chegada ao porto de destino para defeitos verificados de fabricação ou montagem (mediante número de série do motor e foto/vídeo; peças aprovadas são enviadas gratuitamente no seu próximo contêiner programado, excluindo desgaste normal, instalação inadequada ou falta de óleo/arrefecimento)' }
+      { label: 'Garantia e reposição de peças', value: 'Garantia contra defeitos verificados de fabricação ou montagem conforme contrato formal de venda / Proforma Invoice (com prazo razoável para desembaraço e conferência; requer número de série e foto/vídeo). Casos confirmados são resolvidos em comum acordo via: (1) envio gratuito das peças no próximo pedido, (2) crédito em fatura (Credit Note), ou (3) envio direto por courier expresso (exclui desgaste natural ou uso/instalação inadequados).' }
     ],
     channelHeading: 'Canais de contato complementares',
     formHeading: 'Formulário de consulta de compras',
@@ -223,7 +223,7 @@ const locales = {
     },
     selectProduct: 'Selecione uma família de produtos',
     selectApplication: 'Selecione uma aplicação',
-    channels: { email: 'Email', wechat: 'WeChat', whatsapp: 'WhatsApp', phone: 'Telefone' },
+    channels: { email: 'Email', wechat: 'WeChat', whatsapp: 'WhatsApp', phone: 'Telefone', youtube: 'Canal oficial YouTube' },
     channelOrder: ['email', 'whatsapp', 'wechat', 'phone'],
     wechatQrAlt: 'Código QR do WeChat da CHIXIANG MOTOR',
     actions: { submit: 'Enviar consulta de compras', form: 'Formulário', email: 'Email' },
@@ -257,8 +257,8 @@ const locales = {
     commercialTerms: [
       { label: 'Минимальный заказ (MOQ)', value: 'от 50 единиц (возможна смешанная погрузка разных доступных моделей)' },
       { label: 'Стандартный срок отгрузки', value: 'около 10 рабочих дней для стандартных конфигураций после подтверждения заказа' },
-      { label: 'Условия FOB и порты', value: 'по умолчанию FOB Гуанчжоу; возможна отгрузка через другие основные экспортные порты Китая по согласованию с покупателем' },
-      { label: 'Гарантия и замена запчастей', value: 'гарантия 60 дней после прибытия в порт назначения на подтверждённые производственные или сборочные дефекты (требуется серийный номер двигателя и фото/видео; подтверждённые детали бесплатно отправляются со следующим плановым контейнером; не распространяется на естественный износ и ошибки монтажа/смазки/охлаждения)' }
+      { label: 'Условия FOB и порты', value: 'по умолчанию FOB Гуанчжоу (другие порты КНР по согласованию); также поддерживается подготовка и стыковка отгрузки под ж/д и автомобильную доставку (карго и сборные грузы) для стран ЕАЭС/СНГ' },
+      { label: 'Гарантия и замена запчастей', value: 'Гарантия на подтверждённые производственные или сборочные дефекты действует в рамках срока, закреплённого в официальном контракте / счёте-проформе (PI), с учётом таможенной очистки и приёмки (требуется серийный номер двигателя и фото/видео). По согласованию сторон компенсация осуществляется: (1) досылкой запчастей в следующем заказе, (2) взаимозачётом стоимости в счёте (Credit Note), либо (3) прямой экспресс-доставкой подтверждённых деталей (кроме естественного износа и нарушений эксплуатации).' }
     ],
     channelHeading: 'Дополнительные способы связи',
     formHeading: 'Форма запроса для закупки',
@@ -283,7 +283,7 @@ const locales = {
     },
     selectProduct: 'Выберите семейство продукции',
     selectApplication: 'Выберите применение',
-    channels: { email: 'Email', wechat: 'WeChat', whatsapp: 'WhatsApp', phone: 'Телефон' },
+    channels: { email: 'Email', wechat: 'WeChat', whatsapp: 'WhatsApp', phone: 'Телефон', youtube: 'Официальный канал YouTube' },
     channelOrder: ['email', 'wechat', 'whatsapp', 'phone'],
     wechatQrAlt: 'QR-код WeChat CHIXIANG MOTOR',
     actions: { submit: 'Отправить запрос на закупку', form: 'Форма запроса', email: 'Email' },
@@ -318,7 +318,7 @@ const locales = {
       { label: 'الحد الأدنى للطلب (MOQ)', value: '50 وحدة كحد أدنى (مع إمكانية خلط الموديلات المتاحة في الشحنة نفسها)' },
       { label: 'مدة التجهيز القياسية', value: 'نحو 10 أيام عمل للمواصفات القياسية بعد تأكيد الطلب' },
       { label: 'شروط الشحن والموانئ', value: 'FOB قوانغتشو افتراضيًا، مع دعم الموانئ الصينية الرئيسية الأخرى حسب متطلبات العميل' },
-      { label: 'الضمان وقطع الغيار بعد البيع', value: 'ضمان لمدة 60 يومًا بعد الوصول إلى ميناء الوجهة يغطي عيوب التصنيع أو التجميع المؤكدة (يتطلب الرقم التسلسلي للمحرك وصورة أو فيديو واضحًا؛ وتُرسل قطع الغيار البديلة المعتمدة مجانًا مع الحاوية التالية المجدولة، ويُستثنى التآكل الطبيعي أو سوء التركيب أو نقص الزيت/التبريد)' }
+      { label: 'الضمان وقطع الغيار بعد البيع', value: 'يغطي الضمان عيوب التصنيع أو التجميع المؤكدة وفق المدة المحددة في عقد البيع الرسمي / الفاتورة المبدئية PI (مع احتساب فترة التخليص الجمركي والفحص عند الوصول؛ ويتطلب الرقم التسلسلي للمحرك وصورة أو فيديو واضحًا). تُسوّى الحالات المعتمدة بالاتفاق عبر أحد الخيارات التالية: (1) إرسال قطع البديل مع الطلبية التالية، (2) خصم رصيد في الفاتورة (Credit Note)، أو (3) شحن القطع المؤكدة عبر البريد السريع (ويُستثنى التآكل الطبيعي أو سوء الاستخدام/التركيب).' }
     ],
     channelHeading: 'قنوات اتصال إضافية',
     formHeading: 'نموذج استفسار المشتريات',
@@ -343,7 +343,7 @@ const locales = {
     },
     selectProduct: 'اختر فئة المنتج',
     selectApplication: 'اختر الاستخدام',
-    channels: { email: 'البريد الإلكتروني', wechat: 'WeChat', whatsapp: 'WhatsApp', phone: 'الهاتف' },
+    channels: { email: 'البريد الإلكتروني', wechat: 'WeChat', whatsapp: 'WhatsApp', phone: 'الهاتف', youtube: 'قناة يوتيوب الرسمية' },
     channelOrder: ['email', 'whatsapp', 'wechat', 'phone'],
     wechatQrAlt: 'رمز WeChat الخاص بـ CHIXIANG MOTOR',
     actions: { submit: 'إرسال استفسار المشتريات', form: 'نموذج الاستفسار', email: 'البريد' },
@@ -379,7 +379,7 @@ const locales = {
       { label: 'Délai standard de préparation', value: 'Environ 10 jours ouvrables pour les configurations courantes après confirmation de commande' },
       { label: 'Conditions & Ports d\'exportation', value: 'FOB Guangzhou, Chine par défaut (autres grands ports chinois négociables selon le dossier). Le transport maritime et le dédouanement à l\'arrivée sont assurés par l\'acheteur et son transitaire ; ports courants : Abidjan, Douala, Cotonou, Dakar (merci de préciser le pays de destination finale en transit si pays enclavé).' },
       { label: 'Documents & suivi BSC / BESC', value: 'Facture commerciale, liste de colisage et liste des modèles et numéros de série moteur gravés fournis selon contrat ; certificat d\'origine confirmé sur demande. Le bordereau BSC / BESC est coordonné par l\'importateur et son transitaire selon les exigences du port de destination, avec appui documentaire de l\'usine.' },
-      { label: 'Garantie après-vente', value: 'Garantie de 60 jours après arrivée au port de destination couvrant les défauts vérifiés de fabrication ou d\'assemblage (numéro de série moteur et photos/vidéos requis ; les pièces validées sont expédiées gratuitement dans votre prochain conteneur programmé, hors pièces d\'usure normale ou mauvaise lubrification/refroidissement/installation).' }
+      { label: 'Garantie après-vente', value: 'Garantie sur les défauts vérifiés de fabrication ou d\'assemblage selon la durée convenue au contrat de vente / facture proforma (incluant un délai raisonnable de dédouanement et de réception ; numéro de série moteur et photos/vidéos requis). Selon accord, l\'indemnisation s\'effectue au choix : (1) remplacement sur le lot suivant, (2) avoir comptable / Credit Note sur facture, ou (3) expédition express directe des pièces vérifiées (hors usure normale ou défaut d\'entretien/montage).' }
     ],
     channelHeading: 'Canaux de contact directs',
     formHeading: 'Formulaire de demande de devis export',
@@ -410,7 +410,7 @@ const locales = {
     },
     selectProduct: 'Sélectionnez une gamme',
     selectApplication: 'Sélectionnez une application',
-    channels: { email: 'Email', wechat: 'WeChat', whatsapp: 'WhatsApp', phone: 'Téléphone' },
+    channels: { email: 'Email', wechat: 'WeChat', whatsapp: 'WhatsApp', phone: 'Téléphone', youtube: 'Chaîne officielle YouTube' },
     channelOrder: ['whatsapp', 'email', 'wechat', 'phone'],
     wechatQrAlt: 'Code QR WeChat CHIXIANG MOTOR',
     actions: { submit: 'Envoyer la demande de devis', form: 'Formulaire', email: 'Email' },

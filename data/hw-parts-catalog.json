@@ -7,7 +7,7 @@
     "name_en": "HW Water-Cooled Series (200cc–350cc)",
     "name_zh": "HW 捍卫重载水冷系列 (200cc–350cc)",
     "market_aliases": ["HW Water", "Hanwei", "捍卫"],
-    "interchangeability_note_en": "Factory-matched to CHIXIANG HW-series assembly drawings and tolerances: approximately 80% of core assemblies across HW250 and HW300 heavy-duty cargo-tricycle platforms (crankcases, 20-roller clutches, transmission shafts, water pumps, high-output DC magnetos, and fastener kits) are interchangeable, reducing distributor spare-parts capital while enabling consolidated loading alongside complete engine orders.",
+    "interchangeability_note_en": "Factory-matched to CHIXIANG HW-series assembly drawings and tolerances: approximately 80% of core assemblies across HW250 and HW300 heavy-duty cargo-tricycle platforms (crankcases, 20-roller one-way starter clutches, transmission shafts, water pumps, high-output DC magnetos, and fastener kits) are interchangeable, reducing distributor spare-parts capital while enabling consolidated loading alongside complete engine orders.",
     "engine_variants": [
       {
         "id": "HW200",
@@ -170,7 +170,7 @@
       "assembly_id": "factory-matched-kits",
       "specifications": {
         "material": "Carburized Alloy Steel Shafts + 20-Roller One-Way Clutch Pack",
-        "key_spec": "Factory-matched 20-roller clutch & 5-speed constant-mesh main/countershaft kit engineered to HW250/HW300 assembly tolerances",
+        "key_spec": "Factory-matched 20-roller one-way starter clutch & 5-speed constant-mesh main/countershaft kit engineered to HW250/HW300 assembly tolerances",
         "unit": "Kit"
       },
       "compatible_variants": [

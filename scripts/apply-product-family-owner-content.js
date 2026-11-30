@@ -188,7 +188,7 @@ function renderCg(recordById, locale, language) {
   const waterSpecIds = modelIds.cg.slice(5);
   const air = airSpecIds.map(id => model(recordById, id));
   const water = waterSpecIds.map(id => model(recordById, id));
-  const airColumns = [l.model, l.nominal, l.actual, l.boreStroke, l.maxPower, l.maxTorque, l.compression, l.netWeight, l.dimensions, l.cooling, l.start, l.clutch, l.gears];
+  const airColumns = [l.model, l.nominal, l.actual, l.boreStroke, l.maxPower, l.maxTorque, l.compression, l.netWeight, l.packageDimensions, l.cooling, l.start, l.clutch, l.gears];
   const waterColumns = [l.model, l.nominal, l.actual, l.boreStroke, l.maxPower, l.maxTorque, l.compression, l.grossWeight, l.packageDimensions, l.cooling, l.start, l.clutch, l.gears];
   const rows = records => records.map(record => {
     const metrics = brochureModelMetrics[record.spec_id] || {};
@@ -240,7 +240,7 @@ function renderCg(recordById, locale, language) {
   const waterTableOptions = withRowAnchors ? { rowIds: waterRowIds, rowHeaderScope: true, rowDetailLinks: waterDetailLinks, detailLinkText } : { rowDetailLinks: waterDetailLinks, detailLinkText };
   const familyCardAnchors = ['cg-balance-shaft', 'tsunami', 'hw-water', 'auto-clutch'];
   const cards = locale.familyCards.map(([heading, body], index) => `<div class="feature-item" style="text-align:left;" id="${familyCardAnchors[index] || `family-option-${index}`}"><h3>${escapeHtml(heading)}</h3><p>${escapeHtml(body)}</p></div>`).join('');
-  const hwColumns = [l.model, l.nominal, l.actual, l.boreStroke, l.maxPower, l.maxTorque, l.compression, l.netWeight, l.dimensions, l.carburetor, l.cooling, l.start, l.clutch];
+  const hwColumns = [l.model, l.nominal, l.actual, l.boreStroke, l.maxPower, l.maxTorque, l.compression, l.netWeight, l.packageDimensions, l.carburetor, l.cooling, l.start, l.clutch];
   const hwRows = hwWaterModels.map(item => [...item, v.water, v.electricKick, v.manualWet]);
   const hwRowIds = withRowAnchors ? ['hw-200', 'hw-250', 'hw-300', 'hw-350'] : undefined;
   const hwTable = table(l, hwColumns, hwRows, { rowIds: hwRowIds, rowHeaderScope: true, rowDetailLinks: hwDetailLinks, detailLinkText });
@@ -295,7 +295,7 @@ function renderCb(recordById, locale) {
     ];
   });
   return `<div class="catalog-table-block" id="cb-specifications">
-        ${table(l, [l.model, l.nominal, l.actual, l.maxPower, l.maxTorque, l.netWeight, l.dimensions, l.cooling, l.start, l.clutch, l.gears], rows)}
+        ${table(l, [l.model, l.nominal, l.actual, l.maxPower, l.maxTorque, l.netWeight, l.packageDimensions, l.cooling, l.start, l.clutch, l.gears], rows)}
       </div>`;
 }
 
@@ -355,12 +355,12 @@ function renderFaq(locale, family) {
 }
 
 const commercialBenchmarkLabels = {
-  en: 'Standard MOQ: 50 Units (Mixed Models Supported) · Lead Time: ~10 Working Days · Export Term: FOB Guangzhou (Other Major Chinese Ports Available) · Warranty: 60 Days After Destination Port Arrival',
-  es: 'MOQ Estándar: 50 Unidades (Modelos Mixtos) · Plazo: ~10 Días Hábiles · Término: FOB Guangzhou (Otros Puertos Disponibles) · Garantía: 60 Días Tras Llegada a Puerto de Destino',
-  pt: 'MOQ Padrão: 50 Unidades (Modelos Mistos) · Prazo: ~10 Dias Úteis · Termo: FOB Guangzhou (Outros Portos Disponíveis) · Garantia: 60 Dias Após Chegada ao Porto de Destino',
-  ru: 'Стандартный MOQ: 50 шт. (Смешанный заказ) · Срок: ~10 рабочих дней · Условия: FOB Гуанчжоу (другие порты КНР по согласованию) · Гарантия: 60 дней после прибытия в порт назначения',
-  ar: 'الحد الأدنى القياسي: 50 وحدة (نماذج مختلطة) · مدة التجهيز: ~10 أيام عمل · الشروط: FOB قوانغتشو (موانئ صينية أخرى متاحة) · الضمان: 60 يوماً بعد الوصول لميناء الوجهة',
-  fr: 'MOQ standard : 50 moteurs (commande mixte de plusieurs modèles et moteurs complets et pièces détachées dans un même conteneur) · Délai : ~10 jours ouvrables · Conditions : FOB Guangzhou, Chine (autres ports chinois sur demande) · Ports cibles : Abidjan, Douala, Cotonou, Dakar (transit pays enclavé à préciser) · Documents : facture, colisage, numéros de série moteur, certificat d\'origine sur demande (BSC / BESC coordonné par l\'importateur et son transitaire) · Garantie : 60 jours après arrivée au port'
+  en: 'Standard MOQ: 50 Units (Mixed Models Supported) · Lead Time: ~10 Working Days · Export Term: FOB Guangzhou (Other Major Chinese Ports Available) · Warranty: Manufacturing defects per sales contract / PI (serial no. + photo/video: next-order replacement, credit note, or courier dispatch)',
+  es: 'MOQ Estándar: 50 Unidades (Modelos Mixtos) · Plazo: ~10 Días Hábiles · Término: FOB Guangzhou (Otros Puertos Disponibles) · Garantía: Defectos de fabricación según contrato/PI (serie + foto/video: reposición, nota de crédito o courier acordado)',
+  pt: 'MOQ Padrão: 50 Unidades (Modelos Mistos) · Prazo: ~10 Dias Úteis · Termo: FOB Guangzhou (Outros Portos Disponíveis) · Garantia: Defeitos de fabricação conforme contrato/PI (série + foto/vídeo: reposição, crédito ou envio expresso acordado)',
+  ru: 'Стандартный MOQ: 50 шт. (смешанная погрузка) · Срок: ~10 рабочих дней · Условия: FOB Гуанчжоу (другие порты КНР, ж/д и автодоставка сборных грузов) · Гарантия: заводской брак по контракту/PI (серийный номер + фото/видео: замена в следующем заказе, взаимозачёт Credit Note или экспресс-доставка)',
+  ar: 'الحد الأدنى القياسي: 50 وحدة (نماذج مختلطة) · مدة التجهيز: ~10 أيام عمل · الشروط: FOB قوانغتشو (موانئ صينية أخرى متاحة) · الضمان: عيوب التصنيع وفق العقد/PI (الرقم التسلسلي + صور/فيديو: تعويض بالطلب التالي أو خصم رصيد أو شحن سريع متفق عليه)',
+  fr: 'Commande minimum standard : 50 moteurs (chargement mixte multi-modèles et pièces détachées dans un même conteneur) · Délai : ~10 jours ouvrables · Conditions : FOB Guangzhou, Chine (autres ports chinois sur demande) · Ports cibles : Abidjan, Douala, Cotonou, Dakar (transit pays enclavé à préciser) · Documents : facture, colisage, numéros de série moteur, certificat d\'origine sur demande (BSC / BESC coordonné par l\'importateur et son transitaire) · Garantie : défauts de fabrication selon contrat de vente / PI (numéro de série + photo/vidéo : remplacement au lot suivant, avoir / Credit Note ou envoi express convenu)'
 };
 
 function renderOwnerBlock(recordById, route) {
@@ -459,7 +459,7 @@ function replaceProductFamilySchema(html, recordById, route) {
         ['Clutch Type', rec.clutch],
         ['Transmission', rec.gear_pattern],
         ['Net / Package Weight', metrics.weight],
-        ['Dimensions', metrics.dimensions],
+        [route.family === 'horizontal' ? 'Dimensions' : 'Export Carton Dimensions', metrics.dimensions],
         ['Reverse Configuration', rec.reverse_configuration]
       ])
     });
@@ -469,7 +469,7 @@ function replaceProductFamilySchema(html, recordById, route) {
     for (const [code, nominal, actual, boreStroke, maxPower, maxTorque, compression, weight, dimensions, carb] of hwWaterModels) {
       productNodes.push(buildProductNode({
         name: `${code} (${nominal} HW Heavy-Duty Water-Cooled)`,
-        description: `${code} — Heavy-duty CG water-cooled engine with cooling fins, 1.5 L oil capacity, 20-roller clutch, and high-output DC magneto`,
+        description: `${code} — Heavy-duty CG water-cooled engine with cooling fins, 1.5 L oil capacity, 20-roller one-way starter clutch, and high-output DC magneto`,
         category: categoryName,
         pageUrl: `${pageUrl}#hw-water-specifications`,
         modelNumber: code,
@@ -487,7 +487,7 @@ function replaceProductFamilySchema(html, recordById, route) {
           ['Transmission', 'Standard 5-speed forward transmission (external reverse compatible)'],
           ['Carburetor', carb],
           ['Net Weight', weight],
-          ['Dimensions', dimensions]
+          ['Export Carton Dimensions', dimensions]
         ])
       }));
     }

@@ -57,18 +57,84 @@
             "Sur un banc à vide, un 70 × 64 mm standard et un HW250 semblent proches. Mais sous forte chaleur en Afrique de l'Ouest et Centrale, le volume d'huile, la roue libre et l'architecture de marche arrière décident de la longévité de vos flottes moto-cargo et de votre stock de <a href=\"{hw-series}\">kits de réfection HW</a>."
           ],
           "table": {
-            "headers": ["Paramètre", "CG250SB (Eau Standard)", "HW250 (HW Water)", "HW300 (HW Water)", "HW350 (Réf. HW)"],
+            "headers": [
+              "Paramètre",
+              "CG250SB (Eau Standard)",
+              "HW250 (HW Water)",
+              "HW300 (HW Water)",
+              "HW350 (Réf. HW)"
+            ],
             "rows": [
-              ["Classe / Cylindrée réelle", "250 cc / 246,3 cc", "Classe 250cc / 246,3 mL", "Classe 300cc / 275,3 mL", "Classe 350cc / 300,3 mL"],
-              ["Alésage × Course", "70 × 64 mm", "70 × 64 mm", "74 × 64 mm", "76 × 66,2 mm"],
-              ["Puissance max.", "11,5 kW @ 7 000 tr/min (±5%)", "11,5 kW @ 7 000 tr/min", "12,5 kW @ 6 500 tr/min", "13 kW @ 6 500 tr/min"],
-              ["Couple max.", "19,5 N·m @ 5 000 tr/min (±5%)", "19,5 N·m @ 5 000 tr/min", "21 N·m @ 4 500 tr/min", "22,5 N·m @ 4 500 tr/min"],
-              ["Rapport volumétrique", "10,0–10,5 : 1", "10,1–10,5 : 1", "10,4 : 1", "10,4 : 1"],
-              ["Masse moteur", "32,9 kg (poids colis)", "38,1 kg net", "39 kg net", "40,4 kg net"],
-              ["Lubrification", "Barbotage sous pression", "Carter 1,5 L d'huile", "Carter 1,5 L d'huile", "Carter 1,5 L d'huile"],
-              ["Embrayage & Magnéto", "Multidisque humide manuel", "Roue libre 20 rouleaux + magnéto haut débit", "Roue libre 20 rouleaux + magnéto haut débit", "Roue libre 20 rouleaux + magnéto haut débit"],
-              ["Boîte & Marche arrière", "5 vitesses (marche arrière intégrée en option selon code)", "5 vitesses avant (pour boîte de marche arrière externe)", "5 vitesses avant (pour boîte de marche arrière externe)", "5 vitesses avant (pour boîte de marche arrière externe)"],
-              ["Carton export", "425 × 385 × 530 mm", "425 × 385 × 530 mm (PZ30)", "425 × 385 × 530 mm (PZ30)", "425 × 385 × 530 mm (PZ30)"]
+              [
+                "Classe / Cylindrée réelle",
+                "250 cc / 246,3 cc",
+                "Classe 250cc / 246,3 mL",
+                "Classe 300cc / 275,3 mL",
+                "Classe 350cc / 300,3 mL"
+              ],
+              [
+                "Alésage × Course",
+                "70 × 64 mm",
+                "70 × 64 mm",
+                "74 × 64 mm",
+                "76 × 66,2 mm"
+              ],
+              [
+                "Puissance max.",
+                "11,5 kW @ 7 000 tr/min (±5%)",
+                "11,5 kW @ 7 000 tr/min",
+                "12,5 kW @ 6 500 tr/min",
+                "13 kW @ 6 500 tr/min"
+              ],
+              [
+                "Couple max.",
+                "19,5 N·m @ 5 000 tr/min (±5%)",
+                "19,5 N·m @ 5 000 tr/min",
+                "21 N·m @ 4 500 tr/min",
+                "22,5 N·m @ 4 500 tr/min"
+              ],
+              [
+                "Rapport volumétrique",
+                "10,0–10,5 : 1",
+                "10,1–10,5 : 1",
+                "10,4 : 1",
+                "10,4 : 1"
+              ],
+              [
+                "Masse moteur",
+                "32,9 kg (poids colis)",
+                "38,1 kg net",
+                "39 kg net",
+                "40,4 kg net"
+              ],
+              [
+                "Lubrification",
+                "Barbotage sous pression",
+                "Carter 1,5 L d'huile",
+                "Carter 1,5 L d'huile",
+                "Carter 1,5 L d'huile"
+              ],
+              [
+                "Embrayage & Magnéto",
+                "Multidisque humide manuel",
+                "Roue libre 20 rouleaux + magnéto haut débit",
+                "Roue libre 20 rouleaux + magnéto haut débit",
+                "Roue libre 20 rouleaux + magnéto haut débit"
+              ],
+              [
+                "Boîte & Marche arrière",
+                "5 vitesses (marche arrière intégrée en option selon code)",
+                "5 vitesses avant (pour boîte de marche arrière externe)",
+                "5 vitesses avant (pour boîte de marche arrière externe)",
+                "5 vitesses avant (pour boîte de marche arrière externe)"
+              ],
+              [
+                "Carton export",
+                "425 × 385 × 530 mm",
+                "425 × 385 × 530 mm (PZ30)",
+                "425 × 385 × 530 mm (PZ30)",
+                "425 × 385 × 530 mm (PZ30)"
+              ]
             ]
           }
         },
@@ -87,11 +153,27 @@
             "Les importateurs gérant à la fois les classes 250cc et 300cc immobilisent trop de trésorerie sur des pièces doubles. Entre <strong>HW250</strong> et <strong>HW300</strong>, environ <strong>80 % des composants clés sont interchangeables</strong> (<a href=\"{hw-series}\">voir le catalogue pièces HW200–HW350</a> ; voir aussi notre <a href=\"{clutch}\">guide roue libre de démarreur à 20 galets</a>)."
           ],
           "table": {
-            "headers": ["Groupe de pièces", "Compatibilité HW250 / HW300", "Impact entrepôt distributeur"],
+            "headers": [
+              "Groupe de pièces",
+              "Compatibilité HW250 / HW300",
+              "Impact entrepôt distributeur"
+            ],
             "rows": [
-              ["Demi-carters (1,5 L), roue libre 20 rouleaux, arbres & pignons 5 vitesses", "Partagé (~80 % base commune)", "Un seul stock de bas moteur couvre HW250 et HW300."],
-              ["Pompe à eau, joints mécaniques, magnéto haut débit, démarreur & visserie", "Partagé (~80 % base commune)", "Rotation accélérée des pièces électriques et de circuit d'eau (vase d'expansion, durites)."],
-              ["Kit cylindre-piston/segments (70 mm vs 74 mm), vilebrequin/bielle & culasse adaptée", "Spécifique cylindrée (~20 %)", "Stockage séparé strictement par alésage (246,3 mL vs 275,3 mL) via kits appairés usine."]
+              [
+                "Demi-carters (1,5 L), roue libre 20 rouleaux, arbres & pignons 5 vitesses",
+                "Partagé (~80 % base commune)",
+                "Un seul stock de bas moteur couvre HW250 et HW300."
+              ],
+              [
+                "Pompe à eau, joints mécaniques, magnéto haut débit, démarreur & visserie",
+                "Partagé (~80 % base commune)",
+                "Rotation accélérée des pièces électriques et de circuit d'eau (vase d'expansion, durites)."
+              ],
+              [
+                "Kit cylindre-piston/segments (70 mm vs 74 mm), vilebrequin/bielle & culasse adaptée",
+                "Spécifique cylindrée (~20 %)",
+                "Stockage séparé strictement par alésage (246,3 mL vs 275,3 mL) via kits appairés usine."
+              ]
             ]
           }
         },
@@ -101,7 +183,7 @@
             "<strong>Prenez CG250SB</strong> pour les routes plates et la maîtrise du coût unitaire (32,9 kg colis).",
             "<strong>Prenez HW250</strong> pour la robustesse HW (1,5 L, 20 rouleaux, boîte externe) tout en restant en classe 250cc.",
             "<strong>Prenez HW300</strong> pour le transport lourd agricole ou BTP exigeant <strong>21 N·m @ 4 500 tr/min</strong>.",
-            "<strong>Approvisionnement Chongqing</strong> : MOQ 50 moteurs (panachage CG250SB, HW250, HW300 et kits de réfection moteur refroidi par eau), ~10 jours ouvrables FOB Guangzhou, banc d'essai 100 % chaud/froid (<a href=\"{evidence}\">Centre de preuves</a>) et garantie 60 jours."
+            "<strong>Approvisionnement Chongqing</strong> : MOQ 50 moteurs (panachage CG250SB, HW250, HW300 et kits de réfection moteur refroidi par eau), ~10 jours ouvrables FOB Guangzhou, banc d'essai 100 % chaud/froid (<a href=\"{evidence}\">Qualité et certifications</a>) et garantie défauts de fabrication selon contrat/PI (lot suivant, avoir Credit Note ou envoi express)."
           ]
         }
       ],
@@ -132,14 +214,14 @@
         },
         {
           "q": "Comment ces moteurs refroidis par eau sont-ils testés avant exportation ?",
-          "a": "Chaque moteur passe un test au banc à chaud et à froid à 100 %, appuyé par deux laboratoires dynamométriques et le contrôle métallurgique entrant, avec garantie de 60 jours après arrivée."
+          "a": "Chaque moteur passe un test au banc à chaud et à froid à 100 %, appuyé par deux laboratoires dynamométriques et le contrôle métallurgique entrant, avec garantie défauts de fabrication selon contrat / PI."
         }
       ],
       "ctaCard": {
         "title": "Obtenir un tarif conteneur mixte CG250SB, HW250 & HW300",
         "body": "Précisez le type de boîte de marche arrière externe, la répartition 250/300cc et le port d'arrivée pour recevoir votre devis FOB Guangzhou.",
         "primaryBtn": "Demander un devis HW / CG",
-        "secondaryBtn": "Consulter le Centre de preuves"
+        "secondaryBtn": "Consulter Qualité et certifications"
       }
     },
     "es": {
@@ -156,18 +238,84 @@
             "En rutas exigentes de Perú, Colombia y Ecuador, los ensambladores de <strong>cargueros</strong> comprueban que el volumen de aceite, el embrague de arranque y el sistema de reversa marcan la diferencia real frente al sobrecalentamiento. Consulte también nuestro <a href=\"{hw-series}\">catálogo de repuestos HW200–HW350</a>."
           ],
           "table": {
-            "headers": ["Especificación", "CG250SB (Agua Estándar)", "HW250 (HW Water)", "HW300 (HW Water)", "HW350 (Ref. HW)"],
+            "headers": [
+              "Especificación",
+              "CG250SB (Agua Estándar)",
+              "HW250 (HW Water)",
+              "HW300 (HW Water)",
+              "HW350 (Ref. HW)"
+            ],
             "rows": [
-              ["Clase / Cilindrada real", "250 cc / 246.3 cc", "Clase 250cc / 246.3 mL", "Clase 300cc / 275.3 mL", "Clase 350cc / 300.3 mL"],
-              ["Diámetro × Carrera", "70 × 64 mm", "70 × 64 mm", "74 × 64 mm", "76 × 66.2 mm"],
-              ["Potencia máxima", "11.5 kW @ 7,000 rpm (±5%)", "11.5 kW @ 7,000 rpm", "12.5 kW @ 6,500 rpm", "13 kW @ 6,500 rpm"],
-              ["Torque máximo", "19.5 N·m @ 5,000 rpm (±5%)", "19.5 N·m @ 5,000 rpm", "21 N·m @ 4,500 rpm", "22.5 N·m @ 4,500 rpm"],
-              ["Compresión", "10.0–10.5 : 1", "10.1–10.5 : 1", "10.4 : 1", "10.4 : 1"],
-              ["Peso del motor", "32.9 kg (empaque)", "38.1 kg neto", "39 kg neto", "40.4 kg neto"],
-              ["Lubricación", "Cárter estándar", "Capacidad 1.5 L aceite", "Capacidad 1.5 L aceite", "Capacidad 1.5 L aceite"],
-              ["Embrague y Magneto", "Multidisco húmedo manual", "20 rodillos + magneto de alta salida", "20 rodillos + magneto de alta salida", "20 rodillos + magneto de alta salida"],
-              ["Caja y Reversa", "5 velocidades (reversa opcional según código)", "5 marchas adelante (para caja externa)", "5 marchas adelante (para caja externa)", "5 marchas adelante (para caja externa)"],
-              ["Caja exportación", "425 × 385 × 530 mm", "425 × 385 × 530 mm (PZ30)", "425 × 385 × 530 mm (PZ30)", "425 × 385 × 530 mm (PZ30)"]
+              [
+                "Clase / Cilindrada real",
+                "250 cc / 246.3 cc",
+                "Clase 250cc / 246.3 mL",
+                "Clase 300cc / 275.3 mL",
+                "Clase 350cc / 300.3 mL"
+              ],
+              [
+                "Diámetro × Carrera",
+                "70 × 64 mm",
+                "70 × 64 mm",
+                "74 × 64 mm",
+                "76 × 66.2 mm"
+              ],
+              [
+                "Potencia máxima",
+                "11.5 kW @ 7,000 rpm (±5%)",
+                "11.5 kW @ 7,000 rpm",
+                "12.5 kW @ 6,500 rpm",
+                "13 kW @ 6,500 rpm"
+              ],
+              [
+                "Torque máximo",
+                "19.5 N·m @ 5,000 rpm (±5%)",
+                "19.5 N·m @ 5,000 rpm",
+                "21 N·m @ 4,500 rpm",
+                "22.5 N·m @ 4,500 rpm"
+              ],
+              [
+                "Compresión",
+                "10.0–10.5 : 1",
+                "10.1–10.5 : 1",
+                "10.4 : 1",
+                "10.4 : 1"
+              ],
+              [
+                "Peso del motor",
+                "32.9 kg (empaque)",
+                "38.1 kg neto",
+                "39 kg neto",
+                "40.4 kg neto"
+              ],
+              [
+                "Lubricación",
+                "Cárter estándar",
+                "Capacidad 1.5 L aceite",
+                "Capacidad 1.5 L aceite",
+                "Capacidad 1.5 L aceite"
+              ],
+              [
+                "Embrague y Magneto",
+                "Multidisco húmedo manual",
+                "20 rodillos + magneto de alta salida",
+                "20 rodillos + magneto de alta salida",
+                "20 rodillos + magneto de alta salida"
+              ],
+              [
+                "Caja y Reversa",
+                "5 velocidades (reversa opcional según código)",
+                "5 marchas adelante (para caja externa)",
+                "5 marchas adelante (para caja externa)",
+                "5 marchas adelante (para caja externa)"
+              ],
+              [
+                "Caja exportación",
+                "425 × 385 × 530 mm",
+                "425 × 385 × 530 mm (PZ30)",
+                "425 × 385 × 530 mm (PZ30)",
+                "425 × 385 × 530 mm (PZ30)"
+              ]
             ]
           }
         },
@@ -186,11 +334,27 @@
             "Aproximadamente el <strong>80 % de los componentes centrales son intercambiables entre HW250 y HW300</strong> (<a href=\"{hw-series}\">catálogo de kits HW</a>), reduciendo capital inmovilizado en almacén:"
           ],
           "table": {
-            "headers": ["Grupo de componentes", "Compatibilidad HW250 / HW300", "Impacto en inventario"],
+            "headers": [
+              "Grupo de componentes",
+              "Compatibilidad HW250 / HW300",
+              "Impacto en inventario"
+            ],
             "rows": [
-              ["Cárteres (1.5 L), embrague 20 rodillos, ejes y piñones 5 vel.", "Compartido (~80 % base)", "Un solo stock cubre reparaciones de HW250 y HW300."],
-              ["Bomba de agua, sellos mecánicos, magneto, arrancador y pernos", "Compartido (~80 % base)", "Mismos repuestos eléctricos y de enfriamiento en taller."],
-              ["Cilindro, pistón/anillos (70 vs 74 mm), cigüeñal y culata", "Específico (~20 %)", "Se pide por cilindrada (246.3 mL vs 275.3 mL) en kits emparejados de fábrica."]
+              [
+                "Cárteres (1.5 L), embrague 20 rodillos, ejes y piñones 5 vel.",
+                "Compartido (~80 % base)",
+                "Un solo stock cubre reparaciones de HW250 y HW300."
+              ],
+              [
+                "Bomba de agua, sellos mecánicos, magneto, arrancador y pernos",
+                "Compartido (~80 % base)",
+                "Mismos repuestos eléctricos y de enfriamiento en taller."
+              ],
+              [
+                "Cilindro, pistón/anillos (70 vs 74 mm), cigüeñal y culata",
+                "Específico (~20 %)",
+                "Se pide por cilindrada (246.3 mL vs 275.3 mL) en kits emparejados de fábrica."
+              ]
             ]
           }
         },
@@ -200,7 +364,7 @@
             "<strong>Elija CG250SB</strong> para rutas planas o menor costo por unidad.",
             "<strong>Elija HW250</strong> si necesita cilindrada 250cc con cárter de 1.5 L y 20 rodillos.",
             "<strong>Elija HW300</strong> cuando el carguero sube trochas o transporta peso máximo (21 N·m @ 4,500 rpm).",
-            "<strong>Garantía y prueba 100 %</strong>: MOQ 50 motores mixtos, ~10 días hábiles FOB Guangzhou, prueba 100 % en banco frío/caliente (<a href=\"{evidence}\">Evidencia</a>) y garantía de 60 días."
+            "<strong>Garantía y prueba 100 %</strong>: MOQ 50 motores mixtos, ~10 días hábiles FOB Guangzhou, prueba 100 % en banco frío/caliente (<a href=\"{evidence}\">Evidencia</a>) y garantía por defectos de fabricación según contrato / PI."
           ]
         }
       ],
@@ -231,7 +395,7 @@
         },
         {
           "q": "¿Cómo se prueban antes del embarque?",
-          "a": "Cada motor pasa prueba 100 % en banco frío y caliente, respaldada por dos laboratorios de dinamómetro y metalurgia, con garantía de 60 días tras arribo a puerto."
+          "a": "Cada motor pasa prueba 100 % en banco frío y caliente, respaldada por dos laboratorios de dinamómetro y metalurgia, con garantía por defectos de fabricación según contrato / PI tras arribo a puerto."
         }
       ],
       "ctaCard": {
@@ -255,18 +419,84 @@
             "Em operações severas com <strong>triciclos de carga</strong>, o volume de óleo no cárter, a robustez da embreagem de partida e a refrigeração definem a vida útil da frota. Confira também nosso <a href=\"{hw-series}\">catálogo de peças HW200–HW350</a>."
           ],
           "table": {
-            "headers": ["Especificação", "CG250SB (Água Padrão)", "HW250 (HW Water)", "HW300 (HW Water)", "HW350 (Ref. HW)"],
+            "headers": [
+              "Especificação",
+              "CG250SB (Água Padrão)",
+              "HW250 (HW Water)",
+              "HW300 (HW Water)",
+              "HW350 (Ref. HW)"
+            ],
             "rows": [
-              ["Classe / Cilindrada real", "250 cc / 246,3 cc", "Classe 250cc / 246,3 mL", "Classe 300cc / 275,3 mL", "Classe 350cc / 300,3 mL"],
-              ["Diâmetro × Curso", "70 × 64 mm", "70 × 64 mm", "74 × 64 mm", "76 × 66,2 mm"],
-              ["Potência máx.", "11,5 kW @ 7.000 rpm (±5%)", "11,5 kW @ 7.000 rpm", "12,5 kW @ 6.500 rpm", "13 kW @ 6.500 rpm"],
-              ["Torque máx.", "19,5 N·m @ 5.000 rpm (±5%)", "19,5 N·m @ 5.000 rpm", "21 N·m @ 4.500 rpm", "22,5 N·m @ 4.500 rpm"],
-              ["Compressão", "10,0–10,5 : 1", "10,1–10,5 : 1", "10,4 : 1", "10,4 : 1"],
-              ["Peso do motor", "32,9 kg (embalagem)", "38,1 kg líquido", "39 kg líquido", "40,4 kg líquido"],
-              ["Lubrificação", "Cárter padrão", "Capacidade 1,5 L óleo", "Capacidade 1,5 L óleo", "Capacidade 1,5 L óleo"],
-              ["Embreagem & Magneto", "Multidisco úmido manual", "20 roletes + magneto de alta saída", "20 roletes + magneto de alta saída", "20 roletes + magneto de alta saída"],
-              ["Câmbio & Ré", "5 marchas (ré opcional por código)", "5 marchas à frente (para caixa de ré externa)", "5 marchas à frente (para caixa de ré externa)", "5 marchas à frente (para caixa de ré externa)"],
-              ["Caixa exportação", "425 × 385 × 530 mm", "425 × 385 × 530 mm (PZ30)", "425 × 385 × 530 mm (PZ30)", "425 × 385 × 530 mm (PZ30)"]
+              [
+                "Classe / Cilindrada real",
+                "250 cc / 246,3 cc",
+                "Classe 250cc / 246,3 mL",
+                "Classe 300cc / 275,3 mL",
+                "Classe 350cc / 300,3 mL"
+              ],
+              [
+                "Diâmetro × Curso",
+                "70 × 64 mm",
+                "70 × 64 mm",
+                "74 × 64 mm",
+                "76 × 66,2 mm"
+              ],
+              [
+                "Potência máx.",
+                "11,5 kW @ 7.000 rpm (±5%)",
+                "11,5 kW @ 7.000 rpm",
+                "12,5 kW @ 6.500 rpm",
+                "13 kW @ 6.500 rpm"
+              ],
+              [
+                "Torque máx.",
+                "19,5 N·m @ 5.000 rpm (±5%)",
+                "19,5 N·m @ 5.000 rpm",
+                "21 N·m @ 4.500 rpm",
+                "22,5 N·m @ 4.500 rpm"
+              ],
+              [
+                "Compressão",
+                "10,0–10,5 : 1",
+                "10,1–10,5 : 1",
+                "10,4 : 1",
+                "10,4 : 1"
+              ],
+              [
+                "Peso do motor",
+                "32,9 kg (embalagem)",
+                "38,1 kg líquido",
+                "39 kg líquido",
+                "40,4 kg líquido"
+              ],
+              [
+                "Lubrificação",
+                "Cárter padrão",
+                "Capacidade 1,5 L óleo",
+                "Capacidade 1,5 L óleo",
+                "Capacidade 1,5 L óleo"
+              ],
+              [
+                "Embreagem & Magneto",
+                "Multidisco úmido manual",
+                "20 roletes + magneto de alta saída",
+                "20 roletes + magneto de alta saída",
+                "20 roletes + magneto de alta saída"
+              ],
+              [
+                "Câmbio & Ré",
+                "5 marchas (ré opcional por código)",
+                "5 marchas à frente (para caixa de ré externa)",
+                "5 marchas à frente (para caixa de ré externa)",
+                "5 marchas à frente (para caixa de ré externa)"
+              ],
+              [
+                "Caixa exportação",
+                "425 × 385 × 530 mm",
+                "425 × 385 × 530 mm (PZ30)",
+                "425 × 385 × 530 mm (PZ30)",
+                "425 × 385 × 530 mm (PZ30)"
+              ]
             ]
           }
         },
@@ -285,11 +515,27 @@
             "Cerca de <strong>80 % das peças internas são intercambiáveis entre HW250 e HW300</strong> (<a href=\"{hw-series}\">catálogo de kits HW</a>), permitindo estoque enxuto:"
           ],
           "table": {
-            "headers": ["Grupo de peças", "Compatibilidade HW250 / HW300", "Impacto em estoque"],
+            "headers": [
+              "Grupo de peças",
+              "Compatibilidade HW250 / HW300",
+              "Impacto em estoque"
+            ],
             "rows": [
-              ["Carcaças (1,5 L), embreagem 20 roletes, eixos e engrenagens 5 marchas", "Compartilhado (~80 %)", "Mesmo estoque atende manutenção de HW250 e HW300."],
-              ["Bomba d'água, selo mecânico, magneto, motor de partida e parafusos", "Compartilhado (~80 %)", "Reposição imediata de elétrica e arrefecimento."],
-              ["Cilindro, pistão/anéis (70 vs 74 mm), virabrequim e cabeçote", "Por cilindrada (~20 %)", "Estoque separado por medida (246,3 vs 275,3 mL) em kits pareados."]
+              [
+                "Carcaças (1,5 L), embreagem 20 roletes, eixos e engrenagens 5 marchas",
+                "Compartilhado (~80 %)",
+                "Mesmo estoque atende manutenção de HW250 e HW300."
+              ],
+              [
+                "Bomba d'água, selo mecânico, magneto, motor de partida e parafusos",
+                "Compartilhado (~80 %)",
+                "Reposição imediata de elétrica e arrefecimento."
+              ],
+              [
+                "Cilindro, pistão/anéis (70 vs 74 mm), virabrequim e cabeçote",
+                "Por cilindrada (~20 %)",
+                "Estoque separado por medida (246,3 vs 275,3 mL) em kits pareados."
+              ]
             ]
           }
         },
@@ -299,7 +545,7 @@
             "<strong>CG250SB</strong> para rotas planas e menor peso/custo.",
             "<strong>HW250</strong> para robustez HW (1,5 L, 20 roletes) mantendo classe 250cc.",
             "<strong>HW300</strong> para carga máxima em obras e agricultura (21 N·m @ 4.500 rpm).",
-            "<strong>Termos FOB Guangzhou</strong>: MOQ 50 unidades mistas, ~10 dias úteis, bancada 100 % frio/quente (<a href=\"{evidence}\">Evidências</a>) e garantia de 60 dias."
+            "<strong>Termos FOB Guangzhou</strong>: MOQ 50 unidades mistas, ~10 dias úteis, bancada 100 % frio/quente (<a href=\"{evidence}\">Evidências</a>) e garantia conforme contrato / PI."
           ]
         }
       ],
@@ -330,7 +576,7 @@
         },
         {
           "q": "Como os motores são testados antes da exportação?",
-          "a": "100 % em bancada a frio e quente + 2 laboratórios de dinamômetro e metalurgia, com garantia de 60 dias pós-chegada."
+          "a": "100 % em bancada a frio e quente + 2 laboratórios de dinamômetro e metalurgia, com garantia contra defeitos de fabricação conforme contrato / PI."
         }
       ],
       "ctaCard": {
@@ -354,18 +600,84 @@
             "При тяжёлой эксплуатации трицикла на низкой скорости ресурс определяют объём масла в картере, обгонная муфта и конструкция реверса. Детали для обслуживания смотрите в <a href=\"{hw-series}\">каталоге запчастей HW200–HW350</a>."
           ],
           "table": {
-            "headers": ["Параметр", "CG250SB (Стандарт Вода)", "HW250 (HW Water)", "HW300 (HW Water)", "HW350 (Справочно HW)"],
+            "headers": [
+              "Параметр",
+              "CG250SB (Стандарт Вода)",
+              "HW250 (HW Water)",
+              "HW300 (HW Water)",
+              "HW350 (Справочно HW)"
+            ],
             "rows": [
-              ["Класс / Факт. объём", "250 см³ / 246,3 см³", "Класс 250cc / 246,3 мл", "Класс 300cc / 275,3 мл", "Класс 350cc / 300,3 мл"],
-              ["Диаметр × Ход", "70 × 64 мм", "70 × 64 мм", "74 × 64 мм", "76 × 66,2 мм"],
-              ["Макс. мощность", "11,5 кВт @ 7 000 (±5%)", "11,5 кВт @ 7 000", "12,5 кВт @ 6 500", "13 кВт @ 6 500"],
-              ["Макс. момент", "19,5 Н·м @ 5 000 (±5%)", "19,5 Н·м @ 5 000", "21 Н·м @ 4 500", "22,5 Н·м @ 4 500"],
-              ["Степень сжатия", "10,0–10,5 : 1", "10,1–10,5 : 1", "10,4 : 1", "10,4 : 1"],
-              ["Масса мотора", "32,9 кг (брутто-тара)", "38,1 кг нетто", "39 кг нетто", "40,4 кг нетто"],
-              ["Смазка", "Стандартный поддон", "Объём масла 1,5 л", "Объём масла 1,5 л", "Объём масла 1,5 л"],
-              ["Муфта и магнето", "Многодисковое в масле", "20-роликовая муфта + магнето повышенной мощности", "20-роликовая муфта + магнето повышенной мощности", "20-роликовая муфта + магнето повышенной мощности"],
-              ["КПП и Реверс", "5 передач (опция реверс по коду)", "5 передач вперёд (под внешний реверс-редуктор)", "5 передач вперёд (под внешний реверс-редуктор)", "5 передач вперёд (под внешний реверс-редуктор)"],
-              ["Габариты тары", "425 × 385 × 530 мм", "425 × 385 × 530 мм (PZ30)", "425 × 385 × 530 мм (PZ30)", "425 × 385 × 530 мм (PZ30)"]
+              [
+                "Класс / Факт. объём",
+                "250 см³ / 246,3 см³",
+                "Класс 250cc / 246,3 мл",
+                "Класс 300cc / 275,3 мл",
+                "Класс 350cc / 300,3 мл"
+              ],
+              [
+                "Диаметр × Ход",
+                "70 × 64 мм",
+                "70 × 64 мм",
+                "74 × 64 мм",
+                "76 × 66,2 мм"
+              ],
+              [
+                "Макс. мощность",
+                "11,5 кВт @ 7 000 (±5%)",
+                "11,5 кВт @ 7 000",
+                "12,5 кВт @ 6 500",
+                "13 кВт @ 6 500"
+              ],
+              [
+                "Макс. момент",
+                "19,5 Н·м @ 5 000 (±5%)",
+                "19,5 Н·м @ 5 000",
+                "21 Н·м @ 4 500",
+                "22,5 Н·м @ 4 500"
+              ],
+              [
+                "Степень сжатия",
+                "10,0–10,5 : 1",
+                "10,1–10,5 : 1",
+                "10,4 : 1",
+                "10,4 : 1"
+              ],
+              [
+                "Масса мотора",
+                "32,9 кг (брутто-тара)",
+                "38,1 кг нетто",
+                "39 кг нетто",
+                "40,4 кг нетто"
+              ],
+              [
+                "Смазка",
+                "Стандартный поддон",
+                "Объём масла 1,5 л",
+                "Объём масла 1,5 л",
+                "Объём масла 1,5 л"
+              ],
+              [
+                "Муфта и магнето",
+                "Многодисковое в масле",
+                "20-роликовая муфта + магнето повышенной мощности",
+                "20-роликовая муфта + магнето повышенной мощности",
+                "20-роликовая муфта + магнето повышенной мощности"
+              ],
+              [
+                "КПП и Реверс",
+                "5 передач (опция реверс по коду)",
+                "5 передач вперёд (под внешний реверс-редуктор)",
+                "5 передач вперёд (под внешний реверс-редуктор)",
+                "5 передач вперёд (под внешний реверс-редуктор)"
+              ],
+              [
+                "Габариты тары",
+                "425 × 385 × 530 мм",
+                "425 × 385 × 530 мм (PZ30)",
+                "425 × 385 × 530 мм (PZ30)",
+                "425 × 385 × 530 мм (PZ30)"
+              ]
             ]
           }
         },
@@ -384,11 +696,27 @@
             "Около <strong>80 % основных узлов взаимозаменяемы между HW250 и HW300</strong> (<a href=\"{hw-series}\">ремкомплекты HW</a>), что резко снижает складские остатки:"
           ],
           "table": {
-            "headers": ["Группа деталей", "Совместимость HW250 / HW300", "Эффект для оптового склада"],
+            "headers": [
+              "Группа деталей",
+              "Совместимость HW250 / HW300",
+              "Эффект для оптового склада"
+            ],
             "rows": [
-              ["Половинки картера (1,5 л), муфта 20 роликов, валы и шестерни КПП", "Общие (~80 %)", "Единый резерв низа мотора на 250 и 300cc."],
-              ["Помпа охлаждения, сальники, магнето, электростартер, крепёж", "Общие (~80 %)", "Быстрая замена электрики и контура охлаждения."],
-              ["ЦПГ (цилиндр и поршень 70 / 74 мм), КШМ (коленвал) и ГБЦ", "Под кубатуру (~20 %)", "Поставляются заводскими ремонтными комплектами 246,3 / 275,3 мл."]
+              [
+                "Половинки картера (1,5 л), муфта 20 роликов, валы и шестерни КПП",
+                "Общие (~80 %)",
+                "Единый резерв низа мотора на 250 и 300cc."
+              ],
+              [
+                "Помпа охлаждения, сальники, магнето, электростартер, крепёж",
+                "Общие (~80 %)",
+                "Быстрая замена электрики и контура охлаждения."
+              ],
+              [
+                "ЦПГ (цилиндр и поршень 70 / 74 мм), КШМ (коленвал) и ГБЦ",
+                "Под кубатуру (~20 %)",
+                "Поставляются заводскими ремонтными комплектами 246,3 / 275,3 мл."
+              ]
             ]
           }
         },
@@ -398,14 +726,14 @@
             "<strong>CG250SB</strong> — для равнин и снижения себестоимости единицы.",
             "<strong>HW250</strong> — если нужна строгая кубатура 250 см³ при усиленном ресурсе (1,5 л, 20 роликов).",
             "<strong>HW300</strong> — для максимальной грузоподъёмности и крутых подъёмов (21 Н·м @ 4 500 об/мин).",
-            "<strong>Отгрузка и гарантия</strong>: MOQ 50 шт. (смешанный контейнер), ~10 раб. дней FOB Гуанчжоу, 100 % обкатка (<a href=\"{evidence}\">Доказательства</a>), гарантия 60 дней."
+            "<strong>Отгрузка и гарантия</strong>: MOQ 50 шт. (смешанный контейнер), ~10 раб. дней FOB Гуанчжоу, 100 % стендовые испытания (<a href=\"{evidence}\">Доказательства</a>), гарантия по контракту / PI."
           ]
         }
       ],
       "regionalFieldBox": {
         "title": "Рекомендации для сборочных цехов и оптовиков РФ / СНГ",
         "items": [
-          "При заказе <strong>водянок под трицикл</strong> в том же контейнере выгодно заложить ЦПГ на 70 и 74 мм, ремкомплекты помпы, шестерни реверс-редуктора и прокладки ГБЦ.",
+          "При заказе <strong>двигателей жидкостного охлаждения под трицикл</strong> в том же контейнере выгодно заложить ЦПГ на 70 и 74 мм, ремкомплекты помпы, шестерни реверс-редуктора и прокладки ГБЦ.",
           "Для таможенного декларирования в счёте и упаковочном листе указываются фактические объёмы 246,3 мл и 275,3 мл и полный реестр номеров картера."
         ]
       },
@@ -425,18 +753,18 @@
         },
         {
           "q": "Можно ли скомбинировать CG250SB, HW250, HW300 и запчасти в одной партии?",
-          "a": "Да, стандартный MOQ 50 двигателей допускает смешанную загрузку, срок готовности ~10 рабочих дней FOB Гуанчжоу."
+          "a": "Да, стандартный MOQ 50 двигателей допускает смешанную загрузку, срок готовности ~10 рабочих дней FOB Гуанчжоу (включая подготовку под ж/д и автодоставку сборных грузов)."
         },
         {
           "q": "Как проверяются водяные двигатели перед отправкой?",
-          "a": "100 % холодный и горячий стендовый тест + 2 лаборатории с диностендами и проверкой твёрдости металла; гарантия 60 дней после прибытия в порт."
+          "a": "100 % холодный и горячий стендовый тест + 2 лаборатории с диностендами и проверкой твёрдости металла; гарантия по контракту / PI в порт."
         }
       ],
       "ctaCard": {
         "title": "Запросить расчёт на партию CG250SB, HW250 и HW300",
-        "body": "Укажите требуемое соотношение моделей, тип внешнего реверс-редуктора и порт назначения для расчёта FOB Гуанчжоу.",
+        "body": "Укажите требуемое соотношение моделей, тип внешнего реверс-редуктора и порт назначения для расчёта FOB Гуанчжоу (включая подготовку под ж/д и автодоставку сборных грузов).",
         "primaryBtn": "Запросить цену HW",
-        "secondaryBtn": "Открыть Центр доказательств"
+        "secondaryBtn": "Открыть Качество и документы"
       }
     },
     "ar": {
@@ -453,18 +781,84 @@
             "تحت حرارة الصيف والأحمال التجارية في مصر والسودان، يحدد حجم الزيت وكلتش المارش ونظام الرجوع كلفة الصيانة الفعلية. راجع أيضاً <a href=\"{hw-series}\">كتالوج قطع HW200–HW350</a>."
           ],
           "table": {
-            "headers": ["المواصفة", "CG250SB (تبريد مائي قياسي)", "HW250 (HW Water)", "HW300 (HW Water)", "HW350 (مرجعي HW)"],
+            "headers": [
+              "المواصفة",
+              "CG250SB (تبريد مائي قياسي)",
+              "HW250 (HW Water)",
+              "HW300 (HW Water)",
+              "HW350 (مرجعي HW)"
+            ],
             "rows": [
-              ["الفئة / السعة الفعلية", "250 سي سي / 246.3 سي سي", "فئة 250 / 246.3 مل", "فئة 300 / 275.3 مل", "فئة 350 / 300.3 مل"],
-              ["القطر × الشوط", "70 × 64 مم", "70 × 64 مم", "74 × 64 مم", "76 × 66.2 مم"],
-              ["أقصى قدرة", "11.5 كيلوواط @ 7,000 (±5%)", "11.5 كيلوواط @ 7,000", "12.5 كيلوواط @ 6,500", "13 كيلوواط @ 6,500"],
-              ["أقصى عزم", "19.5 نيوتن·متر @ 5,000 (±5%)", "19.5 نيوتن·متر @ 5,000", "21 نيوتن·متر @ 4,500", "22.5 نيوتن·متر @ 4,500"],
-              ["نسبة الانضغاط", "10.0–10.5 : 1", "10.1–10.5 : 1", "10.4 : 1", "10.4 : 1"],
-              ["الوزن", "32.9 كجم (وزن عبوة)", "38.1 كجم صافي", "39 كجم صافي", "40.4 كجم صافي"],
-              ["التزييت وسعة الزيت", "حوض زيت قياسي", "سعة زيت 1.5 لتر", "سعة زيت 1.5 لتر", "سعة زيت 1.5 لتر"],
-              ["الكلتش والماغنيتو", "كلتش مبلل يدوي", "كلتش 20 بكرة + ماغنيتو عالي الخرج", "كلتش 20 بكرة + ماغنيتو عالي الخرج", "كلتش 20 بكرة + ماغنيتو عالي الخرج"],
-              ["الجيربوكس والرجوع", "5 سرعات (خيار رجوع حسب الطراز)", "5 سرعات أمامية (لصندوق رجوع خارجي)", "5 سرعات أمامية (لصندوق رجوع خارجي)", "5 سرعات أمامية (لصندوق رجوع خارجي)"],
-              ["أبعاد الصندوق", "425 × 385 × 530 مم", "425 × 385 × 530 مم (PZ30)", "425 × 385 × 530 مم (PZ30)", "425 × 385 × 530 مم (PZ30)"]
+              [
+                "الفئة / السعة الفعلية",
+                "250 سي سي / 246.3 سي سي",
+                "فئة 250 / 246.3 مل",
+                "فئة 300 / 275.3 مل",
+                "فئة 350 / 300.3 مل"
+              ],
+              [
+                "القطر × الشوط",
+                "70 × 64 مم",
+                "70 × 64 مم",
+                "74 × 64 مم",
+                "76 × 66.2 مم"
+              ],
+              [
+                "أقصى قدرة",
+                "11.5 كيلوواط @ 7,000 (±5%)",
+                "11.5 كيلوواط @ 7,000",
+                "12.5 كيلوواط @ 6,500",
+                "13 كيلوواط @ 6,500"
+              ],
+              [
+                "أقصى عزم",
+                "19.5 نيوتن·متر @ 5,000 (±5%)",
+                "19.5 نيوتن·متر @ 5,000",
+                "21 نيوتن·متر @ 4,500",
+                "22.5 نيوتن·متر @ 4,500"
+              ],
+              [
+                "نسبة الانضغاط",
+                "10.0–10.5 : 1",
+                "10.1–10.5 : 1",
+                "10.4 : 1",
+                "10.4 : 1"
+              ],
+              [
+                "الوزن",
+                "32.9 كجم (وزن عبوة)",
+                "38.1 كجم صافي",
+                "39 كجم صافي",
+                "40.4 كجم صافي"
+              ],
+              [
+                "التزييت وسعة الزيت",
+                "حوض زيت قياسي",
+                "سعة زيت 1.5 لتر",
+                "سعة زيت 1.5 لتر",
+                "سعة زيت 1.5 لتر"
+              ],
+              [
+                "الكلتش والماغنيتو",
+                "كلتش مبلل يدوي",
+                "كلتش 20 بكرة + ماغنيتو عالي الخرج",
+                "كلتش 20 بكرة + ماغنيتو عالي الخرج",
+                "كلتش 20 بكرة + ماغنيتو عالي الخرج"
+              ],
+              [
+                "الجيربوكس والرجوع",
+                "5 سرعات (خيار رجوع حسب الطراز)",
+                "5 سرعات أمامية (لصندوق رجوع خارجي)",
+                "5 سرعات أمامية (لصندوق رجوع خارجي)",
+                "5 سرعات أمامية (لصندوق رجوع خارجي)"
+              ],
+              [
+                "أبعاد الصندوق",
+                "425 × 385 × 530 مم",
+                "425 × 385 × 530 مم (PZ30)",
+                "425 × 385 × 530 مم (PZ30)",
+                "425 × 385 × 530 مم (PZ30)"
+              ]
             ]
           }
         },
@@ -483,11 +877,27 @@
             "نحو <strong>80% من القطع الأساسية مشتركة بين HW250 و HW300</strong> (<a href=\"{hw-series}\">أطقم صيانة HW</a>)، ما يخفض رأس المال المجمد في المخزن:"
           ],
           "table": {
-            "headers": ["مجموعة القطع", "التوافق بين HW250 / HW300", "الأثر على مستودع المستورد"],
+            "headers": [
+              "مجموعة القطع",
+              "التوافق بين HW250 / HW300",
+              "الأثر على مستودع المستورد"
+            ],
             "rows": [
-              ["فخذتين الكارتيرة (1.5 لتر)، كلتش 20 بكرة، أعمدة وتروس الجيربوكس", "مشتركة (~80%)", "مخزون واحد يغطي عمرات الكارتيرة والجير للفئتين."],
-              ["طلمبة المياه، أويل سيل، الماغنيتو، المارش والمسامير", "مشتركة (~80%)", "توفر سريع لقطع الريداتير والكهرباء."],
-              ["السلندر والشنابر (70 مقابل 74 مم)، الكرنك ووش السلندر", "خاصة بالسعة (~20%)", "تُطلب حسب القطر (246.3 أو 275.3 مل) في أطقم مصنعية مطابقة."]
+              [
+                "فخذتين الكارتيرة (1.5 لتر)، كلتش 20 بكرة، أعمدة وتروس الجيربوكس",
+                "مشتركة (~80%)",
+                "مخزون واحد يغطي عمرات الكارتيرة والجير للفئتين."
+              ],
+              [
+                "طلمبة المياه، أويل سيل، الماغنيتو، المارش والمسامير",
+                "مشتركة (~80%)",
+                "توفر سريع لقطع الريداتير والكهرباء."
+              ],
+              [
+                "السلندر والشنابر (70 مقابل 74 مم)، الكرنك ووش السلندر",
+                "خاصة بالسعة (~20%)",
+                "تُطلب حسب القطر (246.3 أو 275.3 مل) في أطقم مصنعية مطابقة."
+              ]
             ]
           }
         },
@@ -497,7 +907,7 @@
             "<strong>CG250SB</strong>: للطرق المستوية وتكلفة الشراء الاقتصادية.",
             "<strong>HW250</strong>: للالتزام بسعة 250 سي سي مع تحمل الخدمة الشاقة (1.5 لتر، 20 بكرة).",
             "<strong>HW300</strong>: لأقصى حمولة ومطالع قوية (21 نيوتن·متر @ 4,500 لفة).",
-            "<strong>الضمان والفحص 100%</strong>: حد أدنى 50 محركاً مختلطاً، ~10 أيام عمل FOB قوانغتشو، فحص بارد وساخن 100% (<a href=\"{evidence}\">الأدلة</a>) وضمان 60 يوماً."
+            "<strong>الضمان والفحص 100%</strong>: حد أدنى 50 محركاً مختلطاً، ~10 أيام عمل FOB قوانغتشو، فحص بارد وساخن 100% (<a href=\"{evidence}\">الأدلة</a>) وضمان عيوب التصنيع وفق العقد / PI."
           ]
         }
       ],
@@ -528,7 +938,7 @@
         },
         {
           "q": "كيف يتم اختبار محركات التبريد المائي قبل التصدير؟",
-          "a": "اختبار 100% بارد وساخن على المنصة مدعوماً بمعملين للداينو وفحص المعادن، مع ضمان 60 يوماً بعد الوصول للميناء."
+          "a": "اختبار 100% بارد وساخن على المنصة مدعوماً بمعملين للداينو وفحص المعادن، مع ضمان عيوب التصنيع وفق العقد / PI."
         }
       ],
       "ctaCard": {

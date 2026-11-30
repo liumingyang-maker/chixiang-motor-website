@@ -23,20 +23,21 @@
 
 全站 HTML、多语种文案、JSON-LD 结构化数据与 `llms.txt` / `llms-full.txt` 必须严格同步并服从以下唯一事实源（升级事实数据时同步更新台账与 `tests/`，禁止文本与参数各自漂移）：
 
-- **唯一对外实体口径**：`CHIXIANG MOTOR`（`Chongqing Chixiang Motorcycle Manufacturing Co., Ltd.` / 重庆驰翔摩托车制造有限公司）为唯一品牌与制造实体；不再在公开产品页与 About 页面展示三主体拆分或防御性免责文案；仅在页脚或贸易条款保留克制的出口执行说明（*"Export documentation and logistics are executed through Chixiang's designated export division."*）。
+- **唯一对外实体口径**：`CHIXIANG MOTOR`（`Chongqing Chixiang Motorcycle Manufacturing Co., Ltd.` / 重庆驰翔摩托车制造有限公司）为唯一品牌与制造实体；不再在公开产品页与 About 页面展示三主体拆分或防御性免责文案；页脚与贸易条款统一收口为以正式销售合同 / 形式发票（PI）约定为准的单一主体执行口径（*"Export documentation and shipment terms are governed by the formal sales contract / Proforma Invoice executed with Chongqing Chixiang Motorcycle Manufacturing Co., Ltd. (CHIXIANG MOTOR)."*）。
 - **标准工厂与联系事实**（见 `docs/geo-entity/fact-calibration/COMPANY_FACT_PACK.csv`）：
-  - 行业经验始于 2003 年，现公司注册于 2007 年；
+  - 行业经验始于 2003 年，现公司注册于 2007 年；曾设厂于重庆市九龙坡区白市驿镇，现迁至重庆高新区含谷镇高腾大道 1000 号清研理工科技园一期 7 幢 1–2 号；
   - 工厂与注册地址：`No. 1-2, Building 7, No. 1000 Gaoteng Avenue, Hangu Town, Jiulongpo District, Chongqing, China`；
+  - 第三方公开可查证记录：中国实用新型专利 `CN221406869U`（2024）与 `CN221435312U`（2024）、2023 年第 86 届广州全国摩配会展位 `2T85`、重庆高新区 2024 科技型企业公示；
   - 月产能：`10,000+ units/month`；
   - 质检能力：`100% pre-shipment hot and cold bench testing`（全检出厂冷热机测试 + 双实验室测功机/尾气/金相检验，不再使用未审计 `99% first-pass yield`）；
-  - 联系渠道：`chixiangmotor@163.com`、`+86 19008225410`（Tel / WhatsApp）。
+  - 联系渠道：`chixiangmotor@163.com`、`+86 19008225410`（Tel / WhatsApp）、官方 YouTube `@chixiangmotor`。
 - **标准 B2B 批发政策口径**：
-  - 整机标准起订量 `50 units`（支持多型号混批装柜）；常规配置交期约 `10 working days`；标准出口贸易条款 `FOB Guangzhou`（支持中国其他主要港口按单协商）；到港后 `60-day warranty`（经序列号与图文核实确属制造/装配不良，随下次货柜免费补发对应配件）；出口单证与装箱清单按订单 BOM / PI 确认。
+  - 整机标准起订量 `50 units`（支持多型号混批装柜）；常规配置交期约 `10 working days`；标准出口贸易条款 `FOB Guangzhou`（支持中国其他主要港口及俄语区铁路/汽运集货按单协商）；制造缺陷质保（凭发动机钢印号及清晰图文/视频核实）周期按正式销售合同 / PI 约定执行（考虑合理清关与到货检验窗口，长期合作客户可协商），赔付支持**随下一批订单补发、账面抵扣（Credit Note）或协商快递直发核实替换件**；出口单证与装箱清单按订单 BOM / PI 确认。
 - **产品事实源与已核定参数**（见 `docs/geo-entity/fact-calibration/ENGINE_SPEC_MASTER.csv`）：
   - CG200 风冷统一口径：`10 kW @ 7,500 rpm`、`13.5 N·m @ 6,500 rpm`；
-  - 卧机系列保留公开 `CX152FMH-5B`（106.7 ml / 52.4×49.5 mm）、`CX152FMH-6`（107 ml）、`CX152FMH-5B (130)`（123.67 ml / 54×54 mm 商业系列代号）、`CX1P56FMJ`（140 ml / 56×57 mm）、`CX1P60FMJ`（149.8 ml / 60×53 mm，缸头内置油道）；
-  - Bajaj / TVS 整机与配件明确为原厂同级替代与配件交叉对照（不得编造未实测功率/扭矩或虚假 OEM 编号）；
-  - HW Water 统一 `1.5 L` 机油、20 滚子超越离合、18 级直流磁电机（英文中性表述 `high-output magneto`）、标准 5 档前进（支持外置倒挡箱）。
+  - 卧机系列保留公开 `CX152FMH-5B`（106.7 ml / 52.4×49.5 mm）、`CX152FMH-6`（107 ml）、`CX152FMH-5B (130)`（123.67 ml / 54×54 mm 商业系列代号）、`CX1P56FMJ`（140 ml / 56×57 mm）、`CX1P60FMJ`（149.8 ml / 60×53 mm，缸头内置油道）；全站公开排量区间统一 `110–150 cc`；
+  - Bajaj / TVS 整机与配件明确为原厂同级替代与配件交叉对照（不得编造未实测功率/扭矩或虚假 OEM 编号）；其中 `CX-TVS-HLX150-ENG` 严格限定为 `TVS HLX 150`（147.49 cc）独立替换整机，`TVS HLX 125`（124.53 cc / 4 档）目前仅供应售后配件（Parts only），原车排量/功率标注为 OEM reference benchmark；
+  - HW Water 统一 `1.5 L` 机油、20 滚子起动超越离合器（英文 `20-roller one-way starter clutch`）、18 级直流磁电机（英文中性表述 `high-output DC magneto`）、标准 5 档前进（支持外置倒挡箱）。
 - **不可逾越的真实红线**：
   1. 严禁编造未入主事实表的机型参数、虚假 OEM 编号、未见原件的证书编号或全系认证承诺；
   2. 严禁使用无法自证的最高级营销词（`Top 10` / `#1` / `Global Leader`）或无依据响应时效承诺（如 `within 24 hours`）；

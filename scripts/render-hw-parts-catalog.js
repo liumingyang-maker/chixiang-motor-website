@@ -362,7 +362,7 @@ function hubPageHtml(catalog, lang, hwLocales) {
       ],
       [
         'Can HW spare parts ship without meeting the 50-unit complete engine MOQ?',
-        'Complete-engine wholesale orders start at 50 units (mixed models supported). HW replacement spare parts can ship consolidated inside 50-unit+ complete-engine containers or be quoted independently per part BOM (~10 working days regular lead time, FOB Guangzhou, 60-day warranty after destination port arrival).'
+        'Complete-engine wholesale orders start at 50 units (mixed models supported). HW replacement spare parts can ship consolidated inside 50-unit+ complete-engine containers or be quoted independently per part BOM (~10 working days regular lead time, FOB Guangzhou; manufacturing-defect warranty per executed sales contract / PI with next-order parts, credit note, or negotiated courier).'
       ]
     ]
     : loc.faqs;
@@ -435,7 +435,7 @@ function hubPageHtml(catalog, lang, hwLocales) {
   const capsuleTitle = isEn ? 'Factory-Matched Service Kits & ~80% HW250 / HW300 Platform Commonality' : loc.capsuleTitle;
   const interchangeability = isEn ? series.interchangeability_note_en : loc.interchangeability;
   const consolidatedHtml = isEn
-    ? '<strong>Factory-Matched Service Kits &amp; Consolidated Loading:</strong> All overhaul kits and components—led by our Top-End Cylinder &amp; Piston Kit, Cylinder Head &amp; Valve Kit, Full Overhaul Gasket &amp; Seal Kit, and Heavy-Duty Clutch &amp; Transmission Kit—are <strong>factory-matched to CHIXIANG HW-series assembly specifications</strong> and available for consolidated loading alongside 50-unit+ complete-engine orders (~10 working days standard lead time, FOB Guangzhou, 60-day warranty after destination port arrival).'
+    ? '<strong>Factory-Matched Service Kits &amp; Consolidated Loading:</strong> All overhaul kits and components—led by our Top-End Cylinder &amp; Piston Kit, Cylinder Head &amp; Valve Kit, Full Overhaul Gasket &amp; Seal Kit, and Heavy-Duty Clutch &amp; Transmission Kit—are <strong>factory-matched to CHIXIANG HW-series assembly specifications</strong> and available for consolidated loading alongside 50-unit+ complete-engine orders (~10 working days standard lead time, FOB Guangzhou; manufacturing-defect warranty per executed sales contract / PI with next-order parts, credit note, or negotiated courier).'
     : escapeHtml(loc.consolidatedNote);
 
   return `<!DOCTYPE html>
@@ -625,7 +625,7 @@ ${photosHtml}
     </div></section>
     <section class="cta-section"><div class="container">
       <h2>Request quotation for ${escapeHtml(part.product_name_en)}</h2>
-      <p style="color:var(--text-secondary);max-width:650px;margin:0 auto;line-height:1.7;">Consolidate with 50-unit+ complete-engine orders or quote independently per BOM. ~10 working days regular lead time, FOB Guangzhou, 60-day warranty after destination port arrival.</p>
+      <p style="color:var(--text-secondary);max-width:650px;margin:0 auto;line-height:1.7;">Consolidate with 50-unit+ complete-engine orders or quote independently per BOM. ~10 working days regular lead time, FOB Guangzhou; manufacturing-defect warranty per executed sales contract / PI (next-order parts, credit note, or courier dispatch).</p>
       <div class="cta-actions"><a href="${escapeAttr(quoteHref)}" class="btn btn-accent btn-lg">Quote This Part</a><a href="/en/engine-parts/hw-series" class="btn btn-primary btn-lg">All HW Series Parts</a></div>
     </div></section>
   </main>

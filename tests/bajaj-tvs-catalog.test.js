@@ -249,6 +249,7 @@ test('English Bajaj/TVS pages enforce unified CHIXIANG MOTOR entity and GEO stan
     assert.match(html, /href="\/en\/evidence"/, `${page.file}: internal link to /en/evidence`);
     assert.match(html, /Mixed Container Loading/i, `${page.file}: mixed container loading copy`);
     assert.match(html, /referenced solely for OEM fitment compatibility\. Chixiang Motor supplies independent aftermarket replacement engines and components\./, `${page.file}: international fitment note`);
-    assert.match(html, /Export documentation and logistics are executed through Chixiang's designated export division\./, `${page.file}: footer export note`);
+    assert.match(html, /formal sales contract \/ Proforma Invoice\./, `${page.file}: footer contract note`);
+    assert.doesNotMatch(html, /designated export division/, `${page.file}: footer must not contain designated export division`);
   }
 });

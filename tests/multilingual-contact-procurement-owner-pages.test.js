@@ -81,7 +81,8 @@ test('Contact pages publish owner-approved commercial terms and avoid unsupporte
     assert.match(html, /50/, `${page.file}: missing 50-unit MOQ`);
     assert.match(html, /10/, `${page.file}: missing 10 working days lead time`);
     assert.match(html, /FOB/i, `${page.file}: missing FOB port terms`);
-    assert.match(html, /60/, `${page.file}: missing 60-day warranty`);
+    assert.match(html, /warranty|garantía|garantia|гарантия|ضمان|garantie/i, `${page.file}: missing defect warranty terms`);
+    assert.doesNotMatch(html, /60-day|60 jours|60 días|60 dias|60 дней|60 يوماً/i, `${page.file}: stale rigid 60-day warranty present`);
   }
 });
 

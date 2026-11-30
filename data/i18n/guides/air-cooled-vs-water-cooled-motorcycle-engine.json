@@ -67,11 +67,35 @@
             "Plutôt que d'opposer les deux technologies, la majorité des grossistes d'Afrique de l'Ouest et Centrale commandent les deux familles en conteneur mixte selon l'usage final :"
           ],
           "table": {
-            "headers": ["Série CHIXIANG", "Cylindrée réelle", "Puissance & Couple repère", "Embrayage & Boîte", "Usage conseillé"],
+            "headers": [
+              "Série CHIXIANG",
+              "Cylindrée réelle",
+              "Puissance & Couple repère",
+              "Embrayage & Boîte",
+              "Usage conseillé"
+            ],
             "rows": [
-              ["CG Air (CG125–CG250)", "124–229,5 cc", "7,5–10,5 kW · 8,6–16,5 N·m", "Multidisque manuel · 5 vitesses", "Motos-taxis, transport quotidien, marchés sensibles au prix"],
-              ["CG Eau (CG150SB–CG250SB)", "149,5–246,3 cc", "8,5–11,5 kW · 10,0–19,5 N·m", "5 vitesses (150SB/175SB rotative option marche arrière ; 200SB/250SB prise constante)", "Tricycles charge moyenne, climat chaud"],
-              ["HW Eau Lourd (HW200–HW350)", "197–300,3 mL", "10,5–13,0 kW · 15,0–22,5 N·m", "Roue libre 20 rouleaux · Carter 1,5 L · PZ30 · 5 vitesses avant (marche arrière externe)", "Tricycles moto-cargo lourds, pentes raides, service intensif"]
+              [
+                "CG Air (CG125–CG250)",
+                "124–229,5 cc",
+                "7,5–10,5 kW · 8,6–16,5 N·m",
+                "Multidisque manuel · 5 vitesses",
+                "Motos-taxis, transport quotidien, marchés sensibles au prix"
+              ],
+              [
+                "CG Eau (CG150SB–CG250SB)",
+                "149,5–246,3 cc",
+                "8,5–11,5 kW · 10,0–19,5 N·m",
+                "5 vitesses (150SB/175SB rotative option marche arrière ; 200SB/250SB prise constante)",
+                "Tricycles charge moyenne, climat chaud"
+              ],
+              [
+                "HW Eau Lourd (HW200–HW350)",
+                "197–300,3 mL",
+                "10,5–13,0 kW · 15,0–22,5 N·m",
+                "Roue libre 20 rouleaux · Carter 1,5 L · PZ30 · 5 vitesses avant (marche arrière externe)",
+                "Tricycles moto-cargo lourds, pentes raides, service intensif"
+              ]
             ]
           }
         },
@@ -120,7 +144,7 @@
         "title": "Besoin d'aide pour arbitrer entre moteurs Air et Eau ?",
         "body": "Indiquez votre véhicule, le climat local et votre quantité cible pour recevoir une recommandation technique et un devis FOB Guangzhou.",
         "primaryBtn": "Demander un devis",
-        "secondaryBtn": "Centre de preuves usine"
+        "secondaryBtn": "Qualité et certifications"
       }
     },
     "es": {
@@ -147,11 +171,35 @@
             "Tabla comparativa de especificaciones verificadas para planificar su línea de productos:"
           ],
           "table": {
-            "headers": ["Serie", "Cilindrada real", "Potencia y Torque", "Embrague y Caja", "Aplicación recomendada"],
+            "headers": [
+              "Serie",
+              "Cilindrada real",
+              "Potencia y Torque",
+              "Embrague y Caja",
+              "Aplicación recomendada"
+            ],
             "rows": [
-              ["CG Aire (CG125–CG250)", "124–229.5 cc", "7.5–10.5 kW · 8.6–16.5 N·m", "Multidisco manual · 5 velocidades", "Motos de trabajo diario, mensajería y mercado sensible al precio"],
-              ["CG Agua (CG150SB–CG250SB)", "149.5–246.3 cc", "8.5–11.5 kW · 10.0–19.5 N·m", "5 velocidades (150SB/175SB rotativa reversa opcional; 200SB/250SB constante)", "Cargueros de trabajo medio y zonas calurosas"],
-              ["HW Agua Pesado (HW200–HW350)", "197–300.3 mL", "10.5–13.0 kW · 15.0–22.5 N·m", "20 rodillos · Cárter 1.5 L · PZ30 · 5 adelante (reversa externa)", "Cargueros pesados, pendientes fuertes y uso comercial continuo"]
+              [
+                "CG Aire (CG125–CG250)",
+                "124–229.5 cc",
+                "7.5–10.5 kW · 8.6–16.5 N·m",
+                "Multidisco manual · 5 velocidades",
+                "Motos de trabajo diario, mensajería y mercado sensible al precio"
+              ],
+              [
+                "CG Agua (CG150SB–CG250SB)",
+                "149.5–246.3 cc",
+                "8.5–11.5 kW · 10.0–19.5 N·m",
+                "5 velocidades (150SB/175SB rotativa reversa opcional; 200SB/250SB constante)",
+                "Cargueros de trabajo medio y zonas calurosas"
+              ],
+              [
+                "HW Agua Pesado (HW200–HW350)",
+                "197–300.3 mL",
+                "10.5–13.0 kW · 15.0–22.5 N·m",
+                "20 rodillos · Cárter 1.5 L · PZ30 · 5 adelante (reversa externa)",
+                "Cargueros pesados, pendientes fuertes y uso comercial continuo"
+              ]
             ]
           }
         },
@@ -226,11 +274,35 @@
             "Comparativo oficial de faixas de potência e transmissão:"
           ],
           "table": {
-            "headers": ["Série", "Cilindrada real", "Potência & Torque", "Embreagem & Câmbio", "Melhor aplicação"],
+            "headers": [
+              "Série",
+              "Cilindrada real",
+              "Potência & Torque",
+              "Embreagem & Câmbio",
+              "Melhor aplicação"
+            ],
             "rows": [
-              ["CG Ar (CG125–CG250)", "124–229,5 cc", "7,5–10,5 kW · 8,6–16,5 N·m", "Multidisco manual · 5 marchas", "Motos diárias, kupapata e reposição econômica"],
-              ["CG Água (CG150SB–CG250SB)", "149,5–246,3 cc", "8,5–11,5 kW · 10,0–19,5 N·m", "5 marchas (150SB/175SB rotativa ré opcional; 200SB/250SB constante)", "Triciclos médios e clima quente"],
-              ["HW Água Pesado (HW200–HW350)", "197–300,3 mL", "10,5–13,0 kW · 15,0–22,5 N·m", "20 roletes · Cárter 1,5 L · PZ30 · 5 à frente (ré externa)", "Triciclos de carga pesados e ladeiras"]
+              [
+                "CG Ar (CG125–CG250)",
+                "124–229,5 cc",
+                "7,5–10,5 kW · 8,6–16,5 N·m",
+                "Multidisco manual · 5 marchas",
+                "Motos diárias, kupapata e reposição econômica"
+              ],
+              [
+                "CG Água (CG150SB–CG250SB)",
+                "149,5–246,3 cc",
+                "8,5–11,5 kW · 10,0–19,5 N·m",
+                "5 marchas (150SB/175SB rotativa ré opcional; 200SB/250SB constante)",
+                "Triciclos médios e clima quente"
+              ],
+              [
+                "HW Água Pesado (HW200–HW350)",
+                "197–300,3 mL",
+                "10,5–13,0 kW · 15,0–22,5 N·m",
+                "20 roletes · Cárter 1,5 L · PZ30 · 5 à frente (ré externa)",
+                "Triciclos de carga pesados e ladeiras"
+              ]
             ]
           }
         },
@@ -304,11 +376,35 @@
             "Сводная таблица характеристик для планирования ассортимента:"
           ],
           "table": {
-            "headers": ["Серия", "Факт. объём", "Мощность и момент", "Сцепление и КПП", "Лучшее применение"],
+            "headers": [
+              "Серия",
+              "Факт. объём",
+              "Мощность и момент",
+              "Сцепление и КПП",
+              "Лучшее применение"
+            ],
             "rows": [
-              ["CG Воздух (CG125–CG250)", "124–229,5 см³", "7,5–10,5 кВт · 8,6–16,5 Н·м", "Механическое в масле · 5 передач", "Повседневные мотоциклы и бюджетная замена"],
-              ["CG Вода (CG150SB–CG250SB)", "149,5–246,3 см³", "8,5–11,5 кВт · 10,0–19,5 Н·м", "5 передач (150SB/175SB опция реверс; 200SB/250SB)", "Средние грузовые трициклы, жаркий климат"],
-              ["HW Вода Тяжёлая (HW200–HW350)", "197–300,3 мл", "10,5–13,0 кВт · 15,0–22,5 Н·м", "Муфта 20 роликов · Картер 1,5 л · PZ30 · 5 вперёд (внешний реверс)", "Тяжёлые грузовые трициклы, подъёмы, коммерция"]
+              [
+                "CG Воздух (CG125–CG250)",
+                "124–229,5 см³",
+                "7,5–10,5 кВт · 8,6–16,5 Н·м",
+                "Механическое в масле · 5 передач",
+                "Повседневные мотоциклы и бюджетная замена"
+              ],
+              [
+                "CG Вода (CG150SB–CG250SB)",
+                "149,5–246,3 см³",
+                "8,5–11,5 кВт · 10,0–19,5 Н·м",
+                "5 передач (150SB/175SB опция реверс; 200SB/250SB)",
+                "Средние грузовые трициклы, жаркий климат"
+              ],
+              [
+                "HW Вода Тяжёлая (HW200–HW350)",
+                "197–300,3 мл",
+                "10,5–13,0 кВт · 15,0–22,5 Н·м",
+                "Муфта 20 роликов · Картер 1,5 л · PZ30 · 5 вперёд (внешний реверс)",
+                "Тяжёлые грузовые трициклы, подъёмы, коммерция"
+              ]
             ]
           }
         },
@@ -316,7 +412,7 @@
           "heading": "3. На что смотреть при выборе партии",
           "bullets": [
             "<strong>Дороги и нагрузка</strong>: Бездорожье и груз требуют водяного охлаждения и защиты радиатора.",
-            "<strong>Климат и сервис</strong>: На юге выгоднее водянка; там, где нет антифриза и помп, проще воздух.",
+            "<strong>Климат и сервис</strong>: На юге выгоднее жидкостное охлаждение; там, где нет антифриза и помп, проще воздух.",
             "<strong>Запчасти</strong>: Включайте ЦПГ, помпы, прокладки ГБЦ и шланги в тот же смешанный контейнер."
           ]
         }
@@ -324,8 +420,8 @@
       "regionalFieldBox": {
         "title": "Практика поставок в Россию, Казахстан и Узбекистан",
         "items": [
-          "Оптовики часто комбинируют в одном контейнере (MOQ 50 шт.) воздушные CG150/CG200 + цепные горизонталки для Альфы/Дельты и <strong>водянки HW250 / HW300 под трицикл</strong>.",
-          "100 % холодная/горячая обкатка и полный реестр номеров картера на условиях FOB Гуанчжоу (~10 рабочих дней)."
+          "Оптовики часто комбинируют в одном контейнере (MOQ 50 шт.) воздушные CG150/CG200 + цепные горизонталки для Альфы/Дельты и <strong>двигатели жидкостного охлаждения HW250 / HW300 под трицикл</strong>.",
+          "100 % холодная/горячие стендовые испытания и полный реестр номеров картера на условиях FOB Гуанчжоу (~10 рабочих дней)."
         ]
       },
       "faqTitle": "Частые вопросы (FAQ)",
@@ -353,7 +449,7 @@
       ],
       "ctaCard": {
         "title": "Подобрать баланс воздушных и водяных двигателей",
-        "body": "Пришлите тип техники, климат региона и объём партии для подбора моделей и расчёта FOB Гуанчжоу.",
+        "body": "Пришлите тип техники, климат региона и объём партии для подбора моделей и расчёта FOB Гуанчжоу (включая подготовку под ж/д и автодоставку сборных грузов).",
         "primaryBtn": "Запросить расчёт",
         "secondaryBtn": "Смотреть доказательства"
       }
@@ -382,11 +478,35 @@
             "مقارنة الفئات المتاحة لدمجها داخل طلبية واحدة:"
           ],
           "table": {
-            "headers": ["الفئة", "السعة الفعلية", "القدرة والعزم", "الكلتش والجيربوكس", "أفضل استخدام"],
+            "headers": [
+              "الفئة",
+              "السعة الفعلية",
+              "القدرة والعزم",
+              "الكلتش والجيربوكس",
+              "أفضل استخدام"
+            ],
             "rows": [
-              ["CG هواء (CG125–CG250)", "124–229.5 سي سي", "7.5–10.5 كيلوواط · 8.6–16.5 نيوتن·متر", "كلتش مبلل يدوي · 5 سرعات", "دراجات النقل اليومي والاستبدال الاقتصادي"],
-              ["CG مياه (CG150SB–CG250SB)", "149.5–246.3 سي سي", "8.5–11.5 كيلوواط · 10.0–19.5 نيوتن·متر", "5 سرعات (خيار رجوع لـ 150SB/175SB)", "تروسيكلات متوسطة ومناخ حار"],
-              ["HW مياه ثقيل (HW200–HW350)", "197–300.3 مل", "10.5–13.0 كيلوواط · 15.0–22.5 نيوتن·متر", "كلتش 20 بكرة · زيت 1.5 لتر · 5 أمامي + رجوع خارجي", "تروسيكلات الشحن الثقيلة والمطالع"]
+              [
+                "CG هواء (CG125–CG250)",
+                "124–229.5 سي سي",
+                "7.5–10.5 كيلوواط · 8.6–16.5 نيوتن·متر",
+                "كلتش مبلل يدوي · 5 سرعات",
+                "دراجات النقل اليومي والاستبدال الاقتصادي"
+              ],
+              [
+                "CG مياه (CG150SB–CG250SB)",
+                "149.5–246.3 سي سي",
+                "8.5–11.5 كيلوواط · 10.0–19.5 نيوتن·متر",
+                "5 سرعات (خيار رجوع لـ 150SB/175SB)",
+                "تروسيكلات متوسطة ومناخ حار"
+              ],
+              [
+                "HW مياه ثقيل (HW200–HW350)",
+                "197–300.3 مل",
+                "10.5–13.0 كيلوواط · 15.0–22.5 نيوتن·متر",
+                "كلتش 20 بكرة · زيت 1.5 لتر · 5 أمامي + رجوع خارجي",
+                "تروسيكلات الشحن الثقيلة والمطالع"
+              ]
             ]
           }
         },

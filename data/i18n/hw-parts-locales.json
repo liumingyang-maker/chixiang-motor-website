@@ -5,7 +5,7 @@
     "h1": "Catalogue pièces & kits moteur refroidi par eau HW200–HW350 (Hanwei)",
     "capsuleTitle": "Kits d'entretien appairés usine & ~80 % de pièces communes HW250 / HW300",
     "interchangeability": "Appairés aux plans et tolérances d'assemblage CHIXIANG série HW : environ 80 % des ensembles majeurs entre HW250 et HW300 (demi-carters, embrayages à 20 rouleaux, arbres de boîte 5 vitesses, pompes à eau, magnétos CC haut rendement et visserie) sont interchangeables—réduisant le stock immobilisé tout en permettant la commande mixte avec moteurs complets.",
-    "consolidatedNote": "Kits de réfection moteur refroidi par eau & chargement mixte : Tous nos kits (kit cylindre-piston haut moteur, culasse et soupapes, pochette complète de joints et spi, kit embrayage et boîte) respectent les tolérances usine CHIXIANG HW et s'intègrent dans le même conteneur que vos moteurs dès 50 unités (~10 jours ouvrables, FOB Guangzhou, garantie 60 jours après arrivée à Abidjan, Douala, Cotonou ou Dakar ; suivi BSC / BESC par votre transitaire).",
+    "consolidatedNote": "Kits de réfection moteur refroidi par eau & chargement mixte : Tous nos kits (kit cylindre-piston haut moteur, culasse et soupapes, pochette complète de joints et spi, kit embrayage et boîte) respectent les tolérances usine CHIXIANG HW et s'intègrent dans le même conteneur que vos moteurs dès 50 unités (~10 jours ouvrables, FOB Guangzhou vers Abidjan, Douala, Cotonou ou Dakar ; suivi BSC / BESC par votre transitaire). Garantie défauts de fabrication selon contrat/PI (numéro de série + photo/vidéo : remplacement au lot suivant, avoir / Credit Note ou envoi express convenu).",
     "ctaBrowseKits": "Voir les kits d'entretien usine",
     "ctaQuote": "Demander un devis pièces",
     "ctaEngines": "Voir moteurs complets HW200–HW350 →",
@@ -46,15 +46,42 @@
     "ctaBack": "Toutes les pièces moteur",
     "itemListName": "Catalogue pièces moteur refroidi par eau HW200–HW350",
     "assemblies": {
-      "factory-matched-kits": ["Kits d'entretien appairés usine", "Kits de réfection moteur refroidi par eau pré-assemblés aux tolérances CHIXIANG HW250 / HW300, conçus pour le chargement mixte dans le même conteneur que les moteurs complets."],
-      "cylinder-head": ["Culasse complète & distribution", "Culasses refroidies par eau, soupapes, culbuteurs et couvre-culasse conçus pour les fortes charges thermiques des tricycles cargo."],
-      "cylinder-piston": ["Kit cylindre-piston", "Cylindres à ailettes refroidis par eau, pistons, segments et axes calibrés séparément pour HW200 (63,5 mm), HW250 (70 mm), HW300 (74 mm) et HW350 (76 mm)."],
-      "crankshaft-crankcase": ["Vilebrequin & demi-carters moteur", "Demi-carters moteur gauche et droit renforcés (carter 1,5 L) communs HW250/HW300 et ensembles vilebrequin-bielle selon course."],
-      "clutch": ["Embrayage & roue libre 20 rouleaux", "Roues libres de démarreur à 20 rouleaux et disques d'embrayage multidisques renforcés pour démarrages en forte charge."],
-      "transmission": ["Arbres & pignons de boîte 5 vitesses", "Arbres primaire/secondaire et trains de pignons 5 vitesses avant compatibles avec boîte de marche arrière externe."],
-      "cooling": ["Pompe à eau & circuit de refroidissement", "Corps de pompe à eau, turbines, garnitures mécaniques et raccords de liquide de refroidissement."],
-      "electrical": ["Démarrage & magnéto haut rendement", "Stators magnéto CC haut rendement, volants magnétiques et démarreurs électriques renforcés."],
-      "gaskets-fasteners": ["Pochettes de joints & visserie complète", "Pochettes complètes de joints moteur, bagues d'étanchéité et jeux de boulonnerie standardisés."]
+      "factory-matched-kits": [
+        "Kits d'entretien appairés usine",
+        "Kits de réfection moteur refroidi par eau pré-assemblés aux tolérances CHIXIANG HW250 / HW300, conçus pour le chargement mixte dans le même conteneur que les moteurs complets."
+      ],
+      "cylinder-head": [
+        "Culasse complète & distribution",
+        "Culasses refroidies par eau, soupapes, culbuteurs et couvre-culasse conçus pour les fortes charges thermiques des tricycles cargo."
+      ],
+      "cylinder-piston": [
+        "Kit cylindre-piston",
+        "Cylindres à ailettes refroidis par eau, pistons, segments et axes calibrés séparément pour HW200 (63,5 mm), HW250 (70 mm), HW300 (74 mm) et HW350 (76 mm)."
+      ],
+      "crankshaft-crankcase": [
+        "Vilebrequin & demi-carters moteur",
+        "Demi-carters moteur gauche et droit renforcés (carter 1,5 L) communs HW250/HW300 et ensembles vilebrequin-bielle selon course."
+      ],
+      "clutch": [
+        "Embrayage & roue libre 20 rouleaux",
+        "Roues libres de démarreur à 20 rouleaux et disques d'embrayage multidisques renforcés pour démarrages en forte charge."
+      ],
+      "transmission": [
+        "Arbres & pignons de boîte 5 vitesses",
+        "Arbres primaire/secondaire et trains de pignons 5 vitesses avant compatibles avec boîte de marche arrière externe."
+      ],
+      "cooling": [
+        "Pompe à eau & circuit de refroidissement",
+        "Corps de pompe à eau, turbines, garnitures mécaniques et raccords de liquide de refroidissement."
+      ],
+      "electrical": [
+        "Démarrage & magnéto haut rendement",
+        "Stators magnéto CC haut rendement, volants magnétiques et démarreurs électriques renforcés."
+      ],
+      "gaskets-fasteners": [
+        "Pochettes de joints & visserie complète",
+        "Pochettes complètes de joints moteur, bagues d'étanchéité et jeux de boulonnerie standardisés."
+      ]
     },
     "parts": {
       "hw-factory-kit-top-end-cylinder-piston": "Kit cylindre-piston haut moteur appairé usine",
@@ -73,9 +100,18 @@
       "hw-overhaul-gasket-fastener-kit": "Pochette complète de joints moteur, spi et visserie"
     },
     "faqs": [
-      ["Quelles pièces HW250 et HW300 sont interchangeables ?", "Demi-carters moteur gauche et droit, roues libres à 20 rouleaux, arbres de boîte 5 vitesses, pompes à eau, magnétos CC haut rendement et visserie sont très largement communs (~80 %), tandis que cylindres-pistons et vilebrequins s'appairent selon l'alésage et la course."],
-      ["Quelle différence entre culasse complète et couvre-culasse ?", "La culasse complète est la fonderie à chemise d'eau abritant conduits, sièges de soupapes et culbuteurs, alors que le couvre-culasse est le capot supérieur boulonné au-dessus. Les deux sont fournis sous références distinctes."],
-      ["Peut-on commander des pièces HW sans atteindre le MOQ de 50 moteurs ?", "Le MOQ de 50 unités s'applique aux commandes de moteurs complets (commande mixte possible). Les kits de réfection et pièces HW peuvent être intégrés dans un conteneur mixte de 50 moteurs ou cotés séparément par nomenclature BOM (~10 jours ouvrables, FOB Guangzhou)."]
+      [
+        "Quelles pièces HW250 et HW300 sont interchangeables ?",
+        "Demi-carters moteur gauche et droit, roues libres à 20 rouleaux, arbres de boîte 5 vitesses, pompes à eau, magnétos CC haut rendement et visserie sont très largement communs (~80 %), tandis que cylindres-pistons et vilebrequins s'appairent selon l'alésage et la course."
+      ],
+      [
+        "Quelle différence entre culasse complète et couvre-culasse ?",
+        "La culasse complète est la fonderie à chemise d'eau abritant conduits, sièges de soupapes et culbuteurs, alors que le couvre-culasse est le capot supérieur boulonné au-dessus. Les deux sont fournis sous références distinctes."
+      ],
+      [
+        "Peut-on commander des pièces HW sans atteindre le MOQ de 50 moteurs ?",
+        "Le MOQ de 50 unités s'applique aux commandes de moteurs complets (commande mixte possible). Les kits de réfection et pièces HW peuvent être intégrés dans un conteneur mixte de 50 moteurs ou cotés séparément par nomenclature BOM (~10 jours ouvrables, FOB Guangzhou)."
+      ]
     ]
   },
   "es": {
@@ -84,7 +120,7 @@
     "h1": "Catálogo de repuestos carguero HW200–HW350 enfriados por agua",
     "capsuleTitle": "Kits de reparación emparejados en fábrica y ~80 % de compatibilidad HW250 / HW300",
     "interchangeability": "Fabricados según tolerancias de montaje CHIXIANG serie HW: aproximadamente el 80 % de los conjuntos principales entre HW250 y HW300 (cárteres, embrague de 20 rodillos, ejes de 5 velocidades, bombas de agua, estatores CC de alta salida y pernería) son intercambiables—reduciendo su inventario de repuestos.",
-    "consolidatedNote": "Kits de reparación y embarque consolidado: Todos nuestros kits (cilindro y pistón, culata y válvulas, juego completo de empaquetaduras y embrague pesado) cumplen especificaciones originales CHIXIANG HW y pueden viajar junto con sus motores desde 50 unidades (~10 días hábiles, FOB Guangzhou, 60 días de garantía tras arribo).",
+    "consolidatedNote": "Kits de reparación y embarque consolidado: Todos nuestros kits (cilindro y pistón, culata y válvulas, juego completo de empaquetaduras y embrague pesado) cumplen especificaciones originales CHIXIANG HW y pueden viajar junto con sus motores desde 50 unidades (~10 días hábiles, FOB Guangzhou). Garantía por defectos de fabricación conforme a contrato/PI (con serie y foto/video: reposición en próximo pedido, nota de crédito o envío courier acordado).",
     "ctaBrowseKits": "Ver kits de reparación de fábrica",
     "ctaQuote": "Solicitar cotización",
     "ctaEngines": "Ver motores completos HW200–HW350 →",
@@ -125,15 +161,42 @@
     "ctaBack": "Ver todos los repuestos",
     "itemListName": "Catálogo de repuestos enfriados por agua HW200–HW350",
     "assemblies": {
-      "factory-matched-kits": ["Kits de reparación emparejados en fábrica", "Kits completos de reparación mayor calibrados para CHIXIANG HW250 / HW300, pensados para embarque consolidado junto con motores."],
-      "cylinder-head": ["Culata completa y distribución", "Culatas refrigeradas por agua, válvulas, balancines y tapa superior diseñados para carga pesada continua en trimotos."],
-      "cylinder-piston": ["Kit de cilindro y pistón", "Bloques con aletas de agua, pistones, anillos y pasadores específicos para HW200 (63.5 mm), HW250 (70 mm), HW300 (74 mm) y HW350 (76 mm)."],
-      "crankshaft-crankcase": ["Cigüeñal y cárteres izquierdo/derecho", "Cárteres reforzados para 1.5 L de aceite compartidos entre HW250/HW300 y cigüeñales con biela según carrera."],
-      "clutch": ["Embrague y bendix de 20 rodillos", "Embragues unidireccionales reforzados de 20 rodillos y discos de fricción para arranque bajo carga en pendiente."],
-      "transmission": ["Ejes y piñones de 5 velocidades", "Ejes primario y secundario de 5 velocidades adelante compatibles con cajas externas de reversa."],
-      "cooling": ["Bomba de agua y enfriamiento", "Cuerpos de bomba de agua, impulsores, sellos mecánicos y racores de circuito."],
-      "electrical": ["Arranque y magneto de alta salida", "Estatores CC de alta salida, volantes y motores de arranque eléctrico."],
-      "gaskets-fasteners": ["Empaquetaduras y pernería completa", "Juegos completos de juntas de motor, retenes de aceite y tornillería estandarizada."]
+      "factory-matched-kits": [
+        "Kits de reparación emparejados en fábrica",
+        "Kits completos de reparación mayor calibrados para CHIXIANG HW250 / HW300, pensados para embarque consolidado junto con motores."
+      ],
+      "cylinder-head": [
+        "Culata completa y distribución",
+        "Culatas refrigeradas por agua, válvulas, balancines y tapa superior diseñados para carga pesada continua en trimotos."
+      ],
+      "cylinder-piston": [
+        "Kit de cilindro y pistón",
+        "Bloques con aletas de agua, pistones, anillos y pasadores específicos para HW200 (63.5 mm), HW250 (70 mm), HW300 (74 mm) y HW350 (76 mm)."
+      ],
+      "crankshaft-crankcase": [
+        "Cigüeñal y cárteres izquierdo/derecho",
+        "Cárteres reforzados para 1.5 L de aceite compartidos entre HW250/HW300 y cigüeñales con biela según carrera."
+      ],
+      "clutch": [
+        "Embrague y bendix de 20 rodillos",
+        "Embragues unidireccionales reforzados de 20 rodillos y discos de fricción para arranque bajo carga en pendiente."
+      ],
+      "transmission": [
+        "Ejes y piñones de 5 velocidades",
+        "Ejes primario y secundario de 5 velocidades adelante compatibles con cajas externas de reversa."
+      ],
+      "cooling": [
+        "Bomba de agua y enfriamiento",
+        "Cuerpos de bomba de agua, impulsores, sellos mecánicos y racores de circuito."
+      ],
+      "electrical": [
+        "Arranque y magneto de alta salida",
+        "Estatores CC de alta salida, volantes y motores de arranque eléctrico."
+      ],
+      "gaskets-fasteners": [
+        "Empaquetaduras y pernería completa",
+        "Juegos completos de juntas de motor, retenes de aceite y tornillería estandarizada."
+      ]
     },
     "parts": {
       "hw-factory-kit-top-end-cylinder-piston": "Kit cilindro y pistón superior emparejado en fábrica",
@@ -152,9 +215,18 @@
       "hw-overhaul-gasket-fastener-kit": "Juego completo de juntas, retenes y pernería"
     },
     "faqs": [
-      ["¿Qué componentes son intercambiables entre HW250 y HW300?", "Cárteres, bendix de 20 rodillos, ejes de 5 velocidades, bomba de agua, magneto CC y pernería comparten ~80 % de compatibilidad; cilindros, pistones y cigüeñales se seleccionan según cilindrada."],
-      ["¿En qué se diferencia la culata completa de la tapa de balancines?", "La culata completa aloja las cámaras de agua, asientos de válvula y balancines; la tapa de balancines es la cubierta superior atornillada sobre ella."],
-      ["¿Se pueden pedir repuestos HW sin llegar a 50 motores completos?", "El MOQ de 50 aplica a motores completos (contenedor mixto). Los repuestos HW pueden consolidarse dentro de ese contenedor o cotizarse aparte según lista BOM (~10 días hábiles, FOB Guangzhou)."]
+      [
+        "¿Qué componentes son intercambiables entre HW250 y HW300?",
+        "Cárteres, bendix de 20 rodillos, ejes de 5 velocidades, bomba de agua, magneto CC y pernería comparten ~80 % de compatibilidad; cilindros, pistones y cigüeñales se seleccionan según cilindrada."
+      ],
+      [
+        "¿En qué se diferencia la culata completa de la tapa de balancines?",
+        "La culata completa aloja las cámaras de agua, asientos de válvula y balancines; la tapa de balancines es la cubierta superior atornillada sobre ella."
+      ],
+      [
+        "¿Se pueden pedir repuestos HW sin llegar a 50 motores completos?",
+        "El MOQ de 50 aplica a motores completos (contenedor mixto). Los repuestos HW pueden consolidarse dentro de ese contenedor o cotizarse aparte según lista BOM (~10 días hábiles, FOB Guangzhou)."
+      ]
     ]
   },
   "pt": {
@@ -163,7 +235,7 @@
     "h1": "Catálogo de peças para motores a água HW200–HW350 (Hanwei)",
     "capsuleTitle": "Kits de revisão de fábrica e ~80 % de peças compartilhadas HW250 / HW300",
     "interchangeability": "Construídos conforme tolerâncias de montagem CHIXIANG série HW: cerca de 80 % dos conjuntos entre HW250 e HW300 (carcaças, placa de partida de 20 roletes, eixos de 5 marchas, bomba d'água, magneto CC e parafusos) são intercambiáveis—reduzindo o custo de estoque.",
-    "consolidatedNote": "Kits de revisão e carregamento consolidado: Todos os kits (kit cilindro e pistão, cabeçote e válvulas, jogo completo de juntas e embreagem pesada) seguem padrão CHIXIANG HW e embarcam no mesmo contêiner que motores completos acima de 50 unidades (~10 dias úteis, FOB Guangzhou, garantia de 60 dias pós-chegada).",
+    "consolidatedNote": "Kits de revisão e carregamento consolidado: Todos os kits (kit cilindro e pistão, cabeçote e válvulas, jogo completo de juntas e embreagem pesada) seguem padrão CHIXIANG HW e embarcam no mesmo contêiner que motores completos acima de 50 unidades (~10 dias úteis, FOB Guangzhou). Garantia contra defeitos de fabricação conforme contrato/PI (série + foto/vídeo: reposição em novo pedido, crédito em fatura / Credit Note ou envio expresso negociado).",
     "ctaBrowseKits": "Ver kits de revisão de fábrica",
     "ctaQuote": "Solicitar cotação de peças",
     "ctaEngines": "Ver motores completos HW200–HW350 →",
@@ -204,15 +276,42 @@
     "ctaBack": "Ver todas as peças",
     "itemListName": "Catálogo de peças refrigeradas a água HW200–HW350",
     "assemblies": {
-      "factory-matched-kits": ["Kits de revisão de fábrica", "Kits de retífica pré-selecionados nas tolerâncias CHIXIANG HW250 / HW300 para embarque junto com motores completos."],
-      "cylinder-head": ["Cabeçote completo e válvulas", "Cabeçotes refrigerados a água, válvulas, balancins e tampa superior projetados para alta carga térmica em triciclos."],
-      "cylinder-piston": ["Kit cilindro e pistão", "Cilindros com aletas a água, pistões, anéis e pinos específicos para HW200 (63.5 mm), HW250 (70 mm), HW300 (74 mm) e HW350 (76 mm)."],
-      "crankshaft-crankcase": ["Virabrequim e carcaça do motor", "Carcaças esquerda e direita reforçadas (cárter 1.5 L) compartilhadas HW250/HW300 e conjuntos virabrequim/biela por curso."],
-      "clutch": ["Embreagem e placa de partida 20 roletes", "Embreagens unidirecionais de 20 roletes e conjuntos multidisco reforçados para arrancada com carga."],
-      "transmission": ["Eixos e engrenagens de 5 marchas", "Eixos primário/secundário e engrenagens de 5 marchas à frente compatíveis com caixa de ré externa."],
-      "cooling": ["Bomba d'água e arrefecimento", "Carcaças da bomba, rotores, selos mecânicos e conexões do circuito de água."],
-      "electrical": ["Partida e magneto de alta saída", "Estatores CC de alta saída, volantes e motores de partida elétrica."],
-      "gaskets-fasteners": ["Jogos de juntas e parafusos", "Jogos completos de juntas de motor, retentores e kits de fixação padronizados."]
+      "factory-matched-kits": [
+        "Kits de revisão de fábrica",
+        "Kits de retífica pré-selecionados nas tolerâncias CHIXIANG HW250 / HW300 para embarque junto com motores completos."
+      ],
+      "cylinder-head": [
+        "Cabeçote completo e válvulas",
+        "Cabeçotes refrigerados a água, válvulas, balancins e tampa superior projetados para alta carga térmica em triciclos."
+      ],
+      "cylinder-piston": [
+        "Kit cilindro e pistão",
+        "Cilindros com aletas a água, pistões, anéis e pinos específicos para HW200 (63.5 mm), HW250 (70 mm), HW300 (74 mm) e HW350 (76 mm)."
+      ],
+      "crankshaft-crankcase": [
+        "Virabrequim e carcaça do motor",
+        "Carcaças esquerda e direita reforçadas (cárter 1.5 L) compartilhadas HW250/HW300 e conjuntos virabrequim/biela por curso."
+      ],
+      "clutch": [
+        "Embreagem e placa de partida 20 roletes",
+        "Embreagens unidirecionais de 20 roletes e conjuntos multidisco reforçados para arrancada com carga."
+      ],
+      "transmission": [
+        "Eixos e engrenagens de 5 marchas",
+        "Eixos primário/secundário e engrenagens de 5 marchas à frente compatíveis com caixa de ré externa."
+      ],
+      "cooling": [
+        "Bomba d'água e arrefecimento",
+        "Carcaças da bomba, rotores, selos mecânicos e conexões do circuito de água."
+      ],
+      "electrical": [
+        "Partida e magneto de alta saída",
+        "Estatores CC de alta saída, volantes e motores de partida elétrica."
+      ],
+      "gaskets-fasteners": [
+        "Jogos de juntas e parafusos",
+        "Jogos completos de juntas de motor, retentores e kits de fixação padronizados."
+      ]
     },
     "parts": {
       "hw-factory-kit-top-end-cylinder-piston": "Kit superior cilindro e pistão padrão de fábrica",
@@ -231,9 +330,18 @@
       "hw-overhaul-gasket-fastener-kit": "Kit completo de juntas, retentores e fixadores"
     },
     "faqs": [
-      ["Quais peças são intercambiáveis entre HW250 e HW300?", "Carcaças, placa de 20 roletes, eixos de 5 marchas, bomba d'água, magneto CC e parafusos têm ~80 % de compartilhamento; cilindros, pistões e virabrequins dependem da cilindrada."],
-      ["Qual a diferença entre cabeçote completo e tampa do cabeçote?", "O cabeçote completo possui dutos de água, sedes de válvulas e balancins; a tampa do cabeçote é apenas a tampa superior de fechamento."],
-      ["Posso comprar peças HW sem atingir 50 motores completos?", "O MOQ de 50 vale para motores completos (pedido misto aceito). Peças HW podem ir no mesmo contêiner ou ser cotadas separadamente por lista BOM (~10 dias úteis, FOB Guangzhou)."]
+      [
+        "Quais peças são intercambiáveis entre HW250 e HW300?",
+        "Carcaças, placa de 20 roletes, eixos de 5 marchas, bomba d'água, magneto CC e parafusos têm ~80 % de compartilhamento; cilindros, pistões e virabrequins dependem da cilindrada."
+      ],
+      [
+        "Qual a diferença entre cabeçote completo e tampa do cabeçote?",
+        "O cabeçote completo possui dutos de água, sedes de válvulas e balancins; a tampa do cabeçote é apenas a tampa superior de fechamento."
+      ],
+      [
+        "Posso comprar peças HW sem atingir 50 motores completos?",
+        "O MOQ de 50 vale para motores completos (pedido misto aceito). Peças HW podem ir no mesmo contêiner ou ser cotadas separadamente por lista BOM (~10 dias úteis, FOB Guangzhou)."
+      ]
     ]
   },
   "ru": {
@@ -242,7 +350,7 @@
     "h1": "Каталог запчастей для водяных двигателей трициклов HW200–HW350",
     "capsuleTitle": "Заводские ремкомплекты и ~80 % взаимозаменяемости HW250 / HW300",
     "interchangeability": "Выполнены по чертежам и допускам сборки CHIXIANG серии HW: около 80 % ключевых узлов (половинки картера, 20-роликовые муфты, валы 5-ст. КПП, водяные помпы, DC-магнето повышенной мощности и крепёж) полностью взаимозаменяемы между HW250 и HW300.",
-    "consolidatedNote": "Ремкомплекты для капремонта и сборная отгрузка: Все комплекты (ЦПГ, ГБЦ с клапанами, полный набор прокладок и сальников, усиленное сцепление с КПП) соответствуют заводским допускам CHIXIANG HW и грузятся в один контейнер с двигателями от 50 шт. (~10 рабочих дней, FOB Гуанчжоу, гарантия 60 дней).",
+    "consolidatedNote": "Ремкомплекты для капремонта и сборная отгрузка: Все комплекты (ЦПГ, ГБЦ с клапанами, полный набор прокладок и сальников, усиленное сцепление с КПП) соответствуют заводским допускам CHIXIANG HW и грузятся вместе с двигателями от 50 шт. (~10 рабочих дней, FOB Гуанчжоу, доступна стыковка под ж/д и автодоставку). Гарантия на производственные дефекты по контракту/PI (по серийному номеру и фото/видео: замена со следующим заказом, зачёт Credit Note или экспресс-отправка деталей).",
     "ctaBrowseKits": "Перейти к ремкомплектам",
     "ctaQuote": "Запросить цену на запчасти",
     "ctaEngines": "Двигатели в сборе HW200–HW350 →",
@@ -283,15 +391,42 @@
     "ctaBack": "Ко всем запчастям",
     "itemListName": "Каталог запчастей водяной серии HW200–HW350",
     "assemblies": {
-      "factory-matched-kits": ["Заводские ремкомплекты для капремонта", "Готовые комплекты под допуски CHIXIANG HW250 / HW300 для смешанной загрузки в контейнер с двигателями."],
-      "cylinder-head": ["ГБЦ в сборе и клапанный механизм", "Головки цилиндра с водяной рубашкой, клапаны, коромысла и крышки ГБЦ для тяжёлых трициклов."],
-      "cylinder-piston": ["ЦПГ (цилиндр и поршневая группа)", "Водяные цилиндры с оребрением, поршни, кольца и пальцы строго под HW200 (63.5 мм), HW250 (70 мм), HW300 (74 мм) и HW350 (76 мм)."],
-      "crankshaft-crankcase": ["Коленвал и половинки картера", "Усиленные левый и правый картеры под 1.5 л масла (общие для HW250/HW300) и коленвалы с шатуном под ход поршня."],
-      "clutch": ["Сцепление и муфта 20 роликов", "Усиленные 20-роликовые обгонные муфты и фрикционные пакеты для тяжёлого старта с грузом."],
-      "transmission": ["Первичный/вторичный валы 5-ст. КПП", "Усиленные валы и шестерни 5-ступенчатой КПП переднего хода под внешний редуктор реверса."],
-      "cooling": ["Водяная помпа и охлаждение", "Корпуса помпы, крыльчатки, сальники и штуцеры охлаждения."],
-      "electrical": ["Запуск и магнето DC повышенной мощности", "Статоры DC повышенной мощности, маховики и электростартеры."],
-      "gaskets-fasteners": ["Прокладки, сальники и полный крепёж", "Полные комплекты прокладок двигателя для капремонта, сальники валов и наборы метизов."]
+      "factory-matched-kits": [
+        "Заводские ремкомплекты для капремонта",
+        "Готовые комплекты под допуски CHIXIANG HW250 / HW300 для смешанной загрузки в контейнер с двигателями."
+      ],
+      "cylinder-head": [
+        "ГБЦ в сборе и клапанный механизм",
+        "Головки цилиндра с водяной рубашкой, клапаны, коромысла и крышки ГБЦ для тяжёлых трициклов."
+      ],
+      "cylinder-piston": [
+        "ЦПГ (цилиндр и поршневая группа)",
+        "Водяные цилиндры с оребрением, поршни, кольца и пальцы строго под HW200 (63.5 мм), HW250 (70 мм), HW300 (74 мм) и HW350 (76 мм)."
+      ],
+      "crankshaft-crankcase": [
+        "Коленвал и половинки картера",
+        "Усиленные левый и правый картеры под 1.5 л масла (общие для HW250/HW300) и коленвалы с шатуном под ход поршня."
+      ],
+      "clutch": [
+        "Сцепление и муфта 20 роликов",
+        "Усиленные 20-роликовые обгонные муфты и фрикционные пакеты для тяжёлого старта с грузом."
+      ],
+      "transmission": [
+        "Первичный/вторичный валы 5-ст. КПП",
+        "Усиленные валы и шестерни 5-ступенчатой КПП переднего хода под внешний редуктор реверса."
+      ],
+      "cooling": [
+        "Водяная помпа и охлаждение",
+        "Корпуса помпы, крыльчатки, сальники и штуцеры охлаждения."
+      ],
+      "electrical": [
+        "Запуск и магнето DC повышенной мощности",
+        "Статоры DC повышенной мощности, маховики и электростартеры."
+      ],
+      "gaskets-fasteners": [
+        "Прокладки, сальники и полный крепёж",
+        "Полные комплекты прокладок двигателя для капремонта, сальники валов и наборы метизов."
+      ]
     },
     "parts": {
       "hw-factory-kit-top-end-cylinder-piston": "Заводской верхний ремкомплект ЦПГ (цилиндр + поршень)",
@@ -310,9 +445,18 @@
       "hw-overhaul-gasket-fastener-kit": "Полный набор прокладок капремонта, сальников и крепежа"
     },
     "faqs": [
-      ["Какие детали HW250 и HW300 полностью взаимозаменяемы?", "Половинки картера, 20-роликовая муфта, валы 5-ст. КПП, водяная помпа, DC-магнето и крепёж (~80 % унификации); цилиндр, поршень и коленвал подбираются по объёму."],
-      ["В чём разница между ГБЦ в сборе и крышкой ГБЦ?", "ГБЦ — основная отливка с водяной рубашкой, сёдлами клапанов и коромыслами, а крышка ГБЦ — верхняя крышка клапанного механизма. Они поставляются раздельно."],
-      ["Можно ли заказать запчасти HW без 50 двигателей в сборе?", "MOQ 50 относится к комплектным двигателям (возможен смешанный контейнер). Запчасти HW грузятся в тот же контейнер или рассчитываются отдельно по BOM-спецификации (~10 рабочих дней, FOB Гуанчжоу)."]
+      [
+        "Какие детали HW250 и HW300 полностью взаимозаменяемы?",
+        "Половинки картера, 20-роликовая муфта, валы 5-ст. КПП, водяная помпа, DC-магнето и крепёж (~80 % унификации); цилиндр, поршень и коленвал подбираются по объёму."
+      ],
+      [
+        "В чём разница между ГБЦ в сборе и крышкой ГБЦ?",
+        "ГБЦ — основная отливка с водяной рубашкой, сёдлами клапанов и коромыслами, а крышка ГБЦ — верхняя крышка клапанного механизма. Они поставляются раздельно."
+      ],
+      [
+        "Можно ли заказать запчасти HW без 50 двигателей в сборе?",
+        "MOQ 50 относится к комплектным двигателям (возможен смешанный контейнер). Запчасти HW грузятся в тот же контейнер или рассчитываются отдельно по BOM-спецификации (~10 рабочих дней, FOB Гуанчжоу)."
+      ]
     ]
   },
   "ar": {
@@ -321,7 +465,7 @@
     "h1": "كتالوج قطع غيار محركات HW200–HW350 المبردة بالماء للتروسيكلات",
     "capsuleTitle": "أطقم عمرة مطابقة بالمصنع وتوافق ~80% بين منصتي HW250 و HW300",
     "interchangeability": "مصنعة وفق رسومات وتفاوتات تجميع CHIXIANG HW: يشترك طرازا HW250 و HW300 في نحو 80% من المجموعات الأساسية (فخذتي الكارتيرة، بلي المارش 20 بكرة، أعمدة الـ 5 سرعات، طرمبة المياه، مغناطيس DC عالي الخرج والمسامير)—مما يخفض تكلفة مخزون قطع الغيار.",
-    "consolidatedNote": "أطقم عمرة كاملة والشحن المختلط: كافة الأطقم (طقم شميز وبستم، وش سلندر وصمامات، طقم جوانات وأولسيهات كامل، وطقم دبرياج وتروس ثقيل) مطابقة لمواصفات مصنع CHIXIANG HW وتُشحن مع طلبات المحركات الكاملة من 50 وحدة (~10 أيام عمل، FOB قوانغتشو، ضمان 60 يوماً بعد الوصول).",
+    "consolidatedNote": "أطقم عمرة كاملة والشحن المختلط: كافة الأطقم (طقم شميز وبستم، وش سلندر وصمامات، طقم جوانات وأولسيهات كامل، وطقم دبرياج وتروس ثقيل) مطابقة لمواصفات مصنع CHIXIANG HW وتُشحن مع طلبات المحركات الكاملة من 50 وحدة (~10 أيام عمل، FOB قوانغتشو). ضمان عيوب التصنيع وفق العقد والفاتورة المبدئية PI (بالرقم التسلسلي وصور/فيديو: تعويض مع الطلب التالي أو خصم رصيد Credit Note أو شحن سريع متفق عليه).",
     "ctaBrowseKits": "تصفح أطقم العمرة المصنعية",
     "ctaQuote": "اطلب عرض سعر للقطع",
     "ctaEngines": "عرض محركات HW200–HW350 الكاملة ←",
@@ -362,15 +506,42 @@
     "ctaBack": "عودة إلى كل قطع الغيار",
     "itemListName": "كتالوج قطع غيار التبريد المائي HW200–HW350",
     "assemblies": {
-      "factory-matched-kits": ["أطقم عمرة مطابقة بالمصنع", "أطقم عمرة وصيانة كاملة مجهزة مسبقاً بمواصفات CHIXIANG HW250 / HW300 للشحن مع المحركات الكاملة."],
-      "cylinder-head": ["وش السلندر الكامل والصمامات", "رؤوس أسطوانات مبردة بالماء مع صمامات وعصافير وغطاء علوي لتحمل حرارة التروسيكلات الشاقة."],
-      "cylinder-piston": ["طقم الشميز والبستم والشنبر", "سلندرات بزعانف تبريد مائي ومكابس وشنابر مخصصة لفئات HW200 (63.5 مم) و HW250 (70 مم) و HW300 (74 مم) و HW350 (76 مم)."],
-      "crankshaft-crankcase": ["عمود الكرنك وفخذتي الكارتيرة", "فخذتين يمين وشمال بسعة زيت 1.5 لتر مشتركة بين HW250/HW300 وأعمدة كرنك بالبييل حسب الشوط."],
-      "clutch": ["الدبرياج وبلي المارش 20 بكرة", "بلي مارش مقوى 20 بكرة وحلة/ورق دبرياج لتحمل أحمال الإقلاع الشاقة."],
-      "transmission": ["أعمدة وتروس الجير 5 سرعات", "الأعمدة الرئيسية والثانوية وتروس الـ 5 سرعات الأمامية المتوافقة مع علبة الرجوع الخارجية."],
-      "cooling": ["طرمبة المياه ونظام التبريد", "جسم طرمبة المياه والمروحة والأولسيه الحراري ووصلات التبريد."],
-      "electrical": ["بادئ التشغيل والمغناطيس عالي الخرج", "ملفات ستاتور DC عالية الخرج والحدافة ومحرك المارش الكهربائي."],
-      "gaskets-fasteners": ["أطقم الجوانات والأولسيهات والمسامير", "أطقم جوانات عمرة كاملة وأولسيهات الأعمدة ومجموعات المسامير القياسية."]
+      "factory-matched-kits": [
+        "أطقم عمرة مطابقة بالمصنع",
+        "أطقم عمرة وصيانة كاملة مجهزة مسبقاً بمواصفات CHIXIANG HW250 / HW300 للشحن مع المحركات الكاملة."
+      ],
+      "cylinder-head": [
+        "وش السلندر الكامل والصمامات",
+        "رؤوس أسطوانات مبردة بالماء مع صمامات وعصافير وغطاء علوي لتحمل حرارة التروسيكلات الشاقة."
+      ],
+      "cylinder-piston": [
+        "طقم الشميز والبستم والشنبر",
+        "سلندرات بزعانف تبريد مائي ومكابس وشنابر مخصصة لفئات HW200 (63.5 مم) و HW250 (70 مم) و HW300 (74 مم) و HW350 (76 مم)."
+      ],
+      "crankshaft-crankcase": [
+        "عمود الكرنك وفخذتي الكارتيرة",
+        "فخذتين يمين وشمال بسعة زيت 1.5 لتر مشتركة بين HW250/HW300 وأعمدة كرنك بالبييل حسب الشوط."
+      ],
+      "clutch": [
+        "الدبرياج وبلي المارش 20 بكرة",
+        "بلي مارش مقوى 20 بكرة وحلة/ورق دبرياج لتحمل أحمال الإقلاع الشاقة."
+      ],
+      "transmission": [
+        "أعمدة وتروس الجير 5 سرعات",
+        "الأعمدة الرئيسية والثانوية وتروس الـ 5 سرعات الأمامية المتوافقة مع علبة الرجوع الخارجية."
+      ],
+      "cooling": [
+        "طرمبة المياه ونظام التبريد",
+        "جسم طرمبة المياه والمروحة والأولسيه الحراري ووصلات التبريد."
+      ],
+      "electrical": [
+        "بادئ التشغيل والمغناطيس عالي الخرج",
+        "ملفات ستاتور DC عالية الخرج والحدافة ومحرك المارش الكهربائي."
+      ],
+      "gaskets-fasteners": [
+        "أطقم الجوانات والأولسيهات والمسامير",
+        "أطقم جوانات عمرة كاملة وأولسيهات الأعمدة ومجموعات المسامير القياسية."
+      ]
     },
     "parts": {
       "hw-factory-kit-top-end-cylinder-piston": "طقم عمرة علوي مصنعي (شميز وبستم وشنبر)",
@@ -389,9 +560,18 @@
       "hw-overhaul-gasket-fastener-kit": "طقم جوانات عمرة وأولسيهات ومسامير كامل"
     },
     "faqs": [
-      ["ما الأجزاء المشتركة بين محركي HW250 و HW300؟", "تشترك الكارتيرة وبلي المارش 20 بكرة وأعمدة الـ 5 سرعات وطرمبة المياه والمغناطيس والمسامير بنسبة ~80%، بينما يُطابق السلندر والبستم والكرنك حسب السعة."],
-      ["ما الفرق بين وش السلندر الكامل وغطاء التاكيهات؟", "وش السلندر الكامل هو الجسم المبرد بالماء الذي يضم الصمامات والعصافير، أما غطاء التاكيهات فهو الغطاء العلوي فوقه ويُباع كل منهما برمز مستقل."],
-      ["هل يمكن طلب قطع HW بدون بلوغ الحد الأدنى 50 محركاً كاملاً؟", "الحد الأدنى 50 وحدة خاص بالمحركات الكاملة (متاح خلط الموديلات)، ويمكن شحن قطع HW داخل نفس الحاوية المختلطة أو تسعيرها بقائمة BOM مستقلة (~10 أيام عمل، FOB قوانغتشو)."]
+      [
+        "ما الأجزاء المشتركة بين محركي HW250 و HW300؟",
+        "تشترك الكارتيرة وبلي المارش 20 بكرة وأعمدة الـ 5 سرعات وطرمبة المياه والمغناطيس والمسامير بنسبة ~80%، بينما يُطابق السلندر والبستم والكرنك حسب السعة."
+      ],
+      [
+        "ما الفرق بين وش السلندر الكامل وغطاء التاكيهات؟",
+        "وش السلندر الكامل هو الجسم المبرد بالماء الذي يضم الصمامات والعصافير، أما غطاء التاكيهات فهو الغطاء العلوي فوقه ويُباع كل منهما برمز مستقل."
+      ],
+      [
+        "هل يمكن طلب قطع HW بدون بلوغ الحد الأدنى 50 محركاً كاملاً؟",
+        "الحد الأدنى 50 وحدة خاص بالمحركات الكاملة (متاح خلط الموديلات)، ويمكن شحن قطع HW داخل نفس الحاوية المختلطة أو تسعيرها بقائمة BOM مستقلة (~10 أيام عمل، FOB قوانغتشو)."
+      ]
     ]
   },
   "zh-cn": {
@@ -441,15 +621,42 @@
     "ctaBack": "返回发动机配件总览",
     "itemListName": "HW200–HW350 重载水冷发动机配件目录",
     "assemblies": {
-      "factory-matched-kits": ["原厂配套大修套件", "严格匹配驰翔 HW250 / HW300 装配公差的原厂预配维修包，适合随 50 台起整机订单同柜发运。"],
-      "cylinder-head": ["缸头总成与配气机构", "水冷缸头铸件、进排气门、摇臂组件及缸盖（清晰区分缸头总成与上缸盖），耐受货运三轮连续高热负荷。"],
-      "cylinder-piston": ["中缸体与活塞组件", "分别严格匹配 HW200 (63.5mm)、HW250 (70mm)、HW300 (74mm)、HW350 (76mm) 缸径的水冷带散热片中缸与活塞环组件。"],
-      "crankshaft-crankcase": ["曲轴连杆与左右箱体", "1.5 L 大油底壳重载左右曲轴箱（HW250/HW300 通用）及按不同行程匹配的锻钢曲轴连杆总成。"],
-      "clutch": ["离合器与 20 滚子超越总成", "20 滚子单向超越离合器与加强型手动湿式多片摩擦片组件，抗打滑耐磨损。"],
-      "transmission": ["5 挡主副轴与变速齿轮", "标准 5 挡前进常啮合主副轴与齿轮组，匹配外置三轮倒挡箱传扭需求。"],
-      "cooling": ["水泵总成与冷却回路", "水泵壳体、叶轮、机械水封及封闭式水循环接口件。"],
-      "electrical": ["电启动与高输出直流磁电机", "高输出直流定子线圈、飞轮转子与高扭矩启动电机总成。"],
-      "gaskets-fasteners": ["全机大修垫片包与紧固件", "全车无石棉大修垫片、耐高温氟胶油封及 8.8 级以上全机螺丝螺帽套装。"]
+      "factory-matched-kits": [
+        "原厂配套大修套件",
+        "严格匹配驰翔 HW250 / HW300 装配公差的原厂预配维修包，适合随 50 台起整机订单同柜发运。"
+      ],
+      "cylinder-head": [
+        "缸头总成与配气机构",
+        "水冷缸头铸件、进排气门、摇臂组件及缸盖（清晰区分缸头总成与上缸盖），耐受货运三轮连续高热负荷。"
+      ],
+      "cylinder-piston": [
+        "中缸体与活塞组件",
+        "分别严格匹配 HW200 (63.5mm)、HW250 (70mm)、HW300 (74mm)、HW350 (76mm) 缸径的水冷带散热片中缸与活塞环组件。"
+      ],
+      "crankshaft-crankcase": [
+        "曲轴连杆与左右箱体",
+        "1.5 L 大油底壳重载左右曲轴箱（HW250/HW300 通用）及按不同行程匹配的锻钢曲轴连杆总成。"
+      ],
+      "clutch": [
+        "离合器与 20 滚子超越总成",
+        "20 滚子单向超越离合器与加强型手动湿式多片摩擦片组件，抗打滑耐磨损。"
+      ],
+      "transmission": [
+        "5 挡主副轴与变速齿轮",
+        "标准 5 挡前进常啮合主副轴与齿轮组，匹配外置三轮倒挡箱传扭需求。"
+      ],
+      "cooling": [
+        "水泵总成与冷却回路",
+        "水泵壳体、叶轮、机械水封及封闭式水循环接口件。"
+      ],
+      "electrical": [
+        "电启动与高输出直流磁电机",
+        "高输出直流定子线圈、飞轮转子与高扭矩启动电机总成。"
+      ],
+      "gaskets-fasteners": [
+        "全机大修垫片包与紧固件",
+        "全车无石棉大修垫片、耐高温氟胶油封及 8.8 级以上全机螺丝螺帽套装。"
+      ]
     },
     "parts": {
       "hw-factory-kit-top-end-cylinder-piston": "原厂配套上缸体与活塞维修套件",
@@ -468,9 +675,18 @@
       "hw-overhaul-gasket-fastener-kit": "全机大修垫片油封及全机紧固件套装"
     },
     "faqs": [
-      ["HW250 与 HW300 哪些核心总成可以通用互换？", "左右曲轴箱体、20 滚子超越离合器、5 挡主副轴、水泵总成、高输出直流磁电机及全机紧固件共有约 80% 通用；中缸体、活塞套件与曲轴则严格按各自排量/行程选配。"],
-      ["“缸头总成”和“缸盖”有什么区别？", "缸头总成（Cylinder Head Assembly）包含水套水道、气门座圈、进排气门与摇臂；缸盖（Cylinder Head Cover）指上方覆盖摇臂室的顶盖，两者在采购 BOM 中作为独立 SKU 供应。"],
-      ["HW 系列配件是否必须搭配 50 台整机才能发货？", "50 台起订量针对整机订单（支持跨排量混装）。HW 配件与原厂大修包可随 50 台以上整机同柜发运，也可按配件清单单独报价出货（常规约 10 个工作日，FOB 广州/国内发货）。"]
+      [
+        "HW250 与 HW300 哪些核心总成可以通用互换？",
+        "左右曲轴箱体、20 滚子超越离合器、5 挡主副轴、水泵总成、高输出直流磁电机及全机紧固件共有约 80% 通用；中缸体、活塞套件与曲轴则严格按各自排量/行程选配。"
+      ],
+      [
+        "“缸头总成”和“缸盖”有什么区别？",
+        "缸头总成（Cylinder Head Assembly）包含水套水道、气门座圈、进排气门与摇臂；缸盖（Cylinder Head Cover）指上方覆盖摇臂室的顶盖，两者在采购 BOM 中作为独立 SKU 供应。"
+      ],
+      [
+        "HW 系列配件是否必须搭配 50 台整机才能发货？",
+        "50 台起订量针对整机订单（支持跨排量混装）。HW 配件与原厂大修包可随 50 台以上整机同柜发运，也可按配件清单单独报价出货（常规约 10 个工作日，FOB 广州/国内发货）。"
+      ]
     ]
   }
 }

@@ -13,7 +13,7 @@
         "fr": "Moteurs CHIXIANG MOTOR préparés pour banc d'essai 100 % et chargement conteneur",
         "es": "Motores CHIXIANG MOTOR listos para prueba en banco y estiba en contenedor 20GP / 40HQ",
         "pt": "Motores CHIXIANG MOTOR prontos para bancada 100 % e carregamento em contêiner 20GP / 40HQ",
-        "ru": "Двигатели CHIXIANG MOTOR перед стендовой обкаткой и загрузкой в контейнеры 20GP / 40HQ",
+        "ru": "Двигатели CHIXIANG MOTOR перед стендовыми испытаниями и загрузкой в контейнеры 20GP / 40HQ",
         "ar": "محركات CHIXIANG MOTOR جاهزة للفحص 100% والتعبئة للشحن في حاويات 20 قدم و40 قدم"
       },
       "caption": {
@@ -21,7 +21,7 @@
         "fr": "Moteurs préparés à Chongqing avant test au banc 100 % chaud/froid et mise en cartons individuels pour chargement en conteneur.",
         "es": "Motores preparados en Chongqing antes de prueba 100 % en banco y estiba vertical en cajas individuales de exportación.",
         "pt": "Motores preparados em Chongqing antes do teste 100 % em bancada e empilhamento vertical em caixas individuais.",
-        "ru": "Двигатели в Чунцине перед 100 % стендовой обкаткой и вертикальной укладкой экспортных коробов.",
+        "ru": "Двигатели в Чунцине перед 100 % стендовыми испытаниями и вертикальной укладкой экспортных коробов.",
         "ar": "محركات كاملة في تشونغتشينغ قبل الفحص 100% والرص الرأسي داخل كراتين التصدير."
       }
     },
@@ -60,11 +60,43 @@
             "Compare verified single-carton dimensions, 50/100-unit LCL consolidation volume, net vs. reference gross mass, and safe upright tier limits across our <a href=\"{cg}\">CG / HW series</a> and <a href=\"{horizontal}\">horizontal 110–150cc series</a> (see also our <a href=\"{packaging}\">MOQ 50 packaging &amp; accessory scope guide</a>):"
           ],
           "table": {
-            "headers": ["Engine Platform", "Carton Size (L × W × H)", "Unit CBM", "50 Units (LCL)", "100 Units (LCL)", "20GP Max Upright Limit", "40HQ Max Upright Limit"],
+            "headers": [
+              "Engine Platform",
+              "Carton Size (L × W × H)",
+              "Unit CBM",
+              "50 Units (LCL)",
+              "100 Units (LCL)",
+              "20GP Max Upright Limit",
+              "40HQ Max Upright Limit"
+            ],
             "rows": [
-              ["CG Air-Cooled (CG125–200)", "380 × 355 × 500 mm", "0.06745 m³", "3.37 m³ (~1.60 t @ ~32 kg ref. gross; net 31–32 kg)", "6.75 m³ (~3.20 t)", "4 tiers (2,000 mm < 2,393 mm): ~384 units (~25.9 m³ / ~12.3 t)", "4 tiers: ~792 units (~25.3 t; 5 tiers exceeds ~28.5 t limit)"],
-              ["Horizontal Engines (110–150cc)", "455 × 335 × 320 mm", "0.04878 m³", "2.44 m³ (~1.10 t @ ~22 kg ref. gross on 19 kg net std 110; 23 kg models ~24.5 kg ref. gross)", "4.88 m³ (~2.20 t)", "5 tiers (1,600 mm): ~425 units (~20.7 m³ / ~9.4 t)", "5 tiers: ~875 units (~42.7 m³ / ~19.3 t)"],
-              ["HW Water-Cooled (HW200–350)", "425 × 385 × 530 mm", "0.08672 m³", "4.34 m³ (~2.00 t @ HW300 ~40 kg ref. gross; net 38–40.4 kg, HW350 ≥ 41.5 kg packed)", "8.67 m³ (~4.00 t)", "4 tiers (2,120 mm): ~300–312 units (~26–27 m³ / ~12–12.5 t)", "4 tiers: ~620–672 units (~24.8–26.9 t near cap; 5 tiers 2,650 mm > 2,585 mm door)"]
+              [
+                "CG Air-Cooled (CG125–200)",
+                "380 × 355 × 500 mm",
+                "0.06745 m³",
+                "3.37 m³ (~1.60 t @ ~32 kg ref. gross; net 31–32 kg)",
+                "6.75 m³ (~3.20 t)",
+                "4 tiers (2,000 mm < 2,393 mm): ~384 units (~25.9 m³ / ~12.3 t)",
+                "4 tiers: ~792 units (~25.3 t; 5 tiers exceeds ~28.5 t limit)"
+              ],
+              [
+                "Horizontal Engines (110–150cc)",
+                "455 × 335 × 320 mm",
+                "0.04878 m³",
+                "2.44 m³ (~1.10 t @ ~22 kg ref. gross on 19 kg net std 110; 23 kg models ~24.5 kg ref. gross)",
+                "4.88 m³ (~2.20 t)",
+                "5 tiers (1,600 mm): ~425 units (~20.7 m³ / ~9.4 t)",
+                "5 tiers: ~875 units (~42.7 m³ / ~19.3 t)"
+              ],
+              [
+                "HW Water-Cooled (HW200–350)",
+                "425 × 385 × 530 mm",
+                "0.08672 m³",
+                "4.34 m³ (~2.00 t @ HW300 ~40 kg ref. gross; net 38–40.4 kg, HW350 ≥ 41.5 kg packed)",
+                "8.67 m³ (~4.00 t)",
+                "4 tiers (2,120 mm): ~300–312 units (~26–27 m³ / ~12–12.5 t)",
+                "4 tiers: ~620–672 units (~24.8–26.9 t near cap; 5 tiers 2,650 mm > 2,585 mm door)"
+              ]
             ]
           },
           "bullets": [
@@ -135,9 +167,21 @@
         "secondaryBtn": "Evidence Center"
       },
       "relatedCards": [
-        { "title": "MOQ 50 Export Packaging Dimensions & Standard Scope", "desc": "Verified net vs. reference gross weights and PI accessory checklist.", "href": "{packaging}" },
-        { "title": "HW300 20-Roller vs 16-Roller Starter Clutch Guide", "desc": "Diagnose slipping starters and check 4 fitment points before mixed parts loading.", "href": "{clutch}" },
-        { "title": "HW200–HW350 Spare Parts Catalog (~80% Shared)", "desc": "Add cylinder kits, crankshafts, water pumps, and clutches into residual 20GP/40HQ space.", "href": "{hw-series}" }
+        {
+          "title": "MOQ 50 Export Packaging Dimensions & Standard Scope",
+          "desc": "Verified net vs. reference gross weights and PI accessory checklist.",
+          "href": "{packaging}"
+        },
+        {
+          "title": "HW300 20-Roller vs 16-Roller Starter Clutch Guide",
+          "desc": "Diagnose slipping starters and check 4 fitment points before mixed parts loading.",
+          "href": "{clutch}"
+        },
+        {
+          "title": "HW200–HW350 Spare Parts Catalog (~80% Shared)",
+          "desc": "Add cylinder kits, crankshafts, water pumps, and clutches into residual 20GP/40HQ space.",
+          "href": "{hw-series}"
+        }
       ]
     },
     "fr": {
@@ -154,11 +198,43 @@
             "Valeurs basées sur nos cotes carton vérifiées de la <a href=\"{cg}\">gamme CG / HW</a> et des <a href=\"{horizontal}\">moteurs horizontaux</a> (voir aussi notre <a href=\"{packaging}\">guide emballage &amp; périmètre PI</a>) :"
           ],
           "table": {
-            "headers": ["Série moteur", "Carton (L × l × H)", "CBM unitaire", "50 unités (LCL)", "100 unités (LCL)", "Plafond 20 pieds (20GP)", "Plafond 40HQ"],
+            "headers": [
+              "Série moteur",
+              "Carton (L × l × H)",
+              "CBM unitaire",
+              "50 unités (LCL)",
+              "100 unités (LCL)",
+              "Plafond 20 pieds (20GP)",
+              "Plafond 40HQ"
+            ],
             "rows": [
-              ["CG Refroidi par air (CG125–200)", "380 × 355 × 500 mm", "0,06745 m³", "3,37 m³ (~1,60 t sur ~32 kg brut réf. ; net 31–32 kg)", "6,75 m³ (~3,20 t)", "4 niveaux (2 000 mm < 2 393 mm) : ~384 unités (~25,9 m³ / ~12,3 t)", "4 niveaux : ~792 unités (~25,3 t ; 5 niveaux dépassent ~28,5 t)"],
-              ["Moteurs horizontaux (110–150cc)", "455 × 335 × 320 mm", "0,04878 m³", "2,44 m³ (~1,10 t sur ~22 kg brut réf. en 110 ; modèles 23 kg net ~24,5 kg brut)", "4,88 m³ (~2,20 t)", "5 niveaux (1 600 mm) : ~425 unités (~20,7 m³ / ~9,4 t)", "5 niveaux : ~875 unités (~42,7 m³ / ~19,3 t)"],
-              ["HW Eau Lourd (HW200–350)", "425 × 385 × 530 mm", "0,08672 m³", "4,34 m³ (~2,00 t sur HW300 ~40 kg brut réf. ; net 38–40,4 kg, HW350 ≥ 41,5 kg)", "8,67 m³ (~4,00 t)", "4 niveaux (2 120 mm) : ~300–312 unités (~26–27 m³ / ~12–12,5 t)", "4 niveaux : ~620–672 unités (~24,8–26,9 t ; 5 niveaux 2 650 mm > porte 2 585 mm)"]
+              [
+                "CG Refroidi par air (CG125–200)",
+                "380 × 355 × 500 mm",
+                "0,06745 m³",
+                "3,37 m³ (~1,60 t sur ~32 kg brut réf. ; net 31–32 kg)",
+                "6,75 m³ (~3,20 t)",
+                "4 niveaux (2 000 mm < 2 393 mm) : ~384 unités (~25,9 m³ / ~12,3 t)",
+                "4 niveaux : ~792 unités (~25,3 t ; 5 niveaux dépassent ~28,5 t)"
+              ],
+              [
+                "Moteurs horizontaux (110–150cc)",
+                "455 × 335 × 320 mm",
+                "0,04878 m³",
+                "2,44 m³ (~1,10 t sur ~22 kg brut réf. en 110 ; modèles 23 kg net ~24,5 kg brut)",
+                "4,88 m³ (~2,20 t)",
+                "5 niveaux (1 600 mm) : ~425 unités (~20,7 m³ / ~9,4 t)",
+                "5 niveaux : ~875 unités (~42,7 m³ / ~19,3 t)"
+              ],
+              [
+                "HW Eau Lourd (HW200–350)",
+                "425 × 385 × 530 mm",
+                "0,08672 m³",
+                "4,34 m³ (~2,00 t sur HW300 ~40 kg brut réf. ; net 38–40,4 kg, HW350 ≥ 41,5 kg)",
+                "8,67 m³ (~4,00 t)",
+                "4 niveaux (2 120 mm) : ~300–312 unités (~26–27 m³ / ~12–12,5 t)",
+                "4 niveaux : ~620–672 unités (~24,8–26,9 t ; 5 niveaux 2 650 mm > porte 2 585 mm)"
+              ]
             ]
           },
           "bullets": [
@@ -226,12 +302,24 @@
         "title": "Recevoir votre plan de chargement 20 pieds / 40HQ & Proforma FOB Guangzhou",
         "body": "Transmettez votre mix de modèles, votre liste de pièces, le format (LCL / 20 pieds / 40HQ) et le port de destination (Abidjan, Douala, Cotonou, Dakar).",
         "primaryBtn": "Demander un calcul conteneur",
-        "secondaryBtn": "Centre de preuves"
+        "secondaryBtn": "Qualité et certifications"
       },
       "relatedCards": [
-        { "title": "Dimensions emballage export & périmètre PI (MOQ 50)", "desc": "Poids net vs brut de référence et accessoires confirmés sur BOM.", "href": "{packaging}" },
-        { "title": "Roue libre de démarreur à 20 galets vs 16 galets (HW300)", "desc": "Éviter les erreurs de commande sur les pièces de démarrage tricycle.", "href": "{clutch}" },
-        { "title": "Catalogue pièces HW200–HW350 (~80 % partagées)", "desc": "Compléter vos 10–12 m³ libres en 20 pieds avec nos kits de réfection.", "href": "{hw-series}" }
+        {
+          "title": "Dimensions emballage export & périmètre PI (MOQ 50)",
+          "desc": "Poids net vs brut de référence et accessoires confirmés sur BOM.",
+          "href": "{packaging}"
+        },
+        {
+          "title": "Roue libre de démarreur à 20 galets vs 16 galets (HW300)",
+          "desc": "Éviter les erreurs de commande sur les pièces de démarrage tricycle.",
+          "href": "{clutch}"
+        },
+        {
+          "title": "Catalogue pièces HW200–HW350 (~80 % partagées)",
+          "desc": "Compléter vos 10–12 m³ libres en 20 pieds avec nos kits de réfection.",
+          "href": "{hw-series}"
+        }
       ]
     },
     "es": {
@@ -248,11 +336,43 @@
             "Cálculos directos sobre medidas verificadas de nuestra <a href=\"{cg}\">serie CG / HW</a> y <a href=\"{horizontal}\">motores horizontales</a> (consulte también nuestra <a href=\"{packaging}\">guía de embalaje y alcance en PI</a>):"
           ],
           "table": {
-            "headers": ["Plataforma", "Caja (L × A × H)", "CBM unitario", "50 uds (LCL)", "100 uds (LCL)", "Tope estiba 20GP", "Tope estiba 40HQ"],
+            "headers": [
+              "Plataforma",
+              "Caja (L × A × H)",
+              "CBM unitario",
+              "50 uds (LCL)",
+              "100 uds (LCL)",
+              "Tope estiba 20GP",
+              "Tope estiba 40HQ"
+            ],
             "rows": [
-              ["CG Aire Varillero (CG125–200)", "380 × 355 × 500 mm", "0.06745 m³", "3.37 m³ (~1.60 t con ~32 kg bruto ref.; neto 31–32 kg)", "6.75 m³ (~3.20 t)", "4 niveles (2,000 mm < 2,393 mm): ~384 uds (~25.9 m³ / ~12.3 t)", "4 niveles: ~792 uds (~25.3 t; 5 niveles supera ~28.5 t)"],
-              ["Horizontales (110–150cc)", "455 × 335 × 320 mm", "0.04878 m³", "2.44 m³ (~1.10 t con ~22 kg bruto ref. en 110; modelos 23 kg ~24.5 kg bruto)", "4.88 m³ (~2.20 t)", "5 niveles (1,600 mm): ~425 uds (~20.7 m³ / ~9.4 t)", "5 niveles: ~875 uds (~42.7 m³ / ~19.3 t)"],
-              ["HW Agua Carguero (HW200–350)", "425 × 385 × 530 mm", "0.08672 m³", "4.34 m³ (~2.00 t con HW300 ~40 kg bruto ref.; neto 38–40.4 kg, HW350 ≥ 41.5 kg)", "8.67 m³ (~4.00 t)", "4 niveles (2,120 mm): ~300–312 uds (~26–27 m³ / ~12–12.5 t)", "4 niveles: ~620–672 uds (~24.8–26.9 t; 5 niveles 2,650 mm > puerta 2,585 mm)"]
+              [
+                "CG Aire Varillero (CG125–200)",
+                "380 × 355 × 500 mm",
+                "0.06745 m³",
+                "3.37 m³ (~1.60 t con ~32 kg bruto ref.; neto 31–32 kg)",
+                "6.75 m³ (~3.20 t)",
+                "4 niveles (2,000 mm < 2,393 mm): ~384 uds (~25.9 m³ / ~12.3 t)",
+                "4 niveles: ~792 uds (~25.3 t; 5 niveles supera ~28.5 t)"
+              ],
+              [
+                "Horizontales (110–150cc)",
+                "455 × 335 × 320 mm",
+                "0.04878 m³",
+                "2.44 m³ (~1.10 t con ~22 kg bruto ref. en 110; modelos 23 kg ~24.5 kg bruto)",
+                "4.88 m³ (~2.20 t)",
+                "5 niveles (1,600 mm): ~425 uds (~20.7 m³ / ~9.4 t)",
+                "5 niveles: ~875 uds (~42.7 m³ / ~19.3 t)"
+              ],
+              [
+                "HW Agua Carguero (HW200–350)",
+                "425 × 385 × 530 mm",
+                "0.08672 m³",
+                "4.34 m³ (~2.00 t con HW300 ~40 kg bruto ref.; neto 38–40.4 kg, HW350 ≥ 41.5 kg)",
+                "8.67 m³ (~4.00 t)",
+                "4 niveles (2,120 mm): ~300–312 uds (~26–27 m³ / ~12–12.5 t)",
+                "4 niveles: ~620–672 uds (~24.8–26.9 t; 5 niveles 2,650 mm > puerta 2,585 mm)"
+              ]
             ]
           },
           "bullets": [
@@ -323,9 +443,21 @@
         "secondaryBtn": "Centro de Evidencia"
       },
       "relatedCards": [
-        { "title": "Medidas de embalaje export y alcance PI (MOQ 50)", "desc": "Pesos netos vs. brutos de referencia y accesorios en Factura Proforma.", "href": "{packaging}" },
-        { "title": "Bendix / embrague unidireccional de 20 vs 16 rodillos (HW300)", "desc": "Diagnóstico y 4 puntos de verificación antes de pedir repuestos HW.", "href": "{clutch}" },
-        { "title": "Catálogo de repuestos HW200–HW350 (~80 % compatibles)", "desc": "Complete el espacio superior del 20GP/40HQ con kits de reparación.", "href": "{hw-series}" }
+        {
+          "title": "Medidas de embalaje export y alcance PI (MOQ 50)",
+          "desc": "Pesos netos vs. brutos de referencia y accesorios en Factura Proforma.",
+          "href": "{packaging}"
+        },
+        {
+          "title": "Bendix / embrague unidireccional de 20 vs 16 rodillos (HW300)",
+          "desc": "Diagnóstico y 4 puntos de verificación antes de pedir repuestos HW.",
+          "href": "{clutch}"
+        },
+        {
+          "title": "Catálogo de repuestos HW200–HW350 (~80 % compatibles)",
+          "desc": "Complete el espacio superior del 20GP/40HQ con kits de reparación.",
+          "href": "{hw-series}"
+        }
       ]
     },
     "pt": {
@@ -342,11 +474,43 @@
             "Números calculados sobre dimensões verificadas da nossa <a href=\"{cg}\">linha CG / HW</a> e <a href=\"{horizontal}\">horizontais 110–150cc</a> (veja também nosso <a href=\"{packaging}\">guia de embalagem MOQ 50</a>):"
           ],
           "table": {
-            "headers": ["Linha de motor", "Caixa (C × L × A)", "CBM unitário", "50 unid. (LCL)", "100 unid. (LCL)", "Limite 20GP", "Limite 40HQ"],
+            "headers": [
+              "Linha de motor",
+              "Caixa (C × L × A)",
+              "CBM unitário",
+              "50 unid. (LCL)",
+              "100 unid. (LCL)",
+              "Limite 20GP",
+              "Limite 40HQ"
+            ],
             "rows": [
-              ["CG Ar Vareta (CG125–200)", "380 × 355 × 500 mm", "0,06745 m³", "3,37 m³ (~1,60 t com ~32 kg bruto ref.; líq. 31–32 kg)", "6,75 m³ (~3,20 t)", "4 camadas (2.000 mm < 2.393 mm): ~384 unid. (~25,9 m³ / ~12,3 t)", "4 camadas: ~792 unid. (~25,3 t; 5 camadas excede ~28,5 t)"],
-              ["Horizontais (110–150cc)", "455 × 335 × 320 mm", "0,04878 m³", "2,44 m³ (~1,10 t com ~22 kg bruto ref. na 110; modelos 23 kg ~24,5 kg bruto)", "4,88 m³ (~2,20 t)", "5 camadas (1.600 mm): ~425 unid. (~20,7 m³ / ~9,4 t)", "5 camadas: ~875 unid. (~42,7 m³ / ~19,3 t)"],
-              ["HW Água Pesado (HW200–350)", "425 × 385 × 530 mm", "0,08672 m³", "4,34 m³ (~2,00 t com HW300 ~40 kg bruto ref.; líq. 38–40,4 kg, HW350 ≥ 41,5 kg)", "8,67 m³ (~4,00 t)", "4 camadas (2.120 mm): ~300–312 unid. (~26–27 m³ / ~12–12,5 t)", "4 camadas: ~620–672 unid. (~24,8–26,9 t; 5 camadas 2.650 mm > porta 2.585 mm)"]
+              [
+                "CG Ar Vareta (CG125–200)",
+                "380 × 355 × 500 mm",
+                "0,06745 m³",
+                "3,37 m³ (~1,60 t com ~32 kg bruto ref.; líq. 31–32 kg)",
+                "6,75 m³ (~3,20 t)",
+                "4 camadas (2.000 mm < 2.393 mm): ~384 unid. (~25,9 m³ / ~12,3 t)",
+                "4 camadas: ~792 unid. (~25,3 t; 5 camadas excede ~28,5 t)"
+              ],
+              [
+                "Horizontais (110–150cc)",
+                "455 × 335 × 320 mm",
+                "0,04878 m³",
+                "2,44 m³ (~1,10 t com ~22 kg bruto ref. na 110; modelos 23 kg ~24,5 kg bruto)",
+                "4,88 m³ (~2,20 t)",
+                "5 camadas (1.600 mm): ~425 unid. (~20,7 m³ / ~9,4 t)",
+                "5 camadas: ~875 unid. (~42,7 m³ / ~19,3 t)"
+              ],
+              [
+                "HW Água Pesado (HW200–350)",
+                "425 × 385 × 530 mm",
+                "0,08672 m³",
+                "4,34 m³ (~2,00 t com HW300 ~40 kg bruto ref.; líq. 38–40,4 kg, HW350 ≥ 41,5 kg)",
+                "8,67 m³ (~4,00 t)",
+                "4 camadas (2.120 mm): ~300–312 unid. (~26–27 m³ / ~12–12,5 t)",
+                "4 camadas: ~620–672 unid. (~24,8–26,9 t; 5 camadas 2.650 mm > porta 2.585 mm)"
+              ]
             ]
           },
           "bullets": [
@@ -417,14 +581,26 @@
         "secondaryBtn": "Centro de Evidências"
       },
       "relatedCards": [
-        { "title": "Embalagem export & escopo padrão (MOQ 50)", "desc": "Pesos líquido vs. bruto de referência e itens confirmados na PI.", "href": "{packaging}" },
-        { "title": "Placa de partida 20 roletes vs 16 roletes (HW300)", "desc": "Evite erros de compatibilidade ao incluir peças HW no contêiner.", "href": "{clutch}" },
-        { "title": "Catálogo de peças HW200–HW350 (~80 % comuns)", "desc": "Aproveite os 10–12 m³ livres no 20GP com kits de revisão.", "href": "{hw-series}" }
+        {
+          "title": "Embalagem export & escopo padrão (MOQ 50)",
+          "desc": "Pesos líquido vs. bruto de referência e itens confirmados na PI.",
+          "href": "{packaging}"
+        },
+        {
+          "title": "Placa de partida 20 roletes vs 16 roletes (HW300)",
+          "desc": "Evite erros de compatibilidade ao incluir peças HW no contêiner.",
+          "href": "{clutch}"
+        },
+        {
+          "title": "Catálogo de peças HW200–HW350 (~80 % comuns)",
+          "desc": "Aproveite os 10–12 m³ livres no 20GP com kits de revisão.",
+          "href": "{hw-series}"
+        }
       ]
     },
     "ru": {
       "title": "Расчёт загрузки контейнера 20GP / 40HQ и LCL (Двигатели и запчасти) | CHIXIANG",
-      "description": "Точный расчёт кубатуры на 50/100 моторов, ограничения по ярусам 20GP / 40HQ, нетто против брутто и 3 схемы смешанной отгрузки двигателей с запчастями FOB Гуанчжоу.",
+      "description": "Точный расчёт кубатуры на 50/100 моторов, ограничения по ярусам 20GP / 40HQ, нетто против брутто и 3 схемы смешанной отгрузки двигателей с запчастями FOB Гуанчжоу (включая подготовку под ж/д и автодоставку сборных грузов).",
       "h1": "Расчёт загрузки LCL и контейнеров 20GP / 40HQ: двигатели и запчасти в одном миксе",
       "metaLine": "Опубликовано: Ноябрь 2026 · Логистический калькулятор-гид B2B — CHIXIANG MOTOR",
       "verdictLabel": "Ключевые цифры для расчёта логистики",
@@ -436,11 +612,43 @@
             "Расчёт выполнен по проверенным размерам коробов для <a href=\"{cg}\">серии CG / HW</a> и <a href=\"{horizontal}\">горизонтальных двигателей</a> (см. также <a href=\"{packaging}\">гид по упаковке MOQ 50</a>):"
           ],
           "table": {
-            "headers": ["Серия двигателя", "Короб (Д × Ш × В)", "Объём 1 шт.", "50 шт. (LCL)", "100 шт. (LCL)", "Лимит 20GP", "Лимит 40HQ"],
+            "headers": [
+              "Серия двигателя",
+              "Короб (Д × Ш × В)",
+              "Объём 1 шт.",
+              "50 шт. (LCL)",
+              "100 шт. (LCL)",
+              "Лимит 20GP",
+              "Лимит 40HQ"
+            ],
             "rows": [
-              ["CG Воздушные (CG125–200)", "380 × 355 × 500 мм", "0,06745 м³", "3,37 м³ (~1,60 т по ~32 кг брутто; нетто 31–32 кг)", "6,75 м³ (~3,20 т)", "4 яруса (2 000 мм < 2 393 мм): ~384 шт. (~25,9 м³ / ~12,3 т)", "4 яруса: ~792 шт. (~25,3 т; 5 ярусов превышают ~28,5 т)"],
-              ["Горизонтальные (110–150 см³)", "455 × 335 × 320 мм", "0,04878 м³", "2,44 м³ (~1,10 т по ~22 кг брутто на 110; 23 кг модели ~24,5 кг брутто)", "4,88 м³ (~2,20 т)", "5 ярусов (1 600 мм): ~425 шт. (~20,7 м³ / ~9,4 т)", "5 ярусов: ~875 шт. (~42,7 м³ / ~19,3 т)"],
-              ["HW Водяные (HW200–350)", "425 × 385 × 530 мм", "0,08672 м³", "4,34 м³ (~2,00 т по HW300 ~40 кг брутто; нетто 38–40,4 кг, HW350 ≥ 41,5 кг)", "8,67 м³ (~4,00 т)", "4 яруса (2 120 мм): ~300–312 шт. (~26–27 м³ / ~12–12,5 т)", "4 яруса: ~620–672 шт. (~24,8–26,9 т; 5 ярусов 2 650 мм > проёма 2 585 мм)"]
+              [
+                "CG Воздушные (CG125–200)",
+                "380 × 355 × 500 мм",
+                "0,06745 м³",
+                "3,37 м³ (~1,60 т по ~32 кг брутто; нетто 31–32 кг)",
+                "6,75 м³ (~3,20 т)",
+                "4 яруса (2 000 мм < 2 393 мм): ~384 шт. (~25,9 м³ / ~12,3 т)",
+                "4 яруса: ~792 шт. (~25,3 т; 5 ярусов превышают ~28,5 т)"
+              ],
+              [
+                "Горизонтальные (110–150 см³)",
+                "455 × 335 × 320 мм",
+                "0,04878 м³",
+                "2,44 м³ (~1,10 т по ~22 кг брутто на 110; 23 кг модели ~24,5 кг брутто)",
+                "4,88 м³ (~2,20 т)",
+                "5 ярусов (1 600 мм): ~425 шт. (~20,7 м³ / ~9,4 т)",
+                "5 ярусов: ~875 шт. (~42,7 м³ / ~19,3 т)"
+              ],
+              [
+                "HW Водяные (HW200–350)",
+                "425 × 385 × 530 мм",
+                "0,08672 м³",
+                "4,34 м³ (~2,00 т по HW300 ~40 кг брутто; нетто 38–40,4 кг, HW350 ≥ 41,5 кг)",
+                "8,67 м³ (~4,00 т)",
+                "4 яруса (2 120 мм): ~300–312 шт. (~26–27 м³ / ~12–12,5 т)",
+                "4 яруса: ~620–672 шт. (~24,8–26,9 т; 5 ярусов 2 650 мм > проёма 2 585 мм)"
+              ]
             ]
           },
           "bullets": [
@@ -481,7 +689,7 @@
       "regionalFieldBox": {
         "title": "Таможня РФ / СНГ и условия отгрузки FOB Гуанчжоу",
         "items": [
-          "Стандартный MOQ — <strong>50 комплектных моторов</strong> в любом миксе с запчастями, срок готовности ~<strong>10 рабочих дней FOB Гуанчжоу</strong> после 100 % холодной/горячей стендовой обкатки.",
+          "Стандартный MOQ — <strong>50 комплектных моторов</strong> в любом миксе с запчастями, срок готовности ~<strong>10 рабочих дней FOB Гуанчжоу</strong> после 100 % холодной/горячей стендовых испытаний.",
           "Передаём инвойс, детальный упаковочный лист (раздельно нетто и брутто по коробам) и полный реестр выбитых серийных номеров картера для оформления в РФ, Казахстане и Узбекистане."
         ]
       },
@@ -489,7 +697,7 @@
       "faqs": [
         {
           "q": "Можно ли скомбинировать двигатели с запчастями в LCL при MOQ 50 штук?",
-          "a": "Да. Собрав минимум 50 комплектных моторов разных серий (CG, CB, горизонтальные, HW или аналоги Bajaj/TVS), можно догрузить 2–4 м³ и более запчастей в ту же отгрузку FOB Гуанчжоу."
+          "a": "Да. Собрав минимум 50 комплектных моторов разных серий (CG, CB, горизонтальные, HW или аналоги Bajaj/TVS), можно догрузить 2–4 м³ и более запчастей в ту же отгрузку FOB Гуанчжоу (включая подготовку под ж/д и автодоставку сборных грузов)."
         },
         {
           "q": "Почему CG125–200 и HW200–350 ставят максимум в 4 яруса?",
@@ -508,12 +716,24 @@
         "title": "Получить расчёт загрузки 20GP / 40HQ и инвойс FOB Гуанчжоу",
         "body": "Пришлите список моторов, подборку запчастей, формат отправки (LCL / 20GP / 40HQ) и город или порт назначения.",
         "primaryBtn": "Запросить расчёт загрузки",
-        "secondaryBtn": "Центр доказательств"
+        "secondaryBtn": "Качество и документы"
       },
       "relatedCards": [
-        { "title": "Габариты экспортной тары и комплектация MOQ 50", "desc": "Разделение веса нетто и брутто и проверка опций в PI.", "href": "{packaging}" },
-        { "title": "Обгонная муфта стартера HW300: 20 vs 16 роликов", "desc": "Что положить в контейнер без ошибок по шлицам и посадочным.", "href": "{clutch}" },
-        { "title": "Каталог запчастей HW200–HW350 (~80 % общих узлов)", "desc": "Заполните свободные 10–12 м³ в 20GP востребованными комплектами.", "href": "{hw-series}" }
+        {
+          "title": "Габариты экспортной тары и комплектация MOQ 50",
+          "desc": "Разделение веса нетто и брутто и проверка опций в PI.",
+          "href": "{packaging}"
+        },
+        {
+          "title": "Обгонная муфта стартера HW300: 20 vs 16 роликов",
+          "desc": "Что положить в контейнер без ошибок по шлицам и посадочным.",
+          "href": "{clutch}"
+        },
+        {
+          "title": "Каталог запчастей HW200–HW350 (~80 % общих узлов)",
+          "desc": "Заполните свободные 10–12 м³ в 20GP востребованными комплектами.",
+          "href": "{hw-series}"
+        }
       ]
     },
     "ar": {
@@ -530,11 +750,43 @@
             "الأرقام التالية محسوبة مباشرة من أبعاد الكراتين المعتمدة لسلسلة <a href=\"{cg}\">محركات <bdi dir=\"ltr\">CG / HW</bdi></a> و<a href=\"{horizontal}\">المحركات الأفقية</a> (راجع أيضاً <a href=\"{packaging}\">دليل أبعاد التعبئة وطلب <bdi dir=\"ltr\">MOQ 50</bdi></a>):"
           ],
           "table": {
-            "headers": ["فئة المحرك", "مقاس الكرتون (<bdi dir=\"ltr\">L × W × H</bdi>)", "حجم الوحدة (<bdi dir=\"ltr\">CBM</bdi>)", "شحن <bdi dir=\"ltr\">50</bdi> وحدة (<bdi dir=\"ltr\">LCL</bdi>)", "شحن <bdi dir=\"ltr\">100</bdi> وحدة (<bdi dir=\"ltr\">LCL</bdi>)", "سعة <bdi dir=\"ltr\">20GP</bdi> الرأسية", "سعة <bdi dir=\"ltr\">40HQ</bdi> الرأسية"],
+            "headers": [
+              "فئة المحرك",
+              "مقاس الكرتون (<bdi dir=\"ltr\">L × W × H</bdi>)",
+              "حجم الوحدة (<bdi dir=\"ltr\">CBM</bdi>)",
+              "شحن <bdi dir=\"ltr\">50</bdi> وحدة (<bdi dir=\"ltr\">LCL</bdi>)",
+              "شحن <bdi dir=\"ltr\">100</bdi> وحدة (<bdi dir=\"ltr\">LCL</bdi>)",
+              "سعة <bdi dir=\"ltr\">20GP</bdi> الرأسية",
+              "سعة <bdi dir=\"ltr\">40HQ</bdi> الرأسية"
+            ],
             "rows": [
-              ["<bdi dir=\"ltr\">CG</bdi> تبريد هواء (<bdi dir=\"ltr\">CG125–200</bdi>)", "<bdi dir=\"ltr\">380 × 355 × 500 mm</bdi>", "<bdi dir=\"ltr\">0.06745 m³</bdi>", "<bdi dir=\"ltr\">3.37 m³</bdi> (<bdi dir=\"ltr\">~1.60 t</bdi> بوزن إجمالي مرجعي <bdi dir=\"ltr\">~32 kg</bdi>؛ صافي <bdi dir=\"ltr\">31–32 kg</bdi>)", "<bdi dir=\"ltr\">6.75 m³ (~3.20 t)</bdi>", "4 طبقات (<bdi dir=\"ltr\">2,000 mm &lt; 2,393 mm</bdi>): <bdi dir=\"ltr\">~384</bdi> وحدة (<bdi dir=\"ltr\">~25.9 m³ / ~12.3 t</bdi>)", "4 طبقات: <bdi dir=\"ltr\">~792</bdi> وحدة (<bdi dir=\"ltr\">~25.3 t</bdi>؛ 5 طبقات تتجاوز سقف <bdi dir=\"ltr\">~28.5 t</bdi>)"],
-              ["محركات أفقية (<bdi dir=\"ltr\">110–150cc</bdi>)", "<bdi dir=\"ltr\">455 × 335 × 320 mm</bdi>", "<bdi dir=\"ltr\">0.04878 m³</bdi>", "<bdi dir=\"ltr\">2.44 m³</bdi> (<bdi dir=\"ltr\">~1.10 t</bdi> بمرجعي <bdi dir=\"ltr\">~22 kg</bdi> لطراز 110؛ وطرازات <bdi dir=\"ltr\">23 kg</bdi> صافي بمرجعي <bdi dir=\"ltr\">~24.5 kg</bdi>)", "<bdi dir=\"ltr\">4.88 m³ (~2.20 t)</bdi>", "5 طبقات (<bdi dir=\"ltr\">1,600 mm</bdi>): <bdi dir=\"ltr\">~425</bdi> وحدة (<bdi dir=\"ltr\">~20.7 m³ / ~9.4 t</bdi>)", "5 طبقات: <bdi dir=\"ltr\">~875</bdi> وحدة (<bdi dir=\"ltr\">~42.7 m³ / ~19.3 t</bdi>)"],
-              ["<bdi dir=\"ltr\">HW</bdi> تبريد مياه (<bdi dir=\"ltr\">HW200–350</bdi>)", "<bdi dir=\"ltr\">425 × 385 × 530 mm</bdi>", "<bdi dir=\"ltr\">0.08672 m³</bdi>", "<bdi dir=\"ltr\">4.34 m³</bdi> (<bdi dir=\"ltr\">~2.00 t</bdi> بمرجعي <bdi dir=\"ltr\">~40 kg</bdi> لـ <bdi dir=\"ltr\">HW300</bdi>؛ صافي <bdi dir=\"ltr\">38–40.4 kg</bdi>، و<bdi dir=\"ltr\">HW350 ≥ 41.5 kg</bdi> إجمالي)", "<bdi dir=\"ltr\">8.67 m³ (~4.00 t)</bdi>", "4 طبقات (<bdi dir=\"ltr\">2,120 mm</bdi>): <bdi dir=\"ltr\">~300–312</bdi> وحدة (<bdi dir=\"ltr\">~26–27 m³ / ~12–12.5 t</bdi>)", "4 طبقات: <bdi dir=\"ltr\">~620–672</bdi> وحدة (<bdi dir=\"ltr\">~24.8–26.9 t</bdi>؛ 5 طبقات <bdi dir=\"ltr\">2,650 mm &gt; 2,585 mm</bdi> باب الحاوية)"]
+              [
+                "<bdi dir=\"ltr\">CG</bdi> تبريد هواء (<bdi dir=\"ltr\">CG125–200</bdi>)",
+                "<bdi dir=\"ltr\">380 × 355 × 500 mm</bdi>",
+                "<bdi dir=\"ltr\">0.06745 m³</bdi>",
+                "<bdi dir=\"ltr\">3.37 m³</bdi> (<bdi dir=\"ltr\">~1.60 t</bdi> بوزن إجمالي مرجعي <bdi dir=\"ltr\">~32 kg</bdi>؛ صافي <bdi dir=\"ltr\">31–32 kg</bdi>)",
+                "<bdi dir=\"ltr\">6.75 m³ (~3.20 t)</bdi>",
+                "4 طبقات (<bdi dir=\"ltr\">2,000 mm &lt; 2,393 mm</bdi>): <bdi dir=\"ltr\">~384</bdi> وحدة (<bdi dir=\"ltr\">~25.9 m³ / ~12.3 t</bdi>)",
+                "4 طبقات: <bdi dir=\"ltr\">~792</bdi> وحدة (<bdi dir=\"ltr\">~25.3 t</bdi>؛ 5 طبقات تتجاوز سقف <bdi dir=\"ltr\">~28.5 t</bdi>)"
+              ],
+              [
+                "محركات أفقية (<bdi dir=\"ltr\">110–150cc</bdi>)",
+                "<bdi dir=\"ltr\">455 × 335 × 320 mm</bdi>",
+                "<bdi dir=\"ltr\">0.04878 m³</bdi>",
+                "<bdi dir=\"ltr\">2.44 m³</bdi> (<bdi dir=\"ltr\">~1.10 t</bdi> بمرجعي <bdi dir=\"ltr\">~22 kg</bdi> لطراز 110؛ وطرازات <bdi dir=\"ltr\">23 kg</bdi> صافي بمرجعي <bdi dir=\"ltr\">~24.5 kg</bdi>)",
+                "<bdi dir=\"ltr\">4.88 m³ (~2.20 t)</bdi>",
+                "5 طبقات (<bdi dir=\"ltr\">1,600 mm</bdi>): <bdi dir=\"ltr\">~425</bdi> وحدة (<bdi dir=\"ltr\">~20.7 m³ / ~9.4 t</bdi>)",
+                "5 طبقات: <bdi dir=\"ltr\">~875</bdi> وحدة (<bdi dir=\"ltr\">~42.7 m³ / ~19.3 t</bdi>)"
+              ],
+              [
+                "<bdi dir=\"ltr\">HW</bdi> تبريد مياه (<bdi dir=\"ltr\">HW200–350</bdi>)",
+                "<bdi dir=\"ltr\">425 × 385 × 530 mm</bdi>",
+                "<bdi dir=\"ltr\">0.08672 m³</bdi>",
+                "<bdi dir=\"ltr\">4.34 m³</bdi> (<bdi dir=\"ltr\">~2.00 t</bdi> بمرجعي <bdi dir=\"ltr\">~40 kg</bdi> لـ <bdi dir=\"ltr\">HW300</bdi>؛ صافي <bdi dir=\"ltr\">38–40.4 kg</bdi>، و<bdi dir=\"ltr\">HW350 ≥ 41.5 kg</bdi> إجمالي)",
+                "<bdi dir=\"ltr\">8.67 m³ (~4.00 t)</bdi>",
+                "4 طبقات (<bdi dir=\"ltr\">2,120 mm</bdi>): <bdi dir=\"ltr\">~300–312</bdi> وحدة (<bdi dir=\"ltr\">~26–27 m³ / ~12–12.5 t</bdi>)",
+                "4 طبقات: <bdi dir=\"ltr\">~620–672</bdi> وحدة (<bdi dir=\"ltr\">~24.8–26.9 t</bdi>؛ 5 طبقات <bdi dir=\"ltr\">2,650 mm &gt; 2,585 mm</bdi> باب الحاوية)"
+              ]
             ]
           },
           "bullets": [
@@ -605,9 +857,21 @@
         "secondaryBtn": "مركز الأدلة"
       },
       "relatedCards": [
-        { "title": "أبعاد التعبئة القياسية ونطاق <bdi dir=\"ltr\">MOQ 50</bdi>", "desc": "تفاصيل الأوزان الصافية مقابل الإجمالية وبنود الفاتورة المبدئية.", "href": "{packaging}" },
-        { "title": "مقارنة فلام مارش <bdi dir=\"ltr\">20</bdi> بليه مقابل <bdi dir=\"ltr\">16</bdi> بليه (<bdi dir=\"ltr\">HW300</bdi>)", "desc": "تشخيص تفويت المارش وضبط طلبية قطع الغيار المختلطة بدون أخطاء.", "href": "{clutch}" },
-        { "title": "كتالوج قطع غيار <bdi dir=\"ltr\">HW200–HW350</bdi>", "desc": "استثمر الفراغ المتبقي <bdi dir=\"ltr\">10–12 m³</bdi> بحاوية الـ 20 قدم.", "href": "{hw-series}" }
+        {
+          "title": "أبعاد التعبئة القياسية ونطاق <bdi dir=\"ltr\">MOQ 50</bdi>",
+          "desc": "تفاصيل الأوزان الصافية مقابل الإجمالية وبنود الفاتورة المبدئية.",
+          "href": "{packaging}"
+        },
+        {
+          "title": "مقارنة فلام مارش <bdi dir=\"ltr\">20</bdi> بليه مقابل <bdi dir=\"ltr\">16</bdi> بليه (<bdi dir=\"ltr\">HW300</bdi>)",
+          "desc": "تشخيص تفويت المارش وضبط طلبية قطع الغيار المختلطة بدون أخطاء.",
+          "href": "{clutch}"
+        },
+        {
+          "title": "كتالوج قطع غيار <bdi dir=\"ltr\">HW200–HW350</bdi>",
+          "desc": "استثمر الفراغ المتبقي <bdi dir=\"ltr\">10–12 m³</bdi> بحاوية الـ 20 قدم.",
+          "href": "{hw-series}"
+        }
       ]
     }
   }

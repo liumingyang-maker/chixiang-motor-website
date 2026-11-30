@@ -59,7 +59,8 @@ function renderChannels(l) {
     whatsapp: `<a data-contact-channel="whatsapp" href="${waText}" target="_blank" rel="noopener"><strong>${escapeHtml(l.channels.whatsapp)}</strong><span>+86 19008225410</span></a>`,
     phone: `<a data-contact-channel="phone" href="tel:+8619008225410"><strong>${escapeHtml(l.channels.phone)}</strong><span>+86 19008225410</span></a>`
   };
-  return l.channelOrder.map(channel => channelHtml[channel]).join('\n          ');
+  const youtubeHtml = `<a data-contact-channel="youtube" href="https://www.youtube.com/@chixiangmotor" target="_blank" rel="noopener noreferrer"><strong>${escapeHtml(l.channels.youtube || 'YouTube')}</strong><span>youtube.com/@chixiangmotor</span></a>`;
+  return [...l.channelOrder.map(channel => channelHtml[channel]), youtubeHtml].join('\n          ');
 }
 
 function renderCommercialTerms(l) {

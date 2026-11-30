@@ -214,7 +214,7 @@ const EXTRA_RELATED_TITLE = {
     'btv-hub': 'Catalogue complet Bajaj & TVS + tableaux OEM',
     'btv-bajaj': 'Pièces de rechange Bajaj Boxer & RE 4S',
     'cg150-air-cooled-engine': 'Moteur CG150 à refroidissement par air',
-    evidence: 'Centre de preuves · Contrôle 100 % au banc'
+    evidence: 'Qualité et certifications · Contrôle 100 % au banc'
   },
   es: {
     'btv-hub': 'Catálogo completo Bajaj & TVS y cruce OEM',
@@ -232,7 +232,7 @@ const EXTRA_RELATED_TITLE = {
     'btv-hub': 'Полный каталог Bajaj и TVS и сверка OEM',
     'btv-bajaj': 'Запчасти для Bajaj Boxer и RE 4S',
     'cg150-air-cooled-engine': 'Штанговый двигатель CG150 (воздушное)',
-    evidence: 'Центр доказательств · 100 % обкатка на стенде'
+    evidence: 'Качество и документы · 100 % стендовые испытания'
   },
   ar: {
     'btv-hub': 'الكتالوج الكامل لـ Bajaj و TVS وجدول OEM',
@@ -1089,7 +1089,7 @@ function detailPageHtml(catalog, product, lang) {
   const contactProc = isZh ? '联系采购' : (ui ? ui.contactProc : 'Contact Procurement');
   const termsLine = isZh
     ? '标准 MOQ：50 台（支持跨平台混批） · 标准交期：约 10 个工作日 · 贸易条款：FOB 广州（可协调中国其他主要港口） · 质保：到港后 60 天'
-    : (ui ? ui.termsLine : 'Standard MOQ: 50 Units (Mixed Models Supported) · Lead Time: ~10 Working Days · Export Term: FOB Guangzhou (Other Major Chinese Ports Available) · Warranty: 60 Days After Destination Port Arrival');
+    : (ui ? ui.termsLine : 'Standard MOQ: 50 Units (Mixed Models Supported) · Lead Time: ~10 Working Days · Export Term: FOB Guangzhou (Other Major Chinese Ports Available) · Warranty: Manufacturing-defect warranty per formal sales contract / Proforma Invoice (verified via serial no. + photo/video: next-order parts, credit note, or negotiated courier)');
   const disclaimerLine = isZh
     ? '说明：Bajaj®、TVS® 品牌与车型名称仅用于原厂适配参考。Chixiang Motor 供应独立售后替换发动机与核心零部件。'
     : (ui ? ui.disclaimer : 'Note: Brand and model names (Bajaj®, TVS®) are referenced solely for OEM fitment compatibility. Chixiang Motor supplies independent aftermarket replacement engines and components.');
@@ -1144,7 +1144,7 @@ function detailPageHtml(catalog, product, lang) {
         <div class="footer-col"><h4>${isZh ? '产品' : 'Quick Links'}</h4><a href="${home}">${homeLabel}</a><br><a href="${productsCrumb}">${productsCrumbLabel}</a><br><a href="${hub}">${hubLabel}</a><br><a href="${contact}">${isZh ? '联系我们' : 'Contact'}</a></div>
         <div class="footer-col"><h4>${isZh ? '联系' : 'Contact'}</h4><p>${isZh ? '电话/微信: +86 19008225410<br>邮箱: chixiangmotor@163.com' : 'Tel/WhatsApp: +86 19008225410<br>Email: chixiangmotor@163.com'}</p></div>
       </div>
-      <div class="footer-bottom"><span>&copy; 2026 ${isZh ? '重庆驰翔摩托车制造有限公司 (CHIXIANG MOTOR)' : 'Chongqing Chixiang Motorcycle Manufacturing Co., Ltd. (CHIXIANG MOTOR) &middot; Export documentation and logistics are executed through Chixiang\'s designated export division.'}</span></div>
+      <div class="footer-bottom"><span>&copy; 2026 ${isZh ? '重庆驰翔摩托车制造有限公司 (CHIXIANG MOTOR)' : 'Chongqing Chixiang Motorcycle Manufacturing Co., Ltd. (CHIXIANG MOTOR) &middot; Export documentation and delivery terms are governed by the formal sales contract / Proforma Invoice.'}</span></div>
     </div>
   </footer>
   <script src="/js/main.js" defer></script>

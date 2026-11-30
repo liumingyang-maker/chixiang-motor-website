@@ -119,14 +119,14 @@ ${JSON.stringify({ '@context': 'https://schema.org', '@graph': [orgSchemaNode()]
 const CORE_UI = {
   fr: {
     bcHome: 'Accueil', bcProducts: 'Produits', bcAbout: "L'usine", bcNews: 'Guides',
-    homeEvidenceBtn: 'Consulter le Centre de preuves & essais',
+    homeEvidenceBtn: 'Qualité, banc d’essai & certifications',
     homeGuidesBtn: "Guides d'importation Afrique", productsCtaTitle: 'Préparez votre liste de conteneur mixte dès 50 unités',
     productsCtaBody: 'Combinez moteurs complets CG, CB, horizontaux Cub/Jakarta, HW300 à eau et moteurs/pièces adaptables Bajaj & TVS sous terme FOB Guangzhou.',
     productsCtaQuote: 'Demander un devis export',
     aboutSubheading: "Un seul fabricant responsable, de l'usinage au banc d'essai",
     aboutSubbody: "CHIXIANG MOTOR (Chongqing Chixiang Motorcycle Manufacturing Co., Ltd.) réunit une expérience moteur depuis 2003 et un site industriel dédié à Chongqing depuis 2007. Nos équipes préparent les moteurs complets et pièces de rechange pour importateurs, assembleurs et grossistes en Afrique de l'Ouest et Centrale, Amérique latine et Asie centrale.",
     aboutImgAlt: "Atelier d'assemblage CHIXIANG MOTOR à Chongqing",
-    aboutEvidenceBtn: 'Voir le Centre de preuves', aboutContactBtn: "Contacter l'équipe export"
+    aboutEvidenceBtn: 'Qualité et certifications', aboutContactBtn: "Contacter l'équipe export"
   },
   es: {
     bcHome: 'Inicio', bcProducts: 'Productos', bcAbout: 'Nosotros', bcNews: 'Guías',
@@ -152,14 +152,14 @@ const CORE_UI = {
   },
   ru: {
     bcHome: 'Главная', bcProducts: 'Продукция', bcAbout: 'О заводе', bcNews: 'Руководства',
-    homeEvidenceBtn: 'Открыть Центр доказательств',
+    homeEvidenceBtn: 'Качество и документы завода',
     homeGuidesBtn: 'Гиды для импортёров РФ и СНГ', productsCtaTitle: 'Сформируйте смешанный контейнер от 50 моторов',
     productsCtaBody: 'Комбинируйте штанговые CG, цепные CB OHC, горизонтальные моторы Альфа/Дельта/питбайк, водяные HW300 и аналоги Bajaj & TVS на условиях FOB Гуанчжоу.',
     productsCtaQuote: 'Запросить расчёт FOB Гуанчжоу',
-    aboutSubheading: 'Единый завод-изготовитель от литья картера до 100 % обкатки',
+    aboutSubheading: 'Единый завод-изготовитель: от литья картера до 100 % стендовых испытаний',
     aboutSubbody: 'CHIXIANG MOTOR (Chongqing Chixiang Motorcycle Manufacturing Co., Ltd.) — производство двигателей в Чунцине с опытом работы в отрасли с 2003 года (юрлицо зарегистрировано в 2007 году) для оптовых поставок в Россию, Казахстан, Узбекистан и страны СНГ.',
     aboutImgAlt: 'Сборочная линия CHIXIANG MOTOR в Чунцине',
-    aboutEvidenceBtn: 'Открыть Центр доказательств', aboutContactBtn: 'Связаться с отделом экспорта'
+    aboutEvidenceBtn: 'Качество и документы', aboutContactBtn: 'Связаться с отделом экспорта'
   },
   ar: {
     bcHome: 'الرئيسية', bcProducts: 'المنتجات', bcAbout: 'عن المصنع', bcNews: 'الأدلة',
@@ -406,6 +406,7 @@ ${renderNavbar(lang, 'about', 'about', quoteHref)}
             <div class="cta-actions" style="justify-content:flex-start;margin-top:1.25rem;">
               <a href="${rolePath('evidence', lang)}" class="btn btn-primary">${escapeHtml(ui.aboutEvidenceBtn)}</a>
               <a href="${quoteHref}" class="btn btn-accent">${escapeHtml(ui.aboutContactBtn)}</a>
+              <a href="https://www.youtube.com/@chixiangmotor" class="btn btn-outline" target="_blank" rel="noopener noreferrer">YouTube @chixiangmotor</a>
             </div>
           </div>
         </div>
@@ -583,8 +584,17 @@ function renderEvidencePage(lang) {
   }).join('\n');
 
   const recIds = ['ev-gxq-2024', 'ev-mopei-2023', 'ev-patent-cn221406869u', 'ev-official-channels'];
+  const linkifyChannel = (text) => {
+    const escaped = escapeHtml(text);
+    return escaped
+      .replace(/https:\/\/chixiangmotor\.com\/?/, '<a href="https://chixiangmotor.com/">https://chixiangmotor.com/</a>')
+      .replace(/youtube\.com\/@chixiangmotor/, '<a href="https://www.youtube.com/@chixiangmotor" target="_blank" rel="noopener noreferrer">youtube.com/@chixiangmotor</a>')
+      .replace(/linkedin\.com\/company\/chixiang-motor\/?/, '<a href="https://www.linkedin.com/company/chixiang-motor/" target="_blank" rel="noopener noreferrer">linkedin.com/company/chixiang-motor</a>')
+      .replace(/shop7p518ep539950\.1688\.com/, '<a href="https://shop7p518ep539950.1688.com/" target="_blank" rel="noopener noreferrer">shop7p518ep539950.1688.com</a>')
+      .replace(/patents\.google\.com\/patent\/CN221435312U\/en/, '<a href="https://patents.google.com/patent/CN221435312U/en" target="_blank" rel="noopener noreferrer">patents.google.com/patent/CN221435312U/en</a>');
+  };
   const recHtml = d.records.map(([t, bullets, url, linkText], i) => {
-    const lis = bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('\n            ');
+    const lis = bullets.map((b) => `<li>${linkifyChannel(b)}</li>`).join('\n            ');
     const linkPart = url
       ? `<p style="margin-top:.75rem;"><a href="${escapeAttr(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(linkText)}</a></p>`
       : `<p style="margin-top:.75rem;color:var(--text-secondary);font-size:0.92rem;">${escapeHtml(linkText)}</p>`;
