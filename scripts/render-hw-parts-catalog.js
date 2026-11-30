@@ -520,7 +520,7 @@ ${assemblyBlocks}
     <section class="cta-section"><div class="container">
       <h2>${escapeHtml(isEn ? 'Need a verified HW parts BOM or mixed container quote?' : loc.ctaBottomTitle)}</h2>
       <p style="color:var(--text-secondary);max-width:650px;margin:0 auto;line-height:1.7;">${escapeHtml(isEn ? 'Share your HW engine model, part list or photos, and destination port. Mixed loading with complete HW200–HW350 or CG air/water-cooled engines is supported.' : loc.ctaBottomDesc)}</p>
-      <div class="cta-actions"><a href="${escapeAttr(quoteHref)}" class="btn btn-accent btn-lg">${escapeHtml(isEn ? 'Send Parts Inquiry' : loc.ctaSend)}</a><a href="${rolePath('parts', lang)}" class="btn btn-primary btn-lg">${escapeHtml(isEn ? 'Back to All Engine Parts' : loc.ctaBack)}</a></div>
+      <div class="cta-actions"><a href="${escapeAttr(quoteHref)}" class="btn btn-accent btn-lg">${escapeHtml(isEn ? 'Send Parts Inquiry' : loc.ctaSend)}</a><a href="/${lang}/hw300-20-roller-vs-16-roller-starter-clutch" class="btn btn-outline btn-lg">${escapeHtml(({ en: '20-Roller Starter Clutch Guide', fr: 'Guide roue libre à 20 galets', es: 'Guía embrague 20 rodillos', pt: 'Guia placa 20 roletes', ru: 'Гид: муфта 20 роликов', ar: 'دليل كلاتش 20 بليه' })[lang] || '20-Roller Starter Clutch Guide')}</a><a href="${rolePath('parts', lang)}" class="btn btn-primary btn-lg">${escapeHtml(isEn ? 'Back to All Engine Parts' : loc.ctaBack)}</a></div>
     </div></section>
   </main>
 ${renderFooter(lang, waUrl, quoteHref, ['/js/btv-catalog-basket.js'])}

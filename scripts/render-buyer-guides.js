@@ -37,12 +37,23 @@ const checkOnly = process.argv.includes('--check');
 const TODAY = '2026-11-23';
 
 const GUIDE_UI = {
-  fr: { bcHome: 'Accueil', bcNews: 'Guides', ctaQuoteSuffix: 'Demander un devis' },
-  es: { bcHome: 'Inicio', bcNews: 'Guías', ctaQuoteSuffix: 'Solicitar cotización' },
-  pt: { bcHome: 'Início', bcNews: 'Guias', ctaQuoteSuffix: 'Solicitar cotação' },
-  ru: { bcHome: 'Главная', bcNews: 'Руководства', ctaQuoteSuffix: 'Запросить расчёт' },
-  ar: { bcHome: 'الرئيسية', bcNews: 'الأدلة', ctaQuoteSuffix: 'اطلب عرض سعر' }
+  en: { bcHome: 'Home', bcNews: 'News', ctaQuoteSuffix: 'Get a Quote', readMore: 'Related Engineering & Logistics Guides' },
+  fr: { bcHome: 'Accueil', bcNews: 'Guides', ctaQuoteSuffix: 'Demander un devis', readMore: 'Guides techniques associés' },
+  es: { bcHome: 'Inicio', bcNews: 'Guías', ctaQuoteSuffix: 'Solicitar cotización', readMore: 'Guías técnicas relacionadas' },
+  pt: { bcHome: 'Início', bcNews: 'Guias', ctaQuoteSuffix: 'Solicitar cotação', readMore: 'Guias técnicos relacionados' },
+  ru: { bcHome: 'Главная', bcNews: 'Руководства', ctaQuoteSuffix: 'Запросить расчёт', readMore: 'Связанные руководства' },
+  ar: { bcHome: 'الرئيسية', bcNews: 'الأدلة', ctaQuoteSuffix: 'اطلب عرض سعر', readMore: 'أدلة هندسية وتجارية ذات صلة' }
 };
+
+function stripBdi(str) {
+  return String(str ?? '').replace(/<\/?bdi\b[^>]*>/gi, '');
+}
+
+function escapeTextAllowBdi(str) {
+  return escapeHtml(String(str ?? ''))
+    .replace(/&lt;bdi dir=&quot;ltr&quot;&gt;([\s\S]*?)&lt;\/bdi&gt;/g, '<bdi dir="ltr">$1</bdi>')
+    .replace(/&lt;strong&gt;([\s\S]*?)&lt;\/strong&gt;/g, '<strong>$1</strong>');
+}
 
 function expandLinks(htmlFragment, lang) {
   return String(htmlFragment || '').replace(/\{([a-z0-9-]+)\}/g, (full, key) => {
@@ -55,7 +66,10 @@ function expandLinks(htmlFragment, lang) {
       ct100: 'bajaj-boxer-ct100-bm100-complete-engine',
       re4s: 'bajaj-re-4s-200-complete-engine',
       hlx150: 'tvs-hlx-150-complete-engine',
-      king200: 'tvs-king-200-complete-engine'
+      king200: 'tvs-king-200-complete-engine',
+      loading: '20gp-40hq-motorcycle-engine-container-loading-guide',
+      clutch: 'hw300-20-roller-vs-16-roller-starter-clutch',
+      packaging: 'motorcycle-engine-export-packaging-moq-50-mixed-loading-guide'
     };
     const role = aliases[key] || key;
     return ROUTE_GROUPS[role] ? rolePath(role, lang) : full;
@@ -100,11 +114,11 @@ function renderGuideHtml(guide, lang) {
 
   const articleImages = (guide.figures || []).map((f, idx) => imgSeo.imageObjectNode(f.src, lang, {
     representativeOfPage: idx === 0,
-    alt: (f.alt && (f.alt[lang] || f.alt.en)) || loc.h1,
-    caption: (f.caption && (f.caption[lang] || f.caption.en)) || (f.alt && (f.alt[lang] || f.alt.en)) || loc.h1
+    alt: stripBdi((f.alt && (f.alt[lang] || f.alt.en)) || loc.h1),
+    caption: stripBdi((f.caption && (f.caption[lang] || f.caption.en)) || (f.alt && (f.alt[lang] || f.alt.en)) || loc.h1)
   }));
   if (!articleImages.length) {
-    articleImages.push(imgSeo.imageObjectNode(guide.ogImage, lang, { representativeOfPage: true, name: loc.h1 }));
+    articleImages.push(imgSeo.imageObjectNode(guide.ogImage, lang, { representativeOfPage: true, name: stripBdi(loc.h1) }));
   }
 
   const articleLd = {
@@ -114,8 +128,8 @@ function renderGuideHtml(guide, lang) {
       {
         '@type': ['Article', 'TechArticle'],
         '@id': `${canonical}#article`,
-        headline: loc.h1,
-        description: loc.description,
+        headline: stripBdi(loc.h1),
+        description: stripBdi(loc.description),
         image: articleImages,
         inLanguage: lang,
         author: { '@id': `${ORIGIN}/#organization` },
@@ -134,8 +148,8 @@ function renderGuideHtml(guide, lang) {
       '@type': 'FAQPage',
       mainEntity: loc.faqs.map((item) => ({
         '@type': 'Question',
-        name: item.q,
-        acceptedAnswer: { '@type': 'Answer', text: item.a }
+        name: stripBdi(item.q),
+        acceptedAnswer: { '@type': 'Answer', text: stripBdi(item.a) }
       }))
     }, null, 2)}\n  </script>`
     : '';
@@ -150,15 +164,15 @@ function renderGuideHtml(guide, lang) {
 
   const sectionsHtml = (loc.sections || []).map((sec) => {
     const parts = [];
-    parts.push(`        <h2 style="font-size:1.5rem;margin-top:2.25rem;margin-bottom:1rem;">${escapeHtml(sec.heading)}</h2>`);
+    parts.push(`        <h2 style="font-size:1.5rem;margin-top:2.25rem;margin-bottom:1rem;">${escapeTextAllowBdi(sec.heading)}</h2>`);
     for (const p of sec.paragraphs || []) {
       parts.push(`        <p>${expandLinks(p, lang)}</p>`);
     }
     if (sec.table && sec.table.headers && sec.table.rows) {
-      const ths = sec.table.headers.map((h) => `<th>${escapeHtml(h)}</th>`).join('');
+      const ths = sec.table.headers.map((h) => `<th>${escapeTextAllowBdi(h)}</th>`).join('');
       const trs = sec.table.rows.map((row) => {
         const [first, ...rest] = row;
-        return `              <tr><th scope="row">${escapeHtml(first)}</th>${rest.map((c) => `<td>${escapeHtml(c)}</td>`).join('')}</tr>`;
+        return `              <tr><th scope="row">${escapeTextAllowBdi(first)}</th>${rest.map((c) => `<td>${escapeTextAllowBdi(c)}</td>`).join('')}</tr>`;
       }).join('\n');
       parts.push(`        <div class="responsive-table-wrap" tabindex="0" style="margin:1.5rem 0;">
           <table class="specs-table catalog-spec-table">
@@ -170,7 +184,7 @@ ${trs}
         </div>`);
     }
     for (const sub of sec.subheadings || []) {
-      if (sub.h3) parts.push(`        <h3 style="font-size:1.15rem;margin-top:1.5rem;margin-bottom:0.65rem;">${escapeHtml(sub.h3)}</h3>`);
+      if (sub.h3) parts.push(`        <h3 style="font-size:1.15rem;margin-top:1.5rem;margin-bottom:0.65rem;">${escapeTextAllowBdi(sub.h3)}</h3>`);
       if (sub.paragraphs) {
         for (const sp of sub.paragraphs) parts.push(`        <p>${expandLinks(sp, lang)}</p>`);
       }
@@ -186,7 +200,7 @@ ${trs}
 
   const regionalHtml = loc.regionalFieldBox
     ? `\n        <div style="margin:2rem 0;padding:1.35rem 1.5rem;background:var(--bg-secondary);border-radius:10px;border-${align === 'right' ? 'right' : 'left'}:4px solid var(--accent-red);">
-          <h2 style="font-size:1.2rem;margin:0 0 0.75rem;">${escapeHtml(loc.regionalFieldBox.title)}</h2>
+          <h2 style="font-size:1.2rem;margin:0 0 0.75rem;">${escapeTextAllowBdi(loc.regionalFieldBox.title)}</h2>
           <ul style="padding-${align === 'right' ? 'right' : 'left'}:1.25rem;margin:0;">
 ${loc.regionalFieldBox.items.map((item) => `            <li style="margin-bottom:0.45rem;">${expandLinks(item, lang)}</li>`).join('\n')}
           </ul>
@@ -194,17 +208,29 @@ ${loc.regionalFieldBox.items.map((item) => `            <li style="margin-bottom
     : '';
 
   const faqHtml = (loc.faqs || []).length
-    ? `\n        <h2 style="font-size:1.5rem;margin-top:2.25rem;margin-bottom:1rem;">${escapeHtml(loc.faqTitle || 'FAQ')}</h2>\n${loc.faqs.map((item, idx) => `        <h3 style="font-size:1.1rem;margin-top:1.25rem;margin-bottom:0.4rem;">${idx + 1}. ${escapeHtml(item.q)}</h3>\n        <p>${expandLinks(item.a, lang)}</p>`).join('\n')}`
+    ? `\n        <h2 style="font-size:1.5rem;margin-top:2.25rem;margin-bottom:1rem;">${escapeTextAllowBdi(loc.faqTitle || 'FAQ')}</h2>\n${loc.faqs.map((item, idx) => `        <h3 style="font-size:1.1rem;margin-top:1.25rem;margin-bottom:0.4rem;">${idx + 1}. ${escapeTextAllowBdi(item.q)}</h3>\n        <p>${expandLinks(item.a, lang)}</p>`).join('\n')}`
     : '';
 
   const ctaBoxHtml = loc.ctaCard
     ? `\n        <div style="margin-top:2.5rem;padding:1.75rem;background:var(--bg-card);border:1px solid var(--border-color);border-radius:12px;">
-          <h3 style="margin:0 0 0.65rem;">${escapeHtml(loc.ctaCard.title)}</h3>
+          <h3 style="margin:0 0 0.65rem;">${escapeTextAllowBdi(loc.ctaCard.title)}</h3>
           <p style="margin:0 0 1.25rem;color:var(--text-secondary);">${expandLinks(loc.ctaCard.body, lang)}</p>
           <div class="cta-actions" style="justify-content:flex-start;">
             <a href="${escapeAttr(quoteHref)}" class="btn btn-accent">${escapeHtml(loc.ctaCard.primaryBtn || ui.ctaQuoteSuffix)}</a>
             <a href="${escapeAttr(waUrl)}" class="btn btn-primary" target="_blank" rel="noopener">${escapeHtml(chrome.waLabel)}</a>
             <a href="${rolePath('evidence', lang)}" class="btn btn-outline">${escapeHtml(loc.ctaCard.secondaryBtn || chrome.nav.evidence)}</a>
+          </div>
+        </div>`
+    : '';
+
+  const relatedCardsHtml = (loc.relatedCards && loc.relatedCards.length)
+    ? `\n        <div style="margin-top:2.5rem;padding-top:1.75rem;border-top:1px solid var(--border-color);">
+          <h3 style="font-size:1.2rem;margin-bottom:1rem;">${escapeHtml(ui.readMore)}</h3>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;">
+${loc.relatedCards.map((rc) => `            <a href="${escapeAttr(expandLinks(rc.href, lang))}" style="background:var(--bg-card);border:1px solid var(--border-color);border-radius:10px;padding:1.15rem;text-decoration:none;color:inherit;display:block;">
+              <h4 style="font-size:1rem;margin:0 0 0.35rem;color:var(--text-primary);">${escapeTextAllowBdi(rc.title)}</h4>
+              <p style="font-size:0.9rem;margin:0;color:var(--text-secondary);">${escapeTextAllowBdi(rc.desc)}</p>
+            </a>`).join('\n')}
           </div>
         </div>`
     : '';
@@ -264,7 +290,7 @@ ${renderNavbar(lang, slug, 'news', quoteHref)}
 ${sectionsHtml}
 ${regionalHtml}
 ${faqHtml}
-${ctaBoxHtml}
+${ctaBoxHtml}${relatedCardsHtml}
         </article>
       </div>
     </section>
@@ -277,6 +303,9 @@ ${renderFooter(lang, waUrl, quoteHref)}
 }
 
 function syncEnglishGuidePage(guide) {
+  if (guide.locales && guide.locales.en) {
+    return renderGuideHtml(guide, 'en');
+  }
   const slug = guide.slug;
   const filePath = path.join(root, 'en', `${slug}.html`);
   const raw = fs.readFileSync(filePath, 'utf8');
@@ -355,7 +384,7 @@ function main() {
     const guide = JSON.parse(fs.readFileSync(path.join(guidesDir, gf), 'utf8'));
     const enNext = syncEnglishGuidePage(guide);
     const enAbs = path.join(root, 'en', `${guide.slug}.html`);
-    const enCur = fs.readFileSync(enAbs, 'utf8');
+    const enCur = fs.existsSync(enAbs) ? fs.readFileSync(enAbs, 'utf8') : '';
     if (enCur !== enNext) {
       changes.push(`en/${guide.slug}.html`);
       if (!checkOnly) fs.writeFileSync(enAbs, enNext, 'utf8');

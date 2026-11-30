@@ -58,7 +58,7 @@ function pageRole(page) {
   if (/\/(?:products)$/.test(page.pathname)) return 'products';
   if (/\/(?:contact|contacto|contato|kontakty)$/.test(page.pathname)) return 'contact';
   if (/\/news$/.test(page.pathname)) return 'news';
-  if (/^\/(?:en|fr|es|pt|ru|ar)\/(?:air-cooled-vs-water-cooled-motorcycle-engine|bajaj-tvs-replacement-engine-fitment-checklist|cg-pushrod-vs-cb-ohc-motorcycle-engine-comparison|chongqing-motorcycle-engine-factory-qa-dyno-testing-warranty|horizontal-motorcycle-engine-110cc-150cc-selection-guide|how-to-choose-motorcycle-engine-manufacturer-china|hw250-hw300-vs-cg250-water-cooled-cargo-tricycle-engine|motorcycle-engine-export-packaging-moq-50-mixed-loading-guide)$/.test(page.pathname)) return 'article';
+  if (/^\/(?:en|fr|es|pt|ru|ar)\/(?:air-cooled-vs-water-cooled-motorcycle-engine|bajaj-tvs-replacement-engine-fitment-checklist|cg-pushrod-vs-cb-ohc-motorcycle-engine-comparison|chongqing-motorcycle-engine-factory-qa-dyno-testing-warranty|horizontal-motorcycle-engine-110cc-150cc-selection-guide|how-to-choose-motorcycle-engine-manufacturer-china|hw250-hw300-vs-cg250-water-cooled-cargo-tricycle-engine|motorcycle-engine-export-packaging-moq-50-mixed-loading-guide|20gp-40hq-motorcycle-engine-container-loading-guide|hw300-20-roller-vs-16-roller-starter-clutch)$/.test(page.pathname)) return 'article';
   if (page.pathname === '/es/guia/que-es-un-motor-cg/') return 'article';
   if (/^\/(?:ru\/(?:russia|central-asia)|es\/(?:peru|colombia))\/$/.test(page.pathname)) return 'market';
   if (/^\/(?:en|fr|es|pt|ru|ar)\/engine-parts\/hw-series$/.test(page.pathname)) return 'hw-hub';
@@ -138,7 +138,7 @@ function breadcrumbUrls(node) {
 const expectedPublicBtvCount = (JSON.parse(read('data/bajaj-tvs-catalog.json')).products || []).filter(p => p && p.public === true).length;
 const expectedFlagshipHwCount = (JSON.parse(read('data/hw-parts-catalog.json')).parts || []).filter(p => p && p.is_flagship_page === true).length;
 const expectedFlagshipEngineCount = (JSON.parse(read('data/flagship-engines.json')).engines || []).filter(e => e && e.published === true).length;
-const expectedCanonicalTotal = 143 + 6 * expectedPublicBtvCount + expectedFlagshipHwCount + 6 * expectedFlagshipEngineCount;
+const expectedCanonicalTotal = 155 + 6 * expectedPublicBtvCount + expectedFlagshipHwCount + 6 * expectedFlagshipEngineCount;
 
 test('sitemap manifest contains exactly the expected canonical source pages', () => {
   const pages = sitemapPages();

@@ -40,20 +40,20 @@
             "Calculez votre fret et vos contraintes routières locales à partir des cotes vérifiées de notre <a href=\"{products}\">catalogue complet</a> et de la <a href=\"{cg}\">gamme CG / HW</a> :"
           ],
           "table": {
-            "headers": ["Série moteur", "Cylindrée", "Cotes caisse/carton (L × l × H)", "Volume dérivé", "Poids vérifié", "Format de colisage"],
+            "headers": ["Série moteur", "Cylindrée", "Cotes caisse/carton (L × l × H)", "Volume dérivé", "Poids net & brut de réf.", "Format de colisage"],
             "rows": [
-              ["CG Refroidi par air", "125–250 cc", "380 × 355 × 500 mm (carton)", "~0,067 m³", "31–32 kg net", "Carton individuel ou palette 12 unités"],
-              ["CG Refroidi par eau (CG150SB–CG250SB)", "150–250 cc", "425 × 385 × 530 mm (colis)", "~0,087 m³", "31,2–33 kg colis", "Carton individuel ou palette 12 unités"],
-              ["HW Eau Lourd (HW200–HW350)", "200–350 (classe)", "425 × 385 × 530 mm", "~0,087 m³", "38–40,4 kg net", "Carton individuel ou palette 12 unités"],
-              ["CB OHC Air (CB150–CB250)", "150–250 cc", "385 × 355 × 452 mm", "~0,062 m³", "29–31 kg net", "Carton individuel ou palette 12 unités"],
-              ["Horizontal CX152FMH-5B / -6", "110–125 (classe)", "477 × 395 × 280 mm", "~0,053 m³", "19 kg", "Carton individuel ou palette 12 unités"],
-              ["Horizontal CX152FMH-5B (130)", "Série 130", "450 × 280 × 277 mm", "~0,035 m³", "23 kg", "Carton individuel ou palette 12 unités"],
-              ["Horizontal CX1P56FMJ", "Classe 140 cc", "460 × 300 × 260 mm", "~0,036 m³", "21 kg", "Carton individuel ou palette 12 unités"],
-              ["Horizontal CX1P60FMJ", "Classe 150 cc", "435 × 285 × 235 mm", "~0,029 m³", "22 kg", "Carton individuel ou palette 12 unités"]
+              ["CG Refroidi par air", "125–250 cc", "380 × 355 × 500 mm (carton)", "~0,06745 m³", "Net 31–32 kg · Brut réf. ~32–33,5 kg", "Carton individuel ou palette 12 unités"],
+              ["CG Refroidi par eau (CG150SB–CG250SB)", "150–250 cc", "425 × 385 × 530 mm (carton)", "~0,08672 m³", "Colis 31,2–33 kg · Brut réf. ~32,5–34,5 kg", "Carton individuel ou palette 12 unités"],
+              ["HW Eau Lourd (HW200–HW350)", "200–350 (classe)", "425 × 385 × 530 mm (carton)", "~0,08672 m³", "Net 38–40,4 kg · Brut réf. ~39–41,8 kg (HW350 ≥ 41,5 kg)", "Carton individuel ou palette 12 unités"],
+              ["CB OHC Air (CB150–CB250)", "150–250 cc", "385 × 355 × 452 mm", "~0,06178 m³", "Net 29–31 kg · Brut réf. ~30,5–32,5 kg", "Carton individuel ou palette 12 unités"],
+              ["Horizontal CX152FMH-5B / -6", "110–125 (classe)", "455 × 335 × 320 mm (carton unifié)", "~0,04878 m³", "Net 19 kg · Brut réf. ~22 kg", "Carton individuel ou palette 12 unités"],
+              ["Horizontal CX152FMH-5B (130)", "Série 130", "455 × 335 × 320 mm (carton unifié)", "~0,04878 m³", "Net 23 kg · Brut réf. ~24,5 kg", "Carton individuel ou palette 12 unités"],
+              ["Horizontal CX1P56FMJ", "Classe 140 cc", "455 × 335 × 320 mm (carton unifié)", "~0,04878 m³", "Net 21 kg · Brut réf. ~22,5 kg", "Carton individuel ou palette 12 unités"],
+              ["Horizontal CX1P60FMJ", "Classe 150 cc", "455 × 335 × 320 mm (carton unifié)", "~0,04878 m³", "Net 22 kg · Brut réf. ~23,5 kg", "Carton individuel ou palette 12 unités"]
             ]
           },
           "bullets": [
-            "<strong>Calcul de conteneur sur BOM réel</strong> : Nous n'annonçons pas un chiffre unique fixe par 20GP/40HQ car le chargement varie entre cartons en vrac et palettes de 12 unités, le poids des HW300 (39 kg net), la hauteur mixte (235 vs 530 mm) et le volume de pièces détachées."
+            "<strong>Calcul de conteneur sur BOM réel</strong> : Voir notre <a href=\"{loading}\">guide LCL &amp; conteneur 20 pieds / 40HQ</a> pour le calcul complet en CBM (50/100 unités, limite de 4–5 niveaux et mix pièces détachées)."
           ]
         },
         {
@@ -130,20 +130,20 @@
             "Calcule flete marítimo y cubicaje sobre medidas reales de nuestro <a href=\"{products}\">catálogo completo</a> y la <a href=\"{cg}\">línea CG / HW</a>:"
           ],
           "table": {
-            "headers": ["Serie de motor", "Cilindrada", "Dimensiones de caja (L × A × H)", "Volumen aprox.", "Peso verificado", "Opciones de empaque"],
+            "headers": ["Serie de motor", "Cilindrada", "Dimensiones de caja (L × A × H)", "Volumen aprox.", "Peso neto y bruto ref.", "Opciones de empaque"],
             "rows": [
-              ["CG Enfriado por aire", "125–250 cc", "380 × 355 × 500 mm (cartón)", "~0.067 m³", "31–32 kg neto", "Caja individual o tarima de 12 unidades"],
-              ["CG Enfriado por agua", "150–250 cc", "425 × 385 × 530 mm (paq.)", "~0.087 m³", "31.2–33 kg paq.", "Caja individual o tarima de 12 unidades"],
-              ["HW Agua Pesado (HW200–HW350)", "200–350 (clase)", "425 × 385 × 530 mm", "~0.087 m³", "38–40.4 kg neto", "Caja individual o tarima de 12 unidades"],
-              ["CB OHC Aire (CB150–CB250)", "150–250 cc", "385 × 355 × 452 mm", "~0.062 m³", "29–31 kg neto", "Caja individual o tarima de 12 unidades"],
-              ["Horizontal CX152FMH-5B / -6", "110–125 (clase)", "477 × 395 × 280 mm", "~0.053 m³", "19 kg", "Caja individual o tarima de 12 unidades"],
-              ["Horizontal CX152FMH-5B (130)", "Serie 130", "450 × 280 × 277 mm", "~0.035 m³", "23 kg", "Caja individual o tarima de 12 unidades"],
-              ["Horizontal CX1P56FMJ", "Clase 140 cc", "460 × 300 × 260 mm", "~0.036 m³", "21 kg", "Caja individual o tarima de 12 unidades"],
-              ["Horizontal CX1P60FMJ", "Clase 150 cc", "435 × 285 × 235 mm", "~0.029 m³", "22 kg", "Caja individual o tarima de 12 unidades"]
+              ["CG Enfriado por aire", "125–250 cc", "380 × 355 × 500 mm (cartón)", "~0.06745 m³", "Neto 31–32 kg · Bruto ref. ~32–33.5 kg", "Caja individual o tarima de 12 unidades"],
+              ["CG Enfriado por agua", "150–250 cc", "425 × 385 × 530 mm (cartón)", "~0.08672 m³", "Paq. 31.2–33 kg · Bruto ref. ~32.5–34.5 kg", "Caja individual o tarima de 12 unidades"],
+              ["HW Agua Pesado (HW200–HW350)", "200–350 (clase)", "425 × 385 × 530 mm (cartón)", "~0.08672 m³", "Neto 38–40.4 kg · Bruto ref. ~39–41.8 kg (HW350 ≥ 41.5 kg)", "Caja individual o tarima de 12 unidades"],
+              ["CB OHC Aire (CB150–CB250)", "150–250 cc", "385 × 355 × 452 mm", "~0.06178 m³", "Neto 29–31 kg · Bruto ref. ~30.5–32.5 kg", "Caja individual o tarima de 12 unidades"],
+              ["Horizontal CX152FMH-5B / -6", "110–125 (clase)", "455 × 335 × 320 mm (caja unif.)", "~0.04878 m³", "Neto 19 kg · Bruto ref. ~22 kg", "Caja individual o tarima de 12 unidades"],
+              ["Horizontal CX152FMH-5B (130)", "Serie 130", "455 × 335 × 320 mm (caja unif.)", "~0.04878 m³", "Neto 23 kg · Bruto ref. ~24.5 kg", "Caja individual o tarima de 12 unidades"],
+              ["Horizontal CX1P56FMJ", "Clase 140 cc", "455 × 335 × 320 mm (caja unif.)", "~0.04878 m³", "Neto 21 kg · Bruto ref. ~22.5 kg", "Caja individual o tarima de 12 unidades"],
+              ["Horizontal CX1P60FMJ", "Clase 150 cc", "455 × 335 × 320 mm (caja unif.)", "~0.04878 m³", "Neto 22 kg · Bruto ref. ~23.5 kg", "Caja individual o tarima de 12 unidades"]
             ]
           },
           "bullets": [
-            "<strong>Cubicaje calculado sobre BOM real</strong>: Calculamos el total exacto por 20GP o 40HQ según proporción de cajas sueltas vs tarimas de 12 unidades, peso de HW300 (39 kg), repuestos adicionales y límite de peso en puerto destino."
+            "<strong>Cubicaje calculado sobre BOM real</strong>: Consulte nuestra <a href=\"{loading}\">guía de cubicaje LCL y contenedor 20GP / 40HQ</a> para tablas de 50/100 unidades, estiba vertical máxima y mezclas con repuestos."
           ]
         },
         {
@@ -219,20 +219,20 @@
             "Planeje o frete marítimo com base nas dimensões reais do nosso <a href=\"{products}\">catálogo completo</a> e da <a href=\"{cg}\">linha CG / HW</a>:"
           ],
           "table": {
-            "headers": ["Série", "Cilindrada", "Dimensões da caixa (C × L × A)", "Volume aprox.", "Peso verificado", "Formato de embalagem"],
+            "headers": ["Série", "Cilindrada", "Dimensões da caixa (C × L × A)", "Volume aprox.", "Peso líquido e bruto ref.", "Formato de embalagem"],
             "rows": [
-              ["CG Ar", "125–250 cc", "380 × 355 × 500 mm (caixa)", "~0,067 m³", "31–32 kg líquido", "Caixa individual ou palete 12 unid."],
-              ["CG Água", "150–250 cc", "425 × 385 × 530 mm (emb.)", "~0,087 m³", "31,2–33 kg emb.", "Caixa individual ou palete 12 unid."],
-              ["HW Água Pesado (HW200–HW350)", "200–350 (classe)", "425 × 385 × 530 mm", "~0,087 m³", "38–40,4 kg líquido", "Caixa individual ou palete 12 unid."],
-              ["CB OHC Ar (CB150–CB250)", "150–250 cc", "385 × 355 × 452 mm", "~0,062 m³", "29–31 kg líquido", "Caixa individual ou palete 12 unid."],
-              ["Horizontal CX152FMH-5B / -6", "110–125 (classe)", "477 × 395 × 280 mm", "~0,053 m³", "19 kg", "Caixa individual ou palete 12 unid."],
-              ["Horizontal CX152FMH-5B (130)", "Série 130", "450 × 280 × 277 mm", "~0,035 m³", "23 kg", "Caixa individual ou palete 12 unid."],
-              ["Horizontal CX1P56FMJ", "Classe 140 cc", "460 × 300 × 260 mm", "~0,036 m³", "21 kg", "Caixa individual ou palete 12 unid."],
-              ["Horizontal CX1P60FMJ", "Classe 150 cc", "435 × 285 × 235 mm", "~0,029 m³", "22 kg", "Caixa individual ou palete 12 unid."]
+              ["CG Ar", "125–250 cc", "380 × 355 × 500 mm (caixa)", "~0,06745 m³", "Líq. 31–32 kg · Bruto ref. ~32–33,5 kg", "Caixa individual ou palete 12 unid."],
+              ["CG Água", "150–250 cc", "425 × 385 × 530 mm (caixa)", "~0,08672 m³", "Emb. 31,2–33 kg · Bruto ref. ~32,5–34,5 kg", "Caixa individual ou palete 12 unid."],
+              ["HW Água Pesado (HW200–HW350)", "200–350 (classe)", "425 × 385 × 530 mm (caixa)", "~0,08672 m³", "Líq. 38–40,4 kg · Bruto ref. ~39–41,8 kg (HW350 ≥ 41,5 kg)", "Caixa individual ou palete 12 unid."],
+              ["CB OHC Ar (CB150–CB250)", "150–250 cc", "385 × 355 × 452 mm", "~0,06178 m³", "Líq. 29–31 kg · Bruto ref. ~30,5–32,5 kg", "Caixa individual ou palete 12 unid."],
+              ["Horizontal CX152FMH-5B / -6", "110–125 (classe)", "455 × 335 × 320 mm (caixa unif.)", "~0,04878 m³", "Líq. 19 kg · Bruto ref. ~22 kg", "Caixa individual ou palete 12 unid."],
+              ["Horizontal CX152FMH-5B (130)", "Série 130", "455 × 335 × 320 mm (caixa unif.)", "~0,04878 m³", "Líq. 23 kg · Bruto ref. ~24,5 kg", "Caixa individual ou palete 12 unid."],
+              ["Horizontal CX1P56FMJ", "Classe 140 cc", "455 × 335 × 320 mm (caixa unif.)", "~0,04878 m³", "Líq. 21 kg · Bruto ref. ~22,5 kg", "Caixa individual ou palete 12 unid."],
+              ["Horizontal CX1P60FMJ", "Classe 150 cc", "455 × 335 × 320 mm (caixa unif.)", "~0,04878 m³", "Líq. 22 kg · Bruto ref. ~23,5 kg", "Caixa individual ou palete 12 unid."]
             ]
           },
           "bullets": [
-            "<strong>Plano de carga calculado por BOM</strong>: Calculamos a ocupação exata de 20GP/40HQ conforme opção caixas vs paletes de 12 unidades, mistura de motores e peso das peças extras."
+            "<strong>Plano de carga calculado por BOM</strong>: Confira nosso <a href=\"{loading}\">guia LCL &amp; contêiner 20GP / 40HQ</a> com volumes de 50/100 motores, limite de camadas e mistura com peças de reposição."
           ]
         },
         {
@@ -308,20 +308,20 @@
             "Точные размеры и масса тары для расчёта логистики по всему <a href=\"{products}\">каталогу</a> и <a href=\"{cg}\">линейке CG / HW</a>:"
           ],
           "table": {
-            "headers": ["Серия двигателя", "Объём", "Размеры короба (Д × Ш × В)", "Расчётный объём", "Вес", "Формат упаковки"],
+            "headers": ["Серия двигателя", "Объём", "Размеры короба (Д × Ш × В)", "Расчётный объём", "Вес нетто и справочный брутто", "Формат упаковки"],
             "rows": [
-              ["CG Воздушный", "125–250 см³", "380 × 355 × 500 мм (короб)", "~0,067 м³", "31–32 кг нетто", "Короб или паллет 12 шт."],
-              ["CG Водяной (CG150SB–CG250SB)", "150–250 см³", "425 × 385 × 530 мм (уп.)", "~0,087 м³", "31,2–33 кг брутто", "Короб или паллет 12 шт."],
-              ["HW Вода Тяжёлая (HW200–HW350)", "200–350 (класс)", "425 × 385 × 530 мм", "~0,087 м³", "38–40,4 кг нетто", "Короб или паллет 12 шт."],
-              ["CB OHC Воздушный (CB150–CB250)", "150–250 см³", "385 × 355 × 452 мм", "~0,062 м³", "29–31 кг нетто", "Короб или паллет 12 шт."],
-              ["Горизонтальный CX152FMH-5B / -6", "110–125 (класс)", "477 × 395 × 280 мм", "~0,053 м³", "19 кг", "Короб или паллет 12 шт."],
-              ["Горизонтальный CX152FMH-5B (130)", "Серия 130", "450 × 280 × 277 мм", "~0,035 м³", "23 кг", "Короб или паллет 12 шт."],
-              ["Горизонтальный CX1P56FMJ", "Класс 140 см³", "460 × 300 × 260 мм", "~0,036 м³", "21 кг", "Короб или паллет 12 шт."],
-              ["Горизонтальный CX1P60FMJ", "Класс 150 см³", "435 × 285 × 235 мм", "~0,029 м³", "22 кг", "Короб или паллет 12 шт."]
+              ["CG Воздушный", "125–250 см³", "380 × 355 × 500 мм (короб)", "~0,06745 м³", "Нетто 31–32 кг · Брутто ~32–33,5 кг", "Короб или паллет 12 шт."],
+              ["CG Водяной (CG150SB–CG250SB)", "150–250 см³", "425 × 385 × 530 мм (короб)", "~0,08672 м³", "В уп. 31,2–33 кг · Брутто ~32,5–34,5 кг", "Короб или паллет 12 шт."],
+              ["HW Вода Тяжёлая (HW200–HW350)", "200–350 (класс)", "425 × 385 × 530 мм (короб)", "~0,08672 м³", "Нетто 38–40,4 кг · Брутто ~39–41,8 кг (HW350 ≥ 41,5 кг)", "Короб или паллет 12 шт."],
+              ["CB OHC Воздушный (CB150–CB250)", "150–250 см³", "385 × 355 × 452 мм", "~0,06178 м³", "Нетто 29–31 кг · Брутто ~30,5–32,5 кг", "Короб или паллет 12 шт."],
+              ["Горизонтальный CX152FMH-5B / -6", "110–125 (класс)", "455 × 335 × 320 мм (един. короб)", "~0,04878 м³", "Нетто 19 кг · Брутто ~22 кг", "Короб или паллет 12 шт."],
+              ["Горизонтальный CX152FMH-5B (130)", "Серия 130", "455 × 335 × 320 мм (един. короб)", "~0,04878 м³", "Нетто 23 кг · Брутто ~24,5 кг", "Короб или паллет 12 шт."],
+              ["Горизонтальный CX1P56FMJ", "Класс 140 см³", "455 × 335 × 320 мм (един. короб)", "~0,04878 м³", "Нетто 21 кг · Брутто ~22,5 кг", "Короб или паллет 12 шт."],
+              ["Горизонтальный CX1P60FMJ", "Класс 150 см³", "455 × 335 × 320 мм (един. короб)", "~0,04878 м³", "Нетто 22 кг · Брутто ~23,5 кг", "Короб или паллет 12 шт."]
             ]
           },
           "bullets": [
-            "<strong>Расчёт 20GP / 40HQ по спецификации BOM</strong>: Мы рассчитываем точную загрузку под ваш состав моделей, выбор коробов или паллет по 12 шт., объём запчастей и весовые ограничения маршрута."
+            "<strong>Расчёт 20GP / 40HQ по спецификации BOM</strong>: Смотрите наш подробный <a href=\"{loading}\">гид по загрузке LCL и контейнеров 20GP / 40HQ</a> (кубатура 50/100 шт., лимиты ярусов и микс с запчастями)."
           ]
         },
         {
@@ -397,20 +397,20 @@
             "احسب الشحن البحري وفق المقاسات الموثقة في <a href=\"{products}\">الكتالوج الكامل</a> و<a href=\"{cg}\">فئة CG / HW</a>:"
           ],
           "table": {
-            "headers": ["فئة المحرك", "السعة", "أبعاد الصندوق (طول × عرض × ارتفاع)", "الحجم التقريبي", "الوزن المعتمد", "خيار التعبئة"],
+            "headers": ["فئة المحرك", "السعة", "أبعاد الكرتون (طول × عرض × ارتفاع)", "الحجم التقريبي", "الوزن الصافي والإجمالي المرجعي", "خيار التعبئة"],
             "rows": [
-              ["CG تبريد هواء", "125–250 سي سي", "380 × 355 × 500 مم (كرتون)", "~0.067 م³", "31–32 كجم صافي", "كرتون منفرد أو طبلية 12 وحدة"],
-              ["CG تبريد ماء (CG150SB–CG250SB)", "150–250 سي سي", "425 × 385 × 530 مم (عبوة)", "~0.087 م³", "31.2–33 كجم عبوة", "كرتون منفرد أو طبلية 12 وحدة"],
-              ["HW تبريد ماء ثقيل (HW200–HW350)", "200–350 (فئة)", "425 × 385 × 530 مم", "~0.087 م³", "38–40.4 كجم صافي", "كرتون منفرد أو طبلية 12 وحدة"],
-              ["CB كاتينة (CB150–CB250)", "150–250 سي سي", "385 × 355 × 452 مم", "~0.062 م³", "29–31 كجم صافي", "كرتون منفرد أو طبلية 12 وحدة"],
-              ["أفقي CX152FMH-5B / -6", "110–125 (فئة)", "477 × 395 × 280 مم", "~0.053 م³", "19 كجم", "كرتون منفرد أو طبلية 12 وحدة"],
-              ["أفقي CX152FMH-5B (130)", "فئة 130", "450 × 280 × 277 مم", "~0.035 م³", "23 كجم", "كرتون منفرد أو طبلية 12 وحدة"],
-              ["أفقي CX1P56FMJ", "فئة 140", "460 × 300 × 260 مم", "~0.036 م³", "21 كجم", "كرتون منفرد أو طبلية 12 وحدة"],
-              ["أفقي CX1P60FMJ", "فئة 150", "435 × 285 × 235 مم", "~0.029 م³", "22 كجم", "كرتون منفرد أو طبلية 12 وحدة"]
+              ["CG تبريد هواء", "125–250 سي سي", "<bdi dir=\"ltr\">380 × 355 × 500 mm</bdi> (كرتون)", "<bdi dir=\"ltr\">~0.06745 m³</bdi>", "صافي <bdi dir=\"ltr\">31–32 kg</bdi> · إجمالي مرجعي <bdi dir=\"ltr\">~32–33.5 kg</bdi>", "كرتون منفرد أو طبلية 12 وحدة"],
+              ["CG تبريد ماء (CG150SB–CG250SB)", "150–250 سي سي", "<bdi dir=\"ltr\">425 × 385 × 530 mm</bdi> (كرتون)", "<bdi dir=\"ltr\">~0.08672 m³</bdi>", "عبوة <bdi dir=\"ltr\">31.2–33 kg</bdi> · إجمالي مرجعي <bdi dir=\"ltr\">~32.5–34.5 kg</bdi>", "كرتون منفرد أو طبلية 12 وحدة"],
+              ["HW تبريد ماء ثقيل (HW200–HW350)", "200–350 (فئة)", "<bdi dir=\"ltr\">425 × 385 × 530 mm</bdi> (كرتون)", "<bdi dir=\"ltr\">~0.08672 m³</bdi>", "صافي <bdi dir=\"ltr\">38–40.4 kg</bdi> · إجمالي مرجعي <bdi dir=\"ltr\">~39–41.8 kg</bdi> (طراز <bdi dir=\"ltr\">HW350 ≥ 41.5 kg</bdi>)", "كرتون منفرد أو طبلية 12 وحدة"],
+              ["CB كاتينة (CB150–CB250)", "150–250 سي سي", "<bdi dir=\"ltr\">385 × 355 × 452 mm</bdi>", "<bdi dir=\"ltr\">~0.06178 m³</bdi>", "صافي <bdi dir=\"ltr\">29–31 kg</bdi> · إجمالي مرجعي <bdi dir=\"ltr\">~30.5–32.5 kg</bdi>", "كرتون منفرد أو طبلية 12 وحدة"],
+              ["أفقي CX152FMH-5B / -6", "110–125 (فئة)", "<bdi dir=\"ltr\">455 × 335 × 320 mm</bdi> (كرتون موحد)", "<bdi dir=\"ltr\">~0.04878 m³</bdi>", "صافي <bdi dir=\"ltr\">19 kg</bdi> · إجمالي مرجعي <bdi dir=\"ltr\">~22 kg</bdi>", "كرتون منفرد أو طبلية 12 وحدة"],
+              ["أفقي CX152FMH-5B (130)", "فئة 130", "<bdi dir=\"ltr\">455 × 335 × 320 mm</bdi> (كرتون موحد)", "<bdi dir=\"ltr\">~0.04878 m³</bdi>", "صافي <bdi dir=\"ltr\">23 kg</bdi> · إجمالي مرجعي <bdi dir=\"ltr\">~24.5 kg</bdi>", "كرتون منفرد أو طبلية 12 وحدة"],
+              ["أفقي CX1P56FMJ", "فئة 140", "<bdi dir=\"ltr\">455 × 335 × 320 mm</bdi> (كرتون موحد)", "<bdi dir=\"ltr\">~0.04878 m³</bdi>", "صافي <bdi dir=\"ltr\">21 kg</bdi> · إجمالي مرجعي <bdi dir=\"ltr\">~22.5 kg</bdi>", "كرتون منفرد أو طبلية 12 وحدة"],
+              ["أفقي CX1P60FMJ", "فئة 150", "<bdi dir=\"ltr\">455 × 335 × 320 mm</bdi> (كرتون موحد)", "<bdi dir=\"ltr\">~0.04878 m³</bdi>", "صافي <bdi dir=\"ltr\">22 kg</bdi> · إجمالي مرجعي <bdi dir=\"ltr\">~23.5 kg</bdi>", "كرتون منفرد أو طبلية 12 وحدة"]
             ]
           },
           "bullets": [
-            "<strong>حساب سعة الحاوية 20GP / 40HQ حسب فاتورة الطلب</strong>: يعتمد العدد الفعلي على اختيار الكراتين مقابل طبليات الـ 12 وحدة ونسبة محركات HW الثقيلة وحجم قطع الغيار."
+            "<strong>حساب سعة الحاوية 20GP / 40HQ حسب فاتورة الطلب</strong>: راجع <a href=\"{loading}\">دليل حساب شحن <bdi dir=\"ltr\">LCL</bdi> وحاويات <bdi dir=\"ltr\">20GP / 40HQ</bdi></a> لمعرفة جداول <bdi dir=\"ltr\">50 / 100</bdi> وحدة ودمج قطع الغيار."
           ]
         },
         {

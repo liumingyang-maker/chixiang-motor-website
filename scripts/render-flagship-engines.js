@@ -317,7 +317,12 @@ function renderEnEnginePage(engine, hwLocales) {
     { '@type': 'PropertyValue', name: 'Cooling System', value: engine.cooling },
     { '@type': 'PropertyValue', name: 'Transmission', value: engine.transmission },
     { '@type': 'PropertyValue', name: 'Starting Method', value: engine.starting },
-    { '@type': 'PropertyValue', name: 'Clutch Type', value: engine.clutch },
+    ...(engine.starter_clutch
+      ? [
+          { '@type': 'PropertyValue', name: 'Primary Clutch', value: engine.clutch },
+          { '@type': 'PropertyValue', name: 'Starter Clutch', value: engine.starter_clutch }
+        ]
+      : [{ '@type': 'PropertyValue', name: 'Clutch Type', value: engine.clutch }]),
     { '@type': 'PropertyValue', name: 'Dimensions & Weight', value: engine.dimensions_weight }
   ];
   if (engine.oil_capacity) specProps.push({ '@type': 'PropertyValue', name: 'Oil Capacity', value: engine.oil_capacity });
@@ -347,7 +352,12 @@ function renderEnEnginePage(engine, hwLocales) {
     ['Cooling System', engine.cooling],
     ['Transmission', engine.transmission],
     ['Starting Method', engine.starting],
-    ['Clutch Type', engine.clutch],
+    ...(engine.starter_clutch
+      ? [
+          ['Primary Clutch', engine.clutch],
+          ['Starter Clutch', engine.starter_clutch]
+        ]
+      : [['Clutch Type', engine.clutch]]),
     ['Ignition System', engine.ignition],
     ['Dimensions & Weight', engine.dimensions_weight]
   ];
@@ -582,6 +592,7 @@ function renderLocalizedEnginePage(engine, lang, flagshipLocales, hwLocales) {
   const transmission = ov.transmission || engine.transmission;
   const starting = ov.starting || engine.starting;
   const clutch = ov.clutch || engine.clutch;
+  const starterClutch = ov.starter_clutch || engine.starter_clutch || '';
   const ignition = ov.ignition || engine.ignition;
   const configs = ov.standard_vs_optional_configs || engine.standard_vs_optional_configs || [];
   const mountingNotes = ov.mounting_interface_notes || engine.mounting_interface_notes || [];
@@ -602,7 +613,12 @@ function renderLocalizedEnginePage(engine, lang, flagshipLocales, hwLocales) {
     { '@type': 'PropertyValue', name: sl.cooling, value: cooling },
     { '@type': 'PropertyValue', name: sl.transmission, value: transmission },
     { '@type': 'PropertyValue', name: sl.starting, value: starting },
-    { '@type': 'PropertyValue', name: sl.clutch, value: clutch },
+    ...(starterClutch
+      ? [
+          { '@type': 'PropertyValue', name: sl.primaryClutch || sl.clutch, value: clutch },
+          { '@type': 'PropertyValue', name: sl.starterClutch || sl.clutch, value: starterClutch }
+        ]
+      : [{ '@type': 'PropertyValue', name: sl.clutch, value: clutch }]),
     { '@type': 'PropertyValue', name: sl.dimWeight, value: engine.dimensions_weight }
   ];
   if (engine.oil_capacity) specProps.push({ '@type': 'PropertyValue', name: sl.oil, value: engine.oil_capacity });
@@ -636,7 +652,12 @@ function renderLocalizedEnginePage(engine, lang, flagshipLocales, hwLocales) {
     [sl.cooling, cooling],
     [sl.transmission, transmission],
     [sl.starting, starting],
-    [sl.clutch, clutch],
+    ...(starterClutch
+      ? [
+          [sl.primaryClutch || sl.clutch, clutch],
+          [sl.starterClutch || sl.clutch, starterClutch]
+        ]
+      : [[sl.clutch, clutch]]),
     [sl.ignition, ignition],
     [sl.dimWeight, engine.dimensions_weight]
   ];

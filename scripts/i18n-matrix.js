@@ -34,7 +34,9 @@ const GUIDE_SLUGS = [
   'horizontal-motorcycle-engine-110cc-150cc-selection-guide',
   'how-to-choose-motorcycle-engine-manufacturer-china',
   'hw250-hw300-vs-cg250-water-cooled-cargo-tricycle-engine',
-  'motorcycle-engine-export-packaging-moq-50-mixed-loading-guide'
+  'motorcycle-engine-export-packaging-moq-50-mixed-loading-guide',
+  '20gp-40hq-motorcycle-engine-container-loading-guide',
+  'hw300-20-roller-vs-16-roller-starter-clutch'
 ];
 
 /**

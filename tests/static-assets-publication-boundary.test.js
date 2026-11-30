@@ -163,7 +163,7 @@ test('this hardening touches no governed Foundation file', () => {
   const publicBtvCount = (JSON.parse(read('data/bajaj-tvs-catalog.json')).products || []).filter((p) => p && p.public === true).length;
   const flagshipHwCount = (JSON.parse(read('data/hw-parts-catalog.json')).parts || []).filter((p) => p && p.is_flagship_page === true).length;
   const flagshipEngineCount = (JSON.parse(read('data/flagship-engines.json')).engines || []).filter((e) => e && e.published === true).length;
-  const expectedCanonical = 143 + 6 * publicBtvCount + flagshipHwCount + 6 * flagshipEngineCount;
+  const expectedCanonical = 155 + 6 * publicBtvCount + flagshipHwCount + 6 * flagshipEngineCount;
   const allLocs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
   const htmlLocs = allLocs.filter((u) => !u.endsWith('.pdf'));
   const pdfLocs = allLocs.filter((u) => u.endsWith('.pdf'));

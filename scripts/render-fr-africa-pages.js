@@ -987,7 +987,7 @@ function renderFrHw300(enginesData, hwPartsData) {
     sku: engine.sku,
     model: engine.model,
     category: 'Moteurs tricycle cargo refroidis par eau (Série HW Water)',
-    description: `Moteur HW300 classe 300cc à cylindrée réelle ${engine.actual_displacement} (${engine.bore_stroke}) : ${engine.power}, ${engine.torque}, capacité d'huile ${engine.oil_capacity}, embrayage à 20 rouleaux et magnéto CC à haut rendement pour tricycle cargo. ~80 % de pièces communes avec le HW250.`,
+    description: `Moteur HW300 classe 300cc à cylindrée réelle ${engine.actual_displacement} (${engine.bore_stroke}) : ${engine.power}, ${engine.torque}, capacité d'huile ${engine.oil_capacity}, roue libre de démarreur à 20 galets et magnéto CC à haut rendement pour tricycle cargo. ~80 % de pièces communes avec le HW250.`,
     image: engine.gallery_images.map((img, idx) => imgSeo.imageObjectNode(img.src, 'fr', { representativeOfPage: idx === 0 })),
     url: frUrl,
     brand: { '@type': 'Brand', name: 'CHIXIANG MOTOR' },
@@ -1001,7 +1001,8 @@ function renderFrHw300(enginesData, hwPartsData) {
       { '@type': 'PropertyValue', name: 'Taux de compression', value: engine.compression },
       { '@type': 'PropertyValue', name: 'Refroidissement', value: 'Refroidissement liquide (eau) avec ailettes' },
       { '@type': 'PropertyValue', name: 'Transmission', value: 'Boîte standard 5 vitesses avant (compatible avec boîte de marche arrière externe)' },
-      { '@type': 'PropertyValue', name: 'Embrayage', value: 'Embrayage à 20 rouleaux (manuel multidisque à bain d\'huile)' },
+      { '@type': 'PropertyValue', name: 'Embrayage principal', value: 'Embrayage manuel multidisque à bain d\'huile' },
+      { '@type': 'PropertyValue', name: 'Embrayage de démarrage', value: 'Roue libre de démarreur à 20 galets' },
       { '@type': 'PropertyValue', name: 'Capacité d\'huile', value: engine.oil_capacity },
       { '@type': 'PropertyValue', name: 'Carburateur', value: engine.carburetor },
       { '@type': 'PropertyValue', name: 'Dimensions & Poids', value: engine.dimensions_weight }
@@ -1060,7 +1061,8 @@ function renderFrHw300(enginesData, hwPartsData) {
     ['Refroidissement', 'Refroidissement liquide (eau) avec ailettes de cylindre'],
     ['Boîte de vitesses', '5 vitesses avant à prise constante (compatible boîte de marche arrière externe)'],
     ['Démarrage', 'Démarrage électrique / au kick'],
-    ['Embrayage', 'Embrayage à 20 rouleaux + manuel multidisque à bain d\'huile'],
+    ['Embrayage principal', 'Embrayage manuel multidisque à bain d\'huile'],
+    ['Embrayage de démarrage', 'Roue libre de démarreur à 20 galets'],
     ['Allumage & Magnéto', 'CDI · Magnéto CC à haut rendement'],
     ['Capacité d\'huile', engine.oil_capacity],
     ['Carburateur', engine.carburetor],
@@ -1123,7 +1125,7 @@ ${renderNav({ activeHref: '/fr/cg-engine/hw300-water-cooled-engine', quoteHref, 
 
             <div class="flagship-verdict">
               <p class="flagship-verdict__label">Synthèse d'ingénierie — Tricycle 250/300cc à eau</p>
-              <p style="margin:0;color:var(--text-primary);line-height:1.65;">Le CHIXIANG HW300 (classe commerciale 300cc) développe une cylindrée réelle de <strong>${escapeHtml(engine.actual_displacement)}</strong> (${escapeHtml(engine.bore_stroke)}) pour <strong>${escapeHtml(engine.power)}</strong> et <strong>${escapeHtml(engine.torque)}</strong> dans un ensemble de 39 kg (425 × 385 × 530 mm). Doté d'un carter de 1,5 L, d'un embrayage à 20 rouleaux, d'une magnéto CC à haut rendement et d'une boîte 5 vitesses avant compatible avec boîte de marche arrière externe, il partage ~80 % de ses pièces avec le HW250.</p>
+              <p style="margin:0;color:var(--text-primary);line-height:1.65;">Le CHIXIANG HW300 (classe commerciale 300cc) développe une cylindrée réelle de <strong>${escapeHtml(engine.actual_displacement)}</strong> (${escapeHtml(engine.bore_stroke)}) pour <strong>${escapeHtml(engine.power)}</strong> et <strong>${escapeHtml(engine.torque)}</strong> dans un ensemble de 39 kg (425 × 385 × 530 mm). Doté d'un carter de 1,5 L, d'une roue libre de démarreur à 20 galets, d'une magnéto CC à haut rendement et d'une boîte 5 vitesses avant compatible avec boîte de marche arrière externe, il partage ~80 % de ses pièces avec le HW250.</p>
             </div>
 
             <dl class="flagship-spec-grid">
@@ -1131,7 +1133,7 @@ ${renderNav({ activeHref: '/fr/cg-engine/hw300-water-cooled-engine', quoteHref, 
               <div class="flagship-spec-card"><dt>Alésage × course</dt><dd>${escapeHtml(engine.bore_stroke)}</dd></div>
               <div class="flagship-spec-card"><dt>Puissance max.</dt><dd>${escapeHtml(engine.power)}</dd></div>
               <div class="flagship-spec-card"><dt>Couple max.</dt><dd>${escapeHtml(engine.torque)}</dd></div>
-              <div class="flagship-spec-card"><dt>Refroidissement &amp; Embrayage</dt><dd>Refroidissement liquide (eau) · 20 rouleaux</dd></div>
+              <div class="flagship-spec-card"><dt>Refroidissement &amp; Embrayage</dt><dd>Refroidissement liquide (eau) · Roue libre 20 galets</dd></div>
               <div class="flagship-spec-card"><dt>Dimensions &amp; Poids</dt><dd>${escapeHtml(engine.dimensions_weight)}</dd></div>
             </dl>
 

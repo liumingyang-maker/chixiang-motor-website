@@ -1,0 +1,640 @@
+{
+  "slug": "hw300-20-roller-vs-16-roller-starter-clutch",
+  "datePublished": "2026-11-23",
+  "ogImage": "https://chixiangmotor.com/images/hw-water-cooled/chixiang-hw300-crankcase-20-roller-clutch-side.webp",
+  "quoteInterest": "parts",
+  "waModel": "HW 20-Roller One-Way Starter Clutch (hw-20-roller-clutch-assembly)",
+  "figures": [
+    {
+      "src": "/images/hw-water-cooled/chixiang-hw300-crankcase-20-roller-clutch-side.webp",
+      "alt": {
+        "en": "CHIXIANG HW300 (275.3 mL) reinforced crankcase and 20-roller one-way starter clutch housing",
+        "fr": "Carter renforcé CHIXIANG HW300 (275,3 mL) et logement de roue libre de démarreur à 20 galets",
+        "es": "Cárter reforzado CHIXIANG HW300 (275.3 mL) y alojamiento del embrague unidireccional de arranque de 20 rodillos",
+        "pt": "Carcaça reforçada CHIXIANG HW300 (275,3 mL) e alojamento da placa de partida de 20 roletes",
+        "ru": "Усиленный картер CHIXIANG HW300 (275,3 мл) и узел обгонной муфты стартера на 20 роликов",
+        "ar": "علبة مرفق CHIXIANG HW300 (275.3 مل) وموضع فلام المارش أحادي الاتجاه 20 بليه"
+      },
+      "caption": {
+        "en": "Left crankcase and magneto cover area on CHIXIANG HW300 (275.3 mL) housing the 20-roller one-way starter clutch and high-output DC magneto.",
+        "fr": "Côté gauche carter/volant du HW300 (275,3 mL) abritant la roue libre de démarreur à 20 galets et la magnéto CC haut rendement.",
+        "es": "Lado de cárter y volante en el HW300 (275.3 mL) donde trabaja el bendix / embrague unidireccional de arranque de 20 rodillos.",
+        "pt": "Lado do magneto do HW300 (275,3 mL) que aloja a placa de partida unidirecional de 20 roletes.",
+        "ru": "Левая сторона картера HW300 (275,3 мл) с обгонной муфтой стартера на 20 роликов и магнето повышенной мощности.",
+        "ar": "جانب الكارتيرة والمغناطيس في محرك <bdi dir=\"ltr\">HW300 (275.3 mL)</bdi> حيث يعمل فلام المارش <bdi dir=\"ltr\">20</bdi> بليه."
+      }
+    },
+    {
+      "src": "/images/hw-water-cooled/chixiang-hw300-water-cooled-cargo-tricycle-engine-front-view.webp",
+      "alt": {
+        "en": "CHIXIANG HW300 water-cooled cargo-tricycle engine (275.3 mL) with auxiliary cylinder cooling fins",
+        "fr": "Moteur tricycle cargo refroidi par eau CHIXIANG HW300 (275,3 mL) avec carter 1,5 L",
+        "es": "Motor carguero enfriado por agua CHIXIANG HW300 (275.3 mL) con cárter de 1.5 L",
+        "pt": "Motor triciclo de carga refrigerado a água CHIXIANG HW300 (275,3 mL) com cárter de 1,5 L",
+        "ru": "Водяной двигатель грузового трицикла CHIXIANG HW300 (275,3 мл) с картером 1,5 л",
+        "ar": "محرك تروسيكل تبريد مياه CHIXIANG HW300 (275.3 مل) بكارتيرة 1.5 لتر"
+      },
+      "caption": {
+        "en": "HW250 (246.3 mL) and HW300 (275.3 mL) share ~80% of bottom-end assemblies, including the hw-20-roller-clutch-assembly wear item.",
+        "fr": "Les HW250 (246,3 mL) et HW300 (275,3 mL) partagent ~80 % des ensembles bas moteur dont la roue libre de démarreur à 20 galets.",
+        "es": "Los motores HW250 (246.3 mL) y HW300 (275.3 mL) comparten ~80 % de piezas internas, incluido el bendix de 20 rodillos.",
+        "pt": "Os modelos HW250 (246,3 mL) e HW300 (275,3 mL) compartilham ~80 % do conjunto inferior, incluindo a placa de partida de 20 roletes.",
+        "ru": "HW250 (246,3 мл) и HW300 (275,3 мл) унифицированы на ~80 %, включая 20-роликовую обгонную муфту стартера.",
+        "ar": "يشترك محركا <bdi dir=\"ltr\">HW250 (246.3 mL)</bdi> و<bdi dir=\"ltr\">HW300 (275.3 mL)</bdi> في نحو <bdi dir=\"ltr\">~80%</bdi> من القطع السفلية، بما فيها فلام المارش <bdi dir=\"ltr\">20</bdi> بليه."
+      }
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "HW300 20-Roller vs 16-Roller One-Way Starter Clutch Troubleshooting & Replacement Guide | CHIXIANG",
+      "description": "Distinguish one-way starter clutches from primary wet clutches, diagnose starter clutch slipping / freewheeling starter on 250/300cc tricycles, and check 4 fitment points before wholesale ordering.",
+      "h1": "HW300 Water-Cooled Cargo Tricycle: 20-Roller vs 16-Roller One-Way Starter Clutch Troubleshooting & Fitment Guide",
+      "metaLine": "Published: November 2026 · Workshop Diagnostics & Spare Parts Guide — CHIXIANG MOTOR",
+      "verdictLabel": "Key Engineering Takeaways",
+      "verdictHtml": "On <a href=\"{hw300}\"><strong>HW300 (275.3 mL actual, 10.4 : 1)</strong></a> and <a href=\"{hw250-hw300-vs-cg250-water-cooled-cargo-tricycle-engine}\">HW250 (246.3 mL)</a> cargo-tricycle engines, the <strong>20-roller one-way starter clutch</strong> cranks the engine during electric start and freewheels once running—it is completely separate from the <strong>manual wet multi-plate primary clutch</strong>. Compared with 16-roller or 3-roller designs, 20 rollers provide more engagement contact points to distribute high-compression start-up torque, while real durability also depends on raceway heat-treatment hardness, spring uniformity, oil cleanliness, and mating gear finish. CHIXIANG supplies <code>hw-20-roller-clutch-assembly</code> (<a href=\"{hw-series}#hw-20-roller-clutch-assembly\">HW Parts Catalog</a>) as an independent aftermarket wear-part lot.",
+      "sections": [
+        {
+          "heading": "1. Clearing Up One Frequent Procurement Confusion: Starter Clutch vs. Primary Clutch",
+          "paragraphs": [
+            "Many spare-parts buyers confuse the starter drive behind the left flywheel with the multi-plate clutch on the right side of the crankcase. Before ordering overhaul stock, verify which assembly failed:"
+          ],
+          "bullets": [
+            "<strong>One-Way Starter Clutch (20-Roller Freewheel):</strong> Mounted behind the magneto flywheel. Locks onto the starter driven gear hub only when the electric starter motor cranks the crankshaft, then releases freely once the engine fires.",
+            "<strong>Primary Clutch (Manual Wet Multi-Plate):</strong> Mounted on the transmission side. Transmits engine torque to the 5-speed gearbox during riding and shifting via friction and steel plates."
+          ]
+        },
+        {
+          "heading": "2. Structural Comparison: 20-Roller vs. 16-Roller vs. 3-Roller One-Way Clutches",
+          "paragraphs": [
+            "Heavy cargo tricycles running 246.3–300.3 mL water-cooled engines experience sharp compression kickback during hot restarts. Increasing roller count increases simultaneous contact surfaces across the raceway:"
+          ],
+          "table": {
+            "headers": ["Design Variant", "Engagement Contact Points", "Start-Up Load Distribution (250/300cc)", "Typical Platform & Duty Cycle"],
+            "rows": [
+              ["20-Roller One-Way Starter Clutch", "20 sprag/roller contact points", "Distributes cranking shock across 20 elements against high-compression kickback (e.g., HW300 275.3 mL, 10.4 : 1)", "Heavy-duty HW250 / HW300 cargo-tricycle engines in frequent stop-start delivery fleets"],
+              ["16-Roller One-Way Clutch", "16 roller contact points", "Moderate per-roller contact stress under repeated hot restarts compared with 20-roller hubs", "Mid-load 200–250cc utility engines and select older Chongqing aftermarket patterns"],
+              ["Legacy 3-Roller Type", "3 large spring-plunger rollers", "Concentrates entire starter torque onto 3 points; prone to localized raceway brinelling on heavy loads", "Lighter legacy commuter motorcycles and small-displacement platforms"]
+            ]
+          },
+          "bullets": [
+            "<strong>Material &amp; Maintenance Reality Check:</strong> Roller count alone does not guarantee service life—actual longevity depends equally on <strong>raceway heat-treatment hardness</strong>, <strong>spring tension uniformity</strong>, <strong>clean crankcase oil viscosity</strong> (1.5 L sump in HW series), and the <strong>surface finish of the mating starter driven gear raceway</strong>."
+          ]
+        },
+        {
+          "heading": "3. Workshop 4-Symptom Diagnostic Table (Starter Clutch Slipping vs. Gear Clash)",
+          "table": {
+            "headers": ["Observed Symptom", "Probable Root Cause", "Workshop Inspection & Corrective Action"],
+            "rows": [
+              ["Electric starter spins fast, crank does not turn (freewheeling starter / slipping)", "Worn rollers/sprags, fatigued retention springs, or sludged oil preventing lock-up", "Remove flywheel, inspect roller flats and spring tension, clean oil passages, and replace worn clutch hub"],
+              ["Sharp metallic clunk or gear-clash noise on start button press", "Chipped starter driven gear teeth, damaged intermediate idler gear, or brinelled inner race", "Inspect starter driven gear, reduction idler teeth, and outer race grooves before fitting a new unit"],
+              ["Starter clutch slips hot but catches intermittently when cold", "Out-of-round raceway wear combined with thinned high-temperature oil viscosity", "Verify 1.5 L oil grade/change interval and inspect mating raceway diameter for ovality"],
+              ["New starter clutch fails again shortly after replacement", "Stepped wear left on the mating starter driven gear hub chewing into new rollers", "Always check the mating starter gear raceway surface—replace starter clutch and driven gear together when stepped"]
+            ]
+          }
+        },
+        {
+          "heading": "4. Four Fitment Checks Before Bulk Spare-Parts Ordering",
+          "paragraphs": [
+            "Regional Chongqing 200–300cc water-cooled castings vary by batch and OEM chassis supplier. Never order bulk aftermarket starter clutches by model name alone—match your old sample on four physical points:"
+          ],
+          "bullets": [
+            "<strong>1. Starter Driven Gear Tooth Count:</strong> Count the teeth on the mating large starter gear behind your flywheel.",
+            "<strong>2. Crankshaft / Hub Inner Bore Fit:</strong> Verify crankshaft taper/bore interface and raceway collar seating against your engine batch.",
+            "<strong>3. Flywheel Bolt Count &amp; Hole Spacing:</strong> Confirm the number and bolt-circle layout fastening the one-way housing to the flywheel.",
+            "<strong>4. Roller Count &amp; Housing Thickness:</strong> Confirm 20-roller vs. 16-roller layout and axial cover clearance."
+          ]
+        },
+        {
+          "heading": "5. Independent Aftermarket Wholesale Supply & Mixed-Container Loading",
+          "paragraphs": [
+            "CHIXIANG MOTOR supplies the HW-series <strong>20-roller one-way starter clutch assembly</strong> (<a href=\"{hw-series}#hw-20-roller-clutch-assembly\">SKU ref: hw-20-roller-clutch-assembly</a>; shared across ~80% of HW250 and HW300 bottom-end builds) both as standalone aftermarket replacement stock and consolidated inside 50-unit+ containers alongside complete <a href=\"{hw300}\">HW300 engines</a>, water pumps, cylinder/piston kits, and full overhaul gasket sets (see <a href=\"{loading}\">20GP / 40HQ mixed loading calculator</a>)."
+          ]
+        }
+      ],
+      "regionalFieldBox": {
+        "title": "Workshop Stocking Tip for Cargo-Tricycle Distributors",
+        "items": [
+          "Bundling standalone <strong>20-roller one-way starter clutches</strong> with mating starter driven gears, water pump kits, and full overhaul gasket packs prevents repeat comebacks caused by scored gear raceways.",
+          "Before Proforma Invoice confirmation, share photos of your worn flywheel/starter gear + tooth count for BOM cross-checking (~10 working days regular lead time, FOB Guangzhou)."
+        ]
+      },
+      "faqTitle": "Frequently Asked Questions (20-Roller Starter Clutch)",
+      "faqs": [
+        {
+          "q": "Is the 20-roller clutch on HW300 the main driving clutch for shifting gears?",
+          "a": "No. The 20-roller assembly is the one-way starter clutch that cranks the engine from the electric starter and then disengages. Gear shifting and road torque are handled by the separate manual wet multi-plate primary clutch."
+        },
+        {
+          "q": "Why does a cargo-tricycle starter motor spin freely without cranking the engine?",
+          "a": "A freewheeling or slipping starter typically stems from worn one-way rollers, weak springs, contaminated engine oil, or a grooved/stepped starter driven gear raceway failing to lock under high compression."
+        },
+        {
+          "q": "Can a 20-roller starter clutch directly replace a 16-roller clutch on any 250cc/300cc engine?",
+          "a": "Only if the flywheel bolt count/pattern, inner bore interface, housing thickness, and mating starter driven gear teeth match. Always check our 4-point physical checklist against the old sample before ordering."
+        },
+        {
+          "q": "Can I buy CHIXIANG HW 20-roller starter clutches separately as aftermarket wear parts?",
+          "a": "Yes. CHIXIANG supplies 20-roller one-way starter clutch assemblies (hw-20-roller-clutch-assembly) independently per BOM or consolidated in mixed containers with HW engines, water pumps, cylinder kits, and gasket sets."
+        }
+      ],
+      "ctaCard": {
+        "title": "Send Old-Part Photos & Tooth Count for 20-Roller Starter Clutch Cross-Check",
+        "body": "Share clear photos of your flywheel side, starter driven gear tooth count, and required lot quantity via our inquiry form or WhatsApp for BOM verification and FOB Guangzhou quoting.",
+        "primaryBtn": "Send Sample Specs for Quote",
+        "secondaryBtn": "Evidence Center"
+      },
+      "relatedCards": [
+        { "title": "HW300 Water-Cooled Engine (275.3 mL)", "desc": "View split Primary Clutch vs Starter Clutch engineering specs and bundle options.", "href": "{hw300}" },
+        { "title": "HW200–HW350 Spare Parts Catalog", "desc": "Browse hw-20-roller-clutch-assembly and ~80% interchangeable bottom-end kits.", "href": "{hw-series}" },
+        { "title": "LCL & 20GP / 40HQ Mixed Container Guide", "desc": "Optimize sea freight by filling upper 20GP/40HQ space with high-margin HW parts.", "href": "{loading}" }
+      ]
+    },
+    "fr": {
+      "title": "HW300 Tricycle à eau : roue libre de démarreur à 20 galets vs 16 galets (Diagnostic & Remplacement) | CHIXIANG",
+      "description": "Distinguer roue libre de démarreur et embrayage principal multidisque, diagnostiquer un démarreur qui tourne dans le vide ou patine sur tricycle 250/300cc et contrôler 4 points avant commande.",
+      "h1": "HW300 Tricycle à eau : roue libre de démarreur à 20 galets vs 16 galets — diagnostic et guide de remplacement",
+      "metaLine": "Publié : Novembre 2026 · Guide Atelier & Pièces Détachées — CHIXIANG MOTOR",
+      "verdictLabel": "Points clés atelier & approvisionnement",
+      "verdictHtml": "Sur les moteurs tricycle cargo à eau <a href=\"{hw300}\"><strong>HW300 (275,3 mL réels, 10,4 : 1)</strong></a> et <a href=\"{hw250-hw300-vs-cg250-water-cooled-cargo-tricycle-engine}\">HW250 (246,3 mL)</a>, la <strong>roue libre de démarreur à 20 galets</strong> entraîne le vilebrequin au démarrage puis débraye — elle est totalement distincte de <strong>l'embrayage principal manuel multidisque à bain d'huile</strong>. Face aux modèles à 16 ou 3 galets, les 20 galets répartissent l'effort de lancement sur davantage de points d'appui, mais la durée de vie dépend aussi de la dureté du traitement thermique, des ressorts, de la propreté de l'huile et du pignon d'entraînement. CHIXIANG fournit <code>hw-20-roller-clutch-assembly</code> (<a href=\"{hw-series}#hw-20-roller-clutch-assembly\">catalogue HW</a>) comme pièce de rechange autonome.",
+      "sections": [
+        {
+          "heading": "1. Lever 1 confusion fréquente : roue libre de démarreur vs embrayage principal",
+          "paragraphs": [
+            "En atelier comme à l'achat de gros, ces deux organes situés de part et d'autre du carter sont souvent confondus :"
+          ],
+          "bullets": [
+            "<strong>Roue libre de démarreur à 20 galets :</strong> logée derrière le volant magnétique. Elle solidarise le pignon fou du démarreur avec le vilebrequin uniquement au lancement électrique, puis tourne librement moteur en marche.",
+            "<strong>Embrayage principal manuel multidisque à bain d'huile :</strong> logé côté boîte 5 vitesses pour transmettre le couple aux roues lors du passage des rapports."
+          ]
+        },
+        {
+          "heading": "2. Comparatif technique : 20 galets vs 16 galets vs 3 galets classiques",
+          "paragraphs": [
+            "Sous forte compression sur tricycles 250/300cc (246,3–300,3 mL), le retour de compression au démarrage à chaud sollicite fortement la piste de verrouillage :"
+          ],
+          "table": {
+            "headers": ["Architecture", "Points d'appui", "Répartition du couple au démarrage (250/300cc)", "Application typique"],
+            "rows": [
+              ["Roue libre de démarreur à 20 galets", "20 points de contact", "Répartit l'à-coup de compression élevé (ex. HW300 275,3 mL, 10,4 : 1) sur 20 galets", "Moteurs tricycles lourds HW250 / HW300 en livraisons urbaines et côtes"],
+              ["Roue libre à 16 galets", "16 points de contact", "Contrainte unitaire plus élevée par galet lors des redémarrages répétés à chaud", "Utilitaires 200–250cc intermédiaires et certaines séries antérieures"],
+              ["Modèle classique à 3 galets", "3 galets sur ressorts", "Concentre tout l'effort sur 3 zones, favorisant le marquage de la piste sous charge lourde", "Petites cylindrées légères ou anciennes architectures"]
+            ]
+          },
+          "bullets": [
+            "<strong>Facteurs déterminants de longévité :</strong> Au-delà du nombre de galets, la fiabilité dépend directement de la <strong>dureté de cémentation des pistes</strong>, de l'<strong>homogénéité des ressorts</strong>, de la <strong>qualité d'huile moteur</strong> (carter 1,5 L sur série HW) et de l'<strong>état de surface du pignon d'entraînement accouplé</strong>."
+          ]
+        },
+        {
+          "heading": "3. Tableau de diagnostic atelier (4 pannes fréquentes)",
+          "table": {
+            "headers": ["Symptôme constaté à l'atelier", "Cause probable", "Contrôle & action corrective"],
+            "rows": [
+              ["Le démarreur tourne dans le vide / patine sans entraîner le moteur", "Galets usés, ressorts détendus ou boues d'huile bloquant les rampes", "Déposer le volant, vérifier méplats sur galets et tension des ressorts, nettoyer et remplacer l'ensemble usé"],
+              ["Claquement métallique sec ou bruit d'engrenage au démarrage", "Dents du pignon de démarreur ébréchées ou piste interne rayée", "Contrôler pignon d'entraînement, pignon intermédiaire et piste avant remontage"],
+              ["Patine surtout moteur chaud mais accroche encore à froid", "Ovalisation de la piste conjuguée à une huile trop fluide à haute température", "Vérifier vidange / viscosité dans le carter 1,5 L et contrôler l'état de la piste accouplée"],
+              ["Récidive rapide peu après remplacement de la roue libre seule", "Piste du pignon fou déjà creusée « en marche d'escalier », usant les galets neufs", "Toujours contrôler le pignon d'entraînement associé et remplacer la paire si la piste est creusée"]
+            ]
+          }
+        },
+        {
+          "heading": "4. Liste de contrôle à 4 points avant commande en gros",
+          "paragraphs": [
+            "Plusieurs variantes de carters 200–300cc coexistent à Chongqing selon les séries : comparez toujours l'ancienne pièce sur ces 4 points avant validation BOM :"
+          ],
+          "bullets": [
+            "<strong>1. Nombre de dents du grand pignon de démarreur :</strong> comptez exactement les dents du pignon accouplé.",
+            "<strong>2. Alésage interne / portée sur vilebrequin :</strong> vérifiez le diamètre d'emmanchement côté cône/vilebrequin.",
+            "<strong>3. Nombre de vis et entraxe sur le volant magnétique :</strong> contrôlez le nombre de boulons et le cercle de perçage.",
+            "<strong>4. Nombre de galets et épaisseur du corps :</strong> confirmez 20 vs 16 galets et le dégagement axial sous carter."
+          ]
+        },
+        {
+          "heading": "5. Approvisionnement autonome en pièces détachées & commande mixte",
+          "paragraphs": [
+            "CHIXIANG MOTOR fournit la <strong>roue libre de démarreur à 20 galets</strong> (<a href=\"{hw-series}#hw-20-roller-clutch-assembly\">réf. hw-20-roller-clutch-assembly</a>, ~80 % d'interchangeabilité bas moteur HW250/HW300) soit en lots indépendants de pièces d'usure, soit en <strong>commande mixte moteurs et pièces détachées</strong> dès 50 moteurs complets (<a href=\"{loading}\">calcul chargement 20 pieds / 40HQ</a>)."
+          ]
+        }
+      ],
+      "regionalFieldBox": {
+        "title": "Conseil stock ateliers moto-cargo (Abidjan Adjamé · Douala Akwa · Cotonou Dantokpa)",
+        "items": [
+          "Pour les ateliers desservant les tricycles à eau (<strong>moto-cargo / tchktchk</strong>), associez les roues libres à 20 galets aux pignons d'entraînement, pompes à eau, pochettes de joints et kits cylindre-piston HW dans le même conteneur.",
+          "Avant émission Proforma, envoyez-nous la photo côté volant avec le nombre de dents pour vérification atelier (~10 jours ouvrables FOB Guangzhou ; bordereau <strong>BSC / BESC</strong> géré par l'importateur et son transitaire)."
+        ]
+      },
+      "faqTitle": "Questions fréquentes (Roue libre 20 galets HW300)",
+      "faqs": [
+        {
+          "q": "La roue libre à 20 galets assure-t-elle aussi le passage des vitesses ?",
+          "a": "Non. La roue libre de démarreur à 20 galets ne sert qu'au lancement électrique et se débraye dès que le moteur tourne ; le roulage et les vitesses passent par l'embrayage principal manuel multidisque à bain d'huile."
+        },
+        {
+          "q": "Pourquoi mon démarreur tourne dans le vide ou patine à chaud ?",
+          "a": "Ce symptôme vient généralement de galets marqués, ressorts fatigués, huile encrassée ou d'une piste de pignon d'entraînement creusée empêchant le blocage à chaud."
+        },
+        {
+          "q": "Une roue libre 20 galets remplace-t-elle automatiquement un modèle 16 galets ?",
+          "a": "Uniquement si les 4 critères coïncident : nombre de dents du pignon, alésage vilebrequin, entraxes de vis volant et épaisseur du corps."
+        },
+        {
+          "q": "Peut-on acheter la roue libre à 20 galets CHIXIANG comme pièce détachée indépendante ?",
+          "a": "Oui. CHIXIANG fournit hw-20-roller-clutch-assembly en gros comme pièce de rechange autonome ou panachée avec moteurs complets HW, pompes à eau et kits de réfection."
+        }
+      ],
+      "ctaCard": {
+        "title": "Envoyer photo de l'ancienne pièce + nombre de dents pour vérification BOM",
+        "body": "Transmettez une photo de votre volant, le nombre de dents du pignon et la quantité souhaitée sur WhatsApp ou via notre formulaire export.",
+        "primaryBtn": "Vérifier compatibilité & prix",
+        "secondaryBtn": "Centre de preuves"
+      },
+      "relatedCards": [
+        { "title": "Moteur complet HW300 à eau (275,3 mL)", "desc": "Voir la fiche séparant embrayage principal et roue libre de démarreur.", "href": "{hw300}" },
+        { "title": "Catalogue pièces HW200–HW350", "desc": "Commander hw-20-roller-clutch-assembly et kits bas moteur partagés.", "href": "{hw-series}" },
+        { "title": "Guide chargement LCL & 20 pieds / 40HQ", "desc": "Compléter le haut de conteneur avec des pièces HW rentables.", "href": "{loading}" }
+      ]
+    },
+    "es": {
+      "title": "HW300 Carguero: bendix / embrague unidireccional de arranque de 20 vs 16 rodillos | CHIXIANG",
+      "description": "Diferencie el bendix de arranque del embrague multidisco principal, diagnostique cuando el arranque patina o gira en vacío en cargueros 250/300cc y verifique 4 medidas antes de comprar.",
+      "h1": "HW300 Carguero enfriado por agua: guía de fallas y reemplazo de bendix / embrague de 20 vs 16 rodillos",
+      "metaLine": "Publicado: Noviembre 2026 · Guía Técnica de Taller y Repuestos — CHIXIANG MOTOR",
+      "verdictLabel": "Puntos clave de ingeniería y taller",
+      "verdictHtml": "En los motores cargueros <a href=\"{hw300}\"><strong>HW300 (275.3 mL reales, 10.4 : 1)</strong></a> y <a href=\"{hw250-hw300-vs-cg250-water-cooled-cargo-tricycle-engine}\">HW250 (246.3 mL)</a>, el <strong>bendix / embrague unidireccional de arranque de 20 rodillos</strong> engrana el cigüeñal solo al dar arranque y gira libre al encender; es independiente del <strong>embrague principal manual multidisco húmedo</strong>. Frente a versiones de 16 o 3 rodillos, 20 rodillos reparten mejor la carga inicial, pero la duración depende también de la dureza térmica de la pista, uniformidad de resortes, limpieza del aceite y estado del engranaje acoplado. CHIXIANG surte <code>hw-20-roller-clutch-assembly</code> (<a href=\"{hw-series}#hw-20-roller-clutch-assembly\">catálogo HW</a>) como repuesto independiente.",
+      "sections": [
+        {
+          "heading": "1. Aclarando 1 confusión común: bendix de arranque vs. embrague principal",
+          "paragraphs": [
+            "En mostradores de repuestos y compras B2B suelen mezclarse ambos componentes:"
+          ],
+          "bullets": [
+            "<strong>Bendix / embrague unidireccional de arranque de 20 rodillos:</strong> va detrás del volante magnético; bloquea el engranaje impulsado solo al accionar el arrancador eléctrico y libera al encender el motor.",
+            "<strong>Embrague principal manual multidisco húmedo:</strong> va en el lado de la caja de 5 velocidades y transmite el torque en marcha mediante discos de fricción y acero."
+          ]
+        },
+        {
+          "heading": "2. Comparativa estructural: 20 rodillos vs. 16 rodillos vs. 3 rodillos",
+          "table": {
+            "headers": ["Diseño", "Puntos de contacto", "Reparto de torque en encendido (250/300cc)", "Uso habitual"],
+            "rows": [
+              ["Embrague unidireccional de 20 rodillos", "20 puntos de apoyo", "Distribuye mejor el golpe de compresión elevada (ej. HW300 275.3 mL, 10.4 : 1) al arrancar", "Cargueros pesados HW250 / HW300 de trabajo diario intenso"],
+              ["Embrague unidireccional de 16 rodillos", "16 puntos de apoyo", "Mayor presión unitaria por rodillo en reencendidos frecuentes en caliente", "Utilidades 200–250cc de carga media y plataformas anteriores"],
+              ["Tipo clásico de 3 rodillos", "3 rodillos con resorte", "Concentra la fuerza en solo 3 puntos; susceptible a picado de pista bajo carga pesada", "Motos ligeras de menor cilindrada"]
+            ]
+          },
+          "bullets": [
+            "<strong>La duración real no depende solo del conteo:</strong> también exige <strong>dureza del tratamiento térmico en pista</strong>, <strong>tensión uniforme de resortes</strong>, <strong>aceite limpio en el cárter (1.5 L en HW)</strong> y <strong>pista lisa en el engranaje de arranque</strong>."
+          ]
+        },
+        {
+          "heading": "3. Diagnóstico rápido de 4 fallas en taller",
+          "table": {
+            "headers": ["Síntoma en el carguero", "Causa probable", "Revisión y solución recomendada"],
+            "rows": [
+              ["El arranque patina / gira en vacío sin mover el cigüeñal", "Rodillos desgastados, resortes vencidos o suciedad de aceite trabando los rodillos", "Desmontar volante, revisar caras de rodillos y resortes, limpiar conductos y reemplazar el cuerpo dañado"],
+              ["Golpe metálico seco o choque de dientes al pulsar arranque", "Dientes dañados en piñón de arranque, engranaje loco o pista interior marcada", "Inspeccionar dientes del engranaje acoplado, intermedio y ranuras de pista antes de armar"],
+              ["El arranque patina en caliente y a veces engancha en frío", "Ovalamiento de pista sumado a baja viscosidad del aceite a alta temperatura", "Confirmar cambio/grado de aceite (1.5 L) y medir desgaste de la pista acoplada"],
+              ["El bendix nuevo vuelve a dañarse al poco tiempo", "Se cambió solo el bendix dejando el engranaje acoplado con escalón de desgaste", "Revisar siempre la pista del engranaje impulsado; si tiene escalón, cambiar el juego completo"]
+            ]
+          }
+        },
+        {
+          "heading": "4. Lista de 4 puntos de compatibilidad antes de comprar al por mayor",
+          "bullets": [
+            "<strong>1. Cantidad de dientes</strong> del engranaje grande de arranque acoplado.",
+            "<strong>2. Diámetro interior</strong> de ajuste sobre el cigüeñal o maza correspondiente.",
+            "<strong>3. Cantidad de pernos y distancia entre centros</strong> de fijación al volante magnético.",
+            "<strong>4. Número de rodillos y espesor total</strong> del cuerpo respecto a la tapa lateral."
+          ]
+        },
+        {
+          "heading": "5. Suministro mayorista independiente y carga en contenedor mixto",
+          "paragraphs": [
+            "CHIXIANG MOTOR suministra el <strong>bendix / embrague unidireccional de arranque de 20 rodillos</strong> (<a href=\"{hw-series}#hw-20-roller-clutch-assembly\">hw-20-roller-clutch-assembly</a>; ~80 % compatible entre HW250 y HW300) como repuesto independiente al por mayor o mezclado en contenedor con motores <a href=\"{hw300}\">HW300</a>, bombas de agua, kits de cilindro y juegos de empaques (<a href=\"{loading}\">ver guía de carga 20GP / 40HQ</a>)."
+          ]
+        }
+      ],
+      "regionalFieldBox": {
+        "title": "Nota para importadores en Perú, Colombia y Centroamérica",
+        "items": [
+          "Incluya juegos de bendix de 20 rodillos junto con su engranaje impulsado, bombas de agua y juegos de empaques completos para evitar reclamos en taller por pistas rayadas.",
+          "Envíe foto de su muestra usada y conteo de dientes antes de confirmar su Factura Proforma (~10 días hábiles FOB Guangzhou, despacho con lista de partes nuevas para SUNAT / DIAN)."
+        ]
+      },
+      "faqTitle": "Preguntas frecuentes (Bendix de 20 rodillos HW300)",
+      "faqs": [
+        {
+          "q": "¿El embrague de 20 rodillos del HW300 es el mismo de los discos de cambios?",
+          "a": "No. El conjunto de 20 rodillos es el bendix unidireccional de arranque eléctrico; la transmisión de cambios usa el embrague principal manual multidisco húmedo."
+        },
+        {
+          "q": "¿Por qué el arranque gira en vacío sin mover el motor?",
+          "a": "Cuando el arranque patina o gira en vacío suele deberse a rodillos gastados, resortes fatigados, lodos en el aceite o pista escalonada en el engranaje de arranque."
+        },
+        {
+          "q": "¿Puedo poner uno de 20 rodillos en lugar de uno de 16 rodillos sin verificar medidas?",
+          "a": "No sin antes verificar los 4 puntos sobre la muestra física: dientes del engranaje, diámetro interno, pernos del volante y espesor axial."
+        },
+        {
+          "q": "¿CHIXIANG vende el bendix de 20 rodillos suelto para mercado de reposición?",
+          "a": "Sí, despachamos hw-20-roller-clutch-assembly como repuesto independiente en lotes o mezclado en contenedor con motores HW, bombas de agua y kits de reparación."
+        }
+      ],
+      "ctaCard": {
+        "title": "Envíe foto de su pieza usada + número de dientes para cotizar",
+        "body": "Comparta fotos del volante y conteo de dientes por WhatsApp o formulario para validar medidas y cotizar FOB Guangzhou.",
+        "primaryBtn": "Enviar muestra y cotizar",
+        "secondaryBtn": "Centro de Evidencia"
+      },
+      "relatedCards": [
+        { "title": "Motor carguero HW300 (275.3 mL)", "desc": "Especificaciones completas separando embrague principal y de arranque.", "href": "{hw300}" },
+        { "title": "Catálogo de repuestos HW200–HW350", "desc": "Ver hw-20-roller-clutch-assembly y conjuntos compartidos (~80 %).", "href": "{hw-series}" },
+        { "title": "Guía de cubicaje LCL y 20GP / 40HQ", "desc": "Combine motores pesados y repuestos en el mismo contenedor.", "href": "{loading}" }
+      ]
+    },
+    "pt": {
+      "title": "HW300 Triciclo a água: placa de partida 20 roletes vs 16 roletes (Guia técnico) | CHIXIANG",
+      "description": "Diferencie a placa de partida unidirecional da embreagem principal multidisco, diagnostique partida patinando em triciclos 250/300cc e confira 4 pontos antes de importar.",
+      "h1": "HW300 Triciclo de carga a água: guia de diagnóstico e troca da placa de partida 20 vs 16 roletes",
+      "metaLine": "Publicado: Novembro 2026 · Guia Técnico de Oficina e Peças — CHIXIANG MOTOR",
+      "verdictLabel": "Resumo de engenharia e oficina",
+      "verdictHtml": "Nos motores refrigerados a água <a href=\"{hw300}\"><strong>HW300 (275,3 mL reais, 10,4 : 1)</strong></a> e <a href=\"{hw250-hw300-vs-cg250-water-cooled-cargo-tricycle-engine}\">HW250 (246,3 mL)</a>, a <strong>placa de partida de 20 roletes</strong> aciona o virabrequim na partida elétrica e gira livre após ligar — sendo totalmente separada da <strong>embreagem principal manual multidisco úmida</strong>. Frente a modelos de 16 ou 3 roletes, os 20 roletes ampliam os pontos de apoio sob alta compressão, enquanto a vida útil depende também da têmpera da pista, molas, limpeza do óleo e engrenagem acoplada. A CHIXIANG fornece <code>hw-20-roller-clutch-assembly</code> (<a href=\"{hw-series}#hw-20-roller-clutch-assembly\">catálogo HW</a>) como peça avulsa de reposição.",
+      "sections": [
+        {
+          "heading": "1. Esclarecendo 1 dúvida comum: placa de partida vs. embreagem principal",
+          "bullets": [
+            "<strong>Placa de partida unidirecional (20 roletes):</strong> montada atrás do volante magneto; trava na engrenagem apenas durante a partida elétrica e desacopla após o motor entrar em funcionamento.",
+            "<strong>Embreagem principal manual multidisco úmida:</strong> responsável por transmitir força às 5 marchas em rodagem através dos discos de fricção e aço."
+          ]
+        },
+        {
+          "heading": "2. Comparativo estrutural: 20 roletes vs. 16 roletes vs. 3 roletes",
+          "table": {
+            "headers": ["Construção", "Pontos de engate", "Distribuição de torque na partida (250/300cc)", "Aplicação típica"],
+            "rows": [
+              ["Placa de partida 20 roletes", "20 pontos de apoio", "Distribui melhor o contragolpe de alta compressão (ex.: HW300 275,3 mL, 10,4 : 1)", "Triciclos de carga pesados HW250 / HW300 em uso severo"],
+              ["Placa de partida 16 roletes", "16 pontos de apoio", "Carga maior por rolete em repartidas a quente frequentes", "Utilitários 200–250cc de carga moderada e lotes antigos"],
+              ["Tipo tradicional 3 roletes", "3 roletes com mola", "Concentra todo esforço em 3 pontos, propenso a marcar a pista sob carga pesada", "Motos leves de baixa cilindrada"]
+            ]
+          },
+          "bullets": [
+            "<strong>Critérios de durabilidade em campo:</strong> Além da quantidade de roletes, a durabilidade depende da <strong>dureza do tratamento térmico na pista</strong>, <strong>tensão uniforme das molas</strong>, <strong>óleo limpo (cárter de 1,5 L)</strong> e <strong>acabamento da engrenagem de partida acoplada</strong>."
+          ]
+        },
+        {
+          "heading": "3. Diagnóstico rápido de 4 sintomas na oficina",
+          "table": {
+            "headers": ["Sintoma observado", "Causa provável", "Inspeção e correção recomendada"],
+            "rows": [
+              ["Motor de partida gira em falso (partida patinando) sem girar o motor", "Roletes gastos, molas cansadas ou borra de óleo travando o engate", "Remover magneto, conferir roletes/molas, limpar galerias e substituir conjunto desgastado"],
+              ["Estalo metálico forte ou batida seca ao apertar a partida", "Dentes danificados na engrenagem de partida, intermediária ou pista marcada", "Checar engrenagem movida, engrenagem intermediária e pista antes de montar peça nova"],
+              ["Partida patinando a quente e pegando às vezes a frio", "Pista ovalizada combinada com queda de viscosidade do óleo quente", "Verificar troca/viscosidade do óleo (1,5 L) e conferir circularidade da pista"],
+              ["Placa nova volta a quebrar em pouco tempo", "Troca isolada mantendo a engrenagem antiga com degrau de desgaste na pista", "Inspecionar sempre a pista da engrenagem movida e trocar o par quando houver degrau"]
+            ]
+          }
+        },
+        {
+          "heading": "4. Checklist de 4 conferências antes do pedido atacado",
+          "bullets": [
+            "<strong>1. Número de dentes</strong> da engrenagem grande acoplada à placa.",
+            "<strong>2. Diâmetro interno</strong> de encaixe no eixo/cubo correspondente.",
+            "<strong>3. Quantidade e furação dos parafusos</strong> de fixação no volante magneto.",
+            "<strong>4. Quantidade de roletes e espessura do corpo</strong> para folga na tampa lateral."
+          ]
+        },
+        {
+          "heading": "5. Fornecimento independente de peças e carregamento misto",
+          "paragraphs": [
+            "A CHIXIANG MOTOR fornece a <strong>placa de partida de 20 roletes</strong> (<a href=\"{hw-series}#hw-20-roller-clutch-assembly\">hw-20-roller-clutch-assembly</a>; ~80 % compatível entre HW250 e HW300) como lote independente de reposição ou consolidada no mesmo contêiner com motores <a href=\"{hw300}\">HW300</a>, bombas d'água e kits de juntas (<a href=\"{loading}\">guia de carga 20GP / 40HQ</a>)."
+          ]
+        }
+      ],
+      "regionalFieldBox": {
+        "title": "Orientação para importadores de Angola & Moçambique (CNCA / ARCCLA)",
+        "items": [
+          "Inclua placas de partida 20 roletes junto com engrenagens acopladas, bombas d'água e jogos completos de juntas para atender oficinas sem retorno.",
+          "Envie fotos da peça antiga e contagem de dentes para validação de BOM antes da Proforma (~10 dias úteis FOB Guangzhou; documentos prontos para <strong>CNCA / ARCCLA</strong>)."
+        ]
+      },
+      "faqTitle": "Perguntas frequentes (Placa de partida 20 roletes)",
+      "faqs": [
+        {
+          "q": "A placa de 20 roletes do HW300 é a embreagem das marchas?",
+          "a": "Não. A placa de partida de 20 roletes atua apenas no acionamento unidirecional do motor de arranque; as trocas de marcha utilizam a embreagem principal manual multidisco úmida."
+        },
+        {
+          "q": "Por que a partida fica patinando em triciclos 250/300cc?",
+          "a": "Normalmente por roletes gastos, molas fracas, óleo contaminado ou pista da engrenagem acoplada já gasta/ovalizada."
+        },
+        {
+          "q": "Posso substituir qualquer placa de 16 roletes por uma de 20 roletes?",
+          "a": "Apenas se quantidade de dentes da engrenagem, diâmetro interno, furação no volante e espessura forem idênticos após conferência em amostra."
+        },
+        {
+          "q": "A CHIXIANG vende a placa de 20 roletes avulsa no atacado?",
+          "a": "Sim. Fornecemos hw-20-roller-clutch-assembly em lotes independentes de reposição ou em contêiner misto com motores HW e kits de revisão."
+        }
+      ],
+      "ctaCard": {
+        "title": "Envie foto da peça usada + nº de dentes para cotação BOM",
+        "body": "Compartilhe fotos do volante e a contagem de dentes por WhatsApp ou formulário para confirmação técnica e cotação FOB Guangzhou.",
+        "primaryBtn": "Enviar amostra para cotação",
+        "secondaryBtn": "Centro de Evidências"
+      },
+      "relatedCards": [
+        { "title": "Motor HW300 refrigerado a água (275,3 mL)", "desc": "Ficha técnica com separação entre embreagem principal e de partida.", "href": "{hw300}" },
+        { "title": "Catálogo de peças HW200–HW350", "desc": "Ver hw-20-roller-clutch-assembly e peças compartilhadas (~80 %).", "href": "{hw-series}" },
+        { "title": "Guia LCL & contêiner 20GP / 40HQ", "desc": "Otimize o frete incluindo peças HW no topo da carga.", "href": "{loading}" }
+      ]
+    },
+    "ru": {
+      "title": "HW300 для трицикла: обгонная муфта стартера 20 роликов против 16 роликов | CHIXIANG",
+      "description": "Отличие обгонной муфты стартера от основного сцепления, диагностика когда стартер прокручивается вхолостую на 250/300cc и 4 проверки перед оптовым заказом.",
+      "h1": "HW300 грузовой трицикл: обгонная муфта стартера на 20 роликов против 16 — диагностика и подбор",
+      "metaLine": "Опубликовано: Ноябрь 2026 · Технический гид для сервисов и оптовиков — CHIXIANG MOTOR",
+      "verdictLabel": "Главное для механиков и закупщиков",
+      "verdictHtml": "На водяных двигателях <a href=\"{hw300}\"><strong>HW300 (факт 275,3 мл, 10,4 : 1)</strong></a> и <a href=\"{hw250-hw300-vs-cg250-water-cooled-cargo-tricycle-engine}\">HW250 (246,3 мл)</a> <strong>обгонная муфта стартера 20 роликов</strong> передаёт вращение только при электрозапуске и не связана с <strong>основным ручным многодисковым сцеплением в масляной ванне</strong>. По сравнению с муфтами на 16 или 3 ролика 20 роликов распределяют ударную нагрузку по большему числу точек контакта, однако реальный ресурс также определяется твёрдостью термообработки дорожки, жёсткостью пружин, чистотой масла и состоянием ответной шестерни. CHIXIANG поставляет <code>hw-20-roller-clutch-assembly</code> (<a href=\"{hw-series}#hw-20-roller-clutch-assembly\">каталог HW</a>) как самостоятельную запчасть оптом.",
+      "sections": [
+        {
+          "heading": "1. Разделяем два узла: обгонная муфта стартера vs. основное сцепление",
+          "bullets": [
+            "<strong>Обгонная муфта стартера (20 роликов):</strong> стоит за ротором генератора/магнето; блокируется с шестернёй стартера только на момент пуска и свободно расцепляется после запуска мотора.",
+            "<strong>Основное ручное многодисковое сцепление в масляной ванне:</strong> находится со стороны 5-ступенчатой КПП и передаёт момент на трансмиссию при движении."
+          ]
+        },
+        {
+          "heading": "2. Сравнение конструкции: 20 роликов против 16 и классических 3 роликов",
+          "table": {
+            "headers": ["Тип муфты", "Число точек контакта", "Распределение нагрузки при запуске 250/300cc", "Типичная эксплуатация"],
+            "rows": [
+              ["Обгонная муфта стартера 20 роликов", "20 контактных роликов", "Распределяет пусковой момент высокой компрессии (HW300 275,3 мл, 10,4 : 1) на 20 точек", "Тяжёлые грузовые трициклы HW250 / HW300 с частыми остановками и пусками"],
+              ["Обгонная муфта 16 роликов", "16 контактных роликов", "Выше удельная нагрузка на ролик при частых горячих запусках", "Средненагруженные 200–250cc платформы и часть старых серий"],
+              ["Классическая 3-роликовая", "3 подпружиненных ролика", "Вся нагрузка на 3 точки — высокий риск наклёпа обоймы под большой кубатурой", "Лёгкие малокубатурные мотоциклы"]
+            ]
+          },
+          "bullets": [
+            "<strong>От чего ещё зависит ресурс:</strong> кроме числа роликов срок службы определяют <strong>твёрдость цементации беговой дорожки</strong>, <strong>равномерность усилия пружин</strong>, <strong>чистота и вязкость масла</strong> (1,5 л в серии HW) и <strong>чистота поверхности ответной шестерни стартера</strong>."
+          ]
+        },
+        {
+          "heading": "3. Быстрая диагностика 4 симптомов неисправности",
+          "table": {
+            "headers": ["Симптом в сервисе", "Вероятная причина", "Проверка и устранение"],
+            "rows": [
+              ["Стартер прокручивается вхолостую, коленвал не крутится", "Износ роликов, просадка пружин или закоксовка грязным маслом", "Снять ротор, осмотреть ролики и пружины, промыть каналы и заменить изношенную муфту"],
+              ["Металлический удар или треск шестерён при нажатии кнопки пуска", "Сколы зубьев шестерни стартера, промежуточной шестерни или канавки на обойме", "Осмотреть зубья большой шестерни стартера, паразитной шестерни и внутреннюю обойму"],
+              ["На горячую стартер пробуксовывает, на холодную схватывает", "Овальный износ дорожки качения и падение вязкости горячего масла", "Проверить интервал/вязкость масла (1,5 л) и замерить биение ответной шейки шестерни"],
+              ["После замены только муфты поломка быстро повторяется", "На старой ответной шестерне осталась «ступенька» износа, разбивающая новые ролики", "Обязательно проверять дорожку ответной шестерни — при ступеньке менять комплектом"]
+            ]
+          }
+        },
+        {
+          "heading": "4. 4 замера по образцу перед оптовым заказом",
+          "bullets": [
+            "<strong>1. Количество зубьев</strong> ответной большой шестерни стартера.",
+            "<strong>2. Внутренний посадочный диаметр</strong> сопряжения с валом / втулкой.",
+            "<strong>3. Число болтов и диаметр расположения отверстий</strong> крепления к маховику/ротору.",
+            "<strong>4. Количество роликов и толщина корпуса</strong> под левую крышку картера."
+          ]
+        },
+        {
+          "heading": "5. Самостоятельная оптовая поставка расходников и смешанная загрузка",
+          "paragraphs": [
+            "CHIXIANG MOTOR отгружает <strong>обгонную муфту стартера 20 роликов</strong> (<a href=\"{hw-series}#hw-20-roller-clutch-assembly\">hw-20-roller-clutch-assembly</a>; ~80 % общих узлов у HW250 и HW300) как самостоятельными партиями запчастей, так и в смешанном контейнере вместе с моторами <a href=\"{hw300}\">HW300</a>, помпами, ЦПГ и полными наборами прокладок (<a href=\"{loading}\">расчёт загрузки 20GP / 40HQ</a>)."
+          ]
+        }
+      ],
+      "regionalFieldBox": {
+        "title": "Совет для сборочных цехов и оптовиков РФ / СНГ",
+        "items": [
+          "Закладывайте обгонные муфты 20 роликов вместе с ответными шестернями стартера, ремкомплектами помпы и полными наборами прокладок в свободный верхний ярус контейнера.",
+          "Перед согласованием PI пришлите фото снятой муфты с маховиком и число зубьев шестерни для точной сверки (~10 рабочих дней FOB Гуанчжоу)."
+        ]
+      },
+      "faqTitle": "Частые вопросы (Обгонная муфта стартера 20 роликов)",
+      "faqs": [
+        {
+          "q": "Является ли 20-роликовая муфта на HW300 основным сцеплением для переключения передач?",
+          "a": "Нет. Это обгонная муфта стартера, работающая только в момент электрозапуска. Передачу момента в КПП обеспечивает отдельное ручное многодисковое сцепление в масляной ванне."
+        },
+        {
+          "q": "Почему стартер крутится вхолостую и не проворачивает двигатель?",
+          "a": "Причина обычно в изношенных роликах, ослабших пружинах, загрязнении масла или ступенчатой выработке дорожки ответной шестерни."
+        },
+        {
+          "q": "Встанет ли муфта 20 роликов вместо 16-роликовой без переделок?",
+          "a": "Только при полном совпадении числа зубьев шестерни, внутреннего диаметра, крепления к ротору и толщины корпуса — обязательно сверьтесь по чек-листу из 4 пунктов."
+        },
+        {
+          "q": "Можно ли заказать 20-роликовые обгонные муфты CHIXIANG отдельно как запчасти?",
+          "a": "Да. Позиция hw-20-roller-clutch-assembly поставляется как самостоятельной оптовой партией, так и в одном контейнере с двигателями HW и ремкомплектами."
+        }
+      ],
+      "ctaCard": {
+        "title": "Отправьте фото старой детали и число зубьев для проверки",
+        "body": "Пришлите фото стороны ротора, число зубьев ответной шестерни и нужную партию через форму или WhatsApp для сверки по BOM и расчёта FOB Гуанчжоу.",
+        "primaryBtn": "Отправить образец на расчёт",
+        "secondaryBtn": "Центр доказательств"
+      },
+      "relatedCards": [
+        { "title": "Водяной двигатель HW300 (275,3 мл)", "desc": "Карточка модели с разделением основного сцепления и муфты стартера.", "href": "{hw300}" },
+        { "title": "Каталог запчастей HW200–HW350", "desc": "Узел hw-20-roller-clutch-assembly и взаимозаменяемые детали (~80 %).", "href": "{hw-series}" },
+        { "title": "Расчёт загрузки LCL и 20GP / 40HQ", "desc": "Добавьте расходники HW в верхний ярус без переплаты за фрахт.", "href": "{loading}" }
+      ]
+    },
+    "ar": {
+      "title": "مقارنة فلام / كلاتش مارش 20 بليه مقابل 16 بليه لمحرك HW300: التشخيص والاستبدال | CHIXIANG",
+      "description": "الفرق بين فلام المارش أحادي الاتجاه والدبرياج الرئيسي، تشخيص مشكلة المارش بيفوت في التروسيكل 250/300 سي سي، و4 فحوصات قبل الشراء بالجملة.",
+      "h1": "تروسيكل تبريد مياه <bdi dir=\"ltr\">HW300</bdi>: مقارنة فلام / كلاتش مارش <bdi dir=\"ltr\">20</bdi> بليه مقابل <bdi dir=\"ltr\">16</bdi> بليه ودليل التشخيص",
+      "metaLine": "نُشر: نوفمبر 2026 · دليل الورش وقطع الغيار — CHIXIANG MOTOR",
+      "verdictLabel": "الخلاصة الفنية للورش والمستوردين",
+      "verdictHtml": "في محركات التروسيكلات <a href=\"{hw300}\"><bdi dir=\"ltr\">HW300 (275.3 mL</bdi> فعلياً، <bdi dir=\"ltr\">10.4 : 1)</bdi></a> و<a href=\"{hw250-hw300-vs-cg250-water-cooled-cargo-tricycle-engine}\"><bdi dir=\"ltr\">HW250 (246.3 mL)</bdi></a>، يتولى <strong>فلام / كلاتش مارش 20 بليه</strong> تدوير الكرنك عند تشغيل المارش فقط ثم يفصل حراً — وهو منفصل تماماً عن <strong>الدبرياج الرئيسي اليدوي متعدد الأقراص</strong>. ومقارنة بفئات 16 أو 3 بليات، توزع الـ 20 بليه عزم التشغيل على نقاط تلامس أكثر، بينما يعتمد العمر الفعلي أيضاً على صلابة المعالجة الحرارية، وتجانس السوست، ونظافة الزيت وسطح ترس المارش المقابل. توفر <bdi dir=\"ltr\">CHIXIANG</bdi> قطعة <bdi dir=\"ltr\">hw-20-roller-clutch-assembly</bdi> (<a href=\"{hw-series}#hw-20-roller-clutch-assembly\">كتالوج <bdi dir=\"ltr\">HW</bdi></a>) كقطعة غيار مستقلة بالجملة.",
+      "sections": [
+        {
+          "heading": "1. توضيح لبس شائع: فلام المارش مقابل دبرياج السير الرئيسي",
+          "bullets": [
+            "<strong>فلام / كلاتش مارش <bdi dir=\"ltr\">20</bdi> بليه (أحادي الاتجاه):</strong> يركب خلف المغناطيسة؛ يربط ترس المارش بالكرنك لحظة التشغيل الكهربائي فقط ويدور حراً بعد دوران المحرك.",
+            "<strong>الدبرياج الرئيسي اليدوي متعدد الأقراص (ورق الدبرياج):</strong> يركب جهة الجيربوكس لنقل العزم عبر الـ 5 سرعات أثناء القيادة."
+          ]
+        },
+        {
+          "heading": "2. مقارنة فنية: <bdi dir=\"ltr\">20</bdi> بليه مقابل <bdi dir=\"ltr\">16</bdi> بليه مقابل <bdi dir=\"ltr\">3</bdi> بليات قديمة",
+          "table": {
+            "headers": ["التصميم", "نقاط التعشيق", "توزيع حمل التشغيل (<bdi dir=\"ltr\">250/300cc</bdi>)", "الاستخدام الشائع"],
+            "rows": [
+              ["فلام / كلاتش مارش <bdi dir=\"ltr\">20</bdi> بليه", "20 نقطة تلامس", "يوزع صدمة الانضغاط العالي (<bdi dir=\"ltr\">HW300 275.3 mL</bdi>، <bdi dir=\"ltr\">10.4 : 1</bdi>) على 20 نقطة", "تروسيكلات الشحن الثقيلة <bdi dir=\"ltr\">HW250 / HW300</bdi> في العمل المتواصل"],
+              ["فلام مارش <bdi dir=\"ltr\">16</bdi> بليه", "16 نقطة تلامس", "إجهاد أعلى على البلية الواحدة عند تكرار التشغيل والمحرك ساخن", "فئات <bdi dir=\"ltr\">200–250cc</bdi> المتوسطة وبعض الموديلات الأقدم"],
+              ["النوع التقليدي <bdi dir=\"ltr\">3</bdi> بليات", "3 بليات بسوست", "يركز كامل العزم على 3 نقاط مما يعرض المسار للتآكل مع الأحمال الثقيلة", "الموتوسيكلات الخفيفة ذات السعات الصغيرة"]
+            ]
+          },
+          "bullets": [
+            "<strong>ملاحظة هندسية مهمة:</strong> عدد البليات وحده لا يكفي؛ يرتبط العمر الافتراضي مباشرةً بـ<strong>صلابة المعالجة الحرارية للمسار</strong>، و<strong>تجانس شد السوست</strong>، و<strong>نظافة الزيت داخل كارتيرة <bdi dir=\"ltr\">1.5 L</bdi></strong>، و<strong>نعومة سطح ترس المارش المقابل</strong>."
+          ]
+        },
+        {
+          "heading": "3. جدول التشخيص السريع بالورشة (مشكلة المارش بيفوت والأعطال الشائعة)",
+          "table": {
+            "headers": ["العَرَض بالورشة", "السبب المحتمل", "الفحص والإجراء الصحيح"],
+            "rows": [
+              ["المارش بيفوت ويدور على الفاضي بدون تدوير الموتور", "تآكل البليات، ضعف السوست، أو ترسبات زيت قديم تعيق التعشيق", "فك المغناطيسة، فحص البليات والسوست وتنظيف مسار الزيت وتبديل الفلام التالف"],
+              ["طرقعة معدنية أو تكسير أسنان لحظة الدوارة", "تآكل أسنان ترس المارش الكبير أو الترس الوسيط أو تحزيز المسار الداخلي", "مراجعة أسنان ترس المارش والترس الوسيط ومجرى الفلام قبل التركيب"],
+              ["المارش بيفوت والموتور ساخن ويلقط أحياناً وهو بارد", "تآكل بيضاوي بالمسار مع خفة لزوجة الزيت تحت الحرارة العالية", "التأكد من تغيير/لزوجة الزيت (<bdi dir=\"ltr\">1.5 L</bdi>) وفحص استدارة مجرى الترس المقابل"],
+              ["تلف الفلام الجديد سريعاً بعد تركيبه منفرداً", "وجود «درجة» تآكل بمسار ترس المارش القديم تتلف البليات الجديدة فوراً", "فحص مسار ترس المارش المقابل دائماً وتبديل الطقم معاً عند وجود تآكل ظاهر"]
+            ]
+          }
+        },
+        {
+          "heading": "4. قائمة التحقق من 4 مقاسات قبل شراء الجملة",
+          "bullets": [
+            "<strong>1. عدد أسنان</strong> ترس المارش الكبير المتعشق مع الفلام.",
+            "<strong>2. القطر الداخلي</strong> لمطابقة الكرنك أو الجلبة الخاصة بدفعة المحرك.",
+            "<strong>3. عدد مسامير التثبيت ومسافة القطر</strong> على المغناطيسة.",
+            "<strong>4. عدد البليات وسُمك جسم الفلام</strong> لضمان الخلوص داخل غطاء الكهرباء."
+          ]
+        },
+        {
+          "heading": "5. توريد قطع الغيار المستقل والشحن المختلط",
+          "paragraphs": [
+            "توفر <bdi dir=\"ltr\">CHIXIANG MOTOR</bdi> طقم <strong>فلام / كلاتش مارش <bdi dir=\"ltr\">20</bdi> بليه</strong> (<a href=\"{hw-series}#hw-20-roller-clutch-assembly\"><bdi dir=\"ltr\">hw-20-roller-clutch-assembly</bdi></a>، مشترك ضمن نحو <bdi dir=\"ltr\">~80%</bdi> من أجزاء <bdi dir=\"ltr\">HW250/HW300</bdi>) ككمية قطع غيار مستقلة أو ضمن حاوية مختلطة مع محركات <a href=\"{hw300}\"><bdi dir=\"ltr\">HW300</bdi></a> وطلمبات المياه وأطقم السلندر والجوانات (<a href=\"{loading}\">حساب شحن <bdi dir=\"ltr\">20GP / 40HQ</bdi></a>)."
+          ]
+        }
+      ],
+      "regionalFieldBox": {
+        "title": "نصيحة لمستوردي التوفيقية والشرق الأوسط وأفريقيا",
+        "items": [
+          "ادمج طلبية فلام المارش <bdi dir=\"ltr\">20</bdi> بليه مع ترس المارش المقابل وطلمبات المياه وأطقم الجوانات في الفراغ العلوي للحاوية لتلبية طلبات ورش التروسيكلات سريعاً.",
+          "أرسل صورة القطعة القديمة وعدد الأسنان قبل اعتماد الفاتورة المبدئية (~10 أيام عمل <bdi dir=\"ltr\">FOB</bdi> قوانغتشو؛ المستندات جاهزة لإجراءات <bdi dir=\"ltr\">ACID / CargoX</bdi>)."
+        ]
+      },
+      "faqTitle": "الأسئلة الشائعة (فلام مارش 20 بليه)",
+      "faqs": [
+        {
+          "q": "هل فلام الـ 20 بليه هو المسؤول عن تعشيق سرعات المشي في HW300؟",
+          "a": "لا، فلام المارش 20 بليه مسؤول فقط عن التشغيل الكهربائي الأحادي الاتجاه؛ بينما يتولى الدبرياج اليدوي متعدد الأقراص نقل الحركة إلى الـ 5 سرعات."
+        },
+        {
+          "q": "ما سبب أن المارش بيفوت على الفاضي في التروسيكل؟",
+          "a": "غالباً بسبب تآكل البليات، ارتخاء السوست، اتساخ الزيت، أو وجود حز ودرجة في مسار ترس المارش المقابل."
+        },
+        {
+          "q": "هل يركب فلام 20 بليه مكان 16 بليه تلقائياً في أي محرك؟",
+          "a": "فقط إذا تطابقت النقاط الأربع: عدد أسنان الترس، القطر الداخلي، مسامير المغناطيسة وسُمك جسم الفلام بالقياس على العينة."
+        },
+        {
+          "q": "هل توفر CHIXIANG فلام مارش 20 بليه كقطعة غيار مستقلة بالجملة؟",
+          "a": "نعم، نورد <bdi dir=\"ltr\">hw-20-roller-clutch-assembly</bdi> في طلبيات قطع الغيار المستقلة أو المختلطة مع محركات <bdi dir=\"ltr\">HW</bdi> وطلمبات المياه وأطقم العمرة."
+        }
+      ],
+      "ctaCard": {
+        "title": "أرسل صورة القطعة القديمة + عدد الأسنان للتأكد من المطابقة والتسعير",
+        "body": "شاركنا صورة جهة المغناطيسة وعدد أسنان الترس والكمية المطلوبة عبر النموذج أو واتساب لمراجعتها وإصدار عرض <bdi dir=\"ltr\">FOB</bdi> قوانغتشو.",
+        "primaryBtn": "إرسال بيانات العينة",
+        "secondaryBtn": "مركز الأدلة"
+      },
+      "relatedCards": [
+        { "title": "محرك التروسيكل <bdi dir=\"ltr\">HW300 (275.3 mL)</bdi>", "desc": "صفحة المواصفات بعد فصل الدبرياج الرئيسي عن فلام المارش.", "href": "{hw300}" },
+        { "title": "كتالوج قطع غيار <bdi dir=\"ltr\">HW200–HW350</bdi>", "desc": "تفاصيل <bdi dir=\"ltr\">hw-20-roller-clutch-assembly</bdi> والقطع المشتركة.", "href": "{hw-series}" },
+        { "title": "دليل حساب شحن <bdi dir=\"ltr\">LCL</bdi> و<bdi dir=\"ltr\">20GP / 40HQ</bdi>", "desc": "استفد من المساحة الفارغة بالحاوية لشحن قطع غيار <bdi dir=\"ltr\">HW</bdi>.", "href": "{loading}" }
+      ]
+    }
+  }
+}

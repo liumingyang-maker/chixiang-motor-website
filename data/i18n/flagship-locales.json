@@ -24,6 +24,8 @@
         "transmission": "Boîte de vitesses",
         "starting": "Démarrage",
         "clutch": "Embrayage",
+        "primaryClutch": "Embrayage principal",
+        "starterClutch": "Embrayage de démarrage",
         "ignition": "Allumage",
         "dimWeight": "Dimensions & Poids",
         "oil": "Capacité d'huile",
@@ -87,6 +89,8 @@
         "transmission": "Transmisión",
         "starting": "Arranque",
         "clutch": "Embrague",
+        "primaryClutch": "Embrague principal",
+        "starterClutch": "Embrague de arranque (bendix)",
         "ignition": "Encendido",
         "dimWeight": "Dimensiones y Peso",
         "oil": "Capacidad de aceite",
@@ -150,6 +154,8 @@
         "transmission": "Transmissão",
         "starting": "Partida",
         "clutch": "Embreagem",
+        "primaryClutch": "Embreagem principal",
+        "starterClutch": "Placa / embreagem de partida",
         "ignition": "Ignição",
         "dimWeight": "Dimensões e Peso",
         "oil": "Capacidade de óleo",
@@ -213,6 +219,8 @@
         "transmission": "Коробка передач",
         "starting": "Запуск",
         "clutch": "Сцепление",
+        "primaryClutch": "Основное сцепление",
+        "starterClutch": "Обгонная муфта стартера",
         "ignition": "Зажигание",
         "dimWeight": "Габариты и вес",
         "oil": "Объём масла",
@@ -276,6 +284,8 @@
         "transmission": "ناقل الحركة",
         "starting": "نظام التشغيل",
         "clutch": "القابض (الدبرياج)",
+        "primaryClutch": "القابض الرئيسي (الدبرياج)",
+        "starterClutch": "كلاتش المارش أحادي الاتجاه",
         "ignition": "الإشعال",
         "dimWeight": "الأبعاد والوزن",
         "oil": "سعة الزيت",
@@ -339,6 +349,8 @@
         "transmission": "变速箱",
         "starting": "启动方式",
         "clutch": "离合器",
+        "primaryClutch": "行驶主离合器",
+        "starterClutch": "启动超越离合器",
         "ignition": "点火方式",
         "dimWeight": "尺寸与重量",
         "oil": "机油容量",
@@ -681,20 +693,21 @@
         "family": "Série Lourde HW Water pour Tricycle Cargo",
         "seo": {
           "title": "Moteur tricycle 300cc à eau HW300 (275,3 mL) en gros | CHIXIANG MOTOR",
-          "description": "Moteur tricycle cargo HW300 (classe 300cc, cylindrée réelle 275,3 mL) refroidi par eau avec ailettes : 12,5 kW, 21 N·m, carter 1,5 L, embrayage 20 rouleaux, ~80 % pièces communes HW250/HW300.",
+          "description": "Moteur tricycle cargo HW300 (classe 300cc, cylindrée réelle 275,3 mL) refroidi par eau avec ailettes : 12,5 kW, 21 N·m, carter 1,5 L, roue libre de démarreur à 20 galets, ~80 % pièces communes HW250/HW300.",
           "h1": "Moteur HW300 refroidi par eau pour tricycle cargo (classe 300cc · 275,3 mL)"
         },
         "vehicle_context": "HW300 (classe 300cc · 275,3 mL) Moteur lourd refroidi par eau pour tricycle cargo",
-        "quick_verdict": "Le CHIXIANG HW300 (classe 300cc, cylindrée réelle exacte 275,3 mL, 74 × 64 mm) développe 12,5 kW @ 6 500 rpm et 21 N·m @ 4 500 rpm dans un bloc de 39 kg (425 × 385 × 530 mm) à refroidissement liquide (eau) avec ailettes. Doté d'un carter d'huile 1,5 L, d'un embrayage à 20 rouleaux et d'une magnéto CC haut rendement, il partage ~80 % de ses pièces avec le HW250.",
+        "quick_verdict": "Le CHIXIANG HW300 (classe 300cc, cylindrée réelle exacte 275,3 mL, 74 × 64 mm) développe 12,5 kW @ 6 500 rpm et 21 N·m @ 4 500 rpm dans un bloc de 39 kg (425 × 385 × 530 mm) à refroidissement liquide (eau) avec ailettes. Doté d'un carter d'huile 1,5 L, d'une roue libre de démarreur à 20 galets et d'une magnéto CC haut rendement, il partage ~80 % de ses pièces avec le HW250.",
         "cooling": "Refroidissement liquide (eau) avec ailettes de cylindre",
-        "cooling_clutch": "Refroidissement liquide (eau) · Embrayage à 20 rouleaux",
+        "cooling_clutch": "Refroidissement liquide (eau) · Roue libre 20 galets",
         "transmission": "Boîte 5 vitesses avant standard (compatible avec boîte de marche arrière externe)",
         "starting": "Démarrage électrique / au kick",
-        "clutch": "Roue libre à 20 rouleaux + embrayage manuel multidisque à bain d'huile",
+        "clutch": "Embrayage manuel multidisque à bain d'huile",
+        "starter_clutch": "Roue libre de démarreur à 20 galets",
         "ignition": "CDI · Magnéto CC à haut rendement",
         "standard_vs_optional_configs": [
           { "item": "Architecture carter & lubrification", "standard": "Bloc lourd à refroidissement liquide (eau) avec ailettes et carter 1,5 L", "optional": "Demi-carters gauche/droite de rechange (~80 % communs HW250/HW300)" },
-          { "item": "Embrayage & roue libre", "standard": "Roue libre à 20 rouleaux + embrayage multidisque renforcé", "optional": "Kit de réfection moteur refroidi par eau (embrayage/disques) dans le même conteneur" },
+          { "item": "Embrayage & roue libre de démarreur", "standard": "Embrayage manuel multidisque à bain d'huile + roue libre de démarreur à 20 galets", "optional": "Kit de réfection moteur refroidi par eau (embrayage/roue libre) dans le même conteneur" },
           { "item": "Magnéto & allumage", "standard": "Magnéto CC à haut rendement + allumage CDI", "optional": "Pack complet CDI, redresseur-régulateur et relais de démarrage" },
           { "item": "Boîte & Marche arrière", "standard": "Boîte standard à 5 vitesses avant à prise constante", "optional": "Compatible avec boîte de marche arrière externe (préciser cannelures)" },
           { "item": "Carburateur & circuit eau", "standard": "Interface PZ30 et pompe à eau intégrée sur moteur", "optional": "Carburateur PZ30, radiateur, ventilateur et kit durites selon BOM" },
@@ -708,14 +721,14 @@
         ],
         "related_guides": [
           { "title": "Catalogue complet pièces HW200–HW350 & kits de réfection", "url": "/fr/engine-parts/hw-series", "description": "8 sous-ensembles et kits d'entretien pré-appairés usine." },
-          { "title": "Matrice CG150–CG250 & HW200–HW350", "url": "/fr/cg-engine#hw-water-specifications", "description": "Comparer CG250SB et la gamme lourde HW Water." },
-          { "title": "Moteur complet CG200 refroidi par air", "url": "/fr/cg-engine/cg200-air-cooled-engine", "description": "Compléter votre conteneur avec des moteurs deux-roues 200cc." },
-          { "title": "Centre de preuves & tests au banc 100 %", "url": "/fr/evidence", "description": "Vérifier le contrôle qualité et les capacités à Chongqing." }
+          { "title": "Roue libre de démarreur à 20 galets vs 16 galets (HW300)", "url": "/fr/hw300-20-roller-vs-16-roller-starter-clutch", "description": "Diagnostic démarreur qui patine et liste de contrôle à 4 points avant commande." },
+          { "title": "Calcul de chargement LCL & conteneur 20 pieds / 40HQ", "url": "/fr/20gp-40hq-motorcycle-engine-container-loading-guide", "description": "CBM par série (425 × 385 × 530 mm), limites de poids et commande mixte moteurs + pièces." },
+          { "title": "Matrice CG150–CG250 & HW200–HW350", "url": "/fr/cg-engine#hw-water-specifications", "description": "Comparer CG250SB et la gamme lourde HW Water." }
         ],
         "faqs": [
           { "q": "Quelle est la cylindrée réelle exacte du HW300 ?", "a": "Le HW300 (classe 300cc) mesure 74 × 64 mm, soit une cylindrée géométrique réelle de 275,3 mL. Il délivre 12,5 kW @ 6 500 rpm et 21 N·m @ 4 500 rpm (compression 10,4 : 1)." },
-          { "q": "Pourquoi choisir un HW300 pour un tricycle 250/300cc à eau plutôt qu'un CG250SB ?", "a": "Le HW300 ajoute des ailettes de cylindre, un carter de 1,5 L d'huile, une roue libre renforcée à 20 rouleaux et une magnéto CC haut rendement pour les côtes et charges lourdes continues." },
-          { "q": "Quelles pièces sont communes entre HW250 et HW300 ?", "a": "Environ 80 % des ensembles majeurs (carters gauche/droite, roue libre 20 rouleaux, arbres 5 vitesses, pompe à eau, magnéto) sont communs entre HW250 et HW300, allégeant le stock du grossiste." },
+          { "q": "Pourquoi choisir un HW300 pour un tricycle 250/300cc à eau plutôt qu'un CG250SB ?", "a": "Le HW300 ajoute des ailettes de cylindre, un carter de 1,5 L d'huile, une roue libre de démarreur à 20 galets et une magnéto CC haut rendement pour les côtes et charges lourdes continues." },
+          { "q": "Quelles pièces sont communes entre HW250 et HW300 ?", "a": "Environ 80 % des ensembles majeurs (carters gauche/droite, roue libre de démarreur à 20 galets, arbres 5 vitesses, pompe à eau, magnéto) sont communs entre HW250 et HW300, allégeant le stock du grossiste." },
           { "q": "Le HW300 inclut-il une marche arrière intégrée ?", "a": "Non. Il dispose d'une boîte standard 5 vitesses avant conçue pour s'accoupler à une boîte de marche arrière externe." },
           { "q": "Puis-je commander moteurs complets et kit de réfection moteur refroidi par eau dans un même conteneur ?", "a": "Oui. La commande mixte de plusieurs modèles est possible dès 50 moteurs FOB Guangzhou (Abidjan, Douala, Cotonou, Dakar ; suivi BSC / BESC par votre transitaire), avec délai ~10 jours ouvrables et garantie 60 jours après arrivée." }
         ]
@@ -733,7 +746,8 @@
         "cooling_clutch": "Agua con aletas · Embrague 20 rodillos",
         "transmission": "5 velocidades adelante (compatible con caja de reversa externa)",
         "starting": "Arranque eléctrico / pedal",
-        "clutch": "Embrague unidireccional de 20 rodillos + multidisco húmedo manual",
+        "clutch": "Embrague manual multidisco húmedo",
+        "starter_clutch": "Embrague unidireccional de arranque (bendix) de 20 rodillos",
         "ignition": "CDI · Magneto CC de alta salida",
         "standard_vs_optional_configs": [
           { "item": "Cárter y lubricación", "standard": "Bloque pesado refrigerado por agua con aletas y cárter de 1.5 L", "optional": "Cárteres izquierdo/derecho de repuesto (~80 % común HW250/HW300)" },
@@ -751,9 +765,9 @@
         ],
         "related_guides": [
           { "title": "Catálogo completo de repuestos HW200–HW350", "url": "/es/engine-parts/hw-series", "description": "Kits de reparación emparejados en fábrica y 8 sistemas completos." },
-          { "title": "Motores CG varilleros y agua 125–350 cc", "url": "/es/motor-cg#hw-water-specifications", "description": "Compare CG250SB vs. HW200–HW350." },
-          { "title": "Motor CG250SB enfriado por agua (246.3 cc)", "url": "/es/cg-engine/cg250sb-water-cooled-engine", "description": "Alternativa estándar 250cc de menor peso." },
-          { "title": "Centro de Evidencia y Banco de Pruebas", "url": "/es/evidence", "description": "Verifique prueba 100 % en banco y laboratorios de Chongqing." }
+          { "title": "Bendix / embrague unidireccional de 20 vs 16 rodillos (HW300)", "url": "/es/hw300-20-roller-vs-16-roller-starter-clutch", "description": "Diagnóstico cuando el arranque patina y verificación de 4 puntos." },
+          { "title": "Guía de cubicaje LCL y contenedor 20GP / 40HQ", "url": "/es/20gp-40hq-motorcycle-engine-container-loading-guide", "description": "CBM por modelo, mezcla con repuestos y límites de peso." },
+          { "title": "Motores CG varilleros y agua 125–350 cc", "url": "/es/motor-cg#hw-water-specifications", "description": "Compare CG250SB vs. HW200–HW350." }
         ],
         "faqs": [
           { "q": "¿Cuál es la cilindrada real exacta del HW300?", "a": "El HW300 (clase 300cc) tiene diámetro × carrera de 74 × 64 mm, equivalentes a 275.3 mL reales. Rinde 12.5 kW @ 6,500 rpm y 21 N·m @ 4,500 rpm con compresión 10.4 : 1." },
@@ -776,7 +790,8 @@
         "cooling_clutch": "Água com aletas · Placa 20 roletes",
         "transmission": "5 marchas à frente (compatível com caixa de ré externa)",
         "starting": "Partida elétrica / pedal",
-        "clutch": "Embreagem unidirecional de 20 roletes + multidisco úmida manual",
+        "clutch": "Embreagem manual multidisco úmida",
+        "starter_clutch": "Placa de partida unidirecional de 20 roletes",
         "ignition": "CDI · Magneto CC de alta saída",
         "standard_vs_optional_configs": [
           { "item": "Carcaça e lubrificação", "standard": "Bloco pesado refrigerado a água com aletas e cárter de 1.5 L", "optional": "Carcaças esquerda/direita avulsas (~80 % comuns HW250/HW300)" },
@@ -794,9 +809,9 @@
         ],
         "related_guides": [
           { "title": "Catálogo completo de peças HW200–HW350", "url": "/pt/engine-parts/hw-series", "description": "Kits de revisão de fábrica e 8 sistemas completos." },
-          { "title": "Linha CG vareta e água 125–350 cc", "url": "/pt/motor-cg#hw-water-specifications", "description": "Compare CG250SB vs. série pesada HW." },
-          { "title": "Motor CG250SB refrigerado a água", "url": "/pt/cg-engine/cg250sb-water-cooled-engine", "description": "Opção padrão de 246.3 cc para triciclos." },
-          { "title": "Centro de Evidências e Testes", "url": "/pt/evidence", "description": "Teste 100 % em bancada e laboratórios em Chongqing." }
+          { "title": "Placa de partida 20 roletes vs 16 roletes (HW300)", "url": "/pt/hw300-20-roller-vs-16-roller-starter-clutch", "description": "Diagnóstico de partida patinando e 4 itens de conferência." },
+          { "title": "Guia de carregamento LCL e contêiner 20GP / 40HQ", "url": "/pt/20gp-40hq-motorcycle-engine-container-loading-guide", "description": "CBM por família, mistura com peças e limite de tonelagem." },
+          { "title": "Linha CG vareta e água 125–350 cc", "url": "/pt/motor-cg#hw-water-specifications", "description": "Compare CG250SB vs. série pesada HW." }
         ],
         "faqs": [
           { "q": "Qual é a cilindrada real exata do HW300?", "a": "O HW300 (classe 300cc) mede 74 × 64 mm, resultando em 275.3 mL reais. Entrega 12.5 kW @ 6,500 rpm e 21 N·m @ 4,500 rpm (taxa 10.4 : 1)." },
@@ -819,7 +834,8 @@
         "cooling_clutch": "Водяное с оребрением · 20 роликов",
         "transmission": "Стандартная 5-ст. КПП вперёд (под внешний редуктор реверса)",
         "starting": "Электростартер / кикстартер",
-        "clutch": "20-роликовая обгонная муфта + ручное многодисковое сцепление",
+        "clutch": "Ручное многодисковое сцепление в масляной ванне",
+        "starter_clutch": "Обгонная муфта стартера (20 роликов)",
         "ignition": "CDI · Магнето DC повышенной мощности",
         "standard_vs_optional_configs": [
           { "item": "Картер и смазка", "standard": "Усиленный блок водяного охлаждения с оребрением и картером 1.5 л", "optional": "Левая/правая половинки картера в запас (~80 % совместимость с HW250)" },
@@ -837,9 +853,9 @@
         ],
         "related_guides": [
           { "title": "Полный каталог запчастей и ремкомплектов HW200–HW350", "url": "/ru/engine-parts/hw-series", "description": "8 базовых узлов и ~80 % унификации HW250/HW300." },
-          { "title": "Линейка двигателей CG и HW Water", "url": "/ru/dvigatel-cg#hw-water-specifications", "description": "Сравнение CG250SB, HW200, HW250, HW300 и HW350." },
-          { "title": "Водяной двигатель CG250SB (246.3 cc)", "url": "/ru/cg-engine/cg250sb-water-cooled-engine", "description": "Стандартная серия 250cc для трициклов." },
-          { "title": "Центр доказательств качества", "url": "/ru/evidence", "description": "100 % стендовая обкатка и испытания в Чунцине." }
+          { "title": "Обгонная муфта стартера HW300: 20 роликов vs 16 роликов", "url": "/ru/hw300-20-roller-vs-16-roller-starter-clutch", "description": "Диагностика пробуксовки стартера и чек-лист подбора по образцу." },
+          { "title": "Расчёт загрузки LCL и контейнеров 20GP / 40HQ", "url": "/ru/20gp-40hq-motorcycle-engine-container-loading-guide", "description": "Объём коробов 50/100 шт., лимиты ярусов и микс с запчастями." },
+          { "title": "Линейка двигателей CG и HW Water", "url": "/ru/dvigatel-cg#hw-water-specifications", "description": "Сравнение CG250SB, HW200, HW250, HW300 и HW350." }
         ],
         "faqs": [
           { "q": "Какой реальный рабочий объём у двигателя HW300?", "a": "При обозначении класса 300cc геометрия 74 × 64 мм даёт точный объём 275.3 мл. Мощность 12.5 kW @ 6,500 rpm, крутящий момент 21 N·m @ 4,500 rpm, степень сжатия 10.4 : 1." },
@@ -862,7 +878,8 @@
         "cooling_clutch": "تبريد مياه بزعانف · دبرياج 20 بكرة",
         "transmission": "5 سرعات أمامية قياسية (متوافق مع كرونة/فتيس الرجوع الخارجي)",
         "starting": "تشغيل كهربائي / بالقدم",
-        "clutch": "بلي مارش 20 بكرة + دبرياج يدوي متعدد الأقراص",
+        "clutch": "دبرياج يدوي متعدد الأقراص رطب",
+        "starter_clutch": "فلام / كلاتش مارش أحادي الاتجاه (20 بكرة)",
         "ignition": "CDI · مغناطيس تيار مستمر عالي الخرج",
         "standard_vs_optional_configs": [
           { "item": "الكارتيرة والتزييت", "standard": "بنية ثقيلة تبريد مياه مع زعانف وكارتيرة زيت 1.5 لتر", "optional": "فخذتين كارتيرة يمين وشمال احتياطية (~80% توافق HW250/HW300)" },
@@ -880,9 +897,9 @@
         ],
         "related_guides": [
           { "title": "كتالوج قطع غيار HW200–HW350 وأطقم العمرة", "url": "/ar/engine-parts/hw-series", "description": "8 أنظمة أساسية وأطقم عمرة مطابقة بالمصنع." },
-          { "title": "جدول محركات CG و HW الكاملة", "url": "/ar/cg-engine#hw-water-specifications", "description": "قارن بين CG250SB و HW200–HW350." },
-          { "title": "محرك التروسيكل CG250SB سعة 246.3 cc", "url": "/ar/cg-engine/cg250sb-water-cooled-engine", "description": "الفئة القياسية المبردة بالماء 250cc." },
-          { "title": "مركز الأدلة والفحص بالمصنع", "url": "/ar/evidence", "description": "تفاصيل اختبار 100% ومختبرات تشونغتشينغ." }
+          { "title": "مقارنة فلام المارش 20 بليه مقابل 16 بليه (HW300)", "url": "/ar/hw300-20-roller-vs-16-roller-starter-clutch", "description": "تشخيص تفويت المارش وفحص 4 نقاط قبل الشراء." },
+          { "title": "دليل حساب شحن LCL وحاويات 20 قدم / 40 قدم", "url": "/ar/20gp-40hq-motorcycle-engine-container-loading-guide", "description": "حساب CBM لـ 50/100 محرك ودمج قطع الغيار في الحاوية." },
+          { "title": "جدول محركات CG و HW الكاملة", "url": "/ar/cg-engine#hw-water-specifications", "description": "قارن بين CG250SB و HW200–HW350." }
         ],
         "faqs": [
           { "q": "ما هي السعة الحقيقية لمحرك التروسيكل HW300؟", "a": "ينتمي لفئة 300cc بمقاس 74 × 64 مم وسعة فعلية دقيقة 275.3 مل، مع قدرة 12.5 kW @ 6,500 rpm وعزم 21 N·m @ 4,500 rpm ونسبة انضغاط 10.4 : 1." },
@@ -905,7 +922,8 @@
         "cooling_clutch": "带散热片水冷 · 20 滚子超越离合",
         "transmission": "标准 5 挡前进（可匹配外置三轮倒挡箱）",
         "starting": "电启动 / 脚启动",
-        "clutch": "20 滚子超越离合器 + 手动湿式多片离合",
+        "clutch": "手动湿式多片主离合器",
+        "starter_clutch": "20 滚子启动超越离合器",
         "ignition": "CDI · 高输出直流磁电机",
         "standard_vs_optional_configs": [
           { "item": "箱体与大油底壳", "standard": "重载带散热片水冷架构，1.5 L 机油容量", "optional": "可配随柜备用左右曲轴箱（HW250/HW300 高度通用）" },

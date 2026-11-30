@@ -197,11 +197,23 @@
     },
     "news": {
       "title": "Guides d'importation & fiches techniques Afrique | CHIXIANG MOTOR",
-      "description": "8 guides techniques et commerciaux pour importateurs et grossistes en Afrique francophone : CG vs CB, tricycle HW300 à eau, horizontaux 110–150, Bajaj Boxer & TVS HLX, QA Chongqing, MOQ 50 FOB Guangzhou et BSC/BESC.",
+      "description": "10 guides techniques et commerciaux pour importateurs et grossistes en Afrique francophone : CG vs CB, tricycle HW300 à eau, roue libre 20 galets, calcul LCL / 20 pieds / 40HQ, Bajaj Boxer & TVS HLX, QA Chongqing et BSC/BESC.",
       "h1": "Guides techniques & logistiques pour importateurs en Afrique",
       "lead": "Références techniques vérifiées pour choisir les bonnes configurations moteur, consolider vos conteneurs mixtes et sécuriser le dédouanement à Abidjan (Adjamé), Douala (Akwa), Cotonou (Dantokpa) et Dakar.",
       "ctaCard": "Lire le guide complet →",
       "guides": [
+        {
+          "tag": "Calcul 20 pieds / 40HQ & LCL",
+          "title": "Chargement conteneur 20 pieds / 40HQ & LCL : commande mixte moteurs et pièces détachées",
+          "body": "CBM vérifié (50/100 moteurs), cotes horizontaux 455 × 335 × 320 mm, limite 4–5 niveaux, poids net vs brut et 3 plans mixtes rentables.",
+          "role": "20gp-40hq-motorcycle-engine-container-loading-guide"
+        },
+        {
+          "tag": "Roue libre 20 galets HW300",
+          "title": "Roue libre de démarreur à 20 galets vs 16 galets (HW300 à eau)",
+          "body": "Distinguer embrayage principal multidisque et roue libre de démarreur, diagnostiquer un démarreur qui patine et vérifier 4 points avant commande.",
+          "role": "hw300-20-roller-vs-16-roller-starter-clutch"
+        },
         {
           "tag": "Comparatif CG vs CB",
           "title": "Moteur CG à tiges de culbuteurs vs CB à chaîne (OHC) 125–250 cm³",
@@ -461,11 +473,23 @@
     },
     "news": {
       "title": "Guías técnicas de compra y exportación para Latinoamérica | CHIXIANG MOTOR",
-      "description": "8 guías especializadas para importadores en Perú, Colombia y Latinoamérica: varillero vs cadenillero, carguero HW300, reemplazos Bajaj/TVS, calidad Chongqing y FOB Guangzhou.",
+      "description": "10 guías especializadas para importadores en Perú, Colombia y Latinoamérica: cálculo de carga 20GP / 40HQ, bendix 20 rodillos HW300, varillero vs cadenillero, reemplazos Bajaj/TVS, calidad Chongqing y FOB Guangzhou.",
       "h1": "Guías técnicas y de importación para compradores B2B",
       "lead": "Material técnico de referencia sobre motores varilleros, cadenilleros, cargueros refrigerados por agua, repuestos Bajaj/TVS y embarques consolidados FOB Guangzhou.",
       "ctaCard": "Leer guía completa →",
       "guides": [
+        {
+          "tag": "Cálculo 20GP / 40HQ y LCL",
+          "title": "Guía de carga LCL y contenedor 20GP / 40HQ: motores y repuestos mixtos",
+          "body": "Cubicaje verificado para 50/100 motores, caja unificada 455 × 335 × 320 mm en horizontales, tope de estiba y 3 planes sin sobrepeso.",
+          "role": "20gp-40hq-motorcycle-engine-container-loading-guide"
+        },
+        {
+          "tag": "Bendix 20 rodillos HW300",
+          "title": "HW300 Carguero: bendix / embrague de arranque de 20 vs 16 rodillos",
+          "body": "Diagnóstico cuando el arranque patina o gira en vacío, diferencia frente al embrague principal y 4 medidas antes de comprar.",
+          "role": "hw300-20-roller-vs-16-roller-starter-clutch"
+        },
         {
           "tag": "Varillero vs Cadenillero",
           "title": "Motor CG varillero (OHV) vs CB cadenillero (OHC) de 125 a 250 cc",
@@ -723,11 +747,23 @@
     },
     "news": {
       "title": "Guias técnicos de compra e importação (Angola & Moçambique) | CHIXIANG MOTOR",
-      "description": "8 guias técnicos para importadores lusófonos: motor de vareta vs corrente de distribuição, triciclo HW300, reposição Bajaj/TVS, qualidade Chongqing, MOQ 50 FOB Guangzhou e CNCA.",
+      "description": "10 guias técnicos para importadores lusófonos: carregamento 20GP / 40HQ, placa de partida 20 roletes HW300, motor de vareta vs corrente, reposição Bajaj/TVS, MOQ 50 FOB Guangzhou e CNCA.",
       "h1": "Guias técnicos e de importação para compradores B2B",
       "lead": "Referências técnicas verificadas para escolher motores de kupapata, motos utilitárias e triciclos de carga, consolidar contêineres mistos e preparar embarques com CNCA / ARCCLA.",
       "ctaCard": "Ler guia completo →",
       "guides": [
+        {
+          "tag": "Carga LCL & 20GP / 40HQ",
+          "title": "Carregamento de contêiner 20GP / 40HQ & LCL: mistura de motores e peças",
+          "body": "CBM verificado de 50/100 motores, caixa 455 × 335 × 320 mm nos horizontais, limite vertical de camadas e 3 planos sem excesso de peso.",
+          "role": "20gp-40hq-motorcycle-engine-container-loading-guide"
+        },
+        {
+          "tag": "Placa 20 roletes HW300",
+          "title": "HW300 Triciclo a água: placa de partida 20 roletes vs 16 roletes",
+          "body": "Diferencie placa de partida e embreagem principal, diagnostique partida patinando e confira 4 pontos antes do pedido atacado.",
+          "role": "hw300-20-roller-vs-16-roller-starter-clutch"
+        },
         {
           "tag": "Vareta vs Corrente",
           "title": "Motor CG de vareta (OHV) vs CB corrente de distribuição (OHC) 125–250 cc",
@@ -977,11 +1013,23 @@
     },
     "news": {
       "title": "Руководства по подбору и импорту двигателей из Китая | CHIXIANG MOTOR",
-      "description": "8 инженерных и закупочных гидов для импортёров РФ и СНГ: штанговые CG vs цепные CB, водяные трициклы HW300, горизонтальные моторы Альфа/Дельта, аналоги Bajaj/TVS и MOQ 50 FOB Гуанчжоу.",
+      "description": "10 инженерных и закупочных гидов для импортёров РФ и СНГ: расчёт загрузки 20GP / 40HQ, обгонная муфта 20 роликов HW300, штанговые CG vs цепные CB, аналоги Bajaj/TVS и FOB Гуанчжоу.",
       "h1": "Технические руководства для оптовых закупщиков РФ и СНГ",
       "lead": "Проверенные таблицы характеристик, схемы подбора КПП (механика vs полуавтомат), совместимость ЦПГ и условия смешанной отгрузки из Чунцина.",
       "ctaCard": "Читать руководство полностью →",
       "guides": [
+        {
+          "tag": "Расчёт LCL и 20GP / 40HQ",
+          "title": "Расчёт загрузки контейнеров 20GP / 40HQ и LCL: двигатели и запчасти в миксе",
+          "body": "Точная кубатура 50/100 шт., единый короб 455 × 335 × 320 мм для горизонтальных, ярусы по высоте и 3 схемы загрузки без перегруза.",
+          "role": "20gp-40hq-motorcycle-engine-container-loading-guide"
+        },
+        {
+          "tag": "Муфта 20 роликов HW300",
+          "title": "Обгонная муфта стартера HW300: 20 роликов vs 16 роликов — подбор и диагностика",
+          "body": "Отличие от основного сцепления, разбор пробуксовки стартера вхолостую и 4 обязательных замера по старой детали.",
+          "role": "hw300-20-roller-vs-16-roller-starter-clutch"
+        },
         {
           "tag": "Штанговый CG vs Цепной CB",
           "title": "Сравнение двигателей CG (OHV штанги) и CB (OHC цепь ГРМ) 125–250 см³",
@@ -1231,11 +1279,23 @@
     },
     "news": {
       "title": "أدلة الشراء والهندسة لمستوردي المحركات بالشرق الأوسط وأفريقيا | CHIXIANG MOTOR",
-      "description": "8 أدلة هندسية وتجارية لمستوردي التوفيقية والشرق الأوسط: موتور أسياخ مقابل كاتينة، تروسيكل تبريد مياه HW300، بدائل باجاج و TVS، فحص الجودة وإجراءات ACI/ACID و FOB قوانغتشو.",
+      "description": "10 أدلة هندسية وتجارية لمستوردي التوفيقية والشرق الأوسط: حساب شحن حاوية 20 قدم / 40 قدم، فلام مارش 20 بليه HW300، أسياخ مقابل كاتينة، بدائل باجاج و TVS وإجراءات ACID / FOB قوانغتشو.",
       "h1": "الأدلة الهندسية والتجارية لمستوردي المحركات وقطع الغيار",
       "lead": "مراجع تقنية معتمدة لاختيار المحركات المناسبة، تقليل مخزون الصيانة، وفهم متطلبات الشحن المختلط من 50 وحدة والتخليص الجمركي.",
       "ctaCard": "اقرأ الدليل الكامل ←",
       "guides": [
+        {
+          "tag": "شحن 20GP / 40HQ و LCL",
+          "title": "دليل حساب شحن LCL وحاويات 20 قدم / 40 قدم: خلط المحركات مع قطع الغيار",
+          "body": "حسابات CBM لـ 50/100 محرك، كرتون 455 × 335 × 320 مم للأفقي، حدود الرص الرأسي، و3 خطط شحن لتجنب غرامات الوزن.",
+          "role": "20gp-40hq-motorcycle-engine-container-loading-guide"
+        },
+        {
+          "tag": "فلام 20 بليه HW300",
+          "title": "مقارنة فلام / كلاتش مارش 20 بليه مقابل 16 بليه لمحرك HW300 التروسيكل",
+          "body": "الفرق عن الدبرياج الرئيسي، تشخيص مشكلة المارش بيفوت، وفحص 4 مقاسات قبل شراء الجملة.",
+          "role": "hw300-20-roller-vs-16-roller-starter-clutch"
+        },
         {
           "tag": "أسياخ CG مقابل كاتينة CB",
           "title": "مقارنة موتور الأسياخ CG (OHV) وموتور الكاتينة CB (OHC) من 125 إلى 250 سي سي",

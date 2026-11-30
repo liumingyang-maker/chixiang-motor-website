@@ -260,7 +260,8 @@
       "cooling_clutch": "Water-cooled w/ fins · 20-roller clutch",
       "transmission": "Standard 5-speed forward transmission (compatible with external reverse gearboxes)",
       "starting": "Electric / kick start",
-      "clutch": "20-roller one-way clutch (manual wet multi-plate)",
+      "clutch": "Manual wet multi-plate clutch",
+      "starter_clutch": "20-roller one-way starter clutch",
       "ignition": "CDI · High-output DC magneto",
       "oil_capacity": "1.5 L",
       "carburetor": "PZ30",
@@ -422,9 +423,14 @@
           "description": "View complete CG150SB–CG250SB and HW200–HW350 specification tables."
         },
         {
-          "title": "Export Packaging Dimensions & MOQ 50 Mixed-Order Guide",
-          "url": "/en/motorcycle-engine-export-packaging-moq-50-mixed-loading-guide",
-          "description": "Review 425 × 385 × 530 mm packaging, 12-unit palletization, and container consolidation."
+          "title": "HW300 20-Roller vs 16-Roller Starter Clutch Troubleshooting & Replacement Guide",
+          "url": "/en/hw300-20-roller-vs-16-roller-starter-clutch",
+          "description": "Distinguish one-way starter clutches from primary wet clutches, diagnose freewheeling/slipping, and check 4 fitment points."
+        },
+        {
+          "title": "LCL & 20GP / 40HQ Container Mixed Loading Guide (Engines & Parts)",
+          "url": "/en/20gp-40hq-motorcycle-engine-container-loading-guide",
+          "description": "Calculate 50/100-unit CBM, 20GP/40HQ tier limits, and 425 × 385 × 530 mm mixed parts consolidation."
         }
       ],
       "faqs": [

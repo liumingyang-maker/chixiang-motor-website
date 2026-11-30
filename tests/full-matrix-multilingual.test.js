@@ -9,7 +9,7 @@ const read = (rel) => fs.readFileSync(path.join(root, rel), 'utf8');
 
 function toDiskPath(pathname, fromRel = '') {
   let decoded = pathname;
-  try { decoded = decodeURIComponent(pathname); } catch {}
+  try { decoded = decodeURIComponent(pathname); } catch { }
   const normalized = decoded.startsWith('/')
     ? decoded
     : path.posix.resolve('/', path.posix.dirname(fromRel), decoded);
@@ -28,12 +28,12 @@ function toDiskPath(pathname, fromRel = '') {
   return null;
 }
 
-test('all 32 standard roles x 6 languages = 192 matrix pages exist on disk and in sitemap.xml', () => {
+test('all 34 standard roles x 6 languages = 204 matrix pages exist on disk and in sitemap.xml', () => {
   const sitemap = read('sitemap.xml');
   const allLocs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
   const locs = allLocs.filter((u) => !u.endsWith('.pdf'));
   const pdfLocs = allLocs.filter((u) => u.endsWith('.pdf'));
-  assert.equal(locs.length, 197, 'total sitemap.xml canonical HTML URLs');
+  assert.equal(locs.length, 209, 'total sitemap.xml canonical HTML URLs');
   assert.equal(pdfLocs.length, 6, 'total sitemap.xml multilingual PDF catalog URLs');
   assert.ok(!allLocs.some((u) => u.includes('/zh-cn')), 'sitemap.xml must exclude hidden /zh-cn routes');
 
@@ -48,7 +48,7 @@ test('all 32 standard roles x 6 languages = 192 matrix pages exist on disk and i
       checked += 1;
     }
   }
-  assert.equal(checked, 192);
+  assert.equal(checked, 204);
 });
 
 test('all 192 matrix pages publish complete 6-way bidirectional hreflang + x-default and clean Arabic RTL', () => {

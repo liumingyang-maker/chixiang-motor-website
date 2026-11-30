@@ -1,0 +1,614 @@
+{
+  "slug": "20gp-40hq-motorcycle-engine-container-loading-guide",
+  "datePublished": "2026-11-23",
+  "ogImage": "https://chixiangmotor.com/images/factory-showcase/chixiang-engine-hot-cold-bench-testing.webp",
+  "quoteInterest": "multiple",
+  "waModel": "LCL / 20GP / 40HQ Engine + Parts Mixed Container",
+  "figures": [
+    {
+      "src": "/images/factory-showcase/chixiang-engine-hot-cold-bench-testing.webp",
+      "cover": true,
+      "alt": {
+        "en": "CHIXIANG MOTOR engines staged for 100% bench testing and 20GP/40HQ carton packing",
+        "fr": "Moteurs CHIXIANG MOTOR préparés pour banc d'essai 100 % et chargement conteneur",
+        "es": "Motores CHIXIANG MOTOR listos para prueba en banco y estiba en contenedor 20GP / 40HQ",
+        "pt": "Motores CHIXIANG MOTOR prontos para bancada 100 % e carregamento em contêiner 20GP / 40HQ",
+        "ru": "Двигатели CHIXIANG MOTOR перед стендовой обкаткой и загрузкой в контейнеры 20GP / 40HQ",
+        "ar": "محركات CHIXIANG MOTOR جاهزة للفحص 100% والتعبئة للشحن في حاويات 20 قدم و40 قدم"
+      },
+      "caption": {
+        "en": "Complete engine assemblies staged in Chongqing prior to 100% cold/hot bench testing and upright export carton loading.",
+        "fr": "Moteurs préparés à Chongqing avant test au banc 100 % chaud/froid et mise en cartons individuels pour chargement en conteneur.",
+        "es": "Motores preparados en Chongqing antes de prueba 100 % en banco y estiba vertical en cajas individuales de exportación.",
+        "pt": "Motores preparados em Chongqing antes do teste 100 % em bancada e empilhamento vertical em caixas individuais.",
+        "ru": "Двигатели в Чунцине перед 100 % стендовой обкаткой и вертикальной укладкой экспортных коробов.",
+        "ar": "محركات كاملة في تشونغتشينغ قبل الفحص 100% والرص الرأسي داخل كراتين التصدير."
+      }
+    },
+    {
+      "src": "/images/hw-water-cooled/chixiang-hw300-water-cooled-cargo-tricycle-engine-front-view.webp",
+      "alt": {
+        "en": "CHIXIANG HW300 275.3 mL water-cooled cargo-tricycle engine in 425 x 385 x 530 mm carton spec",
+        "fr": "Moteur tricycle à eau CHIXIANG HW300 (275,3 mL) au format carton 425 x 385 x 530 mm",
+        "es": "Motor carguero CHIXIANG HW300 (275.3 mL) enfriado por agua en caja 425 x 385 x 530 mm",
+        "pt": "Motor triciclo de carga CHIXIANG HW300 (275,3 mL) refrigerado a água em caixa 425 x 385 x 530 mm",
+        "ru": "Водяной двигатель CHIXIANG HW300 (275,3 мл) для грузового трицикла в коробе 425 x 385 x 530 мм",
+        "ar": "محرك تروسيكل CHIXIANG HW300 (275.3 مل) تبريد مياه بمقاس كرتون 425 × 385 × 530 مم"
+      },
+      "caption": {
+        "en": "HW200–HW350 water-cooled cargo engines ship in reinforced 425 × 385 × 530 mm cartons (~0.08672 m³) limited to 4 upright tiers.",
+        "fr": "Les moteurs à eau HW200–HW350 utilisent un carton renforcé 425 × 385 × 530 mm (~0,08672 m³) limité à 4 niveaux en hauteur.",
+        "es": "La línea HW200–HW350 viaja en caja reforzada de 425 × 385 × 530 mm (~0.08672 m³) con estiba máxima de 4 niveles.",
+        "pt": "A série HW200–HW350 utiliza caixa reforçada de 425 × 385 × 530 mm (~0,08672 m³) limitada a 4 camadas verticais.",
+        "ru": "Водяные двигатели HW200–HW350 упакованы в усиленный короб 425 × 385 × 530 мм (~0,08672 м³), укладка не выше 4 ярусов.",
+        "ar": "تُشحن محركات التبريد المائي <bdi dir=\"ltr\">HW200–HW350</bdi> في كراتين مقواة <bdi dir=\"ltr\">425 × 385 × 530 mm</bdi> (<bdi dir=\"ltr\">0.08672 m³</bdi>) بحد أقصى 4 طبقات رأسية."
+      }
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "LCL Consolidation & 20GP / 40HQ Engine + Spare Parts Container Loading Guide | CHIXIANG MOTOR",
+      "description": "Verified 50/100-unit LCL CBM, 20GP/40HQ upright carton stacking limits, net vs reference gross weights, and 3 mixed engine + spare parts loading plans FOB Guangzhou.",
+      "h1": "LCL Consolidation & 20GP / 40HQ Motorcycle Engine + Spare Parts Mixed Loading Guide",
+      "metaLine": "Published: November 2026 · Export Freight & Mixed-Container Calculator Guide — CHIXIANG MOTOR",
+      "verdictLabel": "Key Takeaways (Freight & Stacking Summary)",
+      "verdictHtml": "CHIXIANG ships predominantly in <strong>loose cartons stacked upright manually</strong> (max <strong>5 tiers</strong>; 12-unit pallets optional per order). Standard 50-unit LCL volume is <strong>3.37 m³</strong> for CG125–200, <strong>2.44 m³</strong> for 110–150cc horizontal engines (<strong>455 × 335 × 320 mm</strong> unified carton), and <strong>4.34 m³</strong> for HW200–350. Because <strong>40HQ containers double cubic volume while ocean payload remains capped near ~28.5 t</strong>, experienced importers floor-load complete engines and fill upper/rear space with high-turnover spare parts.",
+      "sections": [
+        {
+          "heading": "1. Benchmark CBM & 20GP / 40HQ Container Loading Table (Upright Loose Cartons)",
+          "paragraphs": [
+            "Compare verified single-carton dimensions, 50/100-unit LCL consolidation volume, net vs. reference gross mass, and safe upright tier limits across our <a href=\"{cg}\">CG / HW series</a> and <a href=\"{horizontal}\">horizontal 110–150cc series</a> (see also our <a href=\"{packaging}\">MOQ 50 packaging &amp; accessory scope guide</a>):"
+          ],
+          "table": {
+            "headers": ["Engine Platform", "Carton Size (L × W × H)", "Unit CBM", "50 Units (LCL)", "100 Units (LCL)", "20GP Max Upright Limit", "40HQ Max Upright Limit"],
+            "rows": [
+              ["CG Air-Cooled (CG125–200)", "380 × 355 × 500 mm", "0.06745 m³", "3.37 m³ (~1.60 t @ ~32 kg ref. gross; net 31–32 kg)", "6.75 m³ (~3.20 t)", "4 tiers (2,000 mm < 2,393 mm): ~384 units (~25.9 m³ / ~12.3 t)", "4 tiers: ~792 units (~25.3 t; 5 tiers exceeds ~28.5 t limit)"],
+              ["Horizontal Engines (110–150cc)", "455 × 335 × 320 mm", "0.04878 m³", "2.44 m³ (~1.10 t @ ~22 kg ref. gross on 19 kg net std 110; 23 kg models ~24.5 kg ref. gross)", "4.88 m³ (~2.20 t)", "5 tiers (1,600 mm): ~425 units (~20.7 m³ / ~9.4 t)", "5 tiers: ~875 units (~42.7 m³ / ~19.3 t)"],
+              ["HW Water-Cooled (HW200–350)", "425 × 385 × 530 mm", "0.08672 m³", "4.34 m³ (~2.00 t @ HW300 ~40 kg ref. gross; net 38–40.4 kg, HW350 ≥ 41.5 kg packed)", "8.67 m³ (~4.00 t)", "4 tiers (2,120 mm): ~300–312 units (~26–27 m³ / ~12–12.5 t)", "4 tiers: ~620–672 units (~24.8–26.9 t near cap; 5 tiers 2,650 mm > 2,585 mm door)"]
+            ]
+          },
+          "bullets": [
+            "<strong>Loading Method &amp; 5-Tier Rule:</strong> Loose cartons stacked upright manually represent our primary export loading format, with a strict <strong>maximum of 5 tiers</strong> for carton wall protection. Heavy-duty 12-unit pallets are available per Order BOM.",
+            "<strong>Compliance Note:</strong> Internal container measurements reference standard 20GP (~2,393 mm interior height) and 40HQ (~2,585 mm door height / ~28.5 t max payload) containers and remain subject to carrier equipment variation. Model-by-model billing weight strictly separates bare engine net weight (e.g., HW350 40.4 kg net; CX152FMH-5B 130 23 kg net) from actual packed gross weight on the final Packing List."
+          ]
+        },
+        {
+          "heading": "2. Why Importers Rarely Ship Pure Complete Engines: 3 Real-World Mixed Loading Plans",
+          "paragraphs": [
+            "Filling a 20GP or 40HQ strictly with complete engines either wastes ~10–12 m³ of upper cube or hits vessel payload limits early. Below are three proven BOM mixes used by CHIXIANG distributors:"
+          ],
+          "subheadings": [
+            {
+              "h3": "Plan A: LCL Consolidation Trial Lot (~8–10 CBM Total)",
+              "bullets": [
+                "<strong>Complete Engine Core (100 units):</strong> 50 × <a href=\"{cg150}\">CG150</a> + 50 × 110cc horizontal engines = ~<strong>5.81 m³</strong> / ~<strong>2.7 t</strong>.",
+                "<strong>Mixed Spare Parts Add-On (+2–4 m³):</strong> High-turnover overhaul gasket packs, clutch plate kits, cylinder/piston kits, and starter drives to test workshop parts margin on the same bill of lading."
+              ]
+            },
+            {
+              "h3": "Plan B: Classic 20GP 'Complete Engines + Fast-Moving Spares' Container",
+              "bullets": [
+                "<strong>Base Cargo (230 units):</strong> 150 × CG150/<a href=\"{cg200}\">CG200</a> + 80 × <a href=\"{hw300}\">HW300</a> (275.3 mL water-cooled) = ~<strong>17.06 m³</strong> / ~<strong>8.0 t</strong>.",
+                "<strong>Residual Space Utilization:</strong> Leaves <strong>10–12 m³ and >15 t payload capacity</strong> at the rear and upper tiers—ideal for packing heavy crankshafts, cylinder barrels, water pumps, <a href=\"{clutch}\">20-roller starter clutches</a> (<a href=\"{hw-series}\">HW parts catalog</a>), and <a href=\"{btv-hub}\">Bajaj / TVS replacement assemblies</a>."
+              ]
+            },
+            {
+              "h3": "Plan C: 40HQ Freight-Cost Minimization (No Overweight Penalty)",
+              "bullets": [
+                "<strong>Avoiding the 40HQ Weight Trap:</strong> A 40HQ doubles interior volume (~68 m³) compared to a 20GP, but maximum ocean payload barely changes (~28.5 t). Stacking CG air cartons 5 high exceeds container weight limits while leaving empty space elsewhere.",
+                "<strong>Optimal Strategy:</strong> Floor-load <strong>300–450 complete engines</strong> to anchor center of gravity, then pack lighter, higher-margin spare parts, carburetors, electrical kits, and overhaul boxes into the upper half—driving ocean freight cost per unit to its lowest point."
+              ]
+            }
+          ]
+        }
+      ],
+      "regionalFieldBox": {
+        "title": "FOB Guangzhou Export Workflow & Customs Documentation",
+        "items": [
+          "All orders ship under standard <strong>50-unit mixed MOQ</strong>, ~<strong>10 working days</strong> regular lead time, and <strong>FOB Guangzhou</strong> terms (other Chinese ports by arrangement) after 100% pre-shipment hot and cold bench testing.",
+          "Shipping sets include Commercial Invoice, itemized CBM/weight Packing List (distinguishing net and gross weights), engine serial-number registry, and clean BOM declarations."
+        ]
+      },
+      "faqTitle": "Frequently Asked Questions (LCL & Container Loading)",
+      "faqs": [
+        {
+          "q": "Can I combine LCL complete engines and boxed spare parts to meet the 50-unit MOQ?",
+          "a": "Yes. You can meet the 50-unit MOQ across any mix of CG, CB, horizontal, HW water-cooled, or Bajaj/TVS replacement engines and add 2–4 m³ (or full upper tiers) of boxed spare parts under one FOB Guangzhou shipment."
+        },
+        {
+          "q": "Why are CG125–200 and HW200–350 limited to 4 upright tiers in a 20GP or 40HQ?",
+          "a": "CG air cartons (500 mm height) and HW cartons (530 mm height) stack cleanly 4 layers high (2,000 mm and 2,120 mm respectively). Five layers either exceed container/door height (HW 2,650 mm > 2,585 mm 40HQ door) or exceed ~28.5 t ocean weight limits (CG air 5 layers in 40HQ)."
+        },
+        {
+          "q": "Why does the horizontal engine carton measure 455 × 335 × 320 mm instead of bare engine dimensions?",
+          "a": "Bare engine frame sizes (e.g., 435–477 mm variants) measure the dry crankcase silhouette. Export shipping uses our unified 455 × 335 × 320 mm corrugated carton (~0.04878 m³) with protective foam, permitting stable 5-tier upright stacking (1,600 mm)."
+        },
+        {
+          "q": "Does CHIXIANG palletize 12 units per pallet or ship loose cartons upright?",
+          "a": "Loose cartons stacked upright manually are our main format because they recover ~10–15% more cube and allow zero-forklift unloading. Twelve-unit heavy-duty export pallets remain available per Order BOM when destination warehouses require forklift handling."
+        }
+      ],
+      "ctaCard": {
+        "title": "Get a BOM-Verified Container Loading Plan & FOB Guangzhou Quote",
+        "body": "Send your engine model mix, spare parts list, preferred container (LCL / 20GP / 40HQ), and destination port. Our logistics team calculates exact CBM, net/gross tonnage, and FOB pricing.",
+        "primaryBtn": "Request Container Quote",
+        "secondaryBtn": "Evidence Center"
+      },
+      "relatedCards": [
+        { "title": "MOQ 50 Export Packaging Dimensions & Standard Scope", "desc": "Verified net vs. reference gross weights and PI accessory checklist.", "href": "{packaging}" },
+        { "title": "HW300 20-Roller vs 16-Roller Starter Clutch Guide", "desc": "Diagnose slipping starters and check 4 fitment points before mixed parts loading.", "href": "{clutch}" },
+        { "title": "HW200–HW350 Spare Parts Catalog (~80% Shared)", "desc": "Add cylinder kits, crankshafts, water pumps, and clutches into residual 20GP/40HQ space.", "href": "{hw-series}" }
+      ]
+    },
+    "fr": {
+      "title": "Calcul de chargement LCL & conteneur 20 pieds / 40HQ (Moteurs & Pièces) | CHIXIANG",
+      "description": "CBM vérifié pour 50/100 moteurs, limites de hauteur en conteneur 20 pieds / 40HQ, poids net vs brut et 3 plans de commande mixte moteurs et pièces détachées FOB Guangzhou.",
+      "h1": "Guide de calcul LCL & chargement conteneur 20 pieds / 40HQ : moteurs et pièces détachées",
+      "metaLine": "Publié : Novembre 2026 · Guide Logistique Export Afrique — CHIXIANG MOTOR",
+      "verdictLabel": "Synthèse rapide chargement & fret",
+      "verdictHtml": "CHIXIANG expédie principalement en <strong>cartons individuels empilés verticalement à la main</strong> (<strong>5 niveaux max</strong> ; palettes de 12 unités sur demande). Pour 50 moteurs en expédition LCL : <strong>3,37 m³</strong> en CG125–200, <strong>2,44 m³</strong> en moteurs horizontaux 110–150cc (carton unifié <strong>455 × 335 × 320 mm</strong>) et <strong>4,34 m³</strong> en HW200–350. Un <strong>40HQ double le volume sans doubler la charge utile (~28,5 t)</strong> : l'idéal reste la <strong>commande mixte moteurs et pièces détachées</strong>.",
+      "sections": [
+        {
+          "heading": "1. Tableau de calcul CBM : 50/100 moteurs LCL & limites 20 pieds / 40HQ",
+          "paragraphs": [
+            "Valeurs basées sur nos cotes carton vérifiées de la <a href=\"{cg}\">gamme CG / HW</a> et des <a href=\"{horizontal}\">moteurs horizontaux</a> (voir aussi notre <a href=\"{packaging}\">guide emballage &amp; périmètre PI</a>) :"
+          ],
+          "table": {
+            "headers": ["Série moteur", "Carton (L × l × H)", "CBM unitaire", "50 unités (LCL)", "100 unités (LCL)", "Plafond 20 pieds (20GP)", "Plafond 40HQ"],
+            "rows": [
+              ["CG Refroidi par air (CG125–200)", "380 × 355 × 500 mm", "0,06745 m³", "3,37 m³ (~1,60 t sur ~32 kg brut réf. ; net 31–32 kg)", "6,75 m³ (~3,20 t)", "4 niveaux (2 000 mm < 2 393 mm) : ~384 unités (~25,9 m³ / ~12,3 t)", "4 niveaux : ~792 unités (~25,3 t ; 5 niveaux dépassent ~28,5 t)"],
+              ["Moteurs horizontaux (110–150cc)", "455 × 335 × 320 mm", "0,04878 m³", "2,44 m³ (~1,10 t sur ~22 kg brut réf. en 110 ; modèles 23 kg net ~24,5 kg brut)", "4,88 m³ (~2,20 t)", "5 niveaux (1 600 mm) : ~425 unités (~20,7 m³ / ~9,4 t)", "5 niveaux : ~875 unités (~42,7 m³ / ~19,3 t)"],
+              ["HW Eau Lourd (HW200–350)", "425 × 385 × 530 mm", "0,08672 m³", "4,34 m³ (~2,00 t sur HW300 ~40 kg brut réf. ; net 38–40,4 kg, HW350 ≥ 41,5 kg)", "8,67 m³ (~4,00 t)", "4 niveaux (2 120 mm) : ~300–312 unités (~26–27 m³ / ~12–12,5 t)", "4 niveaux : ~620–672 unités (~24,8–26,9 t ; 5 niveaux 2 650 mm > porte 2 585 mm)"]
+            ]
+          },
+          "bullets": [
+            "<strong>Mode de chargement &amp; limite 5 niveaux :</strong> Cartons en vrac posés debout à la main, maximum 5 hauteurs pour préserver la tenue des caisses (palettes de 12 unités disponibles sur demande BOM).",
+            "<strong>Note de conformité :</strong> Dimensions intérieures basées sur conteneurs standards 20GP (~2 393 mm) et 40HQ (porte ~2 585 mm / charge ~28,5 t) ; poids facturé strictement séparé entre poids net moteur et poids brut réel sur liste de colisage (ex. HW350 à 40,4 kg net)."
+          ]
+        },
+        {
+          "heading": "2. Pourquoi les grossistes privilégient la commande mixte : 3 plans rentables",
+          "paragraphs": [
+            "Ne charger que des moteurs complets bloque souvent le conteneur en poids tout en laissant du volume libre en partie haute, ou inversement :"
+          ],
+          "subheadings": [
+            {
+              "h3": "Plan A : Commande d'essai LCL (chargement partiel ~8–10 CBM)",
+              "bullets": [
+                "<strong>Noyau moteurs (100 unités) :</strong> 50 × <a href=\"{cg150}\">CG150</a> + 50 × horizontaux 110cc = ~<strong>5,81 m³</strong> / ~<strong>2,7 t</strong>.",
+                "<strong>Complément pièces à forte rotation (+2–4 m³) :</strong> pochettes de joints, kits cylindre-piston, disques d'embrayage et pièces d'usure atelier sur le même connaissement."
+              ]
+            },
+            {
+              "h3": "Plan B : Classique 20 pieds « Moteurs + Pièces de réfection »",
+              "bullets": [
+                "<strong>Base plancher (230 moteurs) :</strong> 150 × CG150/<a href=\"{cg200}\">CG200</a> + 80 × <a href=\"{hw300}\">HW300</a> (275,3 mL) = ~<strong>17,06 m³</strong> / ~<strong>8,0 t</strong>.",
+                "<strong>Marge résiduelle exploitée :</strong> Libère <strong>10–12 m³ et >15 t de capacité utile</strong> pour charger vilebrequins, pompes à eau, <a href=\"{clutch}\">roues libres à 20 galets</a> (<a href=\"{hw-series}\">catalogue HW</a>) et <a href=\"{btv-hub}\">pièces adaptables Bajaj / TVS</a>."
+              ]
+            },
+            {
+              "h3": "Plan C : 40HQ anti-surcharge au meilleur coût fret/unité",
+              "bullets": [
+                "<strong>Le piège du 40HQ :</strong> Le volume double (~68 m³) mais la limite maritime reste proche de ~28,5 t : empiler 5 couches de CG air dépasse le poids autorisé.",
+                "<strong>Stratégie optimale :</strong> Disposer <strong>300–450 moteurs complets</strong> en base stable et combler le volume supérieur avec des pièces légères à forte marge (carburateurs, allumages, pochettes de joints) pour abaisser le fret unitaire."
+              ]
+            }
+          ]
+        }
+      ],
+      "regionalFieldBox": {
+        "title": "Dédouanement Afrique francophone & suivi BSC / BESC (Abidjan · Douala · Cotonou · Dakar)",
+        "items": [
+          "Expédition sous <strong>MOQ 50 moteurs en commande mixte moteurs et pièces détachées</strong> (~10 jours ouvrables, FOB Guangzhou) après essai au banc chaud/froid 100 %.",
+          "Facture commerciale, liste de colisage nette/brute détaillée et relevé de numéros de série fournis pour permettre à l'importateur et son transitaire d'émettre le bordereau <strong>BSC / BESC</strong> sans blocage."
+        ]
+      },
+      "faqTitle": "Questions fréquentes (Chargement 20 pieds / 40HQ)",
+      "faqs": [
+        {
+          "q": "Peut-on atteindre le MOQ de 50 moteurs en mixant séries et pièces détachées en expédition LCL ?",
+          "a": "Oui. Dès 50 moteurs complets toutes séries confondues (CG, CB, horizontaux, HW ou adaptables Bajaj/TVS), vous pouvez ajouter librement 2–4 m³ de pièces détachées dans le même lot LCL FOB Guangzhou."
+        },
+        {
+          "q": "Pourquoi limiter CG125–200 et HW200–350 à 4 niveaux dans un 20 pieds ou 40HQ ?",
+          "a": "Le carton CG (500 mm) atteint 2 000 mm sur 4 couches et le HW (530 mm) atteint 2 120 mm. Une 5e couche dépasse la porte du 40HQ en HW (2 650 > 2 585 mm) ou dépasse la limite de ~28,5 t en CG air."
+        },
+        {
+          "q": "Pourquoi indiquer 455 × 335 × 320 mm pour les moteurs horizontaux ?",
+          "a": "C'est le gabarit unifié du carton export avec calage mousse (~0,04878 m³), garantissant un empilage stable jusqu'à 5 hauteurs (1 600 mm)."
+        },
+        {
+          "q": "Cartons individuels ou palettes de 12 unités pour Abidjan, Douala ou Cotonou ?",
+          "a": "Les cartons individuels posés debout à la main optimisent de ~10–15 % le volume utile et permettent le déchargement manuel sans chariot élévateur ; les palettes de 12 unités restent disponibles sur demande BOM."
+        }
+      ],
+      "ctaCard": {
+        "title": "Recevoir votre plan de chargement 20 pieds / 40HQ & Proforma FOB Guangzhou",
+        "body": "Transmettez votre mix de modèles, votre liste de pièces, le format (LCL / 20 pieds / 40HQ) et le port de destination (Abidjan, Douala, Cotonou, Dakar).",
+        "primaryBtn": "Demander un calcul conteneur",
+        "secondaryBtn": "Centre de preuves"
+      },
+      "relatedCards": [
+        { "title": "Dimensions emballage export & périmètre PI (MOQ 50)", "desc": "Poids net vs brut de référence et accessoires confirmés sur BOM.", "href": "{packaging}" },
+        { "title": "Roue libre de démarreur à 20 galets vs 16 galets (HW300)", "desc": "Éviter les erreurs de commande sur les pièces de démarrage tricycle.", "href": "{clutch}" },
+        { "title": "Catalogue pièces HW200–HW350 (~80 % partagées)", "desc": "Compléter vos 10–12 m³ libres en 20 pieds avec nos kits de réfection.", "href": "{hw-series}" }
+      ]
+    },
+    "es": {
+      "title": "Cálculo de carga LCL y contenedor 20GP / 40HQ (Motores y Repuestos) | CHIXIANG",
+      "description": "Cubicaje verificado para 50/100 motores, límites de altura en contenedor 20GP / 40HQ, peso neto vs bruto y 3 planes reales de carga mixta FOB Guangzhou para Perú y Colombia.",
+      "h1": "Guía de cálculo LCL y carga de contenedor 20GP / 40HQ: motores y repuestos mixtos",
+      "metaLine": "Publicado: Noviembre 2026 · Guía Logística Exportación Latam — CHIXIANG MOTOR",
+      "verdictLabel": "Resumen rápido de estiba y flete",
+      "verdictHtml": "CHIXIANG despacha principalmente en <strong>cajas sueltas estibadas verticalmente a mano</strong> (máximo <strong>5 niveles</strong>; tarimas de 12 unidades opcionales). Un lote LCL de 50 motores ocupa <strong>3.37 m³</strong> en CG125–200, <strong>2.44 m³</strong> en horizontales 110–150cc (caja unificada <strong>455 × 335 × 320 mm</strong>) y <strong>4.34 m³</strong> en HW200–350. Como el <strong>40HQ duplica el volumen sin duplicar la carga útil (~28.5 t)</strong>, mezclar motores en la base y repuestos arriba minimiza el flete unitario.",
+      "sections": [
+        {
+          "heading": "1. Tabla base de cubicaje (50/100 uds LCL y límites 20GP / 40HQ)",
+          "paragraphs": [
+            "Cálculos directos sobre medidas verificadas de nuestra <a href=\"{cg}\">serie CG / HW</a> y <a href=\"{horizontal}\">motores horizontales</a> (consulte también nuestra <a href=\"{packaging}\">guía de embalaje y alcance en PI</a>):"
+          ],
+          "table": {
+            "headers": ["Plataforma", "Caja (L × A × H)", "CBM unitario", "50 uds (LCL)", "100 uds (LCL)", "Tope estiba 20GP", "Tope estiba 40HQ"],
+            "rows": [
+              ["CG Aire Varillero (CG125–200)", "380 × 355 × 500 mm", "0.06745 m³", "3.37 m³ (~1.60 t con ~32 kg bruto ref.; neto 31–32 kg)", "6.75 m³ (~3.20 t)", "4 niveles (2,000 mm < 2,393 mm): ~384 uds (~25.9 m³ / ~12.3 t)", "4 niveles: ~792 uds (~25.3 t; 5 niveles supera ~28.5 t)"],
+              ["Horizontales (110–150cc)", "455 × 335 × 320 mm", "0.04878 m³", "2.44 m³ (~1.10 t con ~22 kg bruto ref. en 110; modelos 23 kg ~24.5 kg bruto)", "4.88 m³ (~2.20 t)", "5 niveles (1,600 mm): ~425 uds (~20.7 m³ / ~9.4 t)", "5 niveles: ~875 uds (~42.7 m³ / ~19.3 t)"],
+              ["HW Agua Carguero (HW200–350)", "425 × 385 × 530 mm", "0.08672 m³", "4.34 m³ (~2.00 t con HW300 ~40 kg bruto ref.; neto 38–40.4 kg, HW350 ≥ 41.5 kg)", "8.67 m³ (~4.00 t)", "4 niveles (2,120 mm): ~300–312 uds (~26–27 m³ / ~12–12.5 t)", "4 niveles: ~620–672 uds (~24.8–26.9 t; 5 niveles 2,650 mm > puerta 2,585 mm)"]
+            ]
+          },
+          "bullets": [
+            "<strong>Método principal de estiba:</strong> Cajas individuales estibadas verticalmente a mano (máximo 5 niveles para evitar aplastamiento); tarimas de 12 unidades disponibles bajo pedido.",
+            "<strong>Nota técnica aduanera:</strong> Medidas interiores según contenedor estándar 20GP / 40HQ y peso neto vs. peso bruto verificado en lista de empaque final (ej. HW350 40.4 kg netos)."
+          ]
+        },
+        {
+          "heading": "2. Por qué casi nunca se envía contenedor solo de motores: 3 planes de mezcla",
+          "paragraphs": [
+            "Optimice volumen y límite de peso marítimo combinando motores completos en el piso con repuestos de alta rotación:"
+          ],
+          "subheadings": [
+            {
+              "h3": "Plan A: Lote de prueba LCL (~8–10 CBM)",
+              "bullets": [
+                "<strong>Base de motores (100 uds):</strong> 50 × <a href=\"{cg150}\">CG150</a> + 50 × horizontales 110cc = ~<strong>5.81 m³</strong> / ~<strong>2.7 t</strong>.",
+                "<strong>Repuestos adicionales (+2–4 m³):</strong> Juegos de empaques, kits de cilindro y discos de embrague para rentabilizar el conocimiento de embarque."
+              ]
+            },
+            {
+              "h3": "Plan B: Clásico 20GP «Motores + Repuestos de alta rotación»",
+              "bullets": [
+                "<strong>Carga principal (230 uds):</strong> 150 × CG150/<a href=\"{cg200}\">CG200</a> + 80 × <a href=\"{hw300}\">HW300</a> (275.3 mL) = ~<strong>17.06 m³</strong> / ~<strong>8.0 t</strong>.",
+                "<strong>Espacio libre aprovechado:</strong> Quedan <strong>10–12 m³ y >15 t disponibles</strong> en cola y altura superior para cilindros, cigüeñales, bombas de agua, <a href=\"{clutch}\">bendix de 20 rodillos</a> (<a href=\"{hw-series}\">catálogo HW</a>) y <a href=\"{btv-hub}\">reemplazos Bajaj / TVS</a>."
+              ]
+            },
+            {
+              "h3": "Plan C: 40HQ optimizado sin sobrepeso marítimo",
+              "bullets": [
+                "<strong>Evite la trampa del 40HQ:</strong> Aunque el 40HQ duplica el volumen (~68 m³), el límite de carga marítima sigue en ~28.5 t; estibar CG aire a 5 niveles sobrepasa el límite.",
+                "<strong>Estrategia ganadora:</strong> Coloque <strong>300–450 motores completos</strong> en los niveles inferiores y llene la parte superior con repuestos voluminosos de alta rotación (carburadores, CDI, juntas), diluyendo el flete unitario."
+              ]
+            }
+          ]
+        }
+      ],
+      "regionalFieldBox": {
+        "title": "Despacho aduanero SUNAT (Perú) / DIAN (Colombia) y FOB Guangzhou",
+        "items": [
+          "MOQ estándar de <strong>50 motores completos en contenedor mixto</strong>, plazo ~<strong>10 días hábiles FOB Guangzhou</strong> después de prueba 100 % en banco frío/caliente.",
+          "Entregamos Factura Comercial, Packing List detallado (peso neto vs. bruto real) y relación completa de números de serie grabados para despacho de mercancía 100 % nueva en Callao, Buenaventura o Manzanillo."
+        ]
+      },
+      "faqTitle": "Preguntas frecuentes (Cubicaje y 20GP / 40HQ)",
+      "faqs": [
+        {
+          "q": "¿Puedo combinar motores en LCL con repuestos para cumplir el MOQ de 50 unidades?",
+          "a": "Sí. El MOQ de 50 motores permite combinar series CG, CB, horizontales, HW y reemplazos Bajaj/TVS junto con 2–4 m³ o más de repuestos en el mismo embarque FOB Guangzhou."
+        },
+        {
+          "q": "¿Por qué los motores CG125–200 y HW200–350 se limitan a 4 niveles verticales?",
+          "a": "Las cajas CG (500 mm) y HW (530 mm) alcanzan 2,000 mm y 2,120 mm en 4 niveles; un quinto nivel supera la puerta del 40HQ en HW (2,650 > 2,585 mm) o excede el peso límite marítimo (~28.5 t) en CG aire."
+        },
+        {
+          "q": "¿Por qué la caja del motor horizontal mide 455 × 335 × 320 mm?",
+          "a": "Es nuestra caja corrugada unificada de exportación con espuma protectora (~0.04878 m³), lo que permite estibar 5 niveles estables (1,600 mm)."
+        },
+        {
+          "q": "¿Conviene enviar cajas sueltas estibadas a mano o tarimas de 12 unidades?",
+          "a": "Las cajas sueltas verticales son el estándar más usado porque aprovechan mejor el cubicaje y facilitan descarga sin montacargas; ofrecemos tarimas de 12 unidades si su almacén lo requiere."
+        }
+      ],
+      "ctaCard": {
+        "title": "Solicitar cálculo de carga 20GP / 40HQ y Proforma FOB Guangzhou",
+        "body": "Envíe su mezcla de motores, listado de repuestos, formato (LCL / 20GP / 40HQ) y puerto de destino para recibir el plan de estiba exacto.",
+        "primaryBtn": "Solicitar cálculo de carga",
+        "secondaryBtn": "Centro de Evidencia"
+      },
+      "relatedCards": [
+        { "title": "Medidas de embalaje export y alcance PI (MOQ 50)", "desc": "Pesos netos vs. brutos de referencia y accesorios en Factura Proforma.", "href": "{packaging}" },
+        { "title": "Bendix / embrague unidireccional de 20 vs 16 rodillos (HW300)", "desc": "Diagnóstico y 4 puntos de verificación antes de pedir repuestos HW.", "href": "{clutch}" },
+        { "title": "Catálogo de repuestos HW200–HW350 (~80 % compatibles)", "desc": "Complete el espacio superior del 20GP/40HQ con kits de reparación.", "href": "{hw-series}" }
+      ]
+    },
+    "pt": {
+      "title": "Guia de carregamento LCL e contêiner 20GP / 40HQ (Motores e Peças) | CHIXIANG",
+      "description": "CBM verificado para 50/100 motores, limites de altura em contêiner 20GP / 40HQ, peso líquido vs bruto e 3 planos de carga mista FOB Guangzhou para Angola e Moçambique.",
+      "h1": "Guia de cálculo LCL e carregamento de contêiner 20GP / 40HQ: motores e peças",
+      "metaLine": "Publicado: Novembro 2026 · Guia Logístico B2B — CHIXIANG MOTOR",
+      "verdictLabel": "Resumo rápido de cubagem e empilhamento",
+      "verdictHtml": "A CHIXIANG embarca principalmente em <strong>caixas avulsas empilhadas na vertical manualmente</strong> (máximo <strong>5 camadas</strong>; paletes de 12 unidades opcionais). Para 50 unidades em LCL: <strong>3,37 m³</strong> no CG125–200, <strong>2,44 m³</strong> nos horizontais 110–150cc (caixa unificada <strong>455 × 335 × 320 mm</strong>) e <strong>4,34 m³</strong> nos HW200–350. Como o <strong>40HQ dobra o volume sem dobrar o limite de peso (~28,5 t)</strong>, mesclar motores na base e peças em cima otimiza o frete.",
+      "sections": [
+        {
+          "heading": "1. Tabela de cubagem: 50/100 motores LCL e limites 20GP / 40HQ",
+          "paragraphs": [
+            "Números calculados sobre dimensões verificadas da nossa <a href=\"{cg}\">linha CG / HW</a> e <a href=\"{horizontal}\">horizontais 110–150cc</a> (veja também nosso <a href=\"{packaging}\">guia de embalagem MOQ 50</a>):"
+          ],
+          "table": {
+            "headers": ["Linha de motor", "Caixa (C × L × A)", "CBM unitário", "50 unid. (LCL)", "100 unid. (LCL)", "Limite 20GP", "Limite 40HQ"],
+            "rows": [
+              ["CG Ar Vareta (CG125–200)", "380 × 355 × 500 mm", "0,06745 m³", "3,37 m³ (~1,60 t com ~32 kg bruto ref.; líq. 31–32 kg)", "6,75 m³ (~3,20 t)", "4 camadas (2.000 mm < 2.393 mm): ~384 unid. (~25,9 m³ / ~12,3 t)", "4 camadas: ~792 unid. (~25,3 t; 5 camadas excede ~28,5 t)"],
+              ["Horizontais (110–150cc)", "455 × 335 × 320 mm", "0,04878 m³", "2,44 m³ (~1,10 t com ~22 kg bruto ref. na 110; modelos 23 kg ~24,5 kg bruto)", "4,88 m³ (~2,20 t)", "5 camadas (1.600 mm): ~425 unid. (~20,7 m³ / ~9,4 t)", "5 camadas: ~875 unid. (~42,7 m³ / ~19,3 t)"],
+              ["HW Água Pesado (HW200–350)", "425 × 385 × 530 mm", "0,08672 m³", "4,34 m³ (~2,00 t com HW300 ~40 kg bruto ref.; líq. 38–40,4 kg, HW350 ≥ 41,5 kg)", "8,67 m³ (~4,00 t)", "4 camadas (2.120 mm): ~300–312 unid. (~26–27 m³ / ~12–12,5 t)", "4 camadas: ~620–672 unid. (~24,8–26,9 t; 5 camadas 2.650 mm > porta 2.585 mm)"]
+            ]
+          },
+          "bullets": [
+            "<strong>Empilhamento seguro até 5 camadas:</strong> Caixas avulsas na vertical oferecem o melhor aproveitamento sem esmagar as caixas inferiores; paletes de 12 unidades podem ser cotados por BOM.",
+            "<strong>Nota de conformidade:</strong> Dimensões internas seguem padrão 20GP / 40HQ; o peso bruto final (ex.: HW350 com 40,4 kg líquido) segue o packing list real de embarque."
+          ]
+        },
+        {
+          "heading": "2. Por que importadores combinam motores e peças: 3 planos práticos",
+          "paragraphs": [
+            "Carregar apenas motores completos desperdiça volume ou esgota a tonelagem antes de encher o contêiner:"
+          ],
+          "subheadings": [
+            {
+              "h3": "Plano A: Lote de teste LCL (~8–10 CBM)",
+              "bullets": [
+                "<strong>Núcleo de motores (100 unid.):</strong> 50 × <a href=\"{cg150}\">CG150</a> + 50 × horizontais 110cc = ~<strong>5,81 m³</strong> / ~<strong>2,7 t</strong>.",
+                "<strong>Peças de giro rápido (+2–4 m³):</strong> Jogos de juntas, kits de cilindro e discos de embreagem no mesmo embarque LCL."
+              ]
+            },
+            {
+              "h3": "Plano B: Clássico 20GP «Motores + Peças de alto giro»",
+              "bullets": [
+                "<strong>Base de carga (230 unid.):</strong> 150 × CG150/<a href=\"{cg200}\">CG200</a> + 80 × <a href=\"{hw300}\">HW300</a> (275,3 mL) = ~<strong>17,06 m³</strong> / ~<strong>8,0 t</strong>.",
+                "<strong>Espaço livre aproveitado:</strong> Sobra <strong>10–12 m³ e >15 t de capacidade</strong> para virabrequins, bombas d'água, <a href=\"{clutch}\">placas de partida 20 roletes</a> (<a href=\"{hw-series}\">peças HW</a>) e <a href=\"{btv-hub}\">reposição Bajaj / TVS</a>."
+              ]
+            },
+            {
+              "h3": "Plano C: 40HQ sem excesso de peso e menor frete por peça",
+              "bullets": [
+                "<strong>Armadilha do 40HQ:</strong> O espaço dobra (~68 m³), mas a capacidade de peso marítimo permanece próxima de ~28,5 t.",
+                "<strong>Melhor prática:</strong> Alinhe <strong>300–450 motores completos</strong> no piso e preencha a parte superior com peças de manutenção mais leves, reduzindo ao mínimo o frete por unidade."
+              ]
+            }
+          ]
+        }
+      ],
+      "regionalFieldBox": {
+        "title": "Embarque Angola / Moçambique e certificado CNCA (ARCCLA)",
+        "items": [
+          "MOQ padrão de <strong>50 motores em carregamento misto com peças</strong> (~10 dias úteis, FOB Guangzhou) após teste 100 % em bancada frio/quente.",
+          "Emitimos fatura comercial, packing list com pesos líquido/bruto reais e relação de números de série gravados para que o despachante emita o <strong>CNCA / ARCCLA</strong> sem atrasos."
+        ]
+      },
+      "faqTitle": "Perguntas frequentes (Carregamento 20GP / 40HQ)",
+      "faqs": [
+        {
+          "q": "Posso combinar motores e peças no embarque LCL para cumprir o MOQ de 50 unidades?",
+          "a": "Sim. Ao atingir 50 motores completos (combinando CG, CB, horizontais, HW ou Bajaj/TVS), você pode incluir 2–4 m³ ou mais de peças de reposição no mesmo pedido FOB Guangzhou."
+        },
+        {
+          "q": "Por que CG125–200 e HW200–350 têm teto de 4 camadas verticais no contêiner?",
+          "a": "Em 4 camadas, CG atinge 2.000 mm e HW atinge 2.120 mm. A 5ª camada ultrapassa a altura da porta do 40HQ no HW (2.650 > 2.585 mm) ou excede o limite de ~28,5 t no CG ar."
+        },
+        {
+          "q": "Por que a caixa exportação do motor horizontal mede 455 × 335 × 320 mm?",
+          "a": "É a caixa unificada com calço de espuma (~0,04878 m³) usada para empilhamento seguro de até 5 camadas (1.600 mm)."
+        },
+        {
+          "q": "Caixas avulsas empilhadas à mão ou paletes de 12 unidades?",
+          "a": "Caixas avulsas na vertical aproveitam melhor o contêiner e permitem descarga sem empilhadeira; paletes de 12 unidades são fornecidos quando solicitados no BOM."
+        }
+      ],
+      "ctaCard": {
+        "title": "Solicitar cálculo de contêiner 20GP / 40HQ e Proforma FOB Guangzhou",
+        "body": "Envie sua lista de motores, peças desejadas, formato (LCL / 20GP / 40HQ) e porto de destino (Luanda, Maputo, Santos).",
+        "primaryBtn": "Solicitar cálculo FOB",
+        "secondaryBtn": "Centro de Evidências"
+      },
+      "relatedCards": [
+        { "title": "Embalagem export & escopo padrão (MOQ 50)", "desc": "Pesos líquido vs. bruto de referência e itens confirmados na PI.", "href": "{packaging}" },
+        { "title": "Placa de partida 20 roletes vs 16 roletes (HW300)", "desc": "Evite erros de compatibilidade ao incluir peças HW no contêiner.", "href": "{clutch}" },
+        { "title": "Catálogo de peças HW200–HW350 (~80 % comuns)", "desc": "Aproveite os 10–12 m³ livres no 20GP com kits de revisão.", "href": "{hw-series}" }
+      ]
+    },
+    "ru": {
+      "title": "Расчёт загрузки контейнера 20GP / 40HQ и LCL (Двигатели и запчасти) | CHIXIANG",
+      "description": "Точный расчёт кубатуры на 50/100 моторов, ограничения по ярусам 20GP / 40HQ, нетто против брутто и 3 схемы смешанной отгрузки двигателей с запчастями FOB Гуанчжоу.",
+      "h1": "Расчёт загрузки LCL и контейнеров 20GP / 40HQ: двигатели и запчасти в одном миксе",
+      "metaLine": "Опубликовано: Ноябрь 2026 · Логистический калькулятор-гид B2B — CHIXIANG MOTOR",
+      "verdictLabel": "Ключевые цифры для расчёта логистики",
+      "verdictHtml": "Основной формат отгрузки — <strong>индивидуальные короба с ручной вертикальной укладкой</strong> (не более <strong>5 ярусов</strong>; паллеты по 12 шт. опционально). Объём 50 моторов для LCL: <strong>3,37 м³</strong> (CG125–200), <strong>2,44 м³</strong> (горизонтальные 110–150 см³, единый короб <strong>455 × 335 × 320 мм</strong>) и <strong>4,34 м³</strong> (HW200–350). В <strong>40HQ объём вдвое выше, но весовой лимит ~28,5 т остаётся прежним</strong> — выгоднее уложить моторы внизу, а верх догрузить запчастями.",
+      "sections": [
+        {
+          "heading": "1. Базовая таблица расчёта 50/100 шт. LCL и лимитов 20GP / 40HQ",
+          "paragraphs": [
+            "Расчёт выполнен по проверенным размерам коробов для <a href=\"{cg}\">серии CG / HW</a> и <a href=\"{horizontal}\">горизонтальных двигателей</a> (см. также <a href=\"{packaging}\">гид по упаковке MOQ 50</a>):"
+          ],
+          "table": {
+            "headers": ["Серия двигателя", "Короб (Д × Ш × В)", "Объём 1 шт.", "50 шт. (LCL)", "100 шт. (LCL)", "Лимит 20GP", "Лимит 40HQ"],
+            "rows": [
+              ["CG Воздушные (CG125–200)", "380 × 355 × 500 мм", "0,06745 м³", "3,37 м³ (~1,60 т по ~32 кг брутто; нетто 31–32 кг)", "6,75 м³ (~3,20 т)", "4 яруса (2 000 мм < 2 393 мм): ~384 шт. (~25,9 м³ / ~12,3 т)", "4 яруса: ~792 шт. (~25,3 т; 5 ярусов превышают ~28,5 т)"],
+              ["Горизонтальные (110–150 см³)", "455 × 335 × 320 мм", "0,04878 м³", "2,44 м³ (~1,10 т по ~22 кг брутто на 110; 23 кг модели ~24,5 кг брутто)", "4,88 м³ (~2,20 т)", "5 ярусов (1 600 мм): ~425 шт. (~20,7 м³ / ~9,4 т)", "5 ярусов: ~875 шт. (~42,7 м³ / ~19,3 т)"],
+              ["HW Водяные (HW200–350)", "425 × 385 × 530 мм", "0,08672 м³", "4,34 м³ (~2,00 т по HW300 ~40 кг брутто; нетто 38–40,4 кг, HW350 ≥ 41,5 кг)", "8,67 м³ (~4,00 т)", "4 яруса (2 120 мм): ~300–312 шт. (~26–27 м³ / ~12–12,5 т)", "4 яруса: ~620–672 шт. (~24,8–26,9 т; 5 ярусов 2 650 мм > проёма 2 585 мм)"]
+            ]
+          },
+          "bullets": [
+            "<strong>Способ погрузки и лимит 5 ярусов:</strong> Ручная вертикальная укладка отдельных коробов (максимум 5 ярусов для сохранности тары); паллеты 12 шт. — по согласованию в заказе.",
+            "<strong>Примечание по массе и таре:</strong> Внутренние габариты контейнеров приведены как ориентир (20GP ~2 393 мм, 40HQ дверь ~2 585 мм / ~28,5 т); точный вес брутто каждой модели (вкл. HW350 нетто 40,4 кг) фиксируется в упаковочном листе."
+          ]
+        },
+        {
+          "heading": "2. Почему выгоднее возить моторы в миксе с запчастями: 3 реальных сценария",
+          "paragraphs": [
+            "Чистая загрузка одними двигателями либо оставляет пустой воздух под потолком, либо упирается в весовой лимит:"
+          ],
+          "subheadings": [
+            {
+              "h3": "Сценарий A: Пробная сборная партия LCL (~8–10 CBM)",
+              "bullets": [
+                "<strong>База двигателей (100 шт.):</strong> 50 × <a href=\"{cg150}\">CG150</a> + 50 × горизонтальных 110 см³ = ~<strong>5,81 м³</strong> / ~<strong>2,7 т</strong>.",
+                "<strong>Догрузка ходовыми запчастями (+2–4 м³):</strong> прокладки, ЦПГ, диски сцепления и ремкомплекты на один коносамент."
+              ]
+            },
+            {
+              "h3": "Сценарий B: Классический 20GP «Двигатели + Ходовые запчасти»",
+              "bullets": [
+                "<strong>Нижний ярус (230 шт.):</strong> 150 × CG150/<a href=\"{cg200}\">CG200</a> + 80 × <a href=\"{hw300}\">HW300</a> (275,3 мл) = ~<strong>17,06 м³</strong> / ~<strong>8,0 т</strong>.",
+                "<strong>Свободный резерв:</strong> Остаётся <strong>10–12 м³ и >15 т полезной грузоподъёмности</strong> под ЦПГ, коленвалы, водяные помпы, <a href=\"{clutch}\">обгонные муфты стартера 20 роликов</a> (<a href=\"{hw-series}\">каталог HW</a>) и <a href=\"{btv-hub}\">детали Bajaj / TVS</a>."
+              ]
+            },
+            {
+              "h3": "Сценарий C: 40HQ без перегруза с минимальной ценой доставки на единицу",
+              "bullets": [
+                "<strong>Ловушка 40HQ:</strong> Объём в 40HQ вдвое больше (~68 м³), но лимит веса у линии остаётся ~28,5 т.",
+                "<strong>Оптимальная схема:</strong> Уложите <strong>300–450 комплектных моторов</strong> вниз, а весь верхний объём заполните объёмными и ходовыми запчастями, карбюраторами и электрикой."
+              ]
+            }
+          ]
+        }
+      ],
+      "regionalFieldBox": {
+        "title": "Таможня РФ / СНГ и условия отгрузки FOB Гуанчжоу",
+        "items": [
+          "Стандартный MOQ — <strong>50 комплектных моторов</strong> в любом миксе с запчастями, срок готовности ~<strong>10 рабочих дней FOB Гуанчжоу</strong> после 100 % холодной/горячей стендовой обкатки.",
+          "Передаём инвойс, детальный упаковочный лист (раздельно нетто и брутто по коробам) и полный реестр выбитых серийных номеров картера для оформления в РФ, Казахстане и Узбекистане."
+        ]
+      },
+      "faqTitle": "Частые вопросы по загрузке LCL и 20GP / 40HQ",
+      "faqs": [
+        {
+          "q": "Можно ли скомбинировать двигатели с запчастями в LCL при MOQ 50 штук?",
+          "a": "Да. Собрав минимум 50 комплектных моторов разных серий (CG, CB, горизонтальные, HW или аналоги Bajaj/TVS), можно догрузить 2–4 м³ и более запчастей в ту же отгрузку FOB Гуанчжоу."
+        },
+        {
+          "q": "Почему CG125–200 и HW200–350 ставят максимум в 4 яруса?",
+          "a": "4 яруса CG (2 000 мм) и HW (2 120 мм) безопасно проходят по высоте. 5-й ярус HW (2 650 мм) не пройдёт в проём 40HQ (2 585 мм), а 5 ярусов CG по массе превысят лимит ~28,5 т."
+        },
+        {
+          "q": "Почему для горизонтальных моторов указан короб 455 × 335 × 320 мм?",
+          "a": "Это единый экспортный гофрокороб с демпфирующими вставками (~0,04878 м³), выдерживающий устойчивую укладку до 5 ярусов (1 600 мм)."
+        },
+        {
+          "q": "Что выбрать: россыпь коробами или паллеты по 12 моторов?",
+          "a": "Ручная вертикальная загрузка коробами экономит до 10–15 % объёма и позволяет разгрузку без погрузчика; паллеты по 12 шт. делаем по запросу в BOM."
+        }
+      ],
+      "ctaCard": {
+        "title": "Получить расчёт загрузки 20GP / 40HQ и инвойс FOB Гуанчжоу",
+        "body": "Пришлите список моторов, подборку запчастей, формат отправки (LCL / 20GP / 40HQ) и город или порт назначения.",
+        "primaryBtn": "Запросить расчёт загрузки",
+        "secondaryBtn": "Центр доказательств"
+      },
+      "relatedCards": [
+        { "title": "Габариты экспортной тары и комплектация MOQ 50", "desc": "Разделение веса нетто и брутто и проверка опций в PI.", "href": "{packaging}" },
+        { "title": "Обгонная муфта стартера HW300: 20 vs 16 роликов", "desc": "Что положить в контейнер без ошибок по шлицам и посадочным.", "href": "{clutch}" },
+        { "title": "Каталог запчастей HW200–HW350 (~80 % общих узлов)", "desc": "Заполните свободные 10–12 м³ в 20GP востребованными комплектами.", "href": "{hw-series}" }
+      ]
+    },
+    "ar": {
+      "title": "دليل حساب شحن LCL وحاويات 20 قدم / 40 قدم للمحركات وقطع الغيار | CHIXIANG",
+      "description": "حسابات CBM المعتمدة لـ 50 و100 محرك، حدود الرص داخل حاوية 20 قدم و40 قدم، الفرق بين الوزن الصافي والإجمالي، و3 خطط خلط المحركات مع قطع الغيار FOB قوانغتشو.",
+      "h1": "دليل حساب شحن <bdi dir=\"ltr\">LCL</bdi> وتحميل حاويات <bdi dir=\"ltr\">20GP / 40HQ</bdi>: خلط المحركات مع قطع الغيار",
+      "metaLine": "نُشر: نوفمبر 2026 · دليل الشحن واللوجستيات B2B — CHIXIANG MOTOR",
+      "verdictLabel": "الخلاصة السريعة لحساب الشحن والرص",
+      "verdictHtml": "تعتمد <bdi dir=\"ltr\">CHIXIANG</bdi> على <strong>رص الكراتين المنفردة رأسياً باليد</strong> كخيار رئيسي (بحد أقصى <strong>5 طبقات</strong>، مع توفر طبليات <bdi dir=\"ltr\">12</bdi> وحدة حسب الطلب). يبلغ حجم <bdi dir=\"ltr\">50</bdi> محركاً <bdi dir=\"ltr\">3.37 m³</bdi> لفئة <bdi dir=\"ltr\">CG125–200</bdi>، و<bdi dir=\"ltr\">2.44 m³</bdi> للمحركات الأفقية (<bdi dir=\"ltr\">455 × 335 × 320 mm</bdi>)، و<bdi dir=\"ltr\">4.34 m³</bdi> لفئة <bdi dir=\"ltr\">HW200–350</bdi>. ونظراً لأن حاوية <bdi dir=\"ltr\">40HQ</bdi> تضاعف الحجم مع بقاء سقف الوزن البحري قرب <bdi dir=\"ltr\">~28.5 t</bdi>، فإن دمج المحركات بالأسفل مع قطع الغيار في الأعلى يخفض تكلفة الشحن لأقل مستوى.",
+      "sections": [
+        {
+          "heading": "1. جدول الحساب القياسي (<bdi dir=\"ltr\">50 / 100 LCL</bdi> وسعة <bdi dir=\"ltr\">20GP / 40HQ</bdi>)",
+          "paragraphs": [
+            "الأرقام التالية محسوبة مباشرة من أبعاد الكراتين المعتمدة لسلسلة <a href=\"{cg}\">محركات <bdi dir=\"ltr\">CG / HW</bdi></a> و<a href=\"{horizontal}\">المحركات الأفقية</a> (راجع أيضاً <a href=\"{packaging}\">دليل أبعاد التعبئة وطلب <bdi dir=\"ltr\">MOQ 50</bdi></a>):"
+          ],
+          "table": {
+            "headers": ["فئة المحرك", "مقاس الكرتون (<bdi dir=\"ltr\">L × W × H</bdi>)", "حجم الوحدة (<bdi dir=\"ltr\">CBM</bdi>)", "شحن <bdi dir=\"ltr\">50</bdi> وحدة (<bdi dir=\"ltr\">LCL</bdi>)", "شحن <bdi dir=\"ltr\">100</bdi> وحدة (<bdi dir=\"ltr\">LCL</bdi>)", "سعة <bdi dir=\"ltr\">20GP</bdi> الرأسية", "سعة <bdi dir=\"ltr\">40HQ</bdi> الرأسية"],
+            "rows": [
+              ["<bdi dir=\"ltr\">CG</bdi> تبريد هواء (<bdi dir=\"ltr\">CG125–200</bdi>)", "<bdi dir=\"ltr\">380 × 355 × 500 mm</bdi>", "<bdi dir=\"ltr\">0.06745 m³</bdi>", "<bdi dir=\"ltr\">3.37 m³</bdi> (<bdi dir=\"ltr\">~1.60 t</bdi> بوزن إجمالي مرجعي <bdi dir=\"ltr\">~32 kg</bdi>؛ صافي <bdi dir=\"ltr\">31–32 kg</bdi>)", "<bdi dir=\"ltr\">6.75 m³ (~3.20 t)</bdi>", "4 طبقات (<bdi dir=\"ltr\">2,000 mm &lt; 2,393 mm</bdi>): <bdi dir=\"ltr\">~384</bdi> وحدة (<bdi dir=\"ltr\">~25.9 m³ / ~12.3 t</bdi>)", "4 طبقات: <bdi dir=\"ltr\">~792</bdi> وحدة (<bdi dir=\"ltr\">~25.3 t</bdi>؛ 5 طبقات تتجاوز سقف <bdi dir=\"ltr\">~28.5 t</bdi>)"],
+              ["محركات أفقية (<bdi dir=\"ltr\">110–150cc</bdi>)", "<bdi dir=\"ltr\">455 × 335 × 320 mm</bdi>", "<bdi dir=\"ltr\">0.04878 m³</bdi>", "<bdi dir=\"ltr\">2.44 m³</bdi> (<bdi dir=\"ltr\">~1.10 t</bdi> بمرجعي <bdi dir=\"ltr\">~22 kg</bdi> لطراز 110؛ وطرازات <bdi dir=\"ltr\">23 kg</bdi> صافي بمرجعي <bdi dir=\"ltr\">~24.5 kg</bdi>)", "<bdi dir=\"ltr\">4.88 m³ (~2.20 t)</bdi>", "5 طبقات (<bdi dir=\"ltr\">1,600 mm</bdi>): <bdi dir=\"ltr\">~425</bdi> وحدة (<bdi dir=\"ltr\">~20.7 m³ / ~9.4 t</bdi>)", "5 طبقات: <bdi dir=\"ltr\">~875</bdi> وحدة (<bdi dir=\"ltr\">~42.7 m³ / ~19.3 t</bdi>)"],
+              ["<bdi dir=\"ltr\">HW</bdi> تبريد مياه (<bdi dir=\"ltr\">HW200–350</bdi>)", "<bdi dir=\"ltr\">425 × 385 × 530 mm</bdi>", "<bdi dir=\"ltr\">0.08672 m³</bdi>", "<bdi dir=\"ltr\">4.34 m³</bdi> (<bdi dir=\"ltr\">~2.00 t</bdi> بمرجعي <bdi dir=\"ltr\">~40 kg</bdi> لـ <bdi dir=\"ltr\">HW300</bdi>؛ صافي <bdi dir=\"ltr\">38–40.4 kg</bdi>، و<bdi dir=\"ltr\">HW350 ≥ 41.5 kg</bdi> إجمالي)", "<bdi dir=\"ltr\">8.67 m³ (~4.00 t)</bdi>", "4 طبقات (<bdi dir=\"ltr\">2,120 mm</bdi>): <bdi dir=\"ltr\">~300–312</bdi> وحدة (<bdi dir=\"ltr\">~26–27 m³ / ~12–12.5 t</bdi>)", "4 طبقات: <bdi dir=\"ltr\">~620–672</bdi> وحدة (<bdi dir=\"ltr\">~24.8–26.9 t</bdi>؛ 5 طبقات <bdi dir=\"ltr\">2,650 mm &gt; 2,585 mm</bdi> باب الحاوية)"]
+            ]
+          },
+          "bullets": [
+            "<strong>طريقة التحميل والحد الآمن:</strong> الرص الرأسي اليدوي بالكراتين السائبة بحد أقصى <strong>5 طبقات</strong> لحماية الكرتون من الانضغاط، مع إتاحة طبليات <bdi dir=\"ltr\">12</bdi> وحدة حسب طلب <bdi dir=\"ltr\">BOM</bdi>.",
+            "<strong>ملاحظة امتثال مهمة:</strong> الأبعاد الداخلية مرجعية لحاويات <bdi dir=\"ltr\">20GP / 40HQ</bdi> القياسية، ويُعتمد الوزن الإجمالي الفعلي لكل طراز (مثل <bdi dir=\"ltr\">HW350</bdi> بوزن صافي <bdi dir=\"ltr\">40.4 kg</bdi>) وفق قائمة التعبئة النهائية."
+          ]
+        },
+        {
+          "heading": "2. لماذا نادراً ما يشحن المستوردون محركات فقط؟ 3 خطط خلط رابحة",
+          "paragraphs": [
+            "شحن حاوية كاملة من المحركات فقط يهدر مساحة علوية أو يصل لسقف الوزن باكراً. إليك 3 خطط عملية لتوزيع حاويات <bdi dir=\"ltr\">20GP / 40HQ</bdi>:"
+          ],
+          "subheadings": [
+            {
+              "h3": "الخطة أ: شحنة تجربة <bdi dir=\"ltr\">LCL</bdi> (إجمالي <bdi dir=\"ltr\">~8–10 CBM</bdi>)",
+              "bullets": [
+                "<strong>نواة المحركات (<bdi dir=\"ltr\">100</bdi> وحدة):</strong> <bdi dir=\"ltr\">50 ×</bdi> <a href=\"{cg150}\"><bdi dir=\"ltr\">CG150</bdi></a> + <bdi dir=\"ltr\">50 ×</bdi> محركات أفقية <bdi dir=\"ltr\">110cc</bdi> = <bdi dir=\"ltr\">~5.81 m³</bdi> / <bdi dir=\"ltr\">~2.7 t</bdi>.",
+                "<strong>إضافة قطع الغيار (+<bdi dir=\"ltr\">2–4 m³</bdi>):</strong> أطقم جوانات عمرة، ورق دبرياج، وسلندرات سريعة الدوران لاختبار السوق على بوليصة شحن واحدة."
+              ]
+            },
+            {
+              "h3": "الخطة ب: حاوية <bdi dir=\"ltr\">20GP</bdi> القياسية (محركات + قطع غيار سريعة الدوران)",
+              "bullets": [
+                "<strong>القاعدة الأرضية (<bdi dir=\"ltr\">230</bdi> وحدة):</strong> <bdi dir=\"ltr\">150 × CG150/</bdi><a href=\"{cg200}\"><bdi dir=\"ltr\">CG200</bdi></a> + <bdi dir=\"ltr\">80 ×</bdi> <a href=\"{hw300}\"><bdi dir=\"ltr\">HW300</bdi></a> (<bdi dir=\"ltr\">275.3 mL</bdi>) = <bdi dir=\"ltr\">~17.06 m³</bdi> / <bdi dir=\"ltr\">~8.0 t</bdi>.",
+                "<strong>استغلال الفراغ المتبقي:</strong> يتيح <strong><bdi dir=\"ltr\">10–12 m³</bdi> وأكثر من <bdi dir=\"ltr\">15 t</bdi> حمولة متبقية</strong> لتحميل الكرنكات، أطقم السلندر، طلمبات المياه، <a href=\"{clutch}\">فلام مارش 20 بليه</a> (<a href=\"{hw-series}\">كتالوج قطع <bdi dir=\"ltr\">HW</bdi></a>) و<a href=\"{btv-hub}\">بدائل باجاج و<bdi dir=\"ltr\">TVS</bdi></a>."
+              ]
+            },
+            {
+              "h3": "الخطة ج: حاوية <bdi dir=\"ltr\">40HQ</bdi> بدون غرامات وزن وبأقل تكلفة شحن للقطعة",
+              "bullets": [
+                "<strong>فخ الوزن في <bdi dir=\"ltr\">40HQ</bdi>:</strong> المساحة تتضاعف (<bdi dir=\"ltr\">~68 m³</bdi>) لكن حد الحمولة البحري يبقى قريباً من <bdi dir=\"ltr\">~28.5 t</bdi>.",
+                "<strong>الحل العملي:</strong> رص <bdi dir=\"ltr\">300–450</bdi> محرك كامل في الأرضية وتعبئة النصف العلوي بقطع الغيار الخفيفة عالية الهامش (كربراتير، ضفائر، فلامات، أطقم عمرة) لتوزيع النولون على أكبر عدد من البضائع."
+              ]
+            }
+          ]
+        }
+      ],
+      "regionalFieldBox": {
+        "title": "تجهيز مستندات <bdi dir=\"ltr\">ACID / CargoX</bdi> وأسواق التوفيقية والشرق الأوسط",
+        "items": [
+          "جميع الشحنات تنطلق بحد أدنى <strong><bdi dir=\"ltr\">50</bdi> محركاً مختلطاً</strong> وزمن تجهيز ~<strong>10 أيام عمل <bdi dir=\"ltr\">FOB</bdi> قوانغتشو</strong> بعد اختبار <bdi dir=\"ltr\">100%</bdi> بارد وساخن.",
+          "نسلم الفاتورة التجارية وقائمة التعبئة بالأوزان الصافية والإجمالية وكشف الأرقام التسلسلية كاملاً لإدراج رقم <bdi dir=\"ltr\">ACID</bdi> والرفع عبر <bdi dir=\"ltr\">CargoX</bdi> بسلاسة."
+        ]
+      },
+      "faqTitle": "الأسئلة الشائعة حول شحن الحاويات <bdi dir=\"ltr\">20GP / 40HQ</bdi>",
+      "faqs": [
+        {
+          "q": "هل يمكن دمج قطع الغيار مع <bdi dir=\"ltr\">50</bdi> محركاً في شحنة <bdi dir=\"ltr\">LCL</bdi> واحدة؟",
+          "a": "نعم، بمجرد استيفاء حد 50 محركاً كاملاً من أي فئة (<bdi dir=\"ltr\">CG / CB / HW</bdi> / أفقية / باجاج و<bdi dir=\"ltr\">TVS</bdi>) يمكن إضافة <bdi dir=\"ltr\">2–4 m³</bdi> أو أكثر من قطع الغيار في نفس شحنة <bdi dir=\"ltr\">FOB</bdi> قوانغتشو."
+        },
+        {
+          "q": "لماذا يقتصر رص محركات <bdi dir=\"ltr\">CG125–200</bdi> و<bdi dir=\"ltr\">HW200–350</bdi> على 4 طبقات في الحاوية؟",
+          "a": "تصل 4 طبقات <bdi dir=\"ltr\">CG</bdi> إلى <bdi dir=\"ltr\">2,000 mm</bdi> و<bdi dir=\"ltr\">HW</bdi> إلى <bdi dir=\"ltr\">2,120 mm</bdi>؛ أما الطبقة الخامسة فإما أن تتجاوز ارتفاع باب حاوية <bdi dir=\"ltr\">40HQ</bdi> (<bdi dir=\"ltr\">2,650 &gt; 2,585 mm</bdi>) أو تتجاوز حد الوزن البحري (<bdi dir=\"ltr\">~28.5 t</bdi>)."
+        },
+        {
+          "q": "لماذا مقاس كرتون المحرك الأفقي <bdi dir=\"ltr\">455 × 335 × 320 mm</bdi>؟",
+          "a": "هذا هو الكرتون الموحد المزود بفوم حماية للشحن (<bdi dir=\"ltr\">0.04878 m³</bdi>) مما يسمح برص 5 طبقات آمنة بارتفاع <bdi dir=\"ltr\">1,600 mm</bdi>."
+        },
+        {
+          "q": "هل الكراتين المنفردة أفضل أم طبليات <bdi dir=\"ltr\">12</bdi> وحدة؟",
+          "a": "الكراتين السائبة بالرص الرأسي هي الأكثر طلباً لأنها توفر مساحة <bdi dir=\"ltr\">10–15%</bdi> وتسهّل التفريغ اليدوي، وتتوفر طبليات <bdi dir=\"ltr\">12</bdi> وحدة لمن يملك رافعة شوكية بالمخزن."
+        }
+      ],
+      "ctaCard": {
+        "title": "اطلب حساب حمولة حاوية <bdi dir=\"ltr\">20GP / 40HQ</bdi> وفاتورة مبدئية <bdi dir=\"ltr\">FOB</bdi> قوانغتشو",
+        "body": "أرسل تشكيلة الموديلات وقائمة قطع الغيار ونوع الشحن (<bdi dir=\"ltr\">LCL / 20GP / 40HQ</bdi>) وميناء الوصول لحساب الأمتار المكعبة والأوزان بدقة.",
+        "primaryBtn": "اطلب حساب الحاوية",
+        "secondaryBtn": "مركز الأدلة"
+      },
+      "relatedCards": [
+        { "title": "أبعاد التعبئة القياسية ونطاق <bdi dir=\"ltr\">MOQ 50</bdi>", "desc": "تفاصيل الأوزان الصافية مقابل الإجمالية وبنود الفاتورة المبدئية.", "href": "{packaging}" },
+        { "title": "مقارنة فلام مارش <bdi dir=\"ltr\">20</bdi> بليه مقابل <bdi dir=\"ltr\">16</bdi> بليه (<bdi dir=\"ltr\">HW300</bdi>)", "desc": "تشخيص تفويت المارش وضبط طلبية قطع الغيار المختلطة بدون أخطاء.", "href": "{clutch}" },
+        { "title": "كتالوج قطع غيار <bdi dir=\"ltr\">HW200–HW350</bdi>", "desc": "استثمر الفراغ المتبقي <bdi dir=\"ltr\">10–12 m³</bdi> بحاوية الـ 20 قدم.", "href": "{hw-series}" }
+      ]
+    }
+  }
+}

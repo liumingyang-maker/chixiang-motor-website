@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "updated": "2026-11-23",
+  "loading_method": "Loose cartons, upright, manual stacking (max 5 tiers safe limit; 12-unit pallets optional per order)",
+  "container_limits": {
+    "20GP": {
+      "internal_height_mm": 2393,
+      "door_height_mm": 2280,
+      "max_payload_tons_approx": 28.0
+    },
+    "40HQ": {
+      "internal_height_mm": 2698,
+      "door_height_mm": 2585,
+      "max_payload_tons_approx": 28.5
+    }
+  },
+  "families": [
+    {
+      "id": "cg-air",
+      "name": "CG Air-Cooled (CG125–CG250)",
+      "carton_mm": "380 × 355 × 500",
+      "unit_cbm": 0.06745,
+      "net_weight_kg_range": "31–32",
+      "ref_gross_kg_basis": 32,
+      "ref_gross_note": "~32 kg reference gross (CG150/CG200); family ref. gross ~32.0–33.5 kg",
+      "units_50_cbm": 3.37,
+      "units_50_tons_approx": 1.60,
+      "units_100_cbm": 6.75,
+      "units_100_tons_approx": 3.20,
+      "gp20_tiers": 4,
+      "gp20_stack_mm": 2000,
+      "gp20_units_max": "384",
+      "gp20_cbm_approx": "25.9",
+      "gp20_tons_approx": "12.3",
+      "hq40_tiers": 4,
+      "hq40_units_max": "792",
+      "hq40_tons_approx": "25.3"
+    },
+    {
+      "id": "horizontal",
+      "name": "Horizontal CX Series (110–150cc)",
+      "carton_mm": "455 × 335 × 320",
+      "unit_cbm": 0.04878,
+      "net_weight_kg_range": "19–23",
+      "ref_gross_kg_basis": 22,
+      "ref_gross_note": "~22 kg reference gross (standard 110/125 at 19 kg net); 21–23 kg net models ~22.5–24.5 kg gross",
+      "units_50_cbm": 2.44,
+      "units_50_tons_approx": 1.10,
+      "units_100_cbm": 4.88,
+      "units_100_tons_approx": 2.20,
+      "gp20_tiers": 5,
+      "gp20_stack_mm": 1600,
+      "gp20_units_max": "425",
+      "gp20_cbm_approx": "20.7",
+      "gp20_tons_approx": "9.4",
+      "hq40_tiers": 5,
+      "hq40_units_max": "875",
+      "hq40_cbm_approx": "42.7",
+      "hq40_tons_approx": "19.3"
+    },
+    {
+      "id": "hw-water",
+      "name": "HW Water-Cooled (HW200–HW350)",
+      "carton_mm": "425 × 385 × 530",
+      "unit_cbm": 0.08672,
+      "net_weight_kg_range": "38–40.4",
+      "ref_gross_kg_basis": 40,
+      "ref_gross_note": "~40 kg reference gross (HW300 at 39 kg net); HW350 (40.4 kg net) calculated >= 41.5 kg per packing list",
+      "units_50_cbm": 4.34,
+      "units_50_tons_approx": 2.00,
+      "units_100_cbm": 8.67,
+      "units_100_tons_approx": 4.00,
+      "gp20_tiers": 4,
+      "gp20_stack_mm": 2120,
+      "gp20_units_max": "300–312",
+      "gp20_cbm_approx": "26–27",
+      "gp20_tons_approx": "12–12.5",
+      "hq40_tiers": 4,
+      "hq40_units_max": "620–672",
+      "hq40_tons_approx": "24.8–26.9"
+    }
+  ]
+}
