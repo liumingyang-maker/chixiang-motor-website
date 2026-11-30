@@ -292,55 +292,6 @@
     var urlFilter = urlParams.get('filter');
     if (urlFilter) applyFilter(urlFilter);
 
-    // --- Counter animation ---
-    const counters = document.querySelectorAll('.stat-number[data-count]');
-
-    function animateCounters() {
-      counters.forEach(function(counter) {
-        const target = parseInt(counter.getAttribute('data-count'));
-        const rect = counter.getBoundingClientRect();
-        if (rect.top < window.innerHeight && !counter.dataset.animated) {
-          counter.dataset.animated = 'true';
-          const duration = 2000;
-          const start = performance.now();
-
-          function update(now) {
-            const elapsed = now - start;
-            const progress = Math.min(elapsed / duration, 1);
-            const eased = 1 - Math.pow(1 - progress, 3);
-            counter.textContent = Math.floor(eased * target);
-            if (progress < 1) {
-              requestAnimationFrame(update);
-            } else {
-              counter.textContent = target;
-            }
-          }
-
-          requestAnimationFrame(update);
-        }
-      });
-    }
-
-    if (counters.length > 0) {
-      if ('IntersectionObserver' in window) {
-        const counterObserver = new IntersectionObserver(function(entries) {
-          entries.forEach(function(entry) {
-            if (entry.isIntersecting) {
-              animateCounters();
-              counterObserver.unobserve(entry.target);
-            }
-          });
-        }, { threshold: 0.2 });
-
-        counters.forEach(function(counter) {
-          counterObserver.observe(counter);
-        });
-      } else {
-        window.addEventListener('scroll', animateCounters, { passive: true });
-        animateCounters();
-      }
-    }
-
     // --- Smooth scroll for anchor links ---
     document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
       anchor.addEventListener('click', function(e) {

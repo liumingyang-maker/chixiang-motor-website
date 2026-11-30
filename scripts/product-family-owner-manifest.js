@@ -38,7 +38,7 @@ const locales = {
       related: 'Related product and company pages', faq: 'FAQ', contact: 'Send an inquiry', products: 'All products',
       about: 'About the factory', email: 'Email sales', carburetor: 'Carburetor',
       hwHeading: 'HW Water Heavy-Duty Specifications (200–350 cc)',
-      hwNote: 'Single-cylinder, 4-stroke vertical water-cooled architecture with cooling fins, 1.5 L oil capacity, 20-roller clutch, and 18-stage DC magneto. Pressure-splash lubrication, CDI ignition, electric/kick start, manual wet multi-plate clutch. Standard 5-speed forward transmission (compatible with external reverse gearboxes).',
+      hwNote: 'Single-cylinder, 4-stroke vertical water-cooled architecture with cooling fins, 1.5 L oil capacity, 20-roller clutch, and high-output DC magneto. Pressure-splash lubrication, CDI ignition, electric/kick start, manual wet multi-plate clutch. Standard 5-speed forward transmission (compatible with external reverse gearboxes).',
       horizontalCatalogHeading: 'Catalog & Reference Horizontal Specifications (110–150 cc)',
       horizontalCatalogNote: '110/125/130 specs reflect the owner catalog (10° inclined OHC four-stroke, AC CDI ignition, automatic wet multi-plate clutch, 4-speed constant mesh; note CX152FMH-5B (130) is the catalog designation for the 54 × 54 mm square-bore 123.67 ml class); 140 cc (CX1P56FMJ) and 150 cc (CX1P60FMJ) reflect standard YX-class reference metrics (manual or semi-automatic clutch; CX1P60FMJ uses an internal cylinder-head oil circuit with no external oil radiator).',
       packingScopeHeading: 'Standard Export Packing & Accessory Scope',
@@ -93,7 +93,7 @@ const locales = {
     partsMatrixRows: [
       ['Horizontal CX (110–150 cc)', 'Cylinder set, head, clutch plates, magneto stator, 4-speed shafts, starter/shift shafts, AC CDI', 'Nominal/actual cc, bore size, manual vs. automatic/semi-auto clutch, upper/lower starter mount'],
       ['CG Air-Cooled (125–250 cc)', 'Cylinder & piston kit, pushrod/rocker head, 5-speed shafts, crankshaft, magneto, oil pump', 'Exact model code (CG125–CG250), bore × stroke, wristpin diameter, balance-shaft option'],
-      ['CG Water & HW (150–350 cc)', 'Water-cooled cylinder/head, 20-roller clutch (HW), 18-stage DC magneto, valves, gaskets, PZ30-matched parts', 'Standard SB vs. HW series, output shaft/spline, magneto plug pins, presence or absence of reverse gear'],
+      ['CG Water & HW (150–350 cc)', 'Water-cooled cylinder/head, 20-roller clutch (HW), high-output DC magneto, valves, gaskets, PZ30-matched parts', 'Standard SB vs. HW series, output shaft/spline, magneto plug pins, presence or absence of reverse gear'],
       ['CB Series (150–250 cc)', 'OHC chain-driven cylinder head, timing chain & tensioner, 5-speed transmission, crankshaft, clutch', 'Exact model (CB150 / CB200-C / CB250), displacement (149 / 197 / 223 cc), electrical connector style']
     ],
     partsMatrixNote: 'Parts can be consolidated into mixed container orders alongside complete engines (MOQ 50 engines / mixed-order support, ~10 working days regular lead time, FOB Guangzhou or major Chinese ports, 60-day warranty after destination port arrival).',
@@ -123,7 +123,7 @@ const locales = {
       related: 'Páginas relacionadas de productos y empresa', faq: 'Preguntas frecuentes', contact: 'Enviar una consulta', products: 'Todos los productos',
       about: 'Acerca de la fábrica', email: 'Enviar correo a ventas', carburetor: 'Carburador',
       hwHeading: 'Especificaciones HW Water de servicio pesado (200–350 cc)',
-      hwNote: 'Arquitectura vertical monocilíndrica de 4 tiempos refrigerada por agua con aletas de enfriamiento, capacidad de aceite de 1,5 L, embrague de 20 rodillos y magneto CC de 18 etapas. Lubricación por presión y salpicadura, encendido CDI, arranque eléctrico/pedal y embrague manual multidisco húmedo. Transmisión estándar de 5 velocidades hacia adelante (compatible con cajas de reversa externas).',
+      hwNote: 'Arquitectura vertical monocilíndrica de 4 tiempos refrigerada por agua con aletas de enfriamiento, capacidad de aceite de 1,5 L, embrague de 20 rodillos y magneto CC de alta salida. Lubricación por presión y salpicadura, encendido CDI, arranque eléctrico/pedal y embrague manual multidisco húmedo. Transmisión estándar de 5 velocidades hacia adelante (compatible con cajas de reversa externas).',
       horizontalCatalogHeading: 'Especificaciones horizontales de catálogo y referencia (110–150 cc)',
       horizontalCatalogNote: 'Los datos de 110/125/130 cc provienen del catálogo oficial (4 tiempos inclinado 10° OHC, encendido CDI CA, embrague automático multidisco húmedo y 4 velocidades; CX152FMH-5B (130) corresponde a la versión de catálogo con diámetro × carrera cuadrado de 54 × 54 mm y 123.67 ml); 140 cc (CX1P56FMJ) y 150 cc (CX1P60FMJ) corresponden a valores estándar de referencia clase YX (embrague manual o semiautomático; CX1P60FMJ incorpora circuito interno de aceite en culata sin radiador externo).',
       packingScopeHeading: 'Alcance de empaque y accesorios de exportación',
@@ -178,7 +178,7 @@ const locales = {
     partsMatrixRows: [
       ['Horizontal CX (110–150 cc)', 'Cilindro, culata, discos de embrague, estator, ejes de 4 velocidades, eje de arranque/cambio, CDI', 'Cilindrada real, diámetro del cilindro, embrague automático/semiautomático/manual, posición del arranque'],
       ['CG Aire (125–250 cc)', 'Kit de cilindro y pistón, culata, caja de 5 velocidades, cigüeñal, magneto, bomba de aceite', 'Código exacto (CG125–CG250), diámetro × carrera, diámetro de bulón, opción con eje balanceador'],
-      ['CG Agua y HW (150–350 cc)', 'Cilindro/culata refrigerados por agua, embrague de 20 rodillos (HW), magneto de 18 etapas, válvulas y juntas', 'Serie SB estándar vs. HW pesado, eje de salida/estrías, conector de magneto y configuración de reversa'],
+      ['CG Agua y HW (150–350 cc)', 'Cilindro/culata refrigerados por agua, embrague de 20 rodillos (HW), magneto de alta salida, válvulas y juntas', 'Serie SB estándar vs. HW pesado, eje de salida/estrías, conector de magneto y configuración de reversa'],
       ['Serie CB (150–250 cc)', 'Culata OHC por cadena, cadena de distribución y tensor, caja de 5 velocidades, cigüeñal y embrague', 'Modelo exacto (CB150 / CB200-C / CB250), cilindrada (149 / 197 / 223 cc) y tipo de conectores']
     ],
     partsMatrixNote: 'Los repuestos pueden consolidarse en contenedores mixtos junto con motores completos (pedidos mayoristas desde 50 motores mixtos, plazo habitual ~10 días hábiles, FOB Guangzhou o principales puertos de China, garantía de 60 días desde la llegada al puerto de destino).',
@@ -208,7 +208,7 @@ const locales = {
       related: 'Páginas relacionadas de produtos e empresa', faq: 'Perguntas frequentes', contact: 'Enviar consulta', products: 'Todos os produtos',
       about: 'Sobre a fábrica', email: 'Enviar e-mail para vendas', carburetor: 'Carburador',
       hwHeading: 'Especificações HW Water para serviço pesado (200–350 cc)',
-      hwNote: 'Arquitetura vertical monocilíndrica de 4 tempos refrigerada a água com aletas, 1,5 L de óleo, embreagem de 20 roletes e magneto CC de 18 estágios. Lubrificação por pressão e salpico, ignição CDI, partida elétrica/pedal e embreagem manual multidisco úmida. Transmissão padrão de 5 marchas à frente (compatível com caixas de ré externas).',
+      hwNote: 'Arquitetura vertical monocilíndrica de 4 tempos refrigerada a água com aletas, 1,5 L de óleo, embreagem de 20 roletes e magneto CC de alta saída. Lubrificação por pressão e salpico, ignição CDI, partida elétrica/pedal e embreagem manual multidisco úmida. Transmissão padrão de 5 marchas à frente (compatível com caixas de ré externas).',
       horizontalCatalogHeading: 'Especificações horizontais de catálogo e referência (110–150 cc)',
       horizontalCatalogNote: 'Os modelos 110/125/130 cc seguem o catálogo oficial (4 tempos inclinado 10° OHC, ignição CDI CA, embreagem automática multidisco úmida e 4 marchas; CX152FMH-5B (130) é o código de catálogo para a versão quadrada 54 × 54 mm com 123.67 ml); 140 cc (CX1P56FMJ) e 150 cc (CX1P60FMJ) utilizam parâmetros padrão de referência classe YX (embreagem manual ou semiautomática; CX1P60FMJ com circuito interno de óleo no cabeçote e sem radiador externo).',
       packingScopeHeading: 'Padrão de embalagem e acessórios de exportação',
@@ -263,7 +263,7 @@ const locales = {
     partsMatrixRows: [
       ['Horizontal CX (110–150 cc)', 'Conjunto de cilindro, cabeçote, discos, estator, eixos de 4 marchas, partida/câmbio e CDI', 'Cilindrada real, diâmetro, embreagem automática/semiautomática/manual, posição da partida elétrica'],
       ['CG a Ar (125–250 cc)', 'Kit cilindro/pistão, cabeçote, câmbio de 5 marchas, virabrequim, magneto e bomba de óleo', 'Código exato (CG125–CG250), diâmetro × curso, pino do pistão e opção com eixo balanceador'],
-      ['CG Água e HW (150–350 cc)', 'Cilindro/cabeçote refrigerados a água, embreagem 20 roletes (HW), magneto 18 estágios, válvulas', 'Linha SB padrão vs. HW pesada, eixo de saída/estrias, conector do magneto e presença de marcha à ré'],
+      ['CG Água e HW (150–350 cc)', 'Cilindro/cabeçote refrigerados a água, embreagem 20 roletes (HW), magneto de alta saída, válvulas', 'Linha SB padrão vs. HW pesada, eixo de saída/estrias, conector do magneto e presença de marcha à ré'],
       ['Série CB (150–250 cc)', 'Cabeçote OHC por corrente, corrente de comando e tensor, câmbio de 5 marchas e embreagem', 'Modelo exato (CB150 / CB200-C / CB250), cilindrada (149 / 197 / 223 cc) e conectores elétricos']
     ],
     partsMatrixNote: 'As peças podem ser consolidadas no mesmo contêiner com motores completos (MOQ de 50 motores com modelos mistos, prazo padrão ~10 dias úteis, FOB Guangzhou ou principais portos da China, garantia de 60 dias após a chegada ao porto de destino).',
@@ -293,7 +293,7 @@ const locales = {
       related: 'Связанные страницы продукции и компании', faq: 'Частые вопросы', contact: 'Отправить запрос', products: 'Вся продукция',
       about: 'О заводе', email: 'Написать в отдел продаж', carburetor: 'Карбюратор',
       hwHeading: 'Характеристики серии HW Water повышенной прочности (200–350 см³)',
-      hwNote: 'Одноцилиндровый 4-тактный вертикальный двигатель с водяным охлаждением и оребрением, объёмом масла 1,5 л, 20-роликовой муфтой, 18-катушечным магнето постоянного тока, смазкой под давлением и разбрызгиванием, зажиганием CDI, электро-/кикстартером и ручным многодисковым сцеплением. Стандартная 5-ступенчатая коробка передач переднего хода (совместима с внешними редукторами реверса).',
+      hwNote: 'Одноцилиндровый 4-тактный вертикальный двигатель с водяным охлаждением и оребрением, объёмом масла 1,5 л, 20-роликовой муфтой, магнето постоянного тока повышенной мощности, смазкой под давлением и разбрызгиванием, зажиганием CDI, электро-/кикстартером и ручным многодисковым сцеплением. Стандартная 5-ступенчатая коробка передач переднего хода (совместима с внешними редукторами реверса).',
       horizontalCatalogHeading: 'Каталожные и справочные характеристики (110–150 см³)',
       horizontalCatalogNote: 'Данные для 110/125/130 см³ взяты из каталога производителя (4-тактный наклон 10°, верхний распредвал, AC CDI, автоматическое многодисковое сцепление, 4 передачи; обозначение каталога CX152FMH-5B (130) соответствует квадратной геометрии 54 × 54 мм и 123.67 мл); для 140 см³ (CX1P56FMJ) и 150 см³ (CX1P60FMJ) приведены стандартные справочные параметры класса YX (ручное или полуавтоматическое сцепление; CX1P60FMJ оснащён внутренним масляным контуром головки без внешнего радиатора).',
       packingScopeHeading: 'Комплектация поставки и экспортная упаковка',
@@ -332,7 +332,7 @@ const locales = {
       ['Цилиндро-поршневая группа (Cylinder Set)', 'Цилиндры, поршни, кольца и комплекты прокладок по кубатуре'],
       ['Головка цилиндра (Cylinder Head)', 'Головки цилиндра в сборе, сёдла и каналы клапанов'],
       ['Сцепление и диски (Clutch Plate)', 'Фрикционные и стальные диски, 20-роликовая муфта (HW) и узлы в сборе'],
-      ['Катушки магнето (Magneto Coil)', 'Статоры (включая 18-катушечные генераторы постоянного тока) и роторы'],
+      ['Катушки магнето (Magneto Coil)', 'Статоры (включая генераторы постоянного тока повышенной мощности) и роторы'],
       ['Клапаны (Valve)', 'Впускные и выпускные клапаны под конкретную головку и объём'],
       ['Масляный насос (Oil Pump)', 'Масляные насосы и приводные шестерни смазки'],
       ['Коленвал (Crankshaft)', 'Коленчатые валы и шатуны под точный ход поршня и палец'],
@@ -348,7 +348,7 @@ const locales = {
     partsMatrixRows: [
       ['Горизонтальные CX (110–150 cc)', 'ЦПГ, головка, диски сцепления, статор, валы 4-ст. КПП, валы запуска/переключения, CDI', 'Фактический объём, диаметр цилиндра, тип сцепления (автомат/полуавтомат/механика), положение стартера'],
       ['CG воздушные (125–250 cc)', 'ЦПГ, головка толкательного типа, валы 5-ст. КПП, коленвал, магнето, масляный насос', 'Точный код (CG125–CG250), диаметр × ход, диаметр поршневого пальца, наличие балансирного вала'],
-      ['CG водяные и HW (150–350 cc)', 'Цилиндр/головка водяного охлаждения, 20-роликовая муфта (HW), магнето 18 этапов, клапаны', 'Стандартная серия SB или тяжёлая HW, выходной вал/шлицы, разъём магнето, наличие встроенного реверса'],
+      ['CG водяные и HW (150–350 cc)', 'Цилиндр/головка водяного охлаждения, 20-роликовая муфта (HW), магнето повышенной мощности, клапаны', 'Стандартная серия SB или тяжёлая HW, выходной вал/шлицы, разъём магнето, наличие встроенного реверса'],
       ['Серия CB (150–250 cc)', 'Верхневальная головка OHC, цепь ГРМ и натяжитель, 5-ст. КПП, коленвал и сцепление', 'Точная модель (CB150 / CB200-C / CB250), объём (149 / 197 / 223 cc) и тип разъёмов']
     ],
     partsMatrixNote: 'Запчасти можно объединять в смешанный контейнер с комплектными двигателями (MOQ от 50 двигателей разных моделей, стандартный срок ~10 рабочих дней, FOB Гуанчжоу или другие порты Китая, гарантия 60 дней после прибытия в порт назначения).',
@@ -378,7 +378,7 @@ const locales = {
       related: 'صفحات المنتجات والشركة ذات الصلة', faq: 'الأسئلة الشائعة', contact: 'إرسال استفسار', products: 'جميع المنتجات',
       about: 'عن المصنع', email: 'مراسلة المبيعات', carburetor: 'المكربن',
       hwHeading: 'مواصفات سلسلة HW Water للخدمة الشاقة (200–350 سم³)',
-      hwNote: 'محرك عمودي أحادي الأسطوانة رباعي الأشواط مبرد بالماء مع زعانف تبريد وسعة زيت 1.5 لتر وقابض من 20 بكرة ومغناطيس تيار مستمر 18 مرحلة. تزييت بالضغط والطرطشة، إشعال CDI، تشغيل كهربائي/بالقدم، وقابض يدوي متعدد الأقراص رطب. ناقل حركة قياسي بـ 5 سرعات أمامية (متوافق مع علب تروس الرجوع الخارجية).',
+      hwNote: 'محرك عمودي أحادي الأسطوانة رباعي الأشواط مبرد بالماء مع زعانف تبريد وسعة زيت 1.5 لتر وقابض من 20 بكرة ومغناطيس تيار مستمر عالي الخرج. تزييت بالضغط والطرطشة، إشعال CDI، تشغيل كهربائي/بالقدم، وقابض يدوي متعدد الأقراص رطب. ناقل حركة قياسي بـ 5 سرعات أمامية (متوافق مع علب تروس الرجوع الخارجية).',
       horizontalCatalogHeading: 'مواصفات الكتالوج والمرجع للمحركات الأفقية (110–150 سم³)',
       horizontalCatalogNote: 'بيانات 110/125/130 سم³ وفق الكتالوج الرسمي (رباعي الأشواط مائل 10 درجات بعمود حدبات علوي، إشعال AC CDI، قابض أوتوماتيكي متعدد الأقراص، 4 سرعات؛ مع الإشارة إلى أن CX152FMH-5B (130) هو رمز الكتالوج للنسخة ذات القطر × الشوط المربع 54 × 54 مم وسعة 123.67 مل)؛ وتعتمد فئتا 140 سم³ (CX1P56FMJ) و150 سم³ (CX1P60FMJ) معايير المرجع القياسية لفئة YX (قابض يدوي أو نصف أوتوماتيكي؛ ويضم CX1P60FMJ دائرة زيت داخلية في رأس الأسطوانة دون مبرد خارجي).',
       packingScopeHeading: 'نطاق التغليف التصديري والملحقات القياسية',
@@ -433,7 +433,7 @@ const locales = {
     partsMatrixRows: [
       ['المحركات الأفقية CX (110–150 سم³)', 'طقم أسطوانة ورأس وأقراص قابض وملف ثابت وأعمدة 4 سرعات وCDI', 'السعة الفعلية وقطر الأسطوانة ونوع القابض (أوتوماتيكي/نصف أوتوماتيكي/يدوي) وموضع البادئ'],
       ['CG المبردة بالهواء (125–250 سم³)', 'طقم أسطوانة ومكبس ورأس وصمامات وناقل 5 سرعات وعمود مرفق ومضخة زيت', 'رمز الطراز الدقيق (CG125–CG250) والقطر × الشوط وقطر مسمار المكبس وخيار عمود الموازنة'],
-      ['CG المبردة بالماء وHW (150–350 سم³)', 'أسطوانة ورأس تبريد مائي وقابض 20 بكرة (HW) ومغناطيس 18 مرحلة وصمامات', 'سلسلة SB القياسية مقابل HW الشاقة وعمود الخرج وأطراف قابس المغناطيس وخيار الرجوع'],
+      ['CG المبردة بالماء وHW (150–350 سم³)', 'أسطوانة ورأس تبريد مائي وقابض 20 بكرة (HW) ومغناطيس عالي الخرج وصمامات', 'سلسلة SB القياسية مقابل HW الشاقة وعمود الخرج وأطراف قابس المغناطيس وخيار الرجوع'],
       ['سلسلة CB (150–250 سم³)', 'رأس أسطوانة OHC بجنزير وجنزير التوقيت والشداد وناقل 5 سرعات وعمود مرفق', 'الطراز الدقيق (CB150 / CB200-C / CB250) والسعة (149 / 197 / 223 سم³) ونوع المقابس']
     ],
     partsMatrixNote: 'يمكن تجميع قطع الغيار في نفس الحاوية المختلطة مع المحركات الكاملة (الحد الأدنى للطلب 50 محركاً بطرازات مختلطة، مدة التجهيز ~10 أيام عمل، FOB قوانغتشو أو الموانئ الصينية الرئيسية، وضمان 60 يوماً بعد الوصول إلى ميناء الوجهة).',

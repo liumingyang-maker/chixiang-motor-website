@@ -107,6 +107,24 @@ test('public content removes rejected model and magneto wording', () => {
   assert.doesNotMatch(publicSource, /\bCG150B\b/);
   assert.doesNotMatch(publicSource, /18[- ]pole magneto/i);
   assert.doesNotMatch(publicSource, /18极磁电机/i);
+  assert.doesNotMatch(publicSource, /18[- ]stage|18\s+etapas|18\s+estágios|18\s+этапов|18-катушеч|18\s+مرحلة/i);
+  for (const llmsFile of ['llms.txt', 'llms-full.txt']) {
+    const llms = read(llmsFile);
+    assert.doesNotMatch(llms, /18[- ]stage|18[- ]pole/i, `${llmsFile}: rejected magneto wording`);
+    assert.match(llms, /high-output DC magneto/i, `${llmsFile}: neutral high-output DC magneto`);
+  }
+});
+
+test('KPI figures render as static HTML without zero-based JS counter overwrites', () => {
+  const mainJs = read('js/main.js');
+  assert.doesNotMatch(mainJs, /animateCounters|stat-number\[data-count\]|Math\.floor\(eased \* target\)/);
+
+  const enAbout = read('en/about.html');
+  assert.doesNotMatch(enAbout, /\bdata-count=/i);
+  for (const token of ['>2007<', '>10,000+<', '>100<', '>13<']) {
+    assert.ok(enAbout.includes(token), `en/about.html missing static KPI ${token}`);
+  }
+  assert.doesNotMatch(publicSource, /\bdata-count=/i);
 });
 
 test('noindex product utility keeps family claims within approved boundaries', () => {

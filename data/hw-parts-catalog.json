@@ -386,7 +386,7 @@
         { "variant_id": "HW200", "fitment_type": "verify_by_variant" },
         { "variant_id": "HW350", "fitment_type": "verify_by_variant" }
       ],
-      "public_aliases": ["HW High-Output Magneto Coil", "18-Stage DC Stator & Starter"],
+      "public_aliases": ["HW High-Output Magneto Coil", "HW High-Output DC Stator & Starter"],
       "internal_aliases": ["捍卫18级直流磁电机", "捍卫启动电机"],
       "oem_ref": "OEM-Spec Equivalent",
       "images": []

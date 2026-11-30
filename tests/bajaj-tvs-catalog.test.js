@@ -230,7 +230,7 @@ test('Bajaj/TVS pages avoid banned commercial and fabricated-fact patterns', () 
   const banned = [
     /全国前三/, /Top\s*10/i, /24\s*小时(响应|回复)/, /within 24 hours/i, /reply within/i,
     /官方授权/, /完全兼容/, /现货批发/, /strong torque/i, /low vibration/i,
-    /aggregateRating/i, /InStock/i, /Product"\s*,\s*"Offer/
+    /\b36JZ\b/i, /aggregateRating/i, /InStock/i, /Product"\s*,\s*"Offer/
   ];
   for (const page of ALL_PAGES) {
     const html = read(page.file);
