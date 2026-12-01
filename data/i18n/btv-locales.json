@@ -270,8 +270,8 @@
   },
   "es": {
     "hub": {
-      "title": "Motores y repuestos tipo original Bajaj Boxer / Torito RE / TVS HLX & King | CHIXIANG",
-      "description": "Motores completos de reemplazo y repuestos aftermarket (culata completa, kit de cilindro y pistón, cigüeñal con biela, cárteres y empaquetaduras) para Bajaj Boxer BM150, Torito Bajaj RE 4S, TVS HLX y TVS King 200. Contenedor mixto FOB Guangzhou.",
+      "title": "Motores y repuestos tipo original Bajaj Boxer / RE 4S / TVS HLX & King | CHIXIANG",
+      "description": "Motores completos de reemplazo y repuestos aftermarket (culata completa, kit de cilindro y pistón, cigüeñal con biela, cárteres y empaquetaduras) para Bajaj Boxer BM150, Bajaj RE 4S (mototaxi 3 ruedas), TVS HLX y TVS King 200. Contenedor mixto FOB Guangzhou.",
       "h1": "Motores de reemplazo y catálogo de repuestos Bajaj y TVS",
       "lead": "Motores completos de reemplazo, cárteres izquierdo/derecho, culata completa, kit de cilindro y pistón, cigüeñal con biela y juego completo de empaquetaduras para flotas mototaxi y reparto, listos para contenedor mixto junto con motores CG varilleros y cargueros.",
       "viewBrandCta": "Ver catálogo de la marca",
@@ -279,15 +279,15 @@
       "brandDescTpl": "Motores completos de reemplazo y repuestos aftermarket para motos y mototaxis {brand} (códigos OEM solo como referencia de identificación).",
       "procHeading": "Suministro mayorista Latam y carga mixta",
       "procItems": [
-        "<strong>Contenedor mixto desde 50 unidades :</strong> mezcle motores completos Boxer/Torito/TVS con motores varilleros CG150/CG200 y cargueros HW300 más kits de repuestos.",
-        "<strong>Cobertura líder en Latinoamérica :</strong> Bajaj Boxer CT100/BM100, Boxer BM150, mototaxi Torito Bajaj RE 4S 200, TVS HLX 150 y TVS King 200.",
+        "<strong>Contenedor mixto desde 50 unidades :</strong> mezcle motores completos Boxer / RE 4S / TVS con motores varilleros CG150/CG200 y cargueros HW300 más kits de repuestos.",
+        "<strong>Cobertura líder en Latinoamérica :</strong> Bajaj Boxer CT100/BM100, Boxer BM150, mototaxi Bajaj RE 4S (mototaxi 3 ruedas) 200, TVS HLX 150 y TVS King 200.",
         "<strong>Claridad técnica :</strong> repuestos independientes tipo original fabricados según tolerancias OEM; códigos OEM citados únicamente como guía de identificación."
       ]
     },
     "bajajBrand": {
-      "title": "Motores y repuestos Bajaj Boxer CT100, BM150 y Torito RE 4S 200 | CHIXIANG",
-      "description": "Motores completos de reemplazo, cárteres 36PF0004/36PF0005, tapas 36PF0008, kits de cilindro y pistón y empaquetaduras para Bajaj Boxer y mototaxi Torito RE 4S 200.",
-      "h1": "Motores de reemplazo y repuestos Bajaj Boxer & Torito RE 4S"
+      "title": "Motores y repuestos Bajaj Boxer CT100, BM150 y Bajaj RE 4S 200 | CHIXIANG",
+      "description": "Motores completos de reemplazo, cárteres 36PF0004/36PF0005, tapas 36PF0008, kits de cilindro y pistón y empaquetaduras para Bajaj Boxer y mototaxi de 3 ruedas Bajaj RE 4S 200.",
+      "h1": "Motores de reemplazo y repuestos Bajaj Boxer & RE 4S"
     },
     "tvsBrand": {
       "title": "Motor completo de reemplazo TVS HLX 150 y repuestos HLX 125/150 & King 200 | CHIXIANG",
@@ -398,7 +398,7 @@
     "products": {
       "bajaj-boxer-ct100-bm100-complete-engine": "Motor completo de reemplazo para Bajaj Boxer CT100 / BM100 (99.27 cc OHC)",
       "bajaj-boxer-bm150-complete-engine": "Motor completo de reemplazo para Bajaj Boxer BM150 (144.8 cc)",
-      "bajaj-re-4s-200-complete-engine": "Motor completo de reemplazo para Torito Bajaj RE 4S / Compact (198.88 cc 4F+1R)",
+      "bajaj-re-4s-200-complete-engine": "Motor completo de reemplazo para Bajaj RE 4S (mototaxi 3 ruedas) / Compact (198.88 cc 4F+1R)",
       "tvs-hlx-150-complete-engine": "Motor completo de reemplazo para TVS HLX 150 (147.49 cc ref. OEM · HLX 125 solo repuestos)",
       "tvs-king-200-complete-engine": "Motor completo de reemplazo para mototaxi TVS King Deluxe / GS 200 (199.26 cc 4F+1R)"
     },

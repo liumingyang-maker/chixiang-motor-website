@@ -139,7 +139,7 @@
         },
         {
           "role": "cg150-air-cooled-engine",
-          "title": "CG150 Classique & Moto-Taxi (149,5 cc)",
+          "title": "CG150 Classique & Moto-Taxi (149 cc)",
           "desc": "Architecture à tiges de culbuteurs robuste, entretien atelier simplifié et pièces standardisées disponibles en conteneur mixte."
         },
         {
@@ -202,7 +202,7 @@
             },
             {
               "img": "/images/atv/chixiang-ac320-atv-engine-01.webp",
-              "badge": "287,2 cc · CVT + Marche arrière",
+              "badge": "Boxer / RE 4S / HLX 150 / King",
               "title": "Moteur Quad / UTV AC320 (175MN)",
               "desc": "Refroidissement liquide (eau), 75 × 65 mm, variateur CVT L-H-N-R avec marche arrière intégrée et embrayage centrifuge 5 mâchoires.",
               "role": "ac320"
@@ -243,7 +243,7 @@
             },
             {
               "img": "/images/cg-balance-shaft/chixiang-cg-ohv-balance-shaft-black-engine-front-view.webp",
-              "badge": "197,0 cc · 10 kW",
+              "badge": "149 cc",
               "title": "CG200 Refroidi par Air (CX163FML)",
               "desc": "10 kW @ 7 500 tr/min · 13,5 N·m @ 6 500 tr/min · Moto utilitaire et cargo léger.",
               "role": "cg200-air-cooled-engine"
@@ -383,7 +383,7 @@
       "description": "Motores varilleros CG, cadenilleros CB (OHC), horizontales 110–150 cc, ATV AC320, cargueros HW300 enfriados por agua y reemplazos Bajaj & TVS. Mayoreo MOQ 50 FOB Guangzhou.",
       "eyebrow": "CHIXIANG MOTOR · Fábrica Chongqing (23+ años de fabricación desde 2003)",
       "h1": "Fabricante de motores para motocicletas y triciclos de carga en China",
-      "lead": "Fábrica directa en Chongqing especializada en motores varilleros CG (aire y agua), cadenilleros CB con cadena de distribución (OHC), horizontales 110–150 cc, cargueros pesados HW200–HW350 enfriados por agua y reemplazos equivalentes para Bajaj Boxer, Torito RE 4S y TVS HLX/King. Prueba 100 % en banco frío/caliente y contenedor mixto desde 50 unidades FOB Guangzhou.",
+      "lead": "Fábrica directa en Chongqing especializada en motores varilleros CG (aire y agua), cadenilleros CB con cadena de distribución (OHC), horizontales 110–150 cc, cargueros pesados HW200–HW350 enfriados por agua y reemplazos equivalentes para Bajaj Boxer, Bajaj RE 4S y TVS HLX/King. Prueba 100 % en banco frío/caliente y contenedor mixto desde 50 unidades FOB Guangzhou.",
       "ctaPrimary": "Ver catálogo completo",
       "ctaSecondary": "Solicitar cotización FOB Guangzhou",
       "ctaWa": "WhatsApp Exportación",
@@ -458,9 +458,9 @@
         {
           "role": "btv-hub",
           "img": "/images/bajaj-tvs/bajaj-boxer-ct100-bm100-clutch-side.webp",
-          "badge": "Flotas Mototaxi, Torito y Boxer",
+          "badge": "Flotas Mototaxi RE 4S y Boxer",
           "title": "Motores y Repuestos Reemplazo Bajaj / TVS",
-          "desc": "Motores completos y repuestos de reemplazo equivalente (cárteres, culata, cilindro y pistón, cigüeñal, juegos de empaques) para Bajaj Boxer CT100/BM150, Torito RE 4S y TVS HLX/King.",
+          "desc": "Motor completo aftermarket para TVS HLX 150 (ref. 147.49 cc) y Bajaj Boxer BM150 / CT100 / RE 4S, más repuestos (cárteres, culata, cilindro y pistón, cigüeñal, juntas; TVS HLX 125 solo en repuestos).",
           "links": [
             [
               "Catálogo y Cruce OEM",
@@ -517,7 +517,7 @@
         },
         {
           "role": "cg150-air-cooled-engine",
-          "title": "CG150 Varillero Clásico (149.5 cc)",
+          "title": "CG150 Varillero Clásico (149 cc)",
           "desc": "Arquitectura OHV probada, servicio mecánico rápido sin cadenilla y alta rotación de empaques y cilindros."
         },
         {
@@ -580,14 +580,14 @@
             },
             {
               "img": "/images/atv/chixiang-ac320-atv-engine-01.webp",
-              "badge": "287.2 cc · CVT + Reversa",
+              "badge": "Boxer / RE 4S / HLX 150 / King",
               "title": "Motor Cuatrimoto / ATV & UTV AC320 (175MN)",
               "desc": "Enfriado por agua, 75 × 65 mm, variador automático CVT L-H-N-R con reversa integrada y embrague centrífugo de 5 zapatas.",
               "role": "ac320"
             },
             {
               "img": "/images/bajaj-tvs/bajaj-boxer-ct100-bm100-clutch-side.webp",
-              "badge": "Boxer / Torito RE 4S / HLX / King",
+              "badge": "Boxer / Bajaj RE 4S / HLX / King",
               "title": "Motores y Repuestos Equivalentes Bajaj / TVS",
               "desc": "Motores completos de reemplazo y repuestos (cárteres, culata, cilindro y pistón, cigüeñal, empaques) para flotas de mototaxis y mensajería.",
               "role": "btv-hub"
@@ -621,7 +621,7 @@
             },
             {
               "img": "/images/cg-balance-shaft/chixiang-cg-ohv-balance-shaft-black-engine-front-view.webp",
-              "badge": "197.0 cc · 10 kW",
+              "badge": "149 cc",
               "title": "CG200 Varillero Aire (CX163FML)",
               "desc": "10 kW @ 7,500 rpm · 13.5 N·m @ 6,500 rpm · Trabajo y transporte.",
               "role": "cg200-air-cooled-engine"
@@ -713,9 +713,9 @@
           "role": "air-cooled-vs-water-cooled-motorcycle-engine"
         },
         {
-          "tag": "Bajaj Boxer / Torito & TVS",
+          "tag": "Bajaj Boxer / RE 4S & TVS",
           "title": "Motores de reemplazo Bajaj y TVS: lista técnica OEM de 5 puntos",
-          "body": "Matriz de cruce Boxer CT100/BM150, Torito RE 4S (4F+1R gasolina/GNV) y TVS HLX/King 200 para consolidar en contenedor mixto.",
+          "body": "Matriz de cruce Boxer CT100/BM150, Bajaj RE 4S (4F+1R gasolina/GNV) y TVS HLX/King 200 para consolidar en contenedor mixto.",
           "role": "bajaj-tvs-replacement-engine-fitment-checklist"
         },
         {
@@ -836,7 +836,7 @@
           "img": "/images/bajaj-tvs/bajaj-boxer-ct100-bm100-clutch-side.webp",
           "badge": "Frotas Kupapata, Mototáxi & 3 Rodas",
           "title": "Motores e Peças Compatíveis Bajaj / TVS",
-          "desc": "Motores completos e peças de reposição (carcaças, cabeçote, cilindro e pistão, virabrequim, jogo de juntas) para Bajaj Boxer CT100/BM150, RE 4S e TVS HLX/King.",
+          "desc": "Motor completo aftermarket para TVS HLX 150 (ref. 147,49 cc) e Bajaj Boxer BM150 / CT100 / RE 4S, mais peças de reposição (carcaças, cabeçote, cilindro e pistão, virabrequim, juntas; TVS HLX 125 apenas em peças).",
           "links": [
             [
               "Catálogo & Referências OEM",
@@ -893,7 +893,7 @@
         },
         {
           "role": "cg150-air-cooled-engine",
-          "title": "CG150 Vareta Clássico (149,5 cc)",
+          "title": "CG150 Vareta Clássico (149 cc)",
           "desc": "Mecânica simples de oficina sem corrente de comando e alto giro de peças de reposição."
         },
         {
@@ -956,7 +956,7 @@
             },
             {
               "img": "/images/atv/chixiang-ac320-atv-engine-01.webp",
-              "badge": "287,2 cc · CVT + Ré",
+              "badge": "Boxer / RE 4S / HLX 150 / King",
               "title": "Motor Quadriciclo / ATV & UTV AC320 (175MN)",
               "desc": "Refrigerado a água, 75 × 65 mm, transmissão automática CVT L-H-N-R com marcha ré integrada e embreagem de 5 sapatas.",
               "role": "ac320"
@@ -997,7 +997,7 @@
             },
             {
               "img": "/images/cg-balance-shaft/chixiang-cg-ohv-balance-shaft-black-engine-front-view.webp",
-              "badge": "197,0 cc · 10 kW",
+              "badge": "149 cc",
               "title": "CG200 Vareta Ar (CX163FML)",
               "desc": "10 kW @ 7.500 rpm · 13,5 N·m @ 6.500 rpm · Uso comercial.",
               "role": "cg200-air-cooled-engine"
@@ -1261,7 +1261,7 @@
         },
         {
           "role": "cg150-air-cooled-engine",
-          "title": "CG150 Базовый штанговый (149,5 см³)",
+          "title": "CG150 Базовый штанговый (149 см³)",
           "desc": "Простая конструкция на штангах толкателей, лёгкий ремонт в полевых условиях и высокая взаимозаменяемость ЦПГ."
         },
         {
@@ -1324,7 +1324,7 @@
             },
             {
               "img": "/images/atv/chixiang-ac320-atv-engine-01.webp",
-              "badge": "287,2 см³ · CVT + Реверс",
+              "badge": "Boxer / RE 4S / HLX 150 / King",
               "title": "Двигатель для квадроцикла AC320 (175MN)",
               "desc": "Жидкостное охлаждение 75 × 65 мм, вариатор CVT L-H-N-R со встроенным задним ходом и 5-кулачковым сцеплением.",
               "role": "ac320"
@@ -1365,7 +1365,7 @@
             },
             {
               "img": "/images/cg-balance-shaft/chixiang-cg-ohv-balance-shaft-black-engine-front-view.webp",
-              "badge": "197,0 см³ · 10 кВт",
+              "badge": "149 см³",
               "title": "CG200 Воздушный (CX163FML)",
               "desc": "10 кВт при 7 500 об/мин · 13,5 Н·м при 6 500 об/мин · с баланс-валом или без.",
               "role": "cg200-air-cooled-engine"
@@ -1546,7 +1546,7 @@
           "img": "/images/cb-ohc/chixiang-cb150-cb200-cb250-ohc-chain-offroad-engine-front-view.webp",
           "badge": "موتور كاتينة (OHC)",
           "title": "محركات كاتينة CB من 150 إلى 250 سي سي",
-          "desc": "عمود كامات علوي بجنزير كاتينة هادئ (125cc إلى 250cc)، ارتفاع مدمج 452 مم، وعزم أعلى لدراجات الطرق والصحراء حتى 12 كيلوواط في طراز CB250.",
+          "desc": "عمود كامات علوي بجنزير كاتينة هادئ (150cc إلى 250cc)، ارتفاع مدمج 452 مم، وعزم أعلى لدراجات الطرق والصحراء حتى 12 كيلوواط في طراز CB250.",
           "links": [
             [
               "استعرض محركات CB OHC",
@@ -1572,7 +1572,7 @@
           "img": "/images/bajaj-tvs/bajaj-boxer-ct100-bm100-clutch-side.webp",
           "badge": "أساطيل باجاج بوكسر وتوك توك و TVS",
           "title": "محركات وقطع غيار بديلة لـ Bajaj / TVS",
-          "desc": "محركات كاملة وقطع غيار مطابقة لمقاسات OEM (فخذتين كارتيرة، وش سلندر، سلندر وشنبر، كرنك، طقم جوانات) لباجاج بوكسر CT100/BM150 و RE 4S و TVS HLX/King.",
+          "desc": "محرك بديل كامل لطراز TVS HLX 150 (مرجع 147.49 cc) وباجاج بوكسر CT100/BM150 و RE 4S، مع قطع غيار OEM بديلة (كارتيرة، وش سلندر، سلندر وشنبر، كرنك، جوانات؛ وطراز TVS HLX 125 متاح كقطع غيار فقط).",
           "links": [
             [
               "الكتالوج والمقارنة OEM",
@@ -1629,7 +1629,7 @@
         },
         {
           "role": "cg150-air-cooled-engine",
-          "title": "CG150 أسياخ كلاسيك (149.5 سي سي)",
+          "title": "CG150 أسياخ كلاسيك (149 سي سي)",
           "desc": "تصميم عملي سهل الصيانة في الورش المحلية مع وفرة شنابر وجوانات وش السلندر."
         },
         {
@@ -1692,7 +1692,7 @@
             },
             {
               "img": "/images/atv/chixiang-ac320-atv-engine-01.webp",
-              "badge": "287.2 سي سي · CVT + رجوع",
+              "badge": "Boxer / RE 4S / HLX 150 / King",
               "title": "محرك باجي / ATV & UTV طراز AC320 (175MN)",
               "desc": "تبريد مائي، 75 × 65 مم، ناقل CVT أوتوماتيكي L-H-N-R مع ترس رجوع مدمج وكلتش 5 فكوك.",
               "role": "ac320"
@@ -1733,7 +1733,7 @@
             },
             {
               "img": "/images/cg-balance-shaft/chixiang-cg-ohv-balance-shaft-black-engine-front-view.webp",
-              "badge": "197.0 سي سي · 10 كيلوواط",
+              "badge": "149 سي سي",
               "title": "CG200 أسياخ تبريد هواء",
               "desc": "10 كيلوواط عند 7,500 لفة · 13.5 نيوتن·متر عند 6,500 لفة · للاستخدام اليومي.",
               "role": "cg200-air-cooled-engine"

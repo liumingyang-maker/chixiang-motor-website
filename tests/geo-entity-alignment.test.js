@@ -121,7 +121,7 @@ test('KPI figures render as static HTML without zero-based JS counter overwrites
 
   const enAbout = read('en/about.html');
   assert.doesNotMatch(enAbout, /\bdata-count=/i);
-  for (const token of ['>2007<', '>10,000+<', '>100<', '>13<']) {
+  for (const token of ['>2007<', '>10,000+<', '>100%<', '>13<']) {
     assert.ok(enAbout.includes(token), `en/about.html missing static KPI ${token}`);
   }
   assert.doesNotMatch(publicSource, /\bdata-count=/i);
@@ -291,4 +291,15 @@ test('all 6 active export languages enforce single-entity SSOT, defect warranty,
   const hlx = read('en/bajaj-tvs-engines-parts/tvs-hlx-150-complete-engine.html');
   assert.match(hlx, /CX-TVS-HLX150-ENG/);
   assert.match(hlx, /124\.53 cc.*spare parts only|HLX 125.*(?:spare parts|Parts only)/is);
+
+  // CG150 air-cooled stays 149 cc across all 6 languages; no Torito brand misuse in ES; EN about merges 100%
+  assert.match(read('en/about.html'), /<div class="stat-number">100%<\/div>/);
+  assert.doesNotMatch(read('en/cg-engine.html'), /<h1>CG Motorcycle Engine<\/h1>[\s\S]*<h2>CG Motorcycle Engine<\/h2>/i);
+  for (const lang of langs) {
+    assert.doesNotMatch(read(`${lang}/index.html`), /CG150[^<\n]{0,40}149[.,]5/i, `${lang}/index.html: CG150 air spotlight must use 149 not 149.5`);
+    assert.doesNotMatch(read(`${lang}/products.html`), /cg150-air-cooled-engine[\s\S]{0,220}149[.,]5/i, `${lang}/products.html: CG150 air card must use 149 not 149.5`);
+  }
+  for (const rel of htmlFiles.filter(f => f.startsWith('es/'))) {
+    assert.doesNotMatch(read(rel), /\bTorito\b/i, `${rel}: Torito should be normalized to Bajaj RE 4S aftermarket compatibility`);
+  }
 });

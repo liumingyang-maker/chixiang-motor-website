@@ -196,7 +196,7 @@ const LOCALE_CHROME = {
     },
     mobile: {
       cg: 'Motores CG Varilleros y Agua', cb: 'Motores CB Cadenilleros', hz: 'Motor Horizontal tipo Cub',
-      parts: 'Repuestos de Motor', hw: 'Repuestos Carguero HW200–HW350', btv: 'Bajaj Boxer / Torito RE / TVS',
+      parts: 'Repuestos de Motor', hw: 'Repuestos Carguero HW200–HW350', btv: 'Bajaj Boxer / RE 4S / TVS',
       evidence: 'Centro de Evidencia', about: 'Sobre la Fábrica', news: 'Guías Técnicas', contact: 'Contacto B2B', quote: 'Solicitar Cotización'
     },
     footer: {
@@ -205,7 +205,7 @@ const LOCALE_CHROME = {
       address: 'No. 1-2, Building 7, No. 1000 Gaoteng Avenue, Hangu Town, Jiulongpo District, Chongqing, China',
       linksHeading: 'Accesos rápidos', seriesHeading: 'Líneas de Motores', contactHeading: 'Contacto Exportación',
       cgLabel: 'Motores CG (Varilleros)', cbLabel: 'Motores CB (Cadenilleros)', hzLabel: 'Horizontales tipo Cub 110–150', ac320Label: 'Motor ATV AC320 CVT',
-      hwLabel: 'Repuestos HW200–HW350', btvLabel: 'Bajaj Boxer / Torito / TVS', hw300Label: 'Carguero HW300 Enfriado por Agua',
+      hwLabel: 'Repuestos HW200–HW350', btvLabel: 'Bajaj Boxer / RE 4S / TVS', hw300Label: 'Carguero HW300 Enfriado por Agua',
       tel: 'Tel: +86 19008225410', wa: 'WhatsApp: +86 19008225410', email: 'Email: chixiangmotor@163.com',
       youtubeLabel: 'Canal oficial de YouTube: @chixiangmotor',
       copyright: '© 2026 Chongqing Chixiang Motorcycle Manufacturing Co., Ltd. (CHIXIANG MOTOR) · La documentación de exportación y condiciones de entrega se rigen por el contrato formal de venta / Proforma Invoice (PI).',

@@ -218,7 +218,7 @@ const EXTRA_RELATED_TITLE = {
   },
   es: {
     'btv-hub': 'Catálogo completo Bajaj & TVS y cruce OEM',
-    'btv-bajaj': 'Repuestos Bajaj Boxer y Torito RE 4S',
+    'btv-bajaj': 'Repuestos Bajaj Boxer y mototaxi RE 4S',
     'cg150-air-cooled-engine': 'Motor varillero CG150 enfriado por aire',
     evidence: 'Centro de Evidencia · Pruebas 100 % en banco'
   },

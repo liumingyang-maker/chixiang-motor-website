@@ -67,6 +67,20 @@ test('site-router returns 410 Gone and noindex for hidden /zh-cn routes', async 
     assert.equal(res.status, 410, `${p}: expected 410 Gone`);
     assert.equal(res.headers.get('X-Robots-Tag'), 'noindex, nofollow, noarchive');
   }
+
+  // Parameterized 6-language contact URLs keep clean 200 form prefill while preventing duplicate search indexing
+  for (const p of ['/en/contact', '/fr/contact', '/es/contacto', '/pt/contato', '/ru/kontakty', '/ar/contact']) {
+    const withQuery = await mod.default.fetch(
+      new Request(`https://chixiangmotor.com${p}?product_interest=parts&btv_brand=bajaj&source_cta=hero`),
+      env
+    );
+    assert.equal(withQuery.status, 200, `${p}?query: expected 200`);
+    assert.equal(withQuery.headers.get('X-Robots-Tag'), 'noindex, follow', `${p}?query: expected noindex, follow`);
+
+    const clean = await mod.default.fetch(new Request(`https://chixiangmotor.com${p}`), env);
+    assert.equal(clean.status, 200, `${p}: expected 200`);
+    assert.equal(clean.headers.get('X-Robots-Tag'), null, `${p}: clean contact URL must stay indexable`);
+  }
 });
 
 test('all 16 public English pages enforce unified nav, footer, entity schema, and clean copy', () => {

@@ -1,6 +1,14 @@
 const CANONICAL_ORIGIN = 'https://chixiangmotor.com';
 const CUSTOM_HOSTS = new Set(['chixiangmotor.com', 'www.chixiangmotor.com']);
 const LANGUAGE_ROOTS = new Set(['/ar', '/en', '/es', '/fr', '/pt', '/ru']);
+const CONTACT_QUERY_NOINDEX_PATHS = new Set([
+  '/en/contact',
+  '/fr/contact',
+  '/es/contacto',
+  '/pt/contato',
+  '/ru/kontakty',
+  '/ar/contact'
+]);
 const VERIFICATION_ASSETS = new Map([
   ['/yandex_68b52fccf05e4a88.html', '/yandex_68b52fccf05e4a88'],
   ['/yandex_8a3590afcb928a95.html', '/yandex_8a3590afcb928a95'],
@@ -179,6 +187,24 @@ export default {
           Location: location,
           'Cache-Control': 'public, max-age=300'
         }
+      });
+    }
+
+    const normalizedContactPath = requestUrl.pathname.length > 1 && requestUrl.pathname.endsWith('/')
+      ? requestUrl.pathname.slice(0, -1)
+      : requestUrl.pathname;
+    if (
+      (request.method === 'GET' || request.method === 'HEAD') &&
+      CONTACT_QUERY_NOINDEX_PATHS.has(normalizedContactPath) &&
+      requestUrl.search.length > 0
+    ) {
+      const assetResponse = await env.ASSETS.fetch(request);
+      const responseHeaders = new Headers(assetResponse.headers);
+      responseHeaders.set('X-Robots-Tag', 'noindex, follow');
+      return new Response(assetResponse.body, {
+        status: assetResponse.status,
+        statusText: assetResponse.statusText,
+        headers: responseHeaders
       });
     }
 

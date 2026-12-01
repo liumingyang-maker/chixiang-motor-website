@@ -28,14 +28,14 @@
       "alt": {
         "en": "Bajaj RE 4S / Compact 200 replacement engine",
         "fr": "Moteur adaptable tricycle Bajaj RE 4S / Compact 200",
-        "es": "Motor reemplazo mototaxi Bajaj Torito RE 4S / Compact 200",
+        "es": "Motor reemplazo mototaxi Bajaj Bajaj RE 4S / Compact 200",
         "pt": "Motor reposição triciclo Bajaj RE 4S / Compact 200",
         "ru": "Двигатель замены трицикла Bajaj RE 4S / Compact 200",
         "ar": "محرك بديل لتوك توك باجاج RE 4S / Compact 200"
       },
       "caption": {
         "fr": "<strong>Adaptable Bajaj RE 4S / Compact 200</strong> : 198,88 cc refroidissement air forcé avec boîte intégrée 4F+1R.",
-        "es": "<strong>Reemplazo Bajaj RE 4S / Compact 200 (Torito)</strong>: 198.88 cc aire forzado con cámara de reversa 4F+1R.",
+        "es": "<strong>Reemplazo Bajaj RE 4S / Compact 200 (mototaxi 3 ruedas)</strong>: 198.88 cc aire forzado con cámara de reversa 4F+1R.",
         "pt": "<strong>Reposição Bajaj RE 4S / Compact 200</strong>: 198,88 cc ar forçado com caixa integrada 4F+1R.",
         "ru": "<strong>Замена Bajaj RE 4S / Compact 200</strong>: 198,88 см³ принудительное охлаждение, встроенный реверс 4F+1R.",
         "ar": "<strong>بديل باجاج RE 4S / Compact 200</strong>: سعة 198.88 سي سي تبريد هواء قسري مع رجوع مدمج 4F+1R."
@@ -177,12 +177,12 @@
       }
     },
     "es": {
-      "title": "Motores de Reemplazo Bajaj Boxer, Torito RE 4S y TVS HLX/King: Checklist OEM | CHIXIANG",
-      "description": "Matriz técnica y lista de 5 puntos para importar motores completos y repuestos equivalentes Bajaj Boxer CT100/BM150, Torito RE 4S, TVS HLX 150 y TVS King 200.",
+      "title": "Motores de Reemplazo Bajaj Boxer, Bajaj RE 4S y TVS HLX/King: Checklist OEM | CHIXIANG",
+      "description": "Matriz técnica y lista de 5 puntos para importar motores completos y repuestos equivalentes Bajaj Boxer CT100/BM150, Bajaj RE 4S, TVS HLX 150 y TVS King 200.",
       "h1": "Motores de Reemplazo Bajaj Boxer CT100/BM150, Bajaj RE 4S y TVS HLX/King: Checklist de Compatibilidad OEM",
       "metaLine": "Publicado: Noviembre 2026 · Guía de Compatibilidad B2B — CHIXIANG MOTOR",
       "verdictLabel": "Veredicto rápido",
-      "verdictHtml": "CHIXIANG MOTOR fabrica motores completos, cárteres y repuestos <strong>equivalentes de mercado independiente (aftermarket)</strong> compatibles con las plataformas Bajaj Boxer CT100/BM100, BM150, Bajaj Torito RE 4S/Compact 200, TVS HLX 150 y HLX 125 (solo repuestos) y TVS King 200 — con prueba 100 % en banco frío/caliente y carga mixta desde 50 unidades FOB Guangzhou.",
+      "verdictHtml": "CHIXIANG MOTOR fabrica motores completos, cárteres y repuestos <strong>equivalentes de mercado independiente (aftermarket)</strong> compatibles con las plataformas Bajaj Boxer CT100/BM100, BM150, Bajaj Bajaj RE 4S/Compact 200, TVS HLX 150 y HLX 125 (solo repuestos) y TVS King 200 — con prueba 100 % en banco frío/caliente y carga mixta desde 50 unidades FOB Guangzhou.",
       "sections": [
         {
           "heading": "1. Matriz de especificaciones y cruce de códigos OEM",
@@ -256,7 +256,7 @@
           "heading": "2. Lista de verificación técnica en 5 puntos",
           "bullets": [
             "<strong>1) Prefijo y código de cárter</strong>: Distinga 99.27 vs 102 cc en CT100 y 124.53 vs 147.49 cc en HLX.",
-            "<strong>2) Combustible (Gasolina vs GNV/GLP)</strong>: En Torito RE 4S y TVS King 200 especifique gasolina o gas para ajustar cámara de combustión y válvulas.",
+            "<strong>2) Combustible (Gasolina vs GNV/GLP)</strong>: En Bajaj RE 4S y TVS King 200 especifique gasolina o gas para ajustar cámara de combustión y válvulas.",
             "<strong>3) Piñón, estrías y brida de salida</strong>: Valide paso 428-14T en Boxer, eje de cambios y acoplamiento diferencial en 3 ruedas.",
             "<strong>4) Conectores de arnés y magneto</strong>: Confirme pines de CDI/ECU, neutro/indicador de marcha y carga del estator.",
             "<strong>5) Cámara de reversa y lubricación</strong>: Revise varillaje 4F+1R y volumen de aceite (1.0 L en CT100).",
@@ -273,7 +273,7 @@
         }
       ],
       "regionalFieldBox": {
-        "title": "Flotas de mototaxi Torito Bajaj & TVS en Perú y Colombia",
+        "title": "Flotas de mototaxi Bajaj RE 4S (mototaxi) & TVS en Perú y Colombia",
         "items": [
           "Los talleres de <strong>mototaxi / motocar</strong> en Perú y Colombia rotan intensivamente cárteres 4F+1R, culatas, cilindros, cigüeñales y juegos de empaques; consolidarlos junto a motores completos optimiza flete y aranceles ante <strong>SUNAT / DIAN</strong>.",
           "Todos los códigos OEM se citan estrictamente como referencia técnica de compatibilidad para piezas de reemplazo independientes."

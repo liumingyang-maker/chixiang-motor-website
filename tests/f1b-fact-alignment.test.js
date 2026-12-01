@@ -17,8 +17,9 @@ test('AR and RU horizontal ranges match approved 110-150', () => {
   assert.ok(!/50cc إلى 125cc/.test(ar));
   assert.match(ru, /110cc-150cc/);
   assert.ok(!/50cc-125cc/.test(ru));
-  // CG range must stay 125-250
-  assert.match(ar, /125cc إلى 250cc/);
+  // CG range must stay 125-250, CB stays 150-250
+  assert.match(ar, /CG125 إلى CG250/);
+  assert.match(ar, /150cc إلى 250cc/);
 });
 
 test('language homepages qualify CCC and avoid 24-hour SLA', () => {
