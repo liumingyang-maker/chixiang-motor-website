@@ -63,3 +63,7 @@
 
 - 所有非微调变更在独立分支开发，提交说明关联测试与 Preview 结果；
 - **未经用户明确指令，不得自行合并或推送至 `main` 并发布生产环境。**
+- **每次发布与搜索引擎主动推送闭环（IndexNow + Sitemap `<lastmod>`）**：
+  1. 当任何公开页面或 PDF 目录发生改动时，在提交前运行 `node scripts/sync-sitemap-lastmod.mjs`（并可通过 `--check` 校验），确保 `sitemap.xml` 中对应页面的 `<lastmod>` 与最新改动日期同步；
+  2. 经用户明确授权执行 `git push origin main` 完成线上部署后，必须确认验证密钥文件 `https://chixiangmotor.com/c8f4a2e9b1d74305a6c2e8f1b9d4037a.txt` 返回 HTTP `200`（`text/plain`），并自动运行 `node scripts/submit-indexnow.mjs --wait` 将本次提交变动的公开 URL 推送至 IndexNow（大批量或全站刷新可用 `--all-core` 或 `--full-sitemap`）；
+  3. 在发布汇报中如实给出 IndexNow 推送返回码（HTTP `200` / `202`）与实际提交的 URL 数量。

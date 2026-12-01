@@ -23,3 +23,6 @@
 
 /robots.txt
   Cache-Control: public, max-age=3600
+
+/c8f4a2e9b1d74305a6c2e8f1b9d4037a.txt
+  Cache-Control: public, max-age=300
