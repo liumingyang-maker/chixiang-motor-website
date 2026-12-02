@@ -17,6 +17,18 @@ const { officialSameAs } = require('./site-entity-manifest');
 const { applyToHtml } = require('./apply-site-entity-schema');
 const imgSeo = require('./lib/image-seo-helper');
 const {
+  renderFrameMountingSection,
+  getFrameFaqs,
+  getProductMountingPropertyPairs,
+  getSvgPath
+} = require('./lib/frame-mounting-module');
+
+function getMountingMode(engine) {
+  return engine.slug === 'cg150-air-cooled-engine' || engine.slug === 'cg200-air-cooled-engine'
+    ? 'cg-air'
+    : 'cg-water';
+}
+const {
   ORIGIN,
   ORG_ID,
   WEBSITE_ID,
@@ -195,11 +207,18 @@ function renderSharedHead(engine, lang, seo, quickVerdict, familyName, faqs, spe
     model: engine.model,
     category: familyName,
     description: quickVerdict,
-    image: engine.gallery_images.map((img, idx) => {
-      const alt = lang === 'en' ? imgSeo.getAlt(img.src, 'en', img.alt) : imgSeo.getAlt(img.src, lang, `${engine.model} - ${img.caption}`);
-      const caption = lang === 'en' ? imgSeo.getCaption(img.src, 'en', img.caption) : imgSeo.getCaption(img.src, lang, img.caption);
-      return imgSeo.imageObjectNode(img.src, lang, { representativeOfPage: idx === 0, name: alt, alt, caption });
-    }),
+    image: [
+      ...engine.gallery_images.map((img, idx) => {
+        const alt = lang === 'en' ? imgSeo.getAlt(img.src, 'en', img.alt) : imgSeo.getAlt(img.src, lang, `${engine.model} - ${img.caption}`);
+        const caption = lang === 'en' ? imgSeo.getCaption(img.src, 'en', img.caption) : imgSeo.getCaption(img.src, lang, img.caption);
+        return imgSeo.imageObjectNode(img.src, lang, { representativeOfPage: idx === 0, name: alt, alt, caption });
+      }),
+      imgSeo.imageObjectNode(
+        getSvgPath(getMountingMode(engine) === 'cg-air' ? 'air' : 'water'),
+        lang,
+        { representativeOfPage: false }
+      )
+    ],
     url,
     brand: { '@type': 'Brand', name: 'CHIXIANG MOTOR' },
     manufacturer: { '@id': ORG_ID },
@@ -307,6 +326,7 @@ let flagshipUiCache = {};
 
 function renderEnEnginePage(engine, hwLocales) {
   const seo = engine.seo;
+  const mountMode = getMountingMode(engine);
   const specProps = [
     { '@type': 'PropertyValue', name: 'Nominal Class', value: engine.nominal_class },
     { '@type': 'PropertyValue', name: 'Actual Displacement', value: engine.actual_displacement },
@@ -327,6 +347,9 @@ function renderEnEnginePage(engine, hwLocales) {
   ];
   if (engine.oil_capacity) specProps.push({ '@type': 'PropertyValue', name: 'Oil Capacity', value: engine.oil_capacity });
   if (engine.carburetor) specProps.push({ '@type': 'PropertyValue', name: 'Carburetor', value: engine.carburetor });
+  for (const [propName, propVal] of getProductMountingPropertyPairs(mountMode)) {
+    specProps.push({ '@type': 'PropertyValue', name: propName, value: propVal });
+  }
 
   const quoteHref = `/en/contact?product_interest=cg&source_form=flagship-engine-page&source_cta=hero-quote&engine_code=${encodeURIComponent(engine.model)}&vehicle=${encodeURIComponent(engine.vehicle_context)}&btv_pn=${encodeURIComponent(engine.sku)}`;
   const primaryImg = engine.gallery_images[0];
@@ -388,7 +411,11 @@ function renderEnEnginePage(engine, hwLocales) {
             <h3><a href="${escapeHtml(g.url)}">${escapeHtml(g.title)}</a></h3>
             <p>${escapeHtml(g.description)}</p>
           </div>`).join('');
-  const faqsHtml = (engine.faqs || []).map(f => `
+  const combinedFaqs = [
+    ...(engine.faqs || []),
+    ...getFrameFaqs(mountMode, 'en').map(([q, a]) => ({ q, a }))
+  ];
+  const faqsHtml = combinedFaqs.map(f => `
           <div class="feature-item" style="text-align:left;">
             <h3>${escapeHtml(f.q)}</h3>
             <p>${escapeHtml(f.a)}</p>
@@ -398,7 +425,7 @@ function renderEnEnginePage(engine, hwLocales) {
     : '';
   const waUrl = `https://wa.me/8619008225410?text=${encodeURIComponent(`Hello CHIXIANG MOTOR, I would like a wholesale quote for ${engine.model} (${engine.sku}).`)}`;
 
-  return `${renderSharedHead(engine, 'en', seo, engine.quick_verdict, engine.family, engine.faqs || [], specProps)}
+  return `${renderSharedHead(engine, 'en', seo, engine.quick_verdict, engine.family, combinedFaqs, specProps)}
 <body class="flagship-page">
   ${GENERATED_MARKER}
 ${renderMobileNav('en', engine.slug, quoteHref)}
@@ -490,6 +517,7 @@ ${renderNavbar('en', engine.slug, 'products', quoteHref)}
         <p class="section-subtitle">Verify physical mounting points and electrical connectors against your vehicle chassis before batch production. Factory installation dimension drawings are supplied with quotation.</p>
         <div class="features-grid" style="margin-top:1.5rem;">${mountingHtml}
         </div>
+        ${renderFrameMountingSection({ mode: mountMode, lang: 'en', includeHeading: true })}
       </div>
     </section>
 
@@ -594,9 +622,14 @@ function renderLocalizedEnginePage(engine, lang, flagshipLocales, hwLocales) {
   const clutch = ov.clutch || engine.clutch;
   const starterClutch = ov.starter_clutch || engine.starter_clutch || '';
   const ignition = ov.ignition || engine.ignition;
+  const mountMode = getMountingMode(engine);
   const configs = ov.standard_vs_optional_configs || engine.standard_vs_optional_configs || [];
   const mountingNotes = ov.mounting_interface_notes || engine.mounting_interface_notes || [];
-  const faqs = ov.faqs || engine.faqs || [];
+  const baseFaqs = ov.faqs || engine.faqs || [];
+  const faqs = [
+    ...baseFaqs,
+    ...getFrameFaqs(mountMode, lang).map(([q, a]) => ({ q, a }))
+  ];
   const relatedGuides = ov.related_guides || (engine.related_guides || []).map(g => ({ ...g, url: localizeCompUrl(g.url, lang) }));
   const bundledParts = ov.bundled_kits
     ? ov.bundled_kits.map(k => ({ pn: k.pn, name: k.name, spec: k.spec, oem: k.fitment || '' }))
@@ -623,6 +656,9 @@ function renderLocalizedEnginePage(engine, lang, flagshipLocales, hwLocales) {
   ];
   if (engine.oil_capacity) specProps.push({ '@type': 'PropertyValue', name: sl.oil, value: engine.oil_capacity });
   if (engine.carburetor) specProps.push({ '@type': 'PropertyValue', name: sl.carb, value: engine.carburetor });
+  for (const [propName, propVal] of getProductMountingPropertyPairs(mountMode)) {
+    specProps.push({ '@type': 'PropertyValue', name: propName, value: propVal });
+  }
 
   const contactPath = rolePath('contact', lang);
   const quoteHref = `${contactPath}?product_interest=cg&source_form=flagship-engine-page&source_cta=hero-quote&engine_code=${encodeURIComponent(engine.model)}&vehicle=${encodeURIComponent(vehicleCtx)}&btv_pn=${encodeURIComponent(engine.sku)}`;
@@ -808,6 +844,7 @@ ${renderNavbar(lang, engine.slug, 'products', quoteHref)}
         <p class="section-subtitle">${escapeHtml(ui.mountingSub)}</p>
         <div class="features-grid" style="margin-top:1.5rem;">${mountingHtml}
         </div>
+        ${renderFrameMountingSection({ mode: mountMode, lang, includeHeading: true })}
       </div>
     </section>
 

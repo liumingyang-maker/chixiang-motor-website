@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" width="1200" height="850" role="img" aria-labelledby="svg-title svg-desc" font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+  <title id="svg-title">CHIXIANG MOTOR Horizontal Engine 2D Mounting Coordinates &amp; Envelope Blueprint (477 × 280 mm)</title>
+  <desc id="svg-desc">CAD side-view mounting dimension diagram for CHIXIANG MOTOR Horizontal Engine Series (110–150 cc): 477 mm total length x 280 mm total height, upper mount (-60.5 mm rear, +81 mm up), lower mount (-170.5 mm rear, -26 mm down), countershaft / output shaft (-116.5 mm rear on crankshaft horizontal centerline) from crankshaft datum (0, 0).</desc>
+
+  <!-- Pure White CAD Drawing Sheet -->
+  <rect x="0" y="0" width="1200" height="850" fill="#ffffff"/>
+  <rect x="18" y="18" width="1164" height="814" fill="none" stroke="#111111" stroke-width="1.5"/>
+
+  <!-- Top Header Strip & Coordinate Orientation -->
+  <line x1="18" y1="54" x2="1182" y2="54" stroke="#111111" stroke-width="1"/>
+  <text x="34" y="41" font-size="13" font-weight="700" letter-spacing="0.5" fill="#111111">2D ENGINE MOUNTING &amp; ENVELOPE DRAWING — HORIZONTAL ENGINE SERIES</text>
+  <text x="1166" y="41" text-anchor="end" font-size="12" font-weight="600" fill="#444444">&lt;-- REAR (-X)   |   CRANKSHAFT ORIGIN (0, 0)   |   FRONT (+X) --&gt;</text>
+
+  <!-- Top-Left Engineering Summary Box -->
+  <g>
+    <rect x="34" y="72" width="268" height="122" fill="#ffffff" stroke="#444444" stroke-width="0.9"/>
+    <text x="46" y="94" font-size="12" font-weight="700" fill="#111111">DATUM &amp; COMMON INTERFACE</text>
+    <text x="46" y="115" font-size="11.5" fill="#111111">Origin (0, 0): Crankshaft Center</text>
+    <text x="46" y="134" font-size="11.5" fill="#111111">Upper Mount: 60.5 Rear, 81 Up</text>
+    <text x="46" y="153" font-size="11.5" fill="#111111">Lower Mount: 170.5 Rear, 26 Down</text>
+    <text x="46" y="172" font-size="11.5" fill="#111111">Countershaft: 116.5 Rear (CL)</text>
+    <text x="46" y="187" font-size="10.5" fill="#C62828">Dash-dot red: centerlines &amp; axes</text>
+  </g>
+
+  <!-- Horizontal Engine Side Profile Mechanical Outline (2px #111111) -->
+  <g id="engine-silhouette">
+    <path d="M 406.9 373
+             L 434.2 339.4
+             L 528.7 328.9
+             L 560.2 286.9
+             L 621.1 286.9
+             L 661 337.3
+             L 694.6 341.5
+             L 816.4 335.2
+             L 829 262.75
+             L 887.8 262.75
+             L 907.75 320.5
+             L 907.75 442.3
+             L 885.7 486.4
+             L 820.6 486.4
+             L 812.2 469.6
+             L 692.5 473.8
+             L 667.3 507.4
+             L 627.4 530.5
+             L 600.1 556.75
+             L 526.6 556.75
+             L 490.9 520
+             L 432.1 499
+             L 406.9 461.2
+             Z"
+          fill="#ffffff" stroke="#111111" stroke-width="2" stroke-linejoin="round"/>
+
+    <!-- Crankcase Clutch Cover, Gearbox Profile & Horizontal Cylinder Fins -->
+    <circle cx="640" cy="415" r="65.1" fill="none" stroke="#111111" stroke-width="1.3"/>
+    <circle cx="640" cy="415" r="21" fill="none" stroke="#111111" stroke-width="1.1"/>
+    <rect x="545.5" y="293.2" width="86.1" height="27.3" rx="6" fill="none" stroke="#333333" stroke-width="1.1"/>
+    <circle cx="517.67" cy="415" r="16.8" fill="none" stroke="#111111" stroke-width="1.3"/>
+    <circle cx="517.67" cy="415" r="7.35" fill="#f4f6f8" stroke="#111111" stroke-width="1.5"/>
+    <line x1="820.6" y1="335.2" x2="820.6" y2="484.3" stroke="#111111" stroke-width="1.3"/>
+    <line x1="711.4" y1="345.7" x2="711.4" y2="465.4" stroke="#333333" stroke-width="1"/>
+    <line x1="730.3" y1="345.7" x2="730.3" y2="465.4" stroke="#333333" stroke-width="1"/>
+    <line x1="749.2" y1="345.7" x2="749.2" y2="465.4" stroke="#333333" stroke-width="1"/>
+    <line x1="768.1" y1="345.7" x2="768.1" y2="465.4" stroke="#333333" stroke-width="1"/>
+    <line x1="787" y1="345.7" x2="787" y2="465.4" stroke="#333333" stroke-width="1"/>
+    <line x1="805.9" y1="345.7" x2="805.9" y2="465.4" stroke="#333333" stroke-width="1"/>
+  </g>
+
+  <!-- Datum & Shaft Centerline Axes (0.8px #C62828 dash-dot) -->
+  <g id="datum-axes">
+    <!-- Horizontal Crankshaft / Countershaft Axis -->
+    <line x1="334" y1="415" x2="978" y2="415" stroke="#C62828" stroke-width="0.8" stroke-dasharray="10 3 2 3"/>
+    <!-- Vertical Crankshaft Axis (kept below Overall Length label) -->
+    <line x1="640" y1="132" x2="640" y2="650" stroke="#C62828" stroke-width="0.8" stroke-dasharray="10 3 2 3"/>
+    <!-- Countershaft Crosshair -->
+    <line x1="517.67" y1="389.00" x2="517.67" y2="441.00" stroke="#C62828" stroke-width="0.8" stroke-dasharray="10 3 2 3"/>
+    <!-- Datum Crosshair Marker -->
+    <circle cx="640" cy="415" r="5" fill="#ffffff" stroke="#C62828" stroke-width="1.2"/>
+    <path d="M 640 415 L 645 415 A 5 5 0 0 1 640 420 Z" fill="#C62828"/>
+    <rect x="650" y="393" width="78" height="16" rx="2" fill="#ffffff" opacity="0.96"/>
+    <text x="653" y="405" font-size="11" font-weight="700" fill="#C62828" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">DATUM (0, 0)</text>
+  </g>
+
+  <!-- Dual Suspension Mounting Lugs (no unapproved hole diameters stated) -->
+  <g id="mounting-holes">
+    <circle cx="576.48" cy="329.95" r="13.65" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+    <circle cx="576.48" cy="329.95" r="5.25" fill="#f4f6f8" stroke="#111111" stroke-width="1.8"/>
+    <line x1="557.83" y1="329.95" x2="595.13" y2="329.95" stroke="#C62828" stroke-width="0.8" stroke-dasharray="10 3 2 3"/>
+    <line x1="576.48" y1="311.30" x2="576.48" y2="348.60" stroke="#C62828" stroke-width="0.8" stroke-dasharray="10 3 2 3"/>
+    <circle cx="460.98" cy="442.3" r="13.65" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+    <circle cx="460.98" cy="442.3" r="5.25" fill="#f4f6f8" stroke="#111111" stroke-width="1.8"/>
+    <line x1="442.33" y1="442.3" x2="479.63" y2="442.3" stroke="#C62828" stroke-width="0.8" stroke-dasharray="10 3 2 3"/>
+    <line x1="460.98" y1="423.65" x2="460.98" y2="460.95" stroke="#C62828" stroke-width="0.8" stroke-dasharray="10 3 2 3"/>
+  </g>
+
+  <!-- Dimension Lines, Extension Lines & Solid Arrowheads (0.9px #444444) -->
+  <g id="dimensions">
+    <!-- Overall Length 477 mm -->
+    <line x1="406.90" y1="373.00" x2="406.90" y2="90.00" stroke="#444444" stroke-width="0.9"/>
+    <line x1="907.75" y1="320.50" x2="907.75" y2="90.00" stroke="#444444" stroke-width="0.9"/>
+    <line x1="406.90" y1="96.00" x2="907.75" y2="96.00" stroke="#444444" stroke-width="0.9"/>
+    <polygon points="406.90,96.00 413.90,93.00 413.90,99.00" fill="#444444"/>
+    <polygon points="907.75,96.00 900.75,99.00 900.75,93.00" fill="#444444"/>
+    <text x="657.33" y="89.00" text-anchor="middle" font-size="14" font-weight="600" fill="#111111">477</text>
+
+    <!-- Upper Mount Horizontal Coordinate 60.5 mm -->
+    <line x1="576.48" y1="329.95" x2="576.48" y2="134.00" stroke="#444444" stroke-width="0.9"/>
+    <line x1="640.00" y1="415.00" x2="640.00" y2="134.00" stroke="#444444" stroke-width="0.9"/>
+    <line x1="576.48" y1="140.00" x2="640.00" y2="140.00" stroke="#444444" stroke-width="0.9"/>
+    <polygon points="576.48,140.00 583.48,137.00 583.48,143.00" fill="#444444"/>
+    <polygon points="640.00,140.00 633.00,143.00 633.00,137.00" fill="#444444"/>
+    <text x="608.24" y="133.00" text-anchor="middle" font-size="14" font-weight="600" fill="#111111">60.5</text>
+
+    <!-- Countershaft Horizontal Coordinate 116.5 mm -->
+    <line x1="517.67" y1="415.00" x2="517.67" y2="608.00" stroke="#444444" stroke-width="0.9"/>
+    <line x1="640.00" y1="415.00" x2="640.00" y2="608.00" stroke="#444444" stroke-width="0.9"/>
+    <line x1="517.67" y1="602.00" x2="640.00" y2="602.00" stroke="#444444" stroke-width="0.9"/>
+    <polygon points="517.67,602.00 524.67,599.00 524.67,605.00" fill="#444444"/>
+    <polygon points="640.00,602.00 633.00,605.00 633.00,599.00" fill="#444444"/>
+    <text x="578.84" y="595.00" text-anchor="middle" font-size="14" font-weight="600" fill="#111111">116.5</text>
+
+    <!-- Lower Mount Horizontal Coordinate 170.5 mm -->
+    <line x1="460.98" y1="442.30" x2="460.98" y2="648.00" stroke="#444444" stroke-width="0.9"/>
+    <line x1="640.00" y1="415.00" x2="640.00" y2="648.00" stroke="#444444" stroke-width="0.9"/>
+    <line x1="460.98" y1="642.00" x2="640.00" y2="642.00" stroke="#444444" stroke-width="0.9"/>
+    <polygon points="460.98,642.00 467.98,639.00 467.98,645.00" fill="#444444"/>
+    <polygon points="640.00,642.00 633.00,645.00 633.00,639.00" fill="#444444"/>
+    <text x="550.49" y="635.00" text-anchor="middle" font-size="14" font-weight="600" fill="#111111">170.5</text>
+
+    <!-- Left Vertical Y Coordinates: Upper 81 mm, Lower 26 mm -->
+    <line x1="576.48" y1="329.95" x2="336.00" y2="329.95" stroke="#444444" stroke-width="0.9"/>
+    <line x1="640.00" y1="415.00" x2="336.00" y2="415.00" stroke="#444444" stroke-width="0.9"/>
+    <line x1="342.00" y1="329.95" x2="342.00" y2="415.00" stroke="#444444" stroke-width="0.9"/>
+    <polygon points="342.00,329.95 345.00,336.95 339.00,336.95" fill="#444444"/>
+    <polygon points="342.00,415.00 339.00,408.00 345.00,408.00" fill="#444444"/>
+    <text x="333.00" y="377.48" text-anchor="end" font-size="14" font-weight="600" fill="#111111">81</text>
+    <line x1="640.00" y1="415.00" x2="336.00" y2="415.00" stroke="#444444" stroke-width="0.9"/>
+    <line x1="460.98" y1="442.30" x2="336.00" y2="442.30" stroke="#444444" stroke-width="0.9"/>
+    <line x1="342.00" y1="415.00" x2="342.00" y2="442.30" stroke="#444444" stroke-width="0.9"/>
+    <polygon points="342.00,415.00 345.00,422.00 339.00,422.00" fill="#444444"/>
+    <polygon points="342.00,442.30 339.00,435.30 345.00,435.30" fill="#444444"/>
+    <text x="333.00" y="433.65" text-anchor="end" font-size="14" font-weight="600" fill="#111111">26</text>
+
+    <!-- Right Vertical Overall Height 280 mm -->
+    <line x1="887.80" y1="262.75" x2="974.00" y2="262.75" stroke="#444444" stroke-width="0.9"/>
+    <line x1="600.10" y1="556.75" x2="974.00" y2="556.75" stroke="#444444" stroke-width="0.9"/>
+    <line x1="968.00" y1="262.75" x2="968.00" y2="556.75" stroke="#444444" stroke-width="0.9"/>
+    <polygon points="968.00,262.75 971.00,269.75 965.00,269.75" fill="#444444"/>
+    <polygon points="968.00,556.75 965.00,549.75 971.00,549.75" fill="#444444"/>
+    <text x="977.00" y="414.75" text-anchor="start" font-size="14" font-weight="600" fill="#111111">280</text>
+
+    <!-- Callout Leaders -->
+    <polyline points="562.48,329.95 248,266 52,266" fill="none" stroke="#444444" stroke-width="0.9"/>
+    <polygon points="562.48,329.95 555.55,331.40 556.67,325.91" fill="#444444"/>
+    <text x="52" y="258" font-size="13" font-weight="700" fill="#111111">UPPER MOUNTING LUG</text>
+
+    <polyline points="446.98,442.3 248,510 52,510" fill="none" stroke="#444444" stroke-width="0.9"/>
+    <polygon points="446.98,442.30 441.73,447.04 439.92,441.74" fill="#444444"/>
+    <text x="52" y="502" font-size="13" font-weight="700" fill="#111111">LOWER MOUNTING LUG</text>
+
+    <polyline points="507.67,427.00 310,592 52,592" fill="none" stroke="#444444" stroke-width="0.9"/>
+    <polygon points="507.67,427.00 504.47,433.31 500.89,429.02" fill="#444444"/>
+    <text x="52" y="584" font-size="12.5" font-weight="700" fill="#111111">COUNTERSHAFT / OUTPUT SHAFT</text>
+  </g>
+
+  <!-- Standard Engineering Title Block (Bottom-Right) -->
+  <g id="title-block">
+    <rect x="650" y="694" width="532" height="138" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+    <line x1="650" y1="732" x2="1182" y2="732" stroke="#111111" stroke-width="1"/>
+    <line x1="1040" y1="694" x2="1040" y2="732" stroke="#111111" stroke-width="1"/>
+    <line x1="650" y1="766" x2="1182" y2="766" stroke="#111111" stroke-width="1"/>
+    <line x1="650" y1="798" x2="1182" y2="798" stroke="#111111" stroke-width="1"/>
+
+    <text x="664" y="719" font-size="16" font-weight="700" letter-spacing="0.5" fill="#111111">CHIXIANG MOTOR</text>
+    <text x="1111" y="718" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111111">UNIT: mm</text>
+
+    <text x="664" y="754" font-size="13.5" font-weight="700" fill="#111111">HORIZONTAL ENGINE SERIES (110–150 CC)</text>
+    <text x="664" y="787" font-size="12" font-weight="600" fill="#444444">STANDARD CHINA HORIZONTAL MOUNTING FOOTPRINT</text>
+    <text x="664" y="819" font-size="11" fill="#444444">Reference mounting coordinates from crankshaft datum. Confirm final tolerances on formal PI.</text>
+  </g>
+</svg>

@@ -1,0 +1,350 @@
+{
+  "en": {
+    "sectionTitle": "Frame Mounting & Interface Compatibility",
+    "leadAir": "Built to the standard China CG 4-point frame mounting pattern (crankshaft center datum 0, 0), enabling direct bolt-in replacement on mainstream CG commuter motorcycles and light cargo chassis without cutting or re-welding frame lugs. Shares identical suspension coordinates (2 × φ9 mm front, 2 × φ11 mm rear, 15° tilt) with our <a href=\"/en/cg-engine/hw300-water-cooled-engine\" style=\"color:var(--accent-color);font-weight:600;\">HW300 &amp; CG Water-Cooled Cargo Engines</a> for direct air-to-water platform upgrades.",
+    "leadWater": "Engineered around the standard China CG 4-point frame mounting footprint (crankshaft center datum 0, 0), so installers can drop in HW / CG water-cooled powerplants without cutting or re-welding chassis lugs. Shares exact 4-point suspension coordinates (2 × φ9 mm front, 2 × φ11 mm rear, 15° tilt) with our <a href=\"/en/cg-engine/cg200-air-cooled-engine\" style=\"color:var(--accent-color);font-weight:600;\">CG200 Air-Cooled Series</a>—verify only the height envelope (446 mm vs 430 mm) and front radiator clearance.",
+    "leadCgHub": "Both CHIXIANG Air-Cooled CG engines (<a href=\"/en/cg-engine/cg200-air-cooled-engine\" style=\"color:var(--accent-color);font-weight:600;\">CG200</a> / CG150) and Liquid-Cooled HW &amp; CG cargo engines (<a href=\"/en/cg-engine/hw300-water-cooled-engine\" style=\"color:var(--accent-color);font-weight:600;\">HW300</a> / CG250SB) share 100% identical 4-point crankshaft-referenced mounting coordinates (2 × φ9 mm front, 2 × φ11 mm rear, 15° tilt) for direct bolt-on replacement without cutting or welding frame lugs.",
+    "leadHorizontal": "Built to the standard China horizontal dual-lug mounting footprint (477 × 280 mm envelope, crankshaft center datum 0, 0) for direct drop-in replacement on mainstream underbone, Cub, mini-trail/pit-bike, and horizontal tricycle frames without cutting or re-welding chassis brackets.",
+    "coordsTitle": "Measured Mounting Coordinates (Datum: Crankshaft Center 0, 0)",
+    "coordsHeaders": ["Measurement Item", "CG Air-Cooled", "HW / CG Water-Cooled"],
+    "coordsHeadersSingle": ["Measurement Item", "Measured Specification (Datum: Crankshaft Center 0, 0)"],
+    "coordsHeadersHorizontal": ["Measurement Item", "Horizontal Series (Datum: Crankshaft Center 0, 0)"],
+    "coordsRows": [
+      ["Overall Envelope (Height × Length)", "430 × 341 mm", "446 × 337 mm"],
+      ["Cylinder Tilt Angle", "15° forward", "15° forward"],
+      ["Front Upper Mount (2 × φ9 mm group)", "95 mm Front, 32 mm Up", "95 mm Front, 32 mm Up"],
+      ["Front Lower Mount (2 × φ9 mm group)", "66.5 mm Front, 60 mm Down", "66.5 mm Front, 60 mm Down"],
+      ["Rear Upper Mount (2 × φ11 mm group)", "156.5 mm Rear, 70 mm Up", "156.5 mm Rear, 70 mm Up"],
+      ["Rear Lower Mount (2 × φ11 mm group)", "172 mm Rear, 92 mm Down", "172 mm Rear, 92 mm Down"]
+    ],
+    "coordsRowsHorizontal": [
+      ["Mounting Standard", "Standard China horizontal 2-point chassis footprint (no lug modification)"],
+      ["Overall Envelope (Length × Height)", "477 × 280 mm"],
+      ["Upper Mounting Lug", "60.5 mm Rear, 81 mm Up"],
+      ["Lower Mounting Lug", "170.5 mm Rear, 26 mm Down"],
+      ["Countershaft / Output Shaft", "116.5 mm Rear (on crankshaft horizontal centerline)"]
+    ],
+    "checklistTitle": "Pre-Order 3-Point Interface Quick-Check Table",
+    "checklistHeaders": ["Interface Check Item", "Engineering Options to Confirm Before Order"],
+    "checklistRowsCg": [
+      ["Output Shaft & Drive Interface", "2-wheeler chain sprocket spline (428 / 520) vs 3-wheeler shaft-drive spline for external reverse gearbox (confirm per chassis on PO)"],
+      ["Gear Shift Pattern", "5-speed (1-N-2-3-4-5), Rotary 5-speed, or built-in/external reverse compatibility matched to vehicle application"],
+      ["Magneto Stator Coil & Harness Plug", "8-coil / 12-coil / 18-coil magneto stator options matched to vehicle AC or DC ignition and main wiring harness connector pinout"]
+    ],
+    "checklistRowsHorizontal": [
+      ["Output Shaft & Drive Interface", "Chain sprocket spline (420 / 428) for moped/underbone & pit-bike applications vs ATV/1+1 reverse output coupling"],
+      ["Gear Shift & Clutch Logic", "Horizontal 4-speed rotary or international N-1-2-3-4 (manual wet multi-plate or semi-automatic clutch); confirm upper/lower electric starter clearance"],
+      ["Magneto Stator Coil & Harness Plug", "8-coil / 12-coil / 18-coil stator options matched to AC CDI or DC electrical system and vehicle main harness connector pinout"]
+    ],
+    "faqsCg": [
+      [
+        "Can a standard China CG air-cooled frame upgrade directly to an HW / CG water-cooled engine without cutting or welding frame lugs?",
+        "Yes. Both CG air-cooled and HW / CG water-cooled engines share 100% identical 4-point suspension coordinates (2 × φ9 mm front at +95/+32 mm and +66.5/-60 mm; 2 × φ11 mm rear at -156.5/+70 mm and -172/-92 mm from crankshaft center) and a 15° cylinder tilt angle. Installers only need to confirm upper head height clearance (446 mm vs 430 mm) and front radiator mounting space."
+      ],
+      [
+        "Which three engineering interfaces must be verified before placing a bulk engine order?",
+        "Confirm three interfaces before production: (1) Output shaft & drive type (428/520 chain sprocket spline vs cargo-tricycle shaft spline for external reverse gearbox), (2) Gear shift pattern (5-speed 1-N-2-3-4-5 vs rotary 5-speed), and (3) Magneto stator configuration (8-coil / 12-coil / 18-coil) plus AC/DC ignition harness plug pinout."
+      ]
+    ],
+    "faqsHorizontal": [
+      [
+        "Can CHIXIANG horizontal engines directly replace standard Chinese underbone, Cub, and horizontal tricycle engines without frame modification?",
+        "Yes. They match the standard China horizontal dual-lug mounting footprint with a 477 × 280 mm envelope, upper mount at 60.5 mm rear / 81 mm up, lower mount at 170.5 mm rear / 26 mm down, and countershaft at 116.5 mm rear from crankshaft center (0, 0) for direct drop-in replacement."
+      ],
+      [
+        "Which three engineering interfaces must be verified before placing a bulk horizontal engine order?",
+        "Confirm three interfaces before production: (1) Output shaft sprocket spline (420/428) or ATV drive setup, (2) 4-speed shift pattern and manual vs. semi-automatic clutch plus upper/lower starter clearance, and (3) Magneto stator coil specification (8-coil / 12-coil / 18-coil) plus AC CDI / DC wiring harness connector pinout."
+      ]
+    ]
+  },
+  "fr": {
+    "sectionTitle": "Compatibilité châssis, entraxes de fixation & interfaces avant commande",
+    "leadAir": "Conçu selon le gabarit standard chinois CG à 4 points d'ancrage (référence axe vilebrequin 0, 0) pour un montage direct sans découpe ni soudure des pattes de châssis sur les motos commerciales à tiges de culbuteurs. Partage les mêmes cotes d'implantation (2 × φ9 mm avant, 2 × φ11 mm arrière, inclinaison 15°) que nos <a href=\"/fr/cg-engine/hw300-water-cooled-engine\" style=\"color:var(--accent-color);font-weight:600;\">moteurs HW300 &amp; CG refroidis par eau pour tricycle cargo</a>.",
+    "leadWater": "Usiné sur le gabarit châssis standard chinois CG à 4 points (origine axe vilebrequin 0, 0) : les ateliers d'Abidjan, Douala ou Cotonou peuvent monter nos moteurs HW / tricycle à eau en lieu et place d'un bloc à air sans modifier ni ressouder les fixations du cadre. Mêmes coordonnées exactes (2 × φ9 mm avant, 2 × φ11 mm arrière, 15°) que la <a href=\"/fr/cg-engine/cg200-air-cooled-engine\" style=\"color:var(--accent-color);font-weight:600;\">série CG200 refroidie par air</a> — vérifiez simplement la hauteur hors-tout (446 mm contre 430 mm) et l'espace radiateur.",
+    "leadCgHub": "Les blocs CG refroidis par air (<a href=\"/fr/cg-engine/cg200-air-cooled-engine\" style=\"color:var(--accent-color);font-weight:600;\">CG200</a>) et les moteurs lourds HW / CG refroidis par eau (<a href=\"/fr/cg-engine/hw300-water-cooled-engine\" style=\"color:var(--accent-color);font-weight:600;\">HW300</a>) utilisent des coordonnées de fixation 4 points strictement identiques (2 × φ9 mm avant, 2 × φ11 mm arrière, inclinaison 15°) permettant une permutation directe sur châssis CG sans découpe ni soudure.",
+    "leadHorizontal": "Conforme au gabarit standard chinois à double patte horizontale (encombrement 477 × 280 mm, origine vilebrequin 0, 0) pour un remplacement direct sans découpe ni soudure sur châssis de motos type Cub, Jakarta 110/125 compatibles, pit-bikes et tricycles horizontaux.",
+    "coordsTitle": "Coordonnées mesurées des points de fixation (Origine : centre vilebrequin 0, 0)",
+    "coordsHeaders": ["Cote mesurée", "CG refroidi par air", "HW / CG refroidi par eau"],
+    "coordsHeadersSingle": ["Cote mesurée", "Valeur mesurée (Origine : vilebrequin 0, 0)"],
+    "coordsHeadersHorizontal": ["Cote mesurée", "Série Horizontale (Origine : vilebrequin 0, 0)"],
+    "coordsRows": [
+      ["Encombrement hors-tout (Hauteur × Longueur)", "430 × 341 mm", "446 × 337 mm"],
+      ["Angle d'inclinaison du cylindre", "15° vers l'avant", "15° vers l'avant"],
+      ["Fixation avant supérieure (2 × φ9 mm)", "95 mm avant, 32 mm haut", "95 mm avant, 32 mm haut"],
+      ["Fixation avant inférieure (2 × φ9 mm)", "66.5 mm avant, 60 mm bas", "66.5 mm avant, 60 mm bas"],
+      ["Fixation arrière supérieure (2 × φ11 mm)", "156.5 mm arrière, 70 mm haut", "156.5 mm arrière, 70 mm haut"],
+      ["Fixation arrière inférieure (2 × φ11 mm)", "172 mm arrière, 92 mm bas", "172 mm arrière, 92 mm bas"]
+    ],
+    "coordsRowsHorizontal": [
+      ["Standard d'ancrage châssis", "Fixation standard chinoise 2 points pour moteur horizontal (sans soudure)"],
+      ["Encombrement hors-tout (Longueur × Hauteur)", "477 × 280 mm"],
+      ["Patte de fixation supérieure", "60.5 mm à l'arrière, 81 mm en haut"],
+      ["Patte de fixation inférieure", "170.5 mm à l'arrière, 26 mm en bas"],
+      ["Arbre secondaire / de sortie", "116.5 mm à l'arrière (sur l'axe horizontal du vilebrequin)"]
+    ],
+    "checklistTitle": "Tableau de contrôle rapide des 3 interfaces avant commande",
+    "checklistHeaders": ["Point d'interface", "Options techniques à confirmer au bon de commande"],
+    "checklistRowsCg": [
+      ["Arbre de sortie & entraînement", "Arbre cannelé pour pignon chaîne moto 2 roues (pas 428 / 520) ou sortie arbre cannelé tricycle pour boîte de marche arrière externe"],
+      ["Grille de sélection des vitesses", "Boîte 5 vitesses internationale (1-N-2-3-4-5) ou boîte rotative 5 rapports (plus marche arrière intégrée/externe selon châssis)"],
+      ["Stator magnéto & prise faisceau", "Bobinage stator au choix : 8 / 12 / 18 bobines (8-coil / 12-coil / 18-coil) appairé à l'allumage CA/CC et au connecteur du faisceau principal"]
+    ],
+    "checklistRowsHorizontal": [
+      ["Arbre de sortie & chaîne", "Sortie pignon chaîne (pas 420 / 428) pour motos Cub / Jakarta ou prise pour transmission Quad/1+1 marche arrière"],
+      ["Sélection & embrayage", "Boîte horizontale 4 vitesses rotative ou 1-N-2-3-4, embrayage manuel ou semi-automatique, position démarreur haute ou basse"],
+      ["Stator magnéto & connecteur", "Bobinage stator 8 / 12 / 18 bobines (8-coil / 12-coil / 18-coil) adapté au boîtier CDI CA ou CC et au brochage de prise faisceau"]
+    ],
+    "faqsCg": [
+      [
+        "Peut-on passer directement d'un moteur CG à air à un moteur HW / CG à eau sans couper ni ressouder les pattes du châssis ?",
+        "Oui. Les deux architectures partagent exactement les mêmes 4 coordonnées de fixation depuis l'axe du vilebrequin (avant 2 × φ9 mm à +95/+32 mm et +66.5/-60 mm ; arrière 2 × φ11 mm à -156.5/+70 mm et -172/-92 mm) et la même inclinaison de 15°. Vérifiez uniquement le passage en hauteur (446 mm contre 430 mm) et le dégagement pour le radiateur."
+      ],
+      [
+        "Quelles trois interfaces techniques faut-il confirmer avant toute commande en gros ?",
+        "Confirmez ces trois paramètres sur votre devis : (1) l'arbre de sortie (pignon chaîne 428/520 deux-roues ou arbre cannelé tricycle vers boîte de marche arrière), (2) la grille de passage des vitesses (5 vitesses internationale 1-N-2-3-4-5 ou rotative), et (3) le stator magnéto (8 / 12 / 18 bobines, 8-coil / 12-coil / 18-coil) ainsi que le brochage de prise faisceau CA/CC."
+      ]
+    ],
+    "faqsHorizontal": [
+      [
+        "Un moteur horizontal CHIXIANG remplace-t-il directement un bloc standard Cub / Jakarta ou tricycle horizontal sans couper le cadre ?",
+        "Oui. Il respecte les cotes universelles chinoises (encombrement 477 × 280 mm, attache haute à 60.5 mm arrière / 81 mm haut, attache basse à 170.5 mm arrière / 26 mm bas et arbre de sortie à 116.5 mm arrière sur l'axe du vilebrequin) pour un montage direct sans modification."
+      ],
+      [
+        "Quelles trois interfaces faut-il vérifier avant une commande en conteneur de moteurs horizontaux ?",
+        "Confirmez : (1) l'arbre de sortie chaîne (420/428) ou transmission quad, (2) la grille 4 vitesses et l'embrayage manuel ou semi-automatique ainsi que la position du démarreur, et (3) le stator magnéto 8 / 12 / 18 bobines (8-coil / 12-coil / 18-coil) compatible avec votre faisceau CDI CA ou CC."
+      ]
+    ]
+  },
+  "es": {
+    "sectionTitle": "Compatibilidad de anclajes al chasis e interfaces antes del pedido",
+    "leadAir": "Fabricado bajo el patrón estándar chino CG de 4 puntos de sujeción (origen en eje de cigüeñal 0, 0) para reemplazo directo en motos varilleras sin cortar ni volver a soldar orejas del chasis. Comparte exactamente las mismas coordenadas (2 × φ9 mm delanteros, 2 × φ11 mm traseros, inclinación de 15°) que nuestros <a href=\"/es/cg-engine/hw300-water-cooled-engine\" style=\"color:var(--accent-color);font-weight:600;\">motores cargueros HW300 y CG enfriados por agua</a>.",
+    "leadWater": "Diseñado con el mismo patrón estándar chino CG de 4 puntos (origen en cigüeñal 0, 0), permitiendo actualizar cargueros y motocicletas de varilla a refrigeración por agua sin cortar ni soldar soportes del cuadro. Comparte coordenadas idénticas (2 × φ9 mm al frente, 2 × φ11 mm atrás, 15°) con la <a href=\"/es/cg-engine/cg200-air-cooled-engine\" style=\"color:var(--accent-color);font-weight:600;\">serie varillera CG200 enfriada por aire</a>; solo verifique la altura total (446 mm vs 430 mm) y el espacio del radiador.",
+    "leadCgHub": "Tanto los motores varilleros CG enfriados por aire (<a href=\"/es/cg-engine/cg200-air-cooled-engine\" style=\"color:var(--accent-color);font-weight:600;\">CG200</a>) como los cargueros HW y CG enfriados por agua (<a href=\"/es/cg-engine/hw300-water-cooled-engine\" style=\"color:var(--accent-color);font-weight:600;\">HW300</a>) comparten coordenadas de anclaje de 4 puntos 100 % idénticas (2 × φ9 mm delanteros, 2 × φ11 mm traseros, 15°), permitiendo montaje directo sin modificar el chasis.",
+    "leadHorizontal": "Fabricado sobre el patrón estándar chino de doble oreja horizontal (dimensiones 477 × 280 mm, origen en eje del cigüeñal 0, 0) para montaje directo sin cortar ni soldar soportes en motos semiautomáticas, utilitarias, pit-bikes y motocarros horizontales.",
+    "coordsTitle": "Coordenadas medidas de anclaje (Origen: centro del cigüeñal 0, 0)",
+    "coordsHeaders": ["Parámetro dimensional", "CG enfriado por aire", "HW / CG enfriado por agua"],
+    "coordsHeadersSingle": ["Parámetro dimensional", "Medida verificada (Origen: cigüeñal 0, 0)"],
+    "coordsHeadersHorizontal": ["Parámetro dimensional", "Serie Horizontal (Origen: cigüeñal 0, 0)"],
+    "coordsRows": [
+      ["Dimensiones exteriores (Alto × Largo)", "430 × 341 mm", "446 × 337 mm"],
+      ["Ángulo de inclinación del cilindro", "15° hacia adelante", "15° hacia adelante"],
+      ["Anclaje delantero superior (grupo 2 × φ9 mm)", "95 mm adelante, 32 mm arriba", "95 mm adelante, 32 mm arriba"],
+      ["Anclaje delantero inferior (grupo 2 × φ9 mm)", "66.5 mm adelante, 60 mm abajo", "66.5 mm adelante, 60 mm abajo"],
+      ["Anclaje trasero superior (grupo 2 × φ11 mm)", "156.5 mm atrás, 70 mm arriba", "156.5 mm atrás, 70 mm arriba"],
+      ["Anclaje trasero inferior (grupo 2 × φ11 mm)", "172 mm atrás, 92 mm abajo", "172 mm atrás, 92 mm abajo"]
+    ],
+    "coordsRowsHorizontal": [
+      ["Estándar de montaje al chasis", "Patrón chino estándar de 2 puntos para motor horizontal (instalación directa)"],
+      ["Dimensiones exteriores (Largo × Alto)", "477 × 280 mm"],
+      ["Oreja de sujeción superior", "60.5 mm atrás, 81 mm arriba"],
+      ["Oreja de sujeción inferior", "170.5 mm atrás, 26 mm abajo"],
+      ["Eje secundario / piñón de salida", "116.5 mm atrás (sobre la línea horizontal del cigüeñal)"]
+    ],
+    "checklistTitle": "Lista de verificación rápida de 3 interfaces antes del pedido",
+    "checklistHeaders": ["Interfaz a confirmar", "Opciones técnicas para especificar en la orden"],
+    "checklistRowsCg": [
+      ["Eje de salida y transmisión", "Eje estriado para piñón de cadena en moto de 2 ruedas (paso 428 / 520) vs eje estriado para cardán con caja de reversa externa en carguero"],
+      ["Patrón de cambios", "Caja de 5 velocidades internacional (1-N-2-3-4-5) o rotativa de 5 cambios (y reversa integrada/externa según modelo)"],
+      ["Estator de magneto y conector", "Estator opcional de 8 / 12 / 18 bobinas (8-coil / 12-coil / 18-coil) ajustado al encendido AC/DC y pines del ramal eléctrico"]
+    ],
+    "checklistRowsHorizontal": [
+      ["Eje de salida y piñón", "Salida para cadena paso 420 / 428 en motos semiautomáticas/pit-bike o acople de salida para ATV / caja 1+1 con reversa"],
+      ["Caja de cambios y embrague", "4 marchas rotativa o 1-N-2-3-4, embrague manual o semiautomático; confirmar ubicación superior o inferior del arrancador eléctrico"],
+      ["Estator de magneto y arnés", "Bobina estator de 8 / 12 / 18 bobinas (8-coil / 12-coil / 18-coil) compatible con CDI AC/DC y ficha del ramal principal"]
+    ],
+    "faqsCg": [
+      [
+        "¿Se puede cambiar un motor CG varillero enfriado por aire a un HW / CG enfriado por agua sin cortar ni soldar el chasis?",
+        "Sí. Ambos motores comparten exactamente las mismas coordenadas en los 4 puntos de anclaje desde el cigüeñal (2 × φ9 mm adelante a +95/+32 mm y +66.5/-60 mm; 2 × φ11 mm atrás a -156.5/+70 mm y -172/-92 mm) y 15° de inclinación. Solo confirme el espacio superior (446 mm frente a 430 mm) y el alojamiento del radiador."
+      ],
+      [
+        "¿Qué tres interfaces técnicas deben verificarse antes de confirmar un pedido mayorista?",
+        "Verifique: (1) eje de salida y arrastre (piñón de cadena 428/520 para moto o cardán de carguero con caja de reversa externa), (2) patrón de cambios (5 marchas internacional 1-N-2-3-4-5 o rotativa), y (3) estator del magneto (8 / 12 / 18 bobinas, 8-coil / 12-coil / 18-coil) junto al conector del arnés AC/DC."
+      ]
+    ],
+    "faqsHorizontal": [
+      [
+        "¿Un chasis chino estándar de moto horizontal acepta reemplazo directo por motores horizontales CHIXIANG sin modificar soportes?",
+        "Sí. Mantienen el patrón estándar de doble anclaje horizontal con envolvente de 477 × 280 mm, soporte superior a 60.5 mm atrás / 81 mm arriba, inferior a 170.5 mm atrás / 26 mm abajo y eje secundario de salida a 116.5 mm atrás desde el centro del cigüeñal (0, 0)."
+      ],
+      [
+        "¿Qué tres interfaces se deben confirmar antes de importar motores horizontales?",
+        "Confirme: (1) estrías y paso del piñón de salida (420/428) o transmisión ATV, (2) patrón de 4 velocidades y embrague manual o semiautomático más ubicación del arrancador, y (3) estator de 8 / 12 / 18 bobinas (8-coil / 12-coil / 18-coil) según su sistema eléctrico AC CDI o DC."
+      ]
+    ]
+  },
+  "pt": {
+    "sectionTitle": "Compatibilidade de fixação no quadro e interfaces antes do pedido",
+    "leadAir": "Produzido dentro do padrão chinês CG de 4 pontos de fixação (referência centro do virabrequim 0, 0) para encaixe direto sem cortar nem soldar suportes no quadro de motos de vareta e utilitárias. Compartilha as mesmas coordenadas exatas (2 × φ9 mm dianteiros, 2 × φ11 mm traseiros, inclinação de 15°) com nossos <a href=\"/pt/cg-engine/hw300-water-cooled-engine\" style=\"color:var(--accent-color);font-weight:600;\">motores HW300 e CG refrigerados a água para triciclo</a>.",
+    "leadWater": "Projetado com a furação padrão chinesa CG de 4 pontos (origem no virabrequim 0, 0), permitindo instalar motores HW / triciclo de carga refrigerados a água diretamente no quadro sem cortar ou ressoldar apoios. Usa as mesmas coordenadas (2 × φ9 mm dianteiros, 2 × φ11 mm traseiros, 15°) da <a href=\"/pt/cg-engine/cg200-air-cooled-engine\" style=\"color:var(--accent-color);font-weight:600;\">série CG200 de vareta a ar</a> — confirme apenas a folga de altura (446 mm vs 430 mm) e o radiador frontal.",
+    "leadCgHub": "Os motores CG de vareta a ar (<a href=\"/pt/cg-engine/cg200-air-cooled-engine\" style=\"color:var(--accent-color);font-weight:600;\">CG200</a>) e os conjuntos HW e CG refrigerados a água (<a href=\"/pt/cg-engine/hw300-water-cooled-engine\" style=\"color:var(--accent-color);font-weight:600;\">HW300</a>) possuem coordenadas de fixação de 4 pontos 100% idênticas (2 × φ9 mm dianteiros, 2 × φ11 mm traseiros, inclinação 15°), permitindo substituição direta sem adaptação de solda no quadro.",
+    "leadHorizontal": "Segue a furação padrão chinesa de dois suportes para motores horizontais (envoltória 477 × 280 mm, centro do virabrequim 0, 0), permitindo montagem direta sem cortar nem ressoldar o quadro em ciclomotores, pit-bikes e triciclos horizontais compatíveis.",
+    "coordsTitle": "Coordenadas medidas de fixação (Origem: centro do virabrequim 0, 0)",
+    "coordsHeaders": ["Item dimensional", "CG refrigerado a ar", "HW / CG refrigerado a água"],
+    "coordsHeadersSingle": ["Item dimensional", "Especificação medida (Origem: virabrequim 0, 0)"],
+    "coordsHeadersHorizontal": ["Item dimensional", "Série Horizontal (Origem: virabrequim 0, 0)"],
+    "coordsRows": [
+      ["Dimensões externas (Altura × Comprimento)", "430 × 341 mm", "446 × 337 mm"],
+      ["Ângulo de inclinação do cilindro", "15° à frente", "15° à frente"],
+      ["Suporte dianteiro superior (grupo 2 × φ9 mm)", "95 mm à frente, 32 mm acima", "95 mm à frente, 32 mm acima"],
+      ["Suporte dianteiro inferior (grupo 2 × φ9 mm)", "66.5 mm à frente, 60 mm abaixo", "66.5 mm à frente, 60 mm abaixo"],
+      ["Suporte traseiro superior (grupo 2 × φ11 mm)", "156.5 mm atrás, 70 mm acima", "156.5 mm atrás, 70 mm acima"],
+      ["Suporte traseiro inferior (grupo 2 × φ11 mm)", "172 mm atrás, 92 mm abaixo", "172 mm atrás, 92 mm abaixo"]
+    ],
+    "coordsRowsHorizontal": [
+      ["Padrão de fixação no quadro", "Base universal chinesa de 2 apoios para motor horizontal (encaixe direto)"],
+      ["Dimensões externas (Comprimento × Altura)", "477 × 280 mm"],
+      ["Suporte de fixação superior", "60.5 mm atrás, 81 mm acima"],
+      ["Suporte de fixação inferior", "170.5 mm atrás, 26 mm abaixo"],
+      ["Eixo secundário / de saída", "116.5 mm atrás (alinhado à linha horizontal do virabrequim)"]
+    ],
+    "checklistTitle": "Tabela de conferência rápida de 3 interfaces antes da compra",
+    "checklistHeaders": ["Interface de acoplamento", "Configurações para confirmar no pedido"],
+    "checklistRowsCg": [
+      ["Eixo de saída e tração", "Pinhão para corrente de 2 rodas (passo 428 / 520) vs eixo estriado para transmissão por cardã com caixa de ré externa em triciclo"],
+      ["Padrão de marchas", "Câmbio 5 marchas internacional (1-N-2-3-4-5) ou 5 marchas rotativo (com opção de ré conforme modelo)"],
+      ["Estator do magneto e conector", "Estator de 8 / 12 / 18 bobinas (8-coil / 12-coil / 18-coil) ajustado à ignição AC/DC e pinagem da ficha do chicote principal"]
+    ],
+    "checklistRowsHorizontal": [
+      ["Eixo de saída e pinhão", "Saída para corrente passo 420 / 428 em ciclomotores/kupapata horizontal e pit-bikes, ou saída para quadriciclo / caixa 1+1 com ré"],
+      ["Marchas e embreagem", "Câmbio horizontal 4 marchas rotativo ou 1-N-2-3-4, embreagem manual ou semiautomática; confirmar posição superior ou inferior do motor de partida"],
+      ["Estator do magneto e ficha", "Estator de 8 / 12 / 18 bobinas (8-coil / 12-coil / 18-coil) compatível com sistema elétrico AC CDI / DC e chicote original"]
+    ],
+    "faqsCg": [
+      [
+        "É possível substituir um motor CG a ar por um motor HW / CG a água sem cortar nem soldar o quadro?",
+        "Sim. Ambos utilizam exatamente as mesmas coordenadas de fixação em 4 pontos a partir do virabrequim (dianteiros 2 × φ9 mm em +95/+32 mm e +66.5/-60 mm; traseiros 2 × φ11 mm em -156.5/+70 mm e -172/-92 mm) e ângulo de 15°. Basta confirmar a folga vertical do quadro (446 mm vs 430 mm) e espaço para o radiador."
+      ],
+      [
+        "Quais três interfaces técnicas devem ser confirmadas antes de fechar pedido em lote?",
+        "Confirme sempre: (1) tipo de eixo de saída (pinhão 428/520 ou cardã para caixa de ré externa), (2) sequência de marchas (5 marchas internacional 1-N-2-3-4-5 vs rotativa) e (3) estator do magneto (8 / 12 / 18 bobinas, 8-coil / 12-coil / 18-coil) com padrão do conector elétrico."
+      ]
+    ],
+    "faqsHorizontal": [
+      [
+        "Um quadro padrão chinês para motor horizontal aceita substituição direta por motores horizontais CHIXIANG sem corte ou solda?",
+        "Sim. Seguem a furação padrão chinesa de dois apoios com dimensões de 477 × 280 mm, suporte superior a 60.5 mm atrás / 81 mm acima, inferior a 170.5 mm atrás / 26 mm abaixo e eixo secundário a 116.5 mm atrás a partir do centro do virabrequim (0, 0)."
+      ],
+      [
+        "Quais três interfaces confirmar antes do pedido de motores horizontais?",
+        "Confirme: (1) eixo de saída de corrente (420/428) ou saída ATV, (2) câmbio de 4 marchas e embreagem manual ou semiautomática com posição do motor de partida, e (3) opção de estator de 8 / 12 / 18 bobinas (8-coil / 12-coil / 18-coil) compatível com seu chicote AC/DC."
+      ]
+    ]
+  },
+  "ru": {
+    "sectionTitle": "Посадочные координаты в раму и проверка интерфейсов",
+    "leadAir": "Выполнен по единому китайскому стандарту 4-точечного крепления CG (база — ось коленвала 0, 0), что обеспечивает прямую установку штатно в раму без резки и переварки ушек. Имеет полностью идентичные координаты креплений (2 × φ9 мм спереди, 2 × φ11 мм сзади, угол цилиндра 15°) с нашими <a href=\"/ru/cg-engine/hw300-water-cooled-engine\" style=\"color:var(--accent-color);font-weight:600;\">водяными двигателями HW300 и CG для грузовых трициклов</a>.",
+    "leadWater": "Построен на стандартной китайской 4-точечной схеме подвеса CG (отсчёт от центра коленвала 0, 0): двигатели HW / CG водяного охлаждения встают штатно вместо воздушного мотора без резки и сварки рамы. Передние (2 × φ9 мм), задние (2 × φ11 мм) координаты и наклон 15° полностью совпадают с <a href=\"/ru/cg-engine/cg200-air-cooled-engine\" style=\"color:var(--accent-color);font-weight:600;\">воздушной серией CG200</a> — учитывайте только общую высоту (446 мм против 430 мм) и место под радиатор.",
+    "leadCgHub": "И воздушные штанговые моторы CG (<a href=\"/ru/cg-engine/cg200-air-cooled-engine\" style=\"color:var(--accent-color);font-weight:600;\">CG200</a>), и водяные двигатели под трицикл HW / CG (<a href=\"/ru/cg-engine/hw300-water-cooled-engine\" style=\"color:var(--accent-color);font-weight:600;\">HW300</a>) имеют 100 % одинаковые посадочные координаты 4 точек (2 × φ9 мм спереди, 2 × φ11 мм сзади, наклон 15°), что позволяет заменять воздушный двигатель на водяной без переварки креплений рамы.",
+    "leadHorizontal": "Выполнен по стандартной китайской схеме 2-точечного крепления горизонтального двигателя (внешний габарит 477 × 280 мм, база — ось коленвала 0, 0) для штатной установки в раму мопедов Альфа, Дельта, питбайков и горизонтальных трициклов без резки и сварки проушин.",
+    "coordsTitle": "Фактические посадочные координаты (база 0, 0 — ось коленвала)",
+    "coordsHeaders": ["Параметр замера", "CG воздушное охлаждение", "HW / CG водяное охлаждение"],
+    "coordsHeadersSingle": ["Параметр замера", "Проверенное значение (от центра коленвала 0, 0)"],
+    "coordsHeadersHorizontal": ["Параметр замера", "Горизонтальная серия (от коленвала 0, 0)"],
+    "coordsRows": [
+      ["Внешний габарит (Высота × Длина)", "430 × 341 мм", "446 × 337 мм"],
+      ["Угол наклона цилиндра", "15° вперёд", "15° вперёд"],
+      ["Переднее верхнее крепление (2 × φ9 мм)", "95 мм вперёд, 32 мм вверх", "95 мм вперёд, 32 мм вверх"],
+      ["Переднее нижнее крепление (2 × φ9 мм)", "66.5 мм вперёд, 60 мм вниз", "66.5 мм вперёд, 60 мм вниз"],
+      ["Заднее верхнее крепление (2 × φ11 мм)", "156.5 мм назад, 70 мм вверх", "156.5 мм назад, 70 мм вверх"],
+      ["Заднее нижнее крепление (2 × φ11 мм)", "172 мм назад, 92 мм вниз", "172 мм назад, 92 мм вниз"]
+    ],
+    "coordsRowsHorizontal": [
+      ["Стандарт крепления в раму", "Стандартная китайская 2-точечная схема для горизонтального мотора (штатно без переварки)"],
+      ["Внешний габарит (Длина × Высота)", "477 × 280 мм"],
+      ["Верхнее крепление к раме", "60.5 мм назад, 81 мм вверх"],
+      ["Нижнее крепление к раме", "170.5 мм назад, 26 мм вниз"],
+      ["Вторичный вал (выход на звезду)", "116.5 мм назад (на горизонтальной линии коленвала)"]
+    ],
+    "checklistTitle": "Чек-лист 3 интерфейсов сопряжения перед заказом партии",
+    "checklistHeaders": ["Узел сопряжения", "Параметры для согласования до отгрузки"],
+    "checklistRowsCg": [
+      ["Выходной вал и тип привода", "Шлицевой вал под цепную звезду для 2-колёсных (шаг 428 / 520) либо шлицевой выход под внешний реверс-редуктор трицикла (уточняется по раме)"],
+      ["Схема переключения КПП", "Международная 5-ступенчатая (1-N-2-3-4-5), круговая 5-ступенчатая или совместимость с внешним/встроенным реверсом"],
+      ["Статор магнето и разъём проводки", "Магнето на 8 / 12 / 18 катушек (8-coil / 12-coil / 18-coil) под схему зажигания AC/DC и распиновку колодки жгута проводов"]
+    ],
+    "checklistRowsHorizontal": [
+      ["Выходной вал и звезда", "Ведущая звезда под цепь 420 / 428 (Альфа/Дельта/питбайк) либо выходной шлиц под ATV / редуктор 1+1 с реверсом"],
+      ["Алгоритм КПП и сцепление", "4 передачи круговая или 1-N-2-3-4; механическое сцепление (с выжимом) или полуавтомат; верхний или нижний электростартер"],
+      ["Статор магнето и колодка жгута", "Варианты 8 / 12 / 18 катушек (8-coil / 12-coil / 18-coil) под зажигание AC CDI или DC и ответный разъём косы"]
+    ],
+    "faqsCg": [
+      [
+        "Можно ли поставить водяной мотор HW / CG вместо обычного воздушного CG без резки и переварки ушек рамы?",
+        "Да. Оба семейства имеют 100 % одинаковые 4 точки подвеса от оси коленвала (спереди 2 × φ9 мм на +95/+32 мм и +66.5/-60 мм; сзади 2 × φ11 мм на -156.5/+70 мм и -172/-92 мм) и наклон цилиндра 15°. Достаточно проверить запас по высоте (446 мм против 430 мм) и место для радиатора."
+      ],
+      [
+        "Какие три интерфейса нужно обязательно проверить перед оптовым заказом партии?",
+        "Перед заказом согласуйте: (1) тип выходного вала (цепная звезда 428/520 или шлиц под внешний реверс-редуктор трицикла), (2) схему КПП (международная 1-N-2-3-4-5 или круговая 5-ст.), и (3) конфигурацию катушек магнето (8 / 12 / 18 катушек, 8-coil / 12-coil / 18-coil) с распиновкой фишки жгута AC/DC."
+      ]
+    ],
+    "faqsHorizontal": [
+      [
+        "Можно ли установить горизонтальный двигатель CHIXIANG вместо штатного мотора на стандартную раму мопеда или питбайка без сварки?",
+        "Да. Посадочная база соответствует китайскому стандарту горизонтальных рам: габарит 477 × 280 мм, верхнее ухо 60.5 мм назад / 81 мм вверх, нижнее ухо 170.5 мм назад / 26 мм вниз и вторичный вал 116.5 мм назад на оси коленвала (0, 0)."
+      ],
+      [
+        "Какие три интерфейса необходимо согласовать перед закупкой горизонтальных двигателей?",
+        "Согласуйте: (1) выходной вал под цепь 420/428 или ATV, (2) схему КПП 4 передачи, тип сцепления (механика / полуавтомат) и верхний/нижний электростартер, и (3) статор магнето на 8 / 12 / 18 катушек (8-coil / 12-coil / 18-coil) под вашу электропроводку AC CDI / DC."
+      ]
+    ]
+  },
+  "ar": {
+    "sectionTitle": "توافق قواعد الشاسيه وأبعاد التثبيت ومراجعة التوصيلات قبل الطلب",
+    "leadAir": "مصمم وفق مقاسات التثبيت الصينية القياسية لنظام CG بأربع نقاط تثبيت (من مركز محور الكرنك 0، 0)، ما يتيح التركيب المباشر على شاسيه الموتوسيكلات والتروسيكلات المتوافقة بدون تقطيع أو لحام قواعد الشاسيه. يتطابق بنسبة 100٪ في إحداثيات التعليق الأربعة (2 × φ9 مم أمامي، 2 × φ11 مم خلفي، ميل 15 درجة) مع <a href=\"/ar/cg-engine/hw300-water-cooled-engine\" style=\"color:var(--accent-color);font-weight:600;\">محركات التروسيكل تبريد مياه HW300 وCG</a> للترقية المباشرة.",
+    "leadWater": "مطابق لقاعدة التثبيت القياسية الصينية CG بأربع نقاط (من محور الكرنك 0، 0)، مما يسمح بتركيب محركات HW وCG تبريد المياه مباشرة مكان موتور التبريد الهوائي بدون تعديل أو لحام قواعد الشاسيه. يطابق تماماً إحداثيات نقاط التثبيت (2 × φ9 مم أمامي، 2 × φ11 مم خلفي، زاوية 15 درجة) في <a href=\"/ar/cg-engine/cg200-air-cooled-engine\" style=\"color:var(--accent-color);font-weight:600;\">فئة موتور أسياخ CG200 تبريد هواء</a> — تأكد فقط من خلوص الارتفاع (446 مم مقابل 430 مم) ومساحة الريداتير.",
+    "leadCgHub": "يشترك كل من موتور أسياخ CG تبريد هواء (<a href=\"/ar/cg-engine/cg200-air-cooled-engine\" style=\"color:var(--accent-color);font-weight:600;\">CG200</a>) ومحركات التروسيكل تبريد مياه HW وCG (<a href=\"/ar/cg-engine/hw300-water-cooled-engine\" style=\"color:var(--accent-color);font-weight:600;\">HW300</a>) في نفس إحداثيات التثبيت الأربعة تماماً (2 × φ9 مم أمامي، 2 × φ11 مم خلفي، ميل 15 درجة) للتركيب المباشر بدون قطع أو لحام في الشاسيه.",
+    "leadHorizontal": "مصمم وفق القاعدة الصينية القياسية ذات نقطتي التعليق للمحركات الأفقية (الأبعاد الخارجية 477 × 280 مم، نقطة الأصل محور الكرنك 0، 0) للتركيب المباشر بدون تقطيع أو لحام في شاسيهات الموتوسيكلات الأفقية والتروسيكلات المتوافقة.",
+    "coordsTitle": "إحداثيات التثبيت الفعلية (نقطة الأصل: مركز الكرنك 0، 0)",
+    "coordsHeaders": ["البُعد الهندسي", "CG تبريد هواء", "HW / CG تبريد مياه"],
+    "coordsHeadersSingle": ["البُعد الهندسي", "القيمة المقاسة (من مركز الكرنك 0، 0)"],
+    "coordsHeadersHorizontal": ["البُعد الهندسي", "الفئة الأفقية (من محور الكرنك 0، 0)"],
+    "coordsRows": [
+      ["الأبعاد الخارجية الكلية (الارتفاع × الطول)", "430 × 341 مم", "446 × 337 مم"],
+      ["زاوية ميل السلندر", "15° للأمام", "15° للأمام"],
+      ["التثبيت الأمامي العلوي (مجموعة 2 × φ9 مم)", "95 مم للأمام، 32 مم للأعلى", "95 مم للأمام، 32 مم للأعلى"],
+      ["التثبيت الأمامي السفلي (مجموعة 2 × φ9 مم)", "66.5 مم للأمام، 60 مم للأسفل", "66.5 مم للأمام، 60 مم للأسفل"],
+      ["التثبيت الخلفي العلوي (مجموعة 2 × φ11 مم)", "156.5 مم للخلف، 70 مم للأعلى", "156.5 مم للخلف، 70 مم للأعلى"],
+      ["التثبيت الخلفي السفلي (مجموعة 2 × φ11 مم)", "172 مم للخلف، 92 مم للأسفل", "172 مم للخلف، 92 مم للأسفل"]
+    ],
+    "coordsRowsHorizontal": [
+      ["معيار التثبيت على الشاسيه", "قاعدة تعليق صينية قياسية بنقطتين للمحرك الأفقي (تركيب مباشر بدون تعديل)"],
+      ["الأبعاد الخارجية الكلية (الطول × الارتفاع)", "477 × 280 مم"],
+      ["قاعدة التعليق العلوية", "60.5 مم للخلف، 81 مم للأعلى"],
+      ["قاعدة التعليق السفلية", "170.5 مم للخلف، 26 مم للأسفل"],
+      ["الأكس الثانوي (أكس الخرج)", "116.5 مم للخلف (على الخط الأفقي لمحور الكرنك)"]
+    ],
+    "checklistTitle": "قائمة الفحص السريع لثلاث نقاط توصيل قبل طلب الشحنة",
+    "checklistHeaders": ["عنصر الفحص الهندسي", "الخيارات المطلوب تأكيدها قبل التصنيع"],
+    "checklistRowsCg": [
+      ["أكس الخرج ونظام النقل", "أكس ترس جنزير للموتوسيكل ذي العجلتين (مقاس 428 / 520) مقابل أكس مشرشر لنقل الحركة بكرونة وعكس حركة خارجي للتروسيكل"],
+      ["نظام ترتيب الغيارات", "5 غيارات دولي (1-N-2-3-4-5) أو 5 غيارات دائري، مع تأكيد توافق المارشدير المدمج أو الخارجي حسب الطلب"],
+      ["ملف الكهرباء (الإستاتور) والفيشة", "خيارات ملف كهرباء 8 / 12 / 18 ملف (8-coil / 12-coil / 18-coil) متوافقة مع إشعال AC أو DC وترتيب أطراف فيشة الضفيرة الرئيسية"]
+    ],
+    "checklistRowsHorizontal": [
+      ["أكس الخرج والجنزير", "مقاس ترس الجنزير (420 / 428) للدراجات النارية الخفيفة أو وصلة أكس لمركبات ATV وغيارات 1+1 مع مارشدير"],
+      ["ترتيب الغيارات والدبرياج", "4 غيارات دائرية أو 1-N-2-3-4 مع دبرياج يدوي أو نصف أوتوماتيك، وتحديد موضع المارش العلوي أو السفلي"],
+      ["ملف الكهرباء وفيشة الضفيرة", "خيارات ملف 8 / 12 / 18 ملف (8-coil / 12-coil / 18-coil) المتوافقة مع نظام AC CDI أو DC وتوصيل فيشة الضفيرة"]
+    ],
+    "faqsCg": [
+      [
+        "هل يمكن ترقية شاسيه موتور أسياخ CG تبريد هواء إلى موتور HW / CG تبريد مياه مباشرة بدون تقطيع أو لحام في قواعد الشاسيه؟",
+        "نعم. يتطابق المحركان بنسبة 100٪ في إحداثيات نقاط التثبيت الأربع من مركز الكرنك (أمامي 2 × φ9 مم عند +95/+32 مم و+66.5/-60 مم؛ خلفي 2 × φ11 مم عند -156.5/+70 مم و-172/-92 مم) وزاوية ميل 15 درجة. يكفي مراجعة خلوص الارتفاع العلوي (446 مم مقابل 430 مم) ومساحة الريداتير."
+      ],
+      [
+        "ما هي نقاط التوصيل الثلاث الأساسية الواجب تأكيدها قبل طلب شحنة جملة؟",
+        "تأكد من ثلاث نقاط قبل التشغيل: (1) نوع أكس الخرج (ترس جنزير 428/520 أم عمود مشرشر لكرونة التروسيكل وعكس الحركة الخارجي)، (2) نظام الغيارات (5 سرعات دولي 1-N-2-3-4-5 أو دائري)، و(3) ملف الكهرباء (8 / 12 / 18 ملف — 8-coil / 12-coil / 18-coil) مع فيشة ضفيرة AC/DC."
+      ]
+    ],
+    "faqsHorizontal": [
+      [
+        "هل يمكن استبدال المحرك في شاسيه أفقي صيني قياسي بمحرك أفقي من CHIXIANG مباشرة بدون تقطيع أو لحام؟",
+        "نعم. تطابق محركاتنا القياسية الأفقيّة أبعاد 477 × 280 مم مع نقطة تعليق علوية عند 60.5 مم للخلف / 81 مم للأعلى، وسفلية عند 170.5 مم للخلف / 26 مم للأسفل، وموقع أكس الخرج الثانوي عند 116.5 مم للخلف من محور الكرنك (0، 0)."
+      ],
+      [
+        "ما هي المواصفات الثلاث الواجب تأكيدها قبل استيراد المحركات الأفقية بالجملة؟",
+        "أكد: (1) مقاس أكس وترس الجنزير (420/428) أو نقل ATV، (2) ترتيب 4 غيارات ونوع الدبرياج يدوي أو نصف أوتوماتيك وموضع المارش، و(3) ملف الإستاتور 8 / 12 / 18 ملف (8-coil / 12-coil / 18-coil) بما يطابق ضفيرة AC CDI أو DC."
+      ]
+    ]
+  }
+}

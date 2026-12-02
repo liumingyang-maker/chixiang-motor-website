@@ -79,7 +79,7 @@ function imageObjectNode(rawPath, lang = 'en', options = {}) {
     url: absUrl,
     name: options.name || alt,
     caption,
-    encodingFormat: 'image/webp',
+    encodingFormat: (asset && (asset.mimeType || asset.encodingFormat)) || (file.endsWith('.svg') ? 'image/svg+xml' : 'image/webp'),
     width: dims.width,
     height: dims.height,
     representativeOfPage: Boolean(options.representativeOfPage)

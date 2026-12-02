@@ -29,13 +29,23 @@
   </url>
   <url>
     <loc>https://chixiangmotor.com/ar/cg-engine</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://chixiangmotor.com/images/cg-air-cooled/chixiang-cg150-cg200-ohv-air-cooled-engine-front-view.webp</image:loc>
       <image:title>موتور أسياخ CG150 / CG200 تبريد هواء منظر أمامي جانبي — CHIXIANG MOTOR</image:title>
       <image:caption>محرك أسياخ CG كامل تبريد هواء (CG150 / CG200) — اختبار 100% على المنصة</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/cg-air-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>مخطط هندسي ثنائي الأبعاد لأبعاد التثبيت على الشاسيه لموتور أسياخ CG تبريد هواء 430×341 مم زاوية 15 درجة — CHIXIANG MOTOR</image:title>
+      <image:caption>الرسم الهندسي ثنائي الأبعاد لتثبيت موتور أسياخ CG تبريد هواء (430 × 341 مم، ميل 15°، ثقوب 2×φ9 و2×φ11 مم من محور الكرنك)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/hw-cg-water-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>مخطط هندسي ثنائي الأبعاد لأبعاد تثبيت موتور التروسيكل تبريد مياه HW وCG مقاس 446×337 مم زاوية 15 درجة — CHIXIANG MOTOR</image:title>
+      <image:caption>الرسم الهندسي ثنائي الأبعاد لتثبيت موتور تروسيكل تبريد مياه HW / CG (446 × 337 مم، 15°، نفس قواعد 2×φ9 و2×φ11 مم بدون تعديل الشاسيه)</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://chixiangmotor.com/images/cb-ohc/chixiang-cb150-cb200-cb250-ohc-chain-offroad-engine-front-view.webp</image:loc>
@@ -87,13 +97,18 @@
   </url>
   <url>
     <loc>https://chixiangmotor.com/ar/horizontal-engine</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://chixiangmotor.com/images/horizontal-electric-start/chixiang-cx-horizontal-110-125-electric-start-engine-02.webp</image:loc>
       <image:title>موتور أفقي 110–150 سم³ للدرجات النارية (cx horizontal 110 125 electric start engine 02) — CHIXIANG MOTOR</image:title>
       <image:caption>السلسلة الأفقية CX سعة 110–150 سم³ — كلتش عادي أو نصف أوتوماتيك</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/horizontal-engine-mounting-dimensions.svg</image:loc>
+      <image:title>مخطط هندسي ثنائي الأبعاد لأبعاد التثبيت على الشاسيه للمحرك الأفقي 477×280 مم ونقاط التعليق 60.5/81 و170.5/26 مم وأكس الخرج 116.5 مم — CHIXIANG MOTOR</image:title>
+      <image:caption>الرسم الهندسي ثنائي الأبعاد للمحرك الأفقي القياسي (477 × 280 مم، القاعدة العلوية 60.5 مم للخلف / 81 مم للأعلى، السفلية 170.5 مم للخلف / 26 مم للأسفل، أكس الخرج 116.5 مم للخلف من محور الكرنك)</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://chixiangmotor.com/images/cg-air-cooled/chixiang-cg150-cg200-ohv-air-cooled-engine-front-view.webp</image:loc>
@@ -261,13 +276,23 @@
   </url>
   <url>
     <loc>https://chixiangmotor.com/en/cg-engine</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://chixiangmotor.com/images/cg-air-cooled/chixiang-cg150-cg200-ohv-air-cooled-engine-front-view.webp</image:loc>
       <image:title>CG150 CX162FMJ / CG200 CX163FML air-cooled OHV pushrod motorcycle engine front-three-quarter view — CHIXIANG MOTOR</image:title>
       <image:caption>CG OHV air-cooled complete engine (CG150 149 mL / CG200 197 mL) — 100% cold &amp; hot bench-tested</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/cg-air-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>CHIXIANG MOTOR CG air-cooled engine 2D frame mounting coordinates blueprint 430x341 mm 15 deg 2x9 mm and 2x11 mm lugs</image:title>
+      <image:caption>2D mounting footprint and envelope (430 × 341 mm, 15° cylinder tilt) referenced from crankshaft datum (0, 0) — CHIXIANG MOTOR CG Air-Cooled Series</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/hw-cg-water-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>CHIXIANG MOTOR HW and CG water-cooled engine 2D frame mounting coordinates blueprint 446x337 mm 15 deg 2x9 mm and 2x11 mm lugs</image:title>
+      <image:caption>2D mounting footprint and envelope (446 × 337 mm, 15° tilt, top/lower coolant ports) matching standard CG lugs — CHIXIANG MOTOR HW / CG Water-Cooled Series</image:caption>
     </image:image>
   </url>
   <url>
@@ -327,13 +352,18 @@
   </url>
   <url>
     <loc>https://chixiangmotor.com/en/horizontal-engine</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://chixiangmotor.com/images/horizontal-electric-start/chixiang-cx-horizontal-110-125-electric-start-engine-02.webp</image:loc>
       <image:title>CHIXIANG cx horizontal 110 125 electric start engine 02 horizontal 110–150 cc OHC engine — CHIXIANG MOTOR</image:title>
       <image:caption>Horizontal CX series (110–150 cc) — mechanical or semi-automatic clutch options</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/horizontal-engine-mounting-dimensions.svg</image:loc>
+      <image:title>CHIXIANG MOTOR Horizontal Engine 2D frame mounting coordinates blueprint 477x280 mm upper 60.5x81 mm lower 170.5x26 mm countershaft 116.5 mm</image:title>
+      <image:caption>2D horizontal engine mounting coordinates and envelope (477 × 280 mm, upper lug 60.5 mm rear / 81 mm up, lower lug 170.5 mm rear / 26 mm down, countershaft 116.5 mm rear from crankshaft 0, 0) — CHIXIANG MOTOR</image:caption>
     </image:image>
   </url>
   <url>
@@ -599,13 +629,23 @@
   </url>
   <url>
     <loc>https://chixiangmotor.com/es/motor-cg</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://chixiangmotor.com/images/cg-air-cooled/chixiang-cg150-cg200-ohv-air-cooled-engine-front-view.webp</image:loc>
       <image:title>Motor varillero CG150 CX162FMJ / CG200 CX163FML enfriado por aire vista frontal tres cuartos — CHIXIANG MOTOR</image:title>
       <image:caption>Motor varillero completo CG enfriado por aire (CG150 / CG200) — probado al 100 % en banco</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/cg-air-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>Plano CAD 2D de anclajes chasis motor varillero CG enfriado por aire 430x341 mm 15 grados CHIXIANG MOTOR</image:title>
+      <image:caption>Plano 2D de anclaje estándar CG varillero (430 × 341 mm, inclinación 15°, puntos 2×φ9 mm frontales y 2×φ11 mm traseros desde cigüeñal)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/hw-cg-water-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>Plano CAD 2D de anclajes chasis motor carguero HW y CG enfriado por agua 446x337 mm 15 grados CHIXIANG MOTOR</image:title>
+      <image:caption>Plano 2D de montaje HW / CG enfriado por agua (446 × 337 mm, 15°, mismos anclajes 2×φ9 / 2×φ11 mm sin cortar ni soldar chasis)</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://chixiangmotor.com/images/cb-ohc/chixiang-cb150-cb200-cb250-ohc-chain-offroad-engine-front-view.webp</image:loc>
@@ -625,13 +665,18 @@
   </url>
   <url>
     <loc>https://chixiangmotor.com/es/motor-horizontal</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://chixiangmotor.com/images/horizontal-electric-start/chixiang-cx-horizontal-110-125-electric-start-engine-02.webp</image:loc>
       <image:title>Motor horizontal 110–150 cc para motonetas y semiautomáticas (cx horizontal 110 125 electric start engine 02) — CHIXIANG MOTOR</image:title>
       <image:caption>Serie horizontal CX (110–150 cc) — embrague manual o semiautomático</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/horizontal-engine-mounting-dimensions.svg</image:loc>
+      <image:title>Plano CAD 2D de anclajes chasis motor horizontal 110-150cc 477x280 mm soportes 60.5x81 y 170.5x26 mm eje salida 116.5 mm CHIXIANG MOTOR</image:title>
+      <image:caption>Plano 2D de montaje estándar chino motor horizontal (477 × 280 mm, soporte superior 60.5 mm atrás / 81 mm arriba, inferior 170.5 mm atrás / 26 mm abajo, eje secundario 116.5 mm atrás desde cigüeñal 0, 0)</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://chixiangmotor.com/images/cg-air-cooled/chixiang-cg150-cg200-ohv-air-cooled-engine-front-view.webp</image:loc>
@@ -745,13 +790,23 @@
   </url>
   <url>
     <loc>https://chixiangmotor.com/pt/motor-cg</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://chixiangmotor.com/images/cg-air-cooled/chixiang-cg150-cg200-ohv-air-cooled-engine-front-view.webp</image:loc>
       <image:title>Motor de vareta CG150 CX162FMJ / CG200 CX163FML refrigerado a ar vista frontal — CHIXIANG MOTOR</image:title>
       <image:caption>Motor de vareta CG refrigerado a ar (CG150 / CG200) — testado 100 % em bancada</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/cg-air-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>Desenho 2D coordenadas de fixação no quadro motor de vareta CG a ar 430x341 mm 15 graus CHIXIANG MOTOR</image:title>
+      <image:caption>Esquema 2D de furação padrão CG de vareta a ar (430 × 341 mm, 15°, suportes 2×φ9 mm e 2×φ11 mm referenciados ao virabrequim)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/hw-cg-water-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>Desenho 2D coordenadas de fixação no quadro motor HW e CG refrigerado a água 446x337 mm 15 graus CHIXIANG MOTOR</image:title>
+      <image:caption>Esquema 2D de furação HW / CG a água (446 × 337 mm, 15°, furos 2×φ9 / 2×φ11 mm idênticos ao CG a ar para montagem direta no quadro)</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://chixiangmotor.com/images/cb-ohc/chixiang-cb150-cb200-cb250-ohc-chain-offroad-engine-front-view.webp</image:loc>
@@ -771,13 +826,18 @@
   </url>
   <url>
     <loc>https://chixiangmotor.com/pt/motor-horizontal</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://chixiangmotor.com/images/horizontal-electric-start/chixiang-cx-horizontal-110-125-electric-start-engine-02.webp</image:loc>
       <image:title>Motor horizontal 110–150 cc para ciclomotores e utilitárias (cx horizontal 110 125 electric start engine 02) — CHIXIANG MOTOR</image:title>
       <image:caption>Série horizontal CX (110–150 cc) — embreagem manual ou semiautomática</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/horizontal-engine-mounting-dimensions.svg</image:loc>
+      <image:title>Desenho 2D coordenadas de fixação no quadro motor horizontal 110-150cc 477x280 mm suportes 60.5/81 e 170.5/26 mm eixo saída 116.5 mm CHIXIANG MOTOR</image:title>
+      <image:caption>Esquema 2D de furação padrão chinês motor horizontal (477 × 280 mm, suporte superior 60.5 mm atrás / 81 mm acima, inferior 170.5 mm atrás / 26 mm abaixo, eixo secundário 116.5 mm atrás do virabrequim 0, 0)</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://chixiangmotor.com/images/cg-air-cooled/chixiang-cg150-cg200-ohv-air-cooled-engine-front-view.webp</image:loc>
@@ -849,13 +909,23 @@
   </url>
   <url>
     <loc>https://chixiangmotor.com/ru/dvigatel-cg</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://chixiangmotor.com/images/cg-air-cooled/chixiang-cg150-cg200-ohv-air-cooled-engine-front-view.webp</image:loc>
       <image:title>Штанговый двигатель CG150 CX162FMJ / CG200 CX163FML воздушного охлаждения вид спереди-сбоку — CHIXIANG MOTOR</image:title>
       <image:caption>Штанговый двигатель CG в сборе (CG150 / CG200) — 100 % стендовые испытания</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/cg-air-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>2D чертёж посадочных координат в раму штангового двигателя CG воздушного охлаждения 430x341 мм 15° CHIXIANG MOTOR</image:title>
+      <image:caption>Габаритно-присоединительный 2D чертёж CG с воздушным охлаждением (430 × 341 мм, наклон 15°, крепления 2×φ9 и 2×φ11 мм от оси коленвала)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/hw-cg-water-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>2D чертёж посадочных координат в раму водяного двигателя HW и CG под трицикл 446x337 мм 15° CHIXIANG MOTOR</image:title>
+      <image:caption>Габаритно-присоединительный 2D чертёж водяных HW / CG (446 × 337 мм, 15°, штатные уши 2×φ9 и 2×φ11 мм без переварки рамы)</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://chixiangmotor.com/images/cb-ohc/chixiang-cb150-cb200-cb250-ohc-chain-offroad-engine-front-view.webp</image:loc>
@@ -875,7 +945,7 @@
   </url>
   <url>
     <loc>https://chixiangmotor.com/ru/gorizontalnyj-dvigatel</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -919,14 +989,14 @@
       <image:caption>Горизонтальная серия CX (110–150 см³) — МКПП или полуавтомат для Альфа / Дельта</image:caption>
     </image:image>
     <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/horizontal-engine-mounting-dimensions.svg</image:loc>
+      <image:title>2D чертёж посадочных координат в раму горизонтального двигателя 110-150cc Альфа Дельта 477x280 мм крепления 60.5/81 и 170.5/26 мм вал 116.5 мм CHIXIANG MOTOR</image:title>
+      <image:caption>Габаритно-присоединительный 2D чертёж горизонтального двигателя (477 × 280 мм, верхнее ухо 60.5 мм назад / 81 мм вверх, нижнее 170.5 мм назад / 26 мм вниз, вторичный вал 116.5 мм назад от оси коленвала 0, 0)</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://chixiangmotor.com/images/factory-showcase/chixiang-chongqing-engine-assembly-facility.webp</image:loc>
       <image:title>Сборочная линия двигателей CHIXIANG MOTOR в Чунцине</image:title>
       <image:caption>Главная сборочная линия — смешанные заказы от 50 двигателей FOB Гуанчжоу</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://chixiangmotor.com/images/factory-showcase/chixiang-engine-quality-inspection-lab.webp</image:loc>
-      <image:title>Лаборатория контроля качества, стендов и металлургии CHIXIANG MOTOR</image:title>
-      <image:caption>Двойная лаборатория: динамометры, газоанализаторы и контроль металла</image:caption>
     </image:image>
   </url>
   <url>
@@ -1392,7 +1462,7 @@
   </url>
   <url>
     <loc>https://chixiangmotor.com/en/cg-engine/cg200-air-cooled-engine</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1420,10 +1490,15 @@
       <image:title>CG150 / CG200 electric starter motor and rear frame mounting lugs interface — CHIXIANG MOTOR</image:title>
       <image:caption>12V electric starter assembly and rear chassis mounting bracket lugs</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/cg-air-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>CHIXIANG MOTOR CG air-cooled engine 2D frame mounting coordinates blueprint 430x341 mm 15 deg 2x9 mm and 2x11 mm lugs</image:title>
+      <image:caption>2D mounting footprint and envelope (430 × 341 mm, 15° cylinder tilt) referenced from crankshaft datum (0, 0) — CHIXIANG MOTOR CG Air-Cooled Series</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://chixiangmotor.com/en/cg-engine/hw300-water-cooled-engine</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1451,10 +1526,15 @@
       <image:title>HW300 5-speed forward output shaft and external reverse gearbox mounting interface — CHIXIANG MOTOR</image:title>
       <image:caption>Standard 5-speed forward output interface compatible with external reverse gearboxes</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/hw-cg-water-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>CHIXIANG MOTOR HW and CG water-cooled engine 2D frame mounting coordinates blueprint 446x337 mm 15 deg 2x9 mm and 2x11 mm lugs</image:title>
+      <image:caption>2D mounting footprint and envelope (446 × 337 mm, 15° tilt, top/lower coolant ports) matching standard CG lugs — CHIXIANG MOTOR HW / CG Water-Cooled Series</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://chixiangmotor.com/en/cg-engine/cg150-air-cooled-engine</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1482,10 +1562,15 @@
       <image:title>CG150 / CG200 electric starter motor and rear frame mounting lugs interface — CHIXIANG MOTOR</image:title>
       <image:caption>12V electric starter assembly and rear chassis mounting bracket lugs</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/cg-air-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>CHIXIANG MOTOR CG air-cooled engine 2D frame mounting coordinates blueprint 430x341 mm 15 deg 2x9 mm and 2x11 mm lugs</image:title>
+      <image:caption>2D mounting footprint and envelope (430 × 341 mm, 15° cylinder tilt) referenced from crankshaft datum (0, 0) — CHIXIANG MOTOR CG Air-Cooled Series</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://chixiangmotor.com/en/cg-engine/cg250sb-water-cooled-engine</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1512,6 +1597,11 @@
       <image:loc>https://chixiangmotor.com/images/cg-water-cooled/chixiang-cg250sb-starter-rear-mounting-lugs.webp</image:loc>
       <image:title>CG250SB electric starter motor and heavy-duty cargo tricycle mounting lugs — CHIXIANG MOTOR</image:title>
       <image:caption>12V electric starter and reinforced rear frame mounting lugs</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/hw-cg-water-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>CHIXIANG MOTOR HW and CG water-cooled engine 2D frame mounting coordinates blueprint 446x337 mm 15 deg 2x9 mm and 2x11 mm lugs</image:title>
+      <image:caption>2D mounting footprint and envelope (446 × 337 mm, 15° tilt, top/lower coolant ports) matching standard CG lugs — CHIXIANG MOTOR HW / CG Water-Cooled Series</image:caption>
     </image:image>
   </url>
   <url>
@@ -1552,13 +1642,23 @@
   </url>
   <url>
     <loc>https://chixiangmotor.com/fr/cg-engine</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://chixiangmotor.com/images/cg-air-cooled/chixiang-cg150-cg200-ohv-air-cooled-engine-front-view.webp</image:loc>
       <image:title>Moteur moto CG150 CX162FMJ / CG200 CX163FML à tiges de culbuteurs refroidi par air vue trois-quarts avant — CHIXIANG MOTOR</image:title>
       <image:caption>Moteur complet CG à tiges de culbuteurs (CG150 149 cm³ / CG200 197 cm³) — testé 100 % sur banc</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/cg-air-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>Plan 2D cotes de fixation châssis moteur CG refroidi par air à tiges de culbuteurs 430x341 mm 15 deg CHIXIANG MOTOR</image:title>
+      <image:caption>Plan 2D d&apos;implantation châssis CG à air (430 × 341 mm, inclinaison 15°, perçages 2×φ9 mm avant et 2×φ11 mm arrière depuis l&apos;axe vilebrequin)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/hw-cg-water-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>Plan 2D cotes de fixation châssis moteur HW et CG refroidi par eau tricycle moto-cargo 446x337 mm 15 deg CHIXIANG MOTOR</image:title>
+      <image:caption>Plan 2D d&apos;encombrement et fixation HW / CG à eau (446 × 337 mm, 15°, mêmes entraxes 2×φ9 / 2×φ11 mm pour conversion directe sans soudure)</image:caption>
     </image:image>
   </url>
   <url>
@@ -1579,7 +1679,7 @@
   </url>
   <url>
     <loc>https://chixiangmotor.com/fr/horizontal-engine</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1587,10 +1687,15 @@
       <image:title>Moteur horizontal 110–150 cm³ type Cub / Jakarta compatible (cx horizontal 110 125 electric start engine 02) — CHIXIANG MOTOR</image:title>
       <image:caption>Série horizontale CX (110–150 cm³) — compatible Cub / Jakarta</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/horizontal-engine-mounting-dimensions.svg</image:loc>
+      <image:title>Plan 2D cotes de fixation moteur horizontal 110-150cc Cub Jakarta 477x280 mm ancrages 60.5/81 et 170.5/26 mm arbre sortie 116.5 mm CHIXIANG MOTOR</image:title>
+      <image:caption>Plan 2D d&apos;implantation moteur horizontal standard chinois (477 × 280 mm, fixation haute 60.5 mm arr. / 81 mm haut, basse 170.5 mm arr. / 26 mm bas, arbre de sortie 116.5 mm arr. depuis le vilebrequin 0, 0)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://chixiangmotor.com/fr/cg-engine/hw300-water-cooled-engine</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1618,10 +1723,15 @@
       <image:title>Arbre de sortie 5 vitesses avant HW300 et interface pour boîte de marche arrière externe — CHIXIANG MOTOR</image:title>
       <image:caption>Sortie standard 5 vitesses avant compatible avec réducteur de marche arrière externe</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/hw-cg-water-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>Plan 2D cotes de fixation châssis moteur HW et CG refroidi par eau tricycle moto-cargo 446x337 mm 15 deg CHIXIANG MOTOR</image:title>
+      <image:caption>Plan 2D d&apos;encombrement et fixation HW / CG à eau (446 × 337 mm, 15°, mêmes entraxes 2×φ9 / 2×φ11 mm pour conversion directe sans soudure)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://chixiangmotor.com/fr/cg-engine/cg200-air-cooled-engine</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1649,6 +1759,11 @@
       <image:title>Démarreur électrique et pattes de fixation arrière moteur CG — CHIXIANG MOTOR</image:title>
       <image:caption>Démarreur électrique 12V et pattes arrière de montage châssis</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/cg-air-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>Plan 2D cotes de fixation châssis moteur CG refroidi par air à tiges de culbuteurs 430x341 mm 15 deg CHIXIANG MOTOR</image:title>
+      <image:caption>Plan 2D d&apos;implantation châssis CG à air (430 × 341 mm, inclinaison 15°, perçages 2×φ9 mm avant et 2×φ11 mm arrière depuis l&apos;axe vilebrequin)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://chixiangmotor.com/fr/bajaj-tvs-engines-parts/bajaj-boxer-bm150-complete-engine</loc>
@@ -1664,7 +1779,7 @@
   </url>
   <url>
     <loc>https://chixiangmotor.com/es/cg-engine/cg200-air-cooled-engine</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1692,10 +1807,15 @@
       <image:title>Motor de arranque eléctrico y orejetas traseras de montaje al chasis CG — CHIXIANG MOTOR</image:title>
       <image:caption>Arrancador eléctrico 12V y puntos traseros de anclaje al chasis</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/cg-air-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>Plano CAD 2D de anclajes chasis motor varillero CG enfriado por aire 430x341 mm 15 grados CHIXIANG MOTOR</image:title>
+      <image:caption>Plano 2D de anclaje estándar CG varillero (430 × 341 mm, inclinación 15°, puntos 2×φ9 mm frontales y 2×φ11 mm traseros desde cigüeñal)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://chixiangmotor.com/es/cg-engine/hw300-water-cooled-engine</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1723,10 +1843,15 @@
       <image:title>Eje de salida 5 velocidades adelante HW300 e interfaz para caja de reversa externa — CHIXIANG MOTOR</image:title>
       <image:caption>Salida estándar de 5 marchas adelante compatible con caja de reversa externa</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/hw-cg-water-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>Plano CAD 2D de anclajes chasis motor carguero HW y CG enfriado por agua 446x337 mm 15 grados CHIXIANG MOTOR</image:title>
+      <image:caption>Plano 2D de montaje HW / CG enfriado por agua (446 × 337 mm, 15°, mismos anclajes 2×φ9 / 2×φ11 mm sin cortar ni soldar chasis)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://chixiangmotor.com/es/cg-engine/cg150-air-cooled-engine</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1754,10 +1879,15 @@
       <image:title>Motor de arranque eléctrico y orejetas traseras de montaje al chasis CG — CHIXIANG MOTOR</image:title>
       <image:caption>Arrancador eléctrico 12V y puntos traseros de anclaje al chasis</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/cg-air-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>Plano CAD 2D de anclajes chasis motor varillero CG enfriado por aire 430x341 mm 15 grados CHIXIANG MOTOR</image:title>
+      <image:caption>Plano 2D de anclaje estándar CG varillero (430 × 341 mm, inclinación 15°, puntos 2×φ9 mm frontales y 2×φ11 mm traseros desde cigüeñal)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://chixiangmotor.com/es/cg-engine/cg250sb-water-cooled-engine</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1785,10 +1915,15 @@
       <image:title>Motor de arranque y orejetas de montaje para chasis carguero CG250SB — CHIXIANG MOTOR</image:title>
       <image:caption>Arrancador eléctrico 12V y anclajes traseros reforzados para carguero</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/hw-cg-water-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>Plano CAD 2D de anclajes chasis motor carguero HW y CG enfriado por agua 446x337 mm 15 grados CHIXIANG MOTOR</image:title>
+      <image:caption>Plano 2D de montaje HW / CG enfriado por agua (446 × 337 mm, 15°, mismos anclajes 2×φ9 / 2×φ11 mm sin cortar ni soldar chasis)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://chixiangmotor.com/pt/cg-engine/cg200-air-cooled-engine</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1816,10 +1951,15 @@
       <image:title>Motor de partida elétrico e suportes traseiros de fixação ao quadro CG — CHIXIANG MOTOR</image:title>
       <image:caption>Motor de partida 12V e suportes traseiros para chassi</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/cg-air-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>Desenho 2D coordenadas de fixação no quadro motor de vareta CG a ar 430x341 mm 15 graus CHIXIANG MOTOR</image:title>
+      <image:caption>Esquema 2D de furação padrão CG de vareta a ar (430 × 341 mm, 15°, suportes 2×φ9 mm e 2×φ11 mm referenciados ao virabrequim)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://chixiangmotor.com/pt/cg-engine/hw300-water-cooled-engine</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1847,10 +1987,15 @@
       <image:title>Eixo de saída 5 marchas à frente HW300 e interface para caixa de ré externa — CHIXIANG MOTOR</image:title>
       <image:caption>Saída padrão de 5 marchas à frente compatível com caixa de ré externa</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/hw-cg-water-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>Desenho 2D coordenadas de fixação no quadro motor HW e CG refrigerado a água 446x337 mm 15 graus CHIXIANG MOTOR</image:title>
+      <image:caption>Esquema 2D de furação HW / CG a água (446 × 337 mm, 15°, furos 2×φ9 / 2×φ11 mm idênticos ao CG a ar para montagem direta no quadro)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://chixiangmotor.com/pt/cg-engine/cg150-air-cooled-engine</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1878,10 +2023,15 @@
       <image:title>Motor de partida elétrico e suportes traseiros de fixação ao quadro CG — CHIXIANG MOTOR</image:title>
       <image:caption>Motor de partida 12V e suportes traseiros para chassi</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/cg-air-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>Desenho 2D coordenadas de fixação no quadro motor de vareta CG a ar 430x341 mm 15 graus CHIXIANG MOTOR</image:title>
+      <image:caption>Esquema 2D de furação padrão CG de vareta a ar (430 × 341 mm, 15°, suportes 2×φ9 mm e 2×φ11 mm referenciados ao virabrequim)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://chixiangmotor.com/pt/cg-engine/cg250sb-water-cooled-engine</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1909,10 +2059,15 @@
       <image:title>Motor de partida e suportes de fixação para chassi de triciclo CG250SB — CHIXIANG MOTOR</image:title>
       <image:caption>Motor de partida 12V e suportes traseiros reforçados para triciclo</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/hw-cg-water-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>Desenho 2D coordenadas de fixação no quadro motor HW e CG refrigerado a água 446x337 mm 15 graus CHIXIANG MOTOR</image:title>
+      <image:caption>Esquema 2D de furação HW / CG a água (446 × 337 mm, 15°, furos 2×φ9 / 2×φ11 mm idênticos ao CG a ar para montagem direta no quadro)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://chixiangmotor.com/ru/cg-engine/cg200-air-cooled-engine</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1940,10 +2095,15 @@
       <image:title>Электростартер и задние проушины крепления к раме двигателя CG — CHIXIANG MOTOR</image:title>
       <image:caption>Электростартер 12В и задние узлы крепления в раму</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/cg-air-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>2D чертёж посадочных координат в раму штангового двигателя CG воздушного охлаждения 430x341 мм 15° CHIXIANG MOTOR</image:title>
+      <image:caption>Габаритно-присоединительный 2D чертёж CG с воздушным охлаждением (430 × 341 мм, наклон 15°, крепления 2×φ9 и 2×φ11 мм от оси коленвала)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://chixiangmotor.com/ru/cg-engine/hw300-water-cooled-engine</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1971,10 +2131,15 @@
       <image:title>Выходной вал 5-ступенчатой КПП HW300 под внешний реверс-редуктор трицикла — CHIXIANG MOTOR</image:title>
       <image:caption>Выход 5-ступенчатой трансмиссии для установки внешнего реверс-редуктора</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/hw-cg-water-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>2D чертёж посадочных координат в раму водяного двигателя HW и CG под трицикл 446x337 мм 15° CHIXIANG MOTOR</image:title>
+      <image:caption>Габаритно-присоединительный 2D чертёж водяных HW / CG (446 × 337 мм, 15°, штатные уши 2×φ9 и 2×φ11 мм без переварки рамы)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://chixiangmotor.com/ru/cg-engine/cg150-air-cooled-engine</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -2002,10 +2167,15 @@
       <image:title>Электростартер и задние проушины крепления к раме двигателя CG — CHIXIANG MOTOR</image:title>
       <image:caption>Электростартер 12В и задние узлы крепления в раму</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/cg-air-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>2D чертёж посадочных координат в раму штангового двигателя CG воздушного охлаждения 430x341 мм 15° CHIXIANG MOTOR</image:title>
+      <image:caption>Габаритно-присоединительный 2D чертёж CG с воздушным охлаждением (430 × 341 мм, наклон 15°, крепления 2×φ9 и 2×φ11 мм от оси коленвала)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://chixiangmotor.com/ru/cg-engine/cg250sb-water-cooled-engine</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -2033,10 +2203,15 @@
       <image:title>Электростартер и усиленные кронштейны крепления в раму трицикла CG250SB — CHIXIANG MOTOR</image:title>
       <image:caption>Стартер 12В и усиленные проушины крепления в раму</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/hw-cg-water-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>2D чертёж посадочных координат в раму водяного двигателя HW и CG под трицикл 446x337 мм 15° CHIXIANG MOTOR</image:title>
+      <image:caption>Габаритно-присоединительный 2D чертёж водяных HW / CG (446 × 337 мм, 15°, штатные уши 2×φ9 и 2×φ11 мм без переварки рамы)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://chixiangmotor.com/ar/cg-engine/cg200-air-cooled-engine</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -2064,10 +2239,15 @@
       <image:title>مارش الكهرباء ونقاط تثبيت الشاسيه الخلفية لمحرك CG — CHIXIANG MOTOR</image:title>
       <image:caption>موتور المارش 12 فولت وحوامل التثبيت الخلفية بالشاسيه</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/cg-air-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>مخطط هندسي ثنائي الأبعاد لأبعاد التثبيت على الشاسيه لموتور أسياخ CG تبريد هواء 430×341 مم زاوية 15 درجة — CHIXIANG MOTOR</image:title>
+      <image:caption>الرسم الهندسي ثنائي الأبعاد لتثبيت موتور أسياخ CG تبريد هواء (430 × 341 مم، ميل 15°، ثقوب 2×φ9 و2×φ11 مم من محور الكرنك)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://chixiangmotor.com/ar/cg-engine/hw300-water-cooled-engine</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -2095,10 +2275,15 @@
       <image:title>عمود الخرج 5 سرعات أمامية وواجهة صندوق الريفرس الخارجي في محرك HW300 — CHIXIANG MOTOR</image:title>
       <image:caption>مخرج 5 سرعات أمامية متوافق مع علبة الجير الخلفية (الريفرس الخارجي)</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/hw-cg-water-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>مخطط هندسي ثنائي الأبعاد لأبعاد تثبيت موتور التروسيكل تبريد مياه HW وCG مقاس 446×337 مم زاوية 15 درجة — CHIXIANG MOTOR</image:title>
+      <image:caption>الرسم الهندسي ثنائي الأبعاد لتثبيت موتور تروسيكل تبريد مياه HW / CG (446 × 337 مم، 15°، نفس قواعد 2×φ9 و2×φ11 مم بدون تعديل الشاسيه)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://chixiangmotor.com/ar/cg-engine/cg150-air-cooled-engine</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -2126,10 +2311,15 @@
       <image:title>مارش الكهرباء ونقاط تثبيت الشاسيه الخلفية لمحرك CG — CHIXIANG MOTOR</image:title>
       <image:caption>موتور المارش 12 فولت وحوامل التثبيت الخلفية بالشاسيه</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/cg-air-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>مخطط هندسي ثنائي الأبعاد لأبعاد التثبيت على الشاسيه لموتور أسياخ CG تبريد هواء 430×341 مم زاوية 15 درجة — CHIXIANG MOTOR</image:title>
+      <image:caption>الرسم الهندسي ثنائي الأبعاد لتثبيت موتور أسياخ CG تبريد هواء (430 × 341 مم، ميل 15°، ثقوب 2×φ9 و2×φ11 مم من محور الكرنك)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://chixiangmotor.com/ar/cg-engine/cg250sb-water-cooled-engine</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -2156,6 +2346,11 @@
       <image:loc>https://chixiangmotor.com/images/cg-water-cooled/chixiang-cg250sb-starter-rear-mounting-lugs.webp</image:loc>
       <image:title>مارش الكهرباء وحوامل التثبيت المقواة بشاسيه التروسيكل CG250SB — CHIXIANG MOTOR</image:title>
       <image:caption>مارش 12 فولت وحوامل التثبيت الخلفية للشاسيه</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/hw-cg-water-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>مخطط هندسي ثنائي الأبعاد لأبعاد تثبيت موتور التروسيكل تبريد مياه HW وCG مقاس 446×337 مم زاوية 15 درجة — CHIXIANG MOTOR</image:title>
+      <image:caption>الرسم الهندسي ثنائي الأبعاد لتثبيت موتور تروسيكل تبريد مياه HW / CG (446 × 337 مم، 15°، نفس قواعد 2×φ9 و2×φ11 مم بدون تعديل الشاسيه)</image:caption>
     </image:image>
   </url>
   <url>
@@ -3265,7 +3460,7 @@
   </url>
   <url>
     <loc>https://chixiangmotor.com/fr/cg-engine/cg150-air-cooled-engine</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -3293,10 +3488,15 @@
       <image:title>Démarreur électrique et pattes de fixation arrière moteur CG — CHIXIANG MOTOR</image:title>
       <image:caption>Démarreur électrique 12V et pattes arrière de montage châssis</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/cg-air-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>Plan 2D cotes de fixation châssis moteur CG refroidi par air à tiges de culbuteurs 430x341 mm 15 deg CHIXIANG MOTOR</image:title>
+      <image:caption>Plan 2D d&apos;implantation châssis CG à air (430 × 341 mm, inclinaison 15°, perçages 2×φ9 mm avant et 2×φ11 mm arrière depuis l&apos;axe vilebrequin)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://chixiangmotor.com/fr/cg-engine/cg250sb-water-cooled-engine</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -3323,6 +3523,11 @@
       <image:loc>https://chixiangmotor.com/images/cg-water-cooled/chixiang-cg250sb-starter-rear-mounting-lugs.webp</image:loc>
       <image:title>Démarreur électrique et pattes de fixation châssis tricycle cargo CG250SB — CHIXIANG MOTOR</image:title>
       <image:caption>Démarreur électrique 12V et points de montage arrière châssis tricycle</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://chixiangmotor.com/images/mounting/hw-cg-water-cooled-mounting-dimensions.svg</image:loc>
+      <image:title>Plan 2D cotes de fixation châssis moteur HW et CG refroidi par eau tricycle moto-cargo 446x337 mm 15 deg CHIXIANG MOTOR</image:title>
+      <image:caption>Plan 2D d&apos;encombrement et fixation HW / CG à eau (446 × 337 mm, 15°, mêmes entraxes 2×φ9 / 2×φ11 mm pour conversion directe sans soudure)</image:caption>
     </image:image>
   </url>
   <url>

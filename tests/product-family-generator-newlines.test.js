@@ -56,7 +56,8 @@ function runGenerator(files, { checkOnly = false } = {}) {
     ['node:fs', controlledFs],
     ['node:path', path],
     ['node:crypto', require('node:crypto')],
-    ['./product-family-owner-manifest', { routes, schemaOnlyRoutes, locales }]
+    ['./product-family-owner-manifest', { routes, schemaOnlyRoutes, locales }],
+    ['./lib/frame-mounting-module', require(path.join(root, 'scripts', 'lib', 'frame-mounting-module'))]
   ]);
   const controlledRequire = request => {
     if (!allowedModules.has(request)) throw new Error(`Blocked module request: ${request}`);

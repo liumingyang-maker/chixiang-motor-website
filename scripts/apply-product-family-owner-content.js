@@ -2,6 +2,11 @@ const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
 const { routes, schemaOnlyRoutes, locales } = require('./product-family-owner-manifest');
+const {
+  renderFrameMountingSection,
+  getFrameFaqs,
+  getProductMountingPropertyPairs
+} = require('./lib/frame-mounting-module');
 
 const root = path.join(__dirname, '..');
 const checkOnly = process.argv.includes('--check');
@@ -271,7 +276,8 @@ function renderCg(recordById, locale, language) {
         <h3>${escapeHtml(l.hwHeading)}</h3>
         ${hwTable}
         <p style="margin-top:0.85rem;color:var(--text-secondary);line-height:1.7;">${escapeHtml(l.hwNote)}</p>${hwCatalogLink}
-      </div>`;
+      </div>
+      ${renderFrameMountingSection({ mode: 'cg-hub', lang: language })}`;
 }
 
 function renderCb(recordById, locale) {
@@ -299,7 +305,7 @@ function renderCb(recordById, locale) {
       </div>`;
 }
 
-function renderHorizontal(recordById, locale) {
+function renderHorizontal(recordById, locale, language) {
   const l = locale.labels;
   const v = locale.values;
   const records = modelIds.horizontal.map(id => model(recordById, id));
@@ -327,7 +333,15 @@ function renderHorizontal(recordById, locale) {
         ${table(l, catalogColumns, catalogRows, { rowHeaderScope: true })}
         <p style="margin-top:0.85rem;color:var(--text-secondary);line-height:1.7;">${escapeHtml(l.horizontalCatalogNote)}</p>
       </div>
-      <div class="feature-item" style="text-align:left;margin-top:1.5rem;"><h3>${escapeHtml(l.marketReference)}</h3><p>${escapeHtml(locale.marketNote)}</p></div>`;
+      <div class="feature-item" style="text-align:left;margin-top:1.5rem;"><h3>${escapeHtml(l.marketReference)}</h3><p>${escapeHtml(locale.marketNote)}</p></div>
+      ${renderFrameMountingSection({ mode: 'horizontal', lang: language })}`;
+}
+
+function resolveFamilyFaqItems(locale, route) {
+  const base = locale.faq[route.family] || (route.family === 'parts' ? locale.faq.parts : locale.faq.engine);
+  if (route.family === 'cg') return [...base, ...getFrameFaqs('cg-hub', route.language)];
+  if (route.family === 'horizontal') return [...base, ...getFrameFaqs('horizontal', route.language)];
+  return base;
 }
 
 function renderParts(locale) {
@@ -342,9 +356,9 @@ function renderParts(locale) {
       </div>`;
 }
 
-function renderFaq(locale, family) {
-  const items = locale.faq[family] || (family === 'parts' ? locale.faq.parts : locale.faq.engine);
-  return `<section class="section" style="background:var(--bg-secondary);" data-product-family-owner-faq="${family}">
+function renderFaq(locale, route) {
+  const items = resolveFamilyFaqItems(locale, route);
+  return `<section class="section" style="background:var(--bg-secondary);" data-product-family-owner-faq="${route.family}">
     <div class="container">
       <h2 class="section-title">${escapeHtml(locale.labels.faq)}</h2>
       <div class="features-grid" style="margin-top:2rem;">
@@ -371,7 +385,7 @@ function renderOwnerBlock(recordById, route) {
   let familyContent;
   if (route.family === 'cg') familyContent = renderCg(recordById, locale, route.language);
   else if (route.family === 'cb') familyContent = renderCb(recordById, locale);
-  else if (route.family === 'horizontal') familyContent = renderHorizontal(recordById, locale);
+  else if (route.family === 'horizontal') familyContent = renderHorizontal(recordById, locale, route.language);
   else familyContent = renderParts(locale);
 
   return `<!-- Product Detail SEO Content -->
@@ -398,7 +412,7 @@ function renderOwnerBlock(recordById, route) {
       </div>
     </div>
   </section>
-  ${renderFaq(locale, route.family)}${route.family === 'cg' && (route.language === 'en' || route.language === 'fr') ? '\n  <script src="../js/cg-model-quick-links.js" defer></script>' : ''}
+  ${renderFaq(locale, route)}${route.family === 'cg' && (route.language === 'en' || route.language === 'fr') ? '\n  <script src="../js/cg-model-quick-links.js" defer></script>' : ''}
   <!-- PRODUCT FAMILY OWNER END -->
   <!-- /Product Detail SEO Content -->`;
 }
@@ -460,7 +474,10 @@ function replaceProductFamilySchema(html, recordById, route) {
         ['Transmission', rec.gear_pattern],
         ['Net / Package Weight', metrics.weight],
         [route.family === 'horizontal' ? 'Dimensions' : 'Export Carton Dimensions', metrics.dimensions],
-        ['Reverse Configuration', rec.reverse_configuration]
+        ['Reverse Configuration', rec.reverse_configuration],
+        ...(route.family === 'cg'
+          ? getProductMountingPropertyPairs(rec.cooling === 'Water-cooled' ? 'cg-water' : 'cg-air')
+          : (route.family === 'horizontal' ? getProductMountingPropertyPairs('horizontal') : []))
       ])
     });
   });
@@ -487,7 +504,8 @@ function replaceProductFamilySchema(html, recordById, route) {
           ['Transmission', 'Standard 5-speed forward transmission (external reverse compatible)'],
           ['Carburetor', carb],
           ['Net Weight', weight],
-          ['Export Carton Dimensions', dimensions]
+          ['Export Carton Dimensions', dimensions],
+          ...getProductMountingPropertyPairs('cg-water')
         ])
       }));
     }
@@ -512,7 +530,8 @@ function replaceProductFamilySchema(html, recordById, route) {
           ['Clutch Type', 'Automatic wet multi-plate'],
           ['Transmission', '4-speed constant mesh'],
           ['Net Weight', variant.weight],
-          ['Dimensions', variant.dimensions]
+          ['Dimensions', variant.dimensions],
+          ...getProductMountingPropertyPairs('horizontal')
         ])
       }));
     }
@@ -544,7 +563,7 @@ function replaceProductFamilySchema(html, recordById, route) {
 
 function replaceFaqSchema(html, route) {
   const locale = locales[route.language];
-  const faq = locale.faq[route.family] || (route.family === 'parts' ? locale.faq.parts : locale.faq.engine);
+  const faq = resolveFamilyFaqItems(locale, route);
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',

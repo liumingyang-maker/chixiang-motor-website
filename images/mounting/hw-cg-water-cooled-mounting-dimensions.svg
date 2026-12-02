@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" width="1200" height="850" role="img" aria-labelledby="svg-title svg-desc" font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+  <title id="svg-title">CHIXIANG MOTOR HW / CG Water-Cooled Engine 2D Mounting Coordinates &amp; Envelope Blueprint (446 × 337 mm)</title>
+  <desc id="svg-desc">CAD side-view mounting dimension diagram for CHIXIANG MOTOR HW and CG Water-Cooled Series (CG150SB–CG250SB / HW200–HW350): 446 mm height x 337 mm length, 15 degree cylinder tilt, front 2 x phi 9 mm mounts (+95/+32 mm and +66.5/-60 mm), rear 2 x phi 11 mm mounts (-156.5/+70 mm and -172/-92 mm) from crankshaft center (0, 0).</desc>
+
+  <!-- Pure White CAD Drawing Sheet -->
+  <rect x="0" y="0" width="1200" height="850" fill="#ffffff"/>
+  <rect x="18" y="18" width="1164" height="814" fill="none" stroke="#111111" stroke-width="1.5"/>
+
+  <!-- Top Header Strip & Coordinate Orientation -->
+  <line x1="18" y1="54" x2="1182" y2="54" stroke="#111111" stroke-width="1"/>
+  <text x="34" y="41" font-size="13" font-weight="700" letter-spacing="0.5" fill="#111111">2D ENGINE MOUNTING &amp; ENVELOPE DRAWING — HW / CG WATER-COOLED SERIES</text>
+  <text x="1166" y="41" text-anchor="end" font-size="12" font-weight="600" fill="#444444">&lt;-- REAR (-X)   |   CRANKSHAFT ORIGIN (0, 0)   |   FRONT (+X) --&gt;</text>
+
+  <!-- Top-Left Engineering Summary Note Box -->
+  <g>
+    <rect x="34" y="72" width="236" height="122" fill="#ffffff" stroke="#444444" stroke-width="0.9"/>
+    <text x="46" y="94" font-size="12" font-weight="700" fill="#111111">DATUM &amp; COMMON INTERFACE</text>
+    <text x="46" y="115" font-size="11.5" fill="#111111">Origin (0, 0): Crankshaft Center</text>
+    <text x="46" y="134" font-size="11.5" fill="#111111">Tilt Angle: 15° Forward</text>
+    <text x="46" y="153" font-size="11.5" fill="#111111">Front Holes: 2 × φ9 mm</text>
+    <text x="46" y="172" font-size="11.5" fill="#111111">Rear Holes: 2 × φ11 mm</text>
+    <text x="46" y="187" font-size="10.5" fill="#C62828">Dash-dot red: centerlines &amp; axes</text>
+  </g>
+
+  <!-- Engine Side Profile Mechanical Outline (2px #111111) -->
+  <g id="engine-silhouette">
+    <!-- Crankcase & gearbox profile spanning exact xMin..xMax and yMin..head-junction -->
+    <path d="M 364.8 424.24
+             L 391.02 415.04
+             L 435.64 424.24
+             L 472.44 413.2
+             L 501.81 399.48
+             L 534.19 278.62
+             L 487.16 231.04
+             L 512.92 197.92
+             L 638.04 197.92
+             L 661.96 225.52
+             L 647.94 309.1
+             L 616.51 426.4
+             L 638.04 451.84
+             L 638.04 468.4
+             L 674.84 508.88
+             L 674.84 540.16
+             L 619.64 567.76
+             L 558.92 608.24
+             L 428.28 608.24
+             L 384.12 591.68
+             L 367.56 584.32
+             L 364.8 567.76
+             Z"
+          fill="#ffffff" stroke="#111111" stroke-width="2" stroke-linejoin="round"/>
+
+    <!-- Internal Crankcase Clutch Cover / Starter / Gearbox Detail Lines -->
+    <circle cx="535" cy="496" r="68.08" fill="none" stroke="#111111" stroke-width="1.3"/>
+    <circle cx="535" cy="496" r="20.24" fill="none" stroke="#111111" stroke-width="1.1"/>
+    <ellipse cx="435.64" cy="484.96" rx="47.84" ry="42.32" fill="none" stroke="#333333" stroke-width="1.1"/>
+    <rect x="413.56" y="416.88" width="57.04" height="25.76" rx="6" fill="none" stroke="#333333" stroke-width="1.1"/>
+    <line x1="508.83" y1="380.41" x2="619.02" y2="409.93" stroke="#333333" stroke-width="1"/>
+    <line x1="512.16" y1="367.97" x2="622.35" y2="397.49" stroke="#333333" stroke-width="1"/>
+    <line x1="515.49" y1="355.52" x2="625.69" y2="385.05" stroke="#333333" stroke-width="1"/>
+    <line x1="518.83" y1="343.08" x2="629.02" y2="372.61" stroke="#333333" stroke-width="1"/>
+    <polygon points="522.03,338.23 542.03,263.58 648.67,292.15 628.67,366.8" fill="none" stroke="#111111" stroke-width="1.3"/>
+    
+    <!-- Top coolant outlet neck & hose stub -->
+    <path d="M 639.88 247.6 L 667.48 247.6 L 674.84 240.24 L 674.84 231.04 L 661.96 231.04" fill="#ffffff" stroke="#111111" stroke-width="1.8" stroke-linejoin="round"/>
+    <!-- Lower water pump housing & coolant inlet -->
+    <circle cx="593.88" cy="512.56" r="22.08" fill="#ffffff" stroke="#111111" stroke-width="1.4"/>
+    <path d="M 614.12 516.24 L 643.56 516.24 L 643.56 505.2 L 614.12 505.2" fill="#ffffff" stroke="#111111" stroke-width="1.4"/>
+    <polyline points="674.84,239.32 885,228 1148,228" fill="none" stroke="#444444" stroke-width="0.9"/>
+    <polygon points="674.84,239.32 681.18,236.17 681.48,241.77" fill="#444444"/>
+    <text x="1148" y="220" text-anchor="end" font-size="12" font-weight="700" fill="#111111">COOLANT OUTLET &amp; WATER JACKET</text>
+    <polyline points="643.56,510.72 885,638 1148,638" fill="none" stroke="#444444" stroke-width="0.9"/>
+    <polygon points="643.56,510.72 650.62,511.27 648.00,516.23" fill="#444444"/>
+    <text x="1148" y="630" text-anchor="end" font-size="12" font-weight="700" fill="#111111">LOWER WATER PUMP / INLET</text>
+  
+  </g>
+
+  <!-- Crankshaft Datum & 15-deg Cylinder Centerline Axes (0.8px #C62828 dash-dot) -->
+  <g id="datum-axes">
+    <!-- Crankshaft Horizontal Axis -->
+    <line x1="288" y1="496" x2="840" y2="496" stroke="#C62828" stroke-width="0.8" stroke-dasharray="10 3 2 3"/>
+    <!-- Crankshaft Vertical Axis (starts at yDimTopX so it never cuts overall length text) -->
+    <line x1="535" y1="110" x2="535" y2="648" stroke="#C62828" stroke-width="0.8" stroke-dasharray="10 3 2 3"/>
+    <!-- Cylinder 15 deg Axis -->
+    <line x1="535" y1="496" x2="622.63" y2="168.98" stroke="#C62828" stroke-width="0.8" stroke-dasharray="10 3 2 3"/>
+    <!-- Datum Crosshair Marker + Clean Halo Label -->
+    <circle cx="535" cy="496" r="5" fill="#ffffff" stroke="#C62828" stroke-width="1.2"/>
+    <path d="M 535 496 L 540 496 A 5 5 0 0 1 535 501 Z" fill="#C62828"/>
+    <rect x="449" y="507" width="78" height="16" rx="2" fill="#ffffff" opacity="0.96"/>
+    <text x="524" y="519" text-anchor="end" font-size="11" font-weight="700" fill="#C62828" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">DATUM (0, 0)</text>
+  </g>
+
+  <!-- Four Suspension Mounting Holes -->
+  <g id="mounting-holes">
+    <circle cx="622.4" cy="466.56" r="11.04" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+    <circle cx="622.4" cy="466.56" r="4.14" fill="#f4f6f8" stroke="#111111" stroke-width="1.8"/>
+    <line x1="606.36" y1="466.56" x2="638.44" y2="466.56" stroke="#C62828" stroke-width="0.8" stroke-dasharray="10 3 2 3"/>
+    <line x1="622.4" y1="450.52" x2="622.4" y2="482.60" stroke="#C62828" stroke-width="0.8" stroke-dasharray="10 3 2 3"/>
+    <circle cx="596.18" cy="551.2" r="11.04" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+    <circle cx="596.18" cy="551.2" r="4.14" fill="#f4f6f8" stroke="#111111" stroke-width="1.8"/>
+    <line x1="580.14" y1="551.2" x2="612.22" y2="551.2" stroke="#C62828" stroke-width="0.8" stroke-dasharray="10 3 2 3"/>
+    <line x1="596.18" y1="535.16" x2="596.18" y2="567.24" stroke="#C62828" stroke-width="0.8" stroke-dasharray="10 3 2 3"/>
+    <circle cx="391.02" cy="431.6" r="12.88" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+    <circle cx="391.02" cy="431.6" r="5.06" fill="#f4f6f8" stroke="#111111" stroke-width="1.8"/>
+    <line x1="373.14" y1="431.6" x2="408.90" y2="431.6" stroke="#C62828" stroke-width="0.8" stroke-dasharray="10 3 2 3"/>
+    <line x1="391.02" y1="413.72" x2="391.02" y2="449.48" stroke="#C62828" stroke-width="0.8" stroke-dasharray="10 3 2 3"/>
+    <circle cx="376.76" cy="580.64" r="12.88" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+    <circle cx="376.76" cy="580.64" r="5.06" fill="#f4f6f8" stroke="#111111" stroke-width="1.8"/>
+    <line x1="358.88" y1="580.64" x2="394.64" y2="580.64" stroke="#C62828" stroke-width="0.8" stroke-dasharray="10 3 2 3"/>
+    <line x1="376.76" y1="562.76" x2="376.76" y2="598.52" stroke="#C62828" stroke-width="0.8" stroke-dasharray="10 3 2 3"/>
+  </g>
+
+  <!-- Dimension Lines, Extension Lines & Solid Arrowheads (0.9px #444444) -->
+  <g id="dimensions">
+    <!-- Overall Length (Topmost track) -->
+    <line x1="364.80" y1="424.24" x2="364.80" y2="78.00" stroke="#444444" stroke-width="0.9"/>
+    <line x1="674.84" y1="508.88" x2="674.84" y2="78.00" stroke="#444444" stroke-width="0.9"/>
+    <line x1="364.80" y1="84.00" x2="674.84" y2="84.00" stroke="#444444" stroke-width="0.9"/>
+    <polygon points="364.80,84.00 371.80,81.00 371.80,87.00" fill="#444444"/>
+    <polygon points="674.84,84.00 667.84,87.00 667.84,81.00" fill="#444444"/>
+    <text x="519.82" y="77.00" text-anchor="middle" font-size="14" font-weight="600" fill="#111111">337</text>
+
+    <!-- Top X Coordinates from Crankshaft Datum -->
+    <line x1="391.02" y1="431.60" x2="391.02" y2="110.00" stroke="#444444" stroke-width="0.9"/>
+    <line x1="535.00" y1="496.00" x2="535.00" y2="110.00" stroke="#444444" stroke-width="0.9"/>
+    <line x1="391.02" y1="116.00" x2="535.00" y2="116.00" stroke="#444444" stroke-width="0.9"/>
+    <polygon points="391.02,116.00 398.02,113.00 398.02,119.00" fill="#444444"/>
+    <polygon points="535.00,116.00 528.00,119.00 528.00,113.00" fill="#444444"/>
+    <text x="463.01" y="109.00" text-anchor="middle" font-size="14" font-weight="600" fill="#111111">156.5</text>
+    <line x1="535.00" y1="496.00" x2="535.00" y2="110.00" stroke="#444444" stroke-width="0.9"/>
+    <line x1="622.40" y1="466.56" x2="622.40" y2="110.00" stroke="#444444" stroke-width="0.9"/>
+    <line x1="535.00" y1="116.00" x2="622.40" y2="116.00" stroke="#444444" stroke-width="0.9"/>
+    <polygon points="535.00,116.00 542.00,113.00 542.00,119.00" fill="#444444"/>
+    <polygon points="622.40,116.00 615.40,119.00 615.40,113.00" fill="#444444"/>
+    <text x="578.70" y="109.00" text-anchor="middle" font-size="14" font-weight="600" fill="#111111">95</text>
+
+    <!-- 15 deg Cylinder Tilt Angle Arc above Valve Cover -->
+    <path d="M 535 170 A 326 326 0 0 1 619.38 181.11" fill="none" stroke="#444444" stroke-width="0.9"/>
+    <polygon points="535.00,170.00 541.00,167.50 541.00,172.50" fill="#444444"/>
+    <polygon points="619.38,181.11 612.95,182.08 614.16,177.23" fill="#444444"/>
+    <text x="581.00" y="164.00" text-anchor="middle" font-size="14" font-weight="700" fill="#111111">15°</text>
+
+    <!-- Bottom X Coordinates from Crankshaft Datum -->
+    <line x1="376.76" y1="580.64" x2="376.76" y2="646.00" stroke="#444444" stroke-width="0.9"/>
+    <line x1="535.00" y1="496.00" x2="535.00" y2="646.00" stroke="#444444" stroke-width="0.9"/>
+    <line x1="376.76" y1="640.00" x2="535.00" y2="640.00" stroke="#444444" stroke-width="0.9"/>
+    <polygon points="376.76,640.00 383.76,637.00 383.76,643.00" fill="#444444"/>
+    <polygon points="535.00,640.00 528.00,643.00 528.00,637.00" fill="#444444"/>
+    <text x="455.88" y="633.00" text-anchor="middle" font-size="14" font-weight="600" fill="#111111">172</text>
+    <line x1="535.00" y1="496.00" x2="535.00" y2="646.00" stroke="#444444" stroke-width="0.9"/>
+    <line x1="596.18" y1="551.20" x2="596.18" y2="646.00" stroke="#444444" stroke-width="0.9"/>
+    <line x1="535.00" y1="640.00" x2="596.18" y2="640.00" stroke="#444444" stroke-width="0.9"/>
+    <polygon points="535.00,640.00 542.00,637.00 542.00,643.00" fill="#444444"/>
+    <polygon points="596.18,640.00 589.18,643.00 589.18,637.00" fill="#444444"/>
+    <text x="565.59" y="633.00" text-anchor="middle" font-size="14" font-weight="600" fill="#111111">66.5</text>
+
+    <!-- Left Y Coordinates (Rear Holes) -->
+    <line x1="391.02" y1="431.60" x2="290.00" y2="431.60" stroke="#444444" stroke-width="0.9"/>
+    <line x1="535.00" y1="496.00" x2="290.00" y2="496.00" stroke="#444444" stroke-width="0.9"/>
+    <line x1="296.00" y1="431.60" x2="296.00" y2="496.00" stroke="#444444" stroke-width="0.9"/>
+    <polygon points="296.00,431.60 299.00,438.60 293.00,438.60" fill="#444444"/>
+    <polygon points="296.00,496.00 293.00,489.00 299.00,489.00" fill="#444444"/>
+    <text x="287.00" y="468.80" text-anchor="end" font-size="14" font-weight="600" fill="#111111">70</text>
+    <line x1="535.00" y1="496.00" x2="290.00" y2="496.00" stroke="#444444" stroke-width="0.9"/>
+    <line x1="376.76" y1="580.64" x2="290.00" y2="580.64" stroke="#444444" stroke-width="0.9"/>
+    <line x1="296.00" y1="496.00" x2="296.00" y2="580.64" stroke="#444444" stroke-width="0.9"/>
+    <polygon points="296.00,496.00 299.00,503.00 293.00,503.00" fill="#444444"/>
+    <polygon points="296.00,580.64 293.00,573.64 299.00,573.64" fill="#444444"/>
+    <text x="287.00" y="543.32" text-anchor="end" font-size="14" font-weight="600" fill="#111111">92</text>
+
+    <!-- Right Y Coordinates (Front Holes) -->
+    <line x1="622.40" y1="466.56" x2="746.00" y2="466.56" stroke="#444444" stroke-width="0.9"/>
+    <line x1="535.00" y1="496.00" x2="746.00" y2="496.00" stroke="#444444" stroke-width="0.9"/>
+    <line x1="740.00" y1="466.56" x2="740.00" y2="496.00" stroke="#444444" stroke-width="0.9"/>
+    <polygon points="740.00,466.56 743.00,473.56 737.00,473.56" fill="#444444"/>
+    <polygon points="740.00,496.00 737.00,489.00 743.00,489.00" fill="#444444"/>
+    <text x="749.00" y="486.28" text-anchor="start" font-size="14" font-weight="600" fill="#111111">32</text>
+    <line x1="535.00" y1="496.00" x2="746.00" y2="496.00" stroke="#444444" stroke-width="0.9"/>
+    <line x1="596.18" y1="551.20" x2="746.00" y2="551.20" stroke="#444444" stroke-width="0.9"/>
+    <line x1="740.00" y1="496.00" x2="740.00" y2="551.20" stroke="#444444" stroke-width="0.9"/>
+    <polygon points="740.00,496.00 743.00,503.00 737.00,503.00" fill="#444444"/>
+    <polygon points="740.00,551.20 737.00,544.20 743.00,544.20" fill="#444444"/>
+    <text x="749.00" y="528.60" text-anchor="start" font-size="14" font-weight="600" fill="#111111">60</text>
+
+    <!-- Overall Height (Outer Right Track) -->
+    <line x1="638.04" y1="197.92" x2="834.00" y2="197.92" stroke="#444444" stroke-width="0.9"/>
+    <line x1="558.92" y1="608.24" x2="834.00" y2="608.24" stroke="#444444" stroke-width="0.9"/>
+    <line x1="828.00" y1="197.92" x2="828.00" y2="608.24" stroke="#444444" stroke-width="0.9"/>
+    <polygon points="828.00,197.92 831.00,204.92 825.00,204.92" fill="#444444"/>
+    <polygon points="828.00,608.24 825.00,601.24 831.00,601.24" fill="#444444"/>
+    <text x="837.00" y="323.00" text-anchor="start" font-size="14" font-weight="600" fill="#111111">446</text>
+
+    <!-- Rear Hole Callout Leader (2 x phi 11 mm) -->
+    <polyline points="381.02,431.6 198,370 52,370" fill="none" stroke="#444444" stroke-width="0.9"/>
+    <polyline points="366.76,580.64 198,592 52,592" fill="none" stroke="#444444" stroke-width="0.9"/>
+    <polygon points="381.02,431.60 373.97,432.18 375.75,426.87" fill="#444444"/>
+    <polygon points="366.76,580.64 360.46,583.87 360.09,578.28" fill="#444444"/>
+    <text x="52" y="362" font-size="13" font-weight="700" fill="#111111">2 × φ11 mm (REAR UPPER)</text>
+    <text x="52" y="584" font-size="13" font-weight="700" fill="#111111">2 × φ11 mm (REAR LOWER)</text>
+
+    <!-- Front Hole Callout Leader (2 x phi 9 mm) -->
+    <polyline points="632.40,466.56 885,392 1148,392" fill="none" stroke="#444444" stroke-width="0.9"/>
+    <polyline points="606.18,551.2 885,574 1148,574" fill="none" stroke="#444444" stroke-width="0.9"/>
+    <polygon points="632.40,466.56 637.84,462.03 639.43,467.41" fill="#444444"/>
+    <polygon points="606.18,551.20 612.89,548.94 612.43,554.52" fill="#444444"/>
+    <text x="1148" y="384" text-anchor="end" font-size="13" font-weight="700" fill="#111111">2 × φ9 mm (FRONT UPPER)</text>
+    <text x="1148" y="566" text-anchor="end" font-size="13" font-weight="700" fill="#111111">2 × φ9 mm (FRONT LOWER)</text>
+  </g>
+
+  <!-- Standard Engineering Title Block (Bottom-Right) -->
+  <g id="title-block">
+    <rect x="650" y="694" width="532" height="138" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+    <line x1="650" y1="732" x2="1182" y2="732" stroke="#111111" stroke-width="1"/>
+    <line x1="1040" y1="694" x2="1040" y2="732" stroke="#111111" stroke-width="1"/>
+    <line x1="650" y1="766" x2="1182" y2="766" stroke="#111111" stroke-width="1"/>
+    <line x1="650" y1="798" x2="1182" y2="798" stroke="#111111" stroke-width="1"/>
+
+    <text x="664" y="719" font-size="16" font-weight="700" letter-spacing="0.5" fill="#111111">CHIXIANG MOTOR</text>
+    <text x="1111" y="718" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111111">UNIT: mm</text>
+
+    <text x="664" y="754" font-size="13.5" font-weight="700" fill="#111111">HW / CG WATER-COOLED ENGINE SERIES (150–350 CC)</text>
+    <text x="664" y="787" font-size="12" font-weight="600" fill="#444444">STANDARD CHINA CG MOUNTING FOOTPRINT</text>
+    <text x="664" y="819" font-size="11" fill="#444444">Reference mounting coordinates from crankshaft datum. Confirm final tolerances on formal PI.</text>
+  </g>
+</svg>

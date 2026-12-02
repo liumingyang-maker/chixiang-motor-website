@@ -60,7 +60,7 @@ test('published flagship pages have clean URLs, local images, no empty cells, no
     assert.ok(product, `${rel}: Product JSON-LD required`);
     assert.ok(Array.isArray(product.additionalProperty) && product.additionalProperty.length >= 10, `${rel}: PropertyValue specs required`);
     assert.equal(product.offers, undefined, `${rel}: Product must not publish Offer/price`);
-    assert.ok(faq && Array.isArray(faq.mainEntity) && faq.mainEntity.length === 5, `${rel}: 5 FAQPage entries required`);
+    assert.ok(faq && Array.isArray(faq.mainEntity) && faq.mainEntity.length === 7, `${rel}: 7 FAQPage entries required (5 core + 2 frame fitment)`);
     assert.ok(entityGraph, `${rel}: ItemPage entity graph required`);
 
     assert.ok(sitemap.includes(`<loc>${canonical}</loc>`), `sitemap.xml missing ${canonical}`);
