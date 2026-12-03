@@ -17,7 +17,13 @@ const VERIFICATION_ASSETS = new Map([
 const LEGACY_PATHS = new Map([
   ['/ru/uzbekistan/', '/ru/central-asia/'],
   ['/ru/dvigateli-dlya-uzbekistana.html', '/ru/central-asia/'],
-  ['/ru/dvigatel-140/', '/ru/russia/#horizontal-engines']
+  ['/ru/dvigatel-140/', '/ru/russia/#horizontal-engines'],
+  ...['en', 'fr', 'es', 'pt', 'ru', 'ar'].flatMap((lang) => [
+    [`/${lang}/bajaj-tvs-engines-parts/tvs-hlx-150-complete-engine`, `/${lang}/tvs-engine-parts#hub-tvs-hlx-150-125`],
+    [`/${lang}/bajaj-tvs-engines-parts/tvs-hlx-150-complete-engine.html`, `/${lang}/tvs-engine-parts#hub-tvs-hlx-150-125`],
+    [`/${lang}/bajaj-tvs-engines-parts/tvs-king-200-complete-engine`, `/${lang}/tvs-engine-parts#hub-tvs-king-200`],
+    [`/${lang}/bajaj-tvs-engines-parts/tvs-king-200-complete-engine.html`, `/${lang}/tvs-engine-parts#hub-tvs-king-200`]
+  ])
 ]);
 
 /* P1-SERIES-301 START */

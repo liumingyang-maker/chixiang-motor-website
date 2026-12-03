@@ -111,12 +111,12 @@
       "brand": "bajaj",
       "supply_scope": "engines-and-parts",
       "detail_product_id": "bajaj-boxer-ct100-bm100-complete-engine",
-      "model_name_en": "Bajaj Boxer CT100 / Boxer BM100",
-      "model_name_zh": "Bajaj Boxer CT100 / Boxer BM100 商用两轮平台",
-      "displacement_cc": "99.27 cc (53.0 × 45.0 mm) / 102 cc (47.0 × 58.8 mm) opt.",
+      "model_name_en": "Bajaj Boxer CT100 / Boxer BM100 (Complete Engine + Full Line Parts)",
+      "model_name_zh": "Bajaj Boxer CT100 / Boxer BM100（整机总成 + 全系配件双供应）",
+      "displacement_cc": "99.27 cc (53.0 × 45.0 mm) OEM ref. / 102 cc (47.0 × 58.8 mm) opt.",
       "engine_code": "CT100 / BM100 OHC (DU10 / DD10 / PF Ref.)",
-      "summary_en": "Built to Indian OEM 4-stroke air-cooled SOHC architecture (99.27 cc classic spec: 6.03 kW / 8.2 PS @ 7,500 rpm, 8.05 N·m @ 4,500 rpm, 9.5:1 compression, 4-speed constant mesh, 1.0 L oil capacity, 428-14T sprocket). Available both as complete replacement engines and as core overhaul castings/kits, consolidated in mixed containers with Chinese CG/CB engines. Built to OEM-equivalent displacement, bore × stroke, and mounting dimensions.",
-      "summary_zh": "严格对标印度原厂四冲程风冷顶置凸轮轴（OHC）平台规格（经典 99.27 cc 版：53.0×45.0 mm，6.03 kW / 8.2 PS @ 7,500 rpm，8.05 N·m @ 4,500 rpm，压缩比 9.5:1，国际 4 挡常啮合，脚启动，机油容量 1.0 L，428-14T 输出链轮；另可按单确认 102 cc 长行程 47.0×58.8 mm 版）。支持整机总成及重点核心件出口，并可与中国 CG/CB 整机同柜混装发运。 按原厂同等排量、缸径×行程及车架安装尺寸制造。",
+      "summary_en": "Dual-supply complete engine assemblies (CX-BJ-CT100-ENG) plus full-line aftermarket spare parts for wholesale container export (MOQ 50 units mixed loading). OEM Reference Benchmark: 99.27 cc classic SOHC 4-stroke air-cooled spec (53.0 × 45.0 mm, 6.03 kW / 8.2 PS @ 7,500 rpm, 8.05 N·m @ 4,500 rpm, 9.5:1, 4-speed constant mesh, 1.0 L oil capacity, 428-14T sprocket). Chixiang Delivery Spec: complete engines undergo 100% hot/cold bench testing, with mounting points, starter/harness configuration, and core spare parts verified per order BOM / PI.",
+      "summary_zh": "支持整机总成（CX-BJ-CT100-ENG）与配套全系售后配件双供应批量出口（50 台起支持跨平台混柜）。原厂参考参数（OEM Reference Benchmark）：99.27 cc 经典四冲程风冷 SOHC（53.0×45.0 mm，6.03 kW / 8.2 PS @ 7,500 rpm，8.05 N·m @ 4,500 rpm，9.5:1，国际 4 挡，1.0 L 机油，428-14T 链轮；102 cc 长行程 47.0×58.8 mm 可按单核对）。驰翔交付规格（Chixiang Delivery Spec）：出厂 100% 冷热台架全检，安装孔位、线束及随附配件清单按订单 BOM / PI 逐项确认。",
       "core_parts": [
         {
           "part_name_en": "Complete Replacement Engine Assembly (Kick Start, 4-Speed)",
@@ -190,7 +190,7 @@
       "model_name_zh": "Bajaj Boxer BM150 商用两轮主力（非洲 Boda-Boda / 拉美）",
       "displacement_cc": "144.8 cc (56.0 × 58.8 mm)",
       "engine_code": "BM150 SOHC (36PF / JA Ref.)",
-      "summary_en": "Flagship commercial utility platform across Nigeria, Kenya, Uganda, Tanzania, and Latin America: 144.8 cc single-cylinder air-cooled SOHC 2-valve engine (56.0 × 58.8 mm, 9.5:1 compression), 4-speed / 5-speed international mesh transmission, kick & electric start, single or DTS-i twin-spark variants. Available as complete replacement engines and high-turnover castings/kits for mixed container loading. Built to OEM-equivalent displacement, bore × stroke, and mounting dimensions.",
+      "summary_en": "Flagship commercial utility platform across Nigeria, Kenya, Uganda, Tanzania, and Latin America (complete engine assemblies CX-BJ-BM150-ENG + high-turnover aftermarket spare parts). OEM Reference Benchmark: 144.8 cc single-cylinder air-cooled SOHC 2-valve platform (56.0 × 58.8 mm, 9.5:1 compression), 4-speed / 5-speed international mesh, single or DTS-i twin-spark variants. Chixiang Delivery Spec: CNC ADC12 crankcases/covers, 100% bench-tested replacement engine assemblies, and matched harness/gearbox configurations confirmed per order BOM / PI.",
       "summary_zh": "非洲摩的（尼日利亚、肯尼亚、乌干达、坦桑尼亚）及拉美市场绝对主力车型：144.8 cc 单缸风冷 SOHC 两气门（缸径×行程 56.0×58.8 mm，压缩比 9.5:1），4挡/5挡国际循环挡，脚启动+电启动，支持单火花塞/双火花塞版本核对。可提供整机总成及高频核心铸件/套件同柜混装出口。 按原厂同等排量、缸径×行程及车架安装尺寸制造。",
       "core_parts": [
         {
@@ -285,7 +285,7 @@
       "model_name_zh": "Bajaj RE 4S / RE Compact 三轮客货运主力（198.88 cc 4F+1R）",
       "displacement_cc": "198.88 cc (63.5 × 62.8 mm)",
       "engine_code": "RE 4S / 200 DTS-i (4F+1R Reverse)",
-      "summary_en": "Global three-wheeler tuk-tuk benchmark across Egypt, Nigeria, Peru, Colombia, Bangladesh, and Southeast Asia: rear-mounted 198.88 cc single-cylinder forced air-cooled DTS-i engine (63.5 × 62.8 mm, 9.7:1, ~7.6 kW @ 5,000 rpm, 14.5–17.0 N·m @ 3,500 rpm) with integrated 4-forward + 1-reverse gearbox. Specializes in heavy-duty reverse-chamber crankcases, reverse gear clusters, and complete assemblies. Built to OEM-equivalent displacement, bore × stroke, and mounting dimensions.",
+      "summary_en": "Commercial 3-wheeler platform across Egypt, Nigeria, Peru, Colombia, Bangladesh, and Southeast Asia (complete engine assemblies CX-BJ-RE200-ENG + 4F+1R spare parts). OEM Reference Benchmark: 198.88 cc single-cylinder forced air-cooled DTS-i (63.5 × 62.8 mm, 9.7:1, ~7.6 kW @ 5,000 rpm, 14.5–17.0 N·m @ 3,500 rpm, 4F+1R reverse gearbox). Chixiang Delivery Spec: forced air-cooled replacement assemblies, reverse-chamber crankcases, reverse gear clusters, and petrol/CNG-LPG kits verified by 100% hot/cold bench test and order BOM / PI.",
       "summary_zh": "全球出货量领先的三轮 Tuk-Tuk 主力（埃及、尼日利亚、秘鲁、哥伦比亚、孟加拉及东南亚）：后置单缸 198.88 cc 强制风冷（带风扇导风罩），DTS-i 双火花塞点火，4 前进挡 + 1 倒挡一体化齿轮箱（高扭矩低速调校：7.6 kW @ 5,000 rpm，14.5–17.0 N·m @ 3,500 rpm）。重点供货高壁垒带倒挡齿轮室箱体、倒挡齿轮组及整机总成。 按原厂同等排量、缸径×行程及车架安装尺寸制造。",
       "core_parts": [
         {
@@ -354,24 +354,24 @@
     {
       "id": "tvs-hlx-150-125",
       "brand": "tvs",
-      "supply_scope": "engines-and-parts",
-      "detail_product_id": "tvs-hlx-150-complete-engine",
-      "model_name_en": "TVS HLX 150 (Complete Engine & Spares) / HLX 125 (Parts Only)",
-      "model_name_zh": "TVS HLX 150（整机及配件）/ HLX 125（仅配件）商用两轮主力",
-      "displacement_cc": "HLX 150: 147.49 cc (57.0 × 57.8 mm, OEM ref.) · HLX 125 parts: 124.53 cc",
-      "engine_code": "HLX 150 (5G/4G Complete & Parts) · HLX 125 (Parts Only)",
-      "summary_en": "Fast-growing commercial commuter & boda-boda platform in East Africa, West Africa, and Latin America: complete aftermarket replacement engine CX-TVS-HLX150-ENG targets the HLX 150 platform (OEM reference benchmark: 147.49 cc, 57.0 × 57.8 mm, 8.9 kW / 11.93 HP @ 7,500 rpm, 12.3 N·m @ 5,000 rpm, 9.7:1, 4-speed or 5-speed wet multi-plate clutch). TVS HLX 125 (124.53 cc, 4-speed) is supplied as aftermarket spare parts only (no complete HLX 125 engine SKU currently listed). Built to OEM-equivalent dimensional fitment; final supplied unit specs are verified per pre-shipment bench inspection and PI.",
-      "summary_zh": "东非、西非及拉美主力商用两轮平台：整机 SKU CX-TVS-HLX150-ENG 专项适配 HLX 150 平台（原厂适配参考数据：147.49 cc，57.0×57.8 mm，8.9 kW / 11.93 HP @ 7,500 rpm，12.3 N·m @ 5,000 rpm，4/5 挡湿式多片离合器）；TVS HLX 125（124.53 cc，4 挡）目前仅供应售后配件，暂不挂牌整机总成。实际交付参数以出厂检测与 PI 确认为准。",
+      "supply_scope": "parts-only",
+      "detail_product_id": "",
+      "model_name_en": "TVS HLX 150 / HLX 125 (Aftermarket Spare Parts Only)",
+      "model_name_zh": "TVS HLX 150 / HLX 125（仅供应售后替换配件，不供应整机）",
+      "displacement_cc": "HLX 150 OEM ref.: 147.49 cc (57.0 × 57.8 mm) · HLX 125 OEM ref.: 124.53 cc · Spare Parts Only",
+      "engine_code": "HLX 150 (5G/4G) / HLX 125 — Aftermarket Spare Parts Only",
+      "summary_en": "Aftermarket Spare Parts Only (complete TVS engine assemblies are NOT supplied): CHIXIANG MOTOR supplies CNC crankcases, covers, forged crankshafts, cylinder/piston kits, cylinder heads, gearshift/clutch parts, and overhaul gasket kits for East/West Africa & Latam HLX fleets. OEM Reference Benchmark: HLX 150 (147.49 cc, 57.0 × 57.8 mm, 8.9 kW @ 7,500 rpm, 12.3 N·m @ 5,000 rpm) & HLX 125 (124.53 cc, 4-speed). Chixiang Delivery Spec: ADC12 die-cast crankcases, matched bore/stroke wear components, and multi-SKU overhaul kits consolidated in mixed containers (MOQ & packing confirmed per PI).",
+      "summary_zh": "仅供应售后替换配件（Aftermarket Spare Parts Only，不供应 TVS 整机总成）：面向东非、西非及拉美 HLX 车队稳定出口左右中箱体、边盖、长行程曲轴、缸头套缸、换挡机构及大修密封包。原厂参考参数（OEM Reference Benchmark）：HLX 150（147.49 cc / 57.0×57.8 mm / 8.9 kW）与 HLX 125（124.53 cc / 4 挡）；驰翔交付规格（Chixiang Delivery Spec）：ADC12 压铸箱体、尺寸匹配耐磨件与大修密封套装，支持与 CG/CB 整机同柜混装出口（按 BOM / PI 确认）。",
       "core_parts": [
         {
-          "part_name_en": "Complete Replacement Engine Assembly — TVS HLX 150 Only",
-          "part_name_zh": "TVS HLX 150 专用整机总成（147.49 cc 参考平台）",
-          "category": "complete-engines",
-          "chixiang_pn": "CX-TVS-HLX150-ENG",
-          "oem_ref": "OEM-Spec Equivalent (HLX 150)",
-          "material_spec": "HLX 150 (147.49 cc ref. · 57.0 × 57.8 mm) · 4/5-Speed · Export ready",
-          "notes_en": "Supplied strictly for TVS HLX 150 (specify 4G vs 5G HLX 150X gearbox). TVS HLX 125 (124.53 cc) is aftermarket spare parts only.",
-          "notes_zh": "仅对应 TVS HLX 150 整机替换（确认 4 挡或 5 挡 HLX 150X）；HLX 125 仅供应售后配件。"
+          "part_name_en": "Cylinder Block & Piston Kit (57.0 mm / HLX 150 & HLX 125 Specs)",
+          "part_name_zh": "套缸活塞组件（HLX 150 / HLX 125 配件专用）",
+          "category": "cylinder-head-kits",
+          "chixiang_pn": "CX-TVS-HLX-CY",
+          "oem_ref": "OEM-Spec Equivalent (HLX 150 / 125)",
+          "material_spec": "Chixiang Delivery Spec: Precision-bored cast liner + piston/rings · OEM ref.: 147.49 cc (57.0 × 57.8 mm) / 124.53 cc",
+          "notes_en": "Aftermarket spare parts only (no complete TVS engines supplied). Confirm HLX 125 vs 4G/5G HLX 150 bore before ordering.",
+          "notes_zh": "仅供应售后配件（不供整机）；订购前请核对 HLX 125 与 4G/5G HLX 150 缸径规格。"
         },
         {
           "part_name_en": "Left & Right Middle Crankcases (HLX 150 / 125)",
@@ -429,24 +429,24 @@
     {
       "id": "tvs-king-200",
       "brand": "tvs",
-      "supply_scope": "engines-and-parts",
-      "detail_product_id": "tvs-king-200-complete-engine",
-      "model_name_en": "TVS King Deluxe / GS 200 (3-Wheeler)",
-      "model_name_zh": "TVS King Deluxe / GS 200 三轮车主力（东非/秘鲁/中美洲）",
-      "displacement_cc": "199.26 cc (62.0 × 66.0 mm)",
-      "engine_code": "TVS King 200 Duralife (4F+1R)",
-      "summary_en": "Major commercial 3-wheeler platform in East Africa, Peru, and Central America: 199.26 cc single-cylinder 4-stroke forced air-cooled (water-cooled variants on newer editions) Duralife engine (62.0 × 66.0 mm, 9.6:1 compression, 6.7–7.5 kW @ 4,750–5,500 rpm, 13.0–15.5 N·m @ 3,000–3,250 rpm, fork-and-cam 4F+1R reverse gearbox, integrated fine oil filter gallery). Available as complete engines and core parts. Built to OEM-equivalent displacement, bore × stroke, and mounting dimensions.",
-      "summary_zh": "东非、秘鲁及中美洲主力三轮车平台：单缸四冲程强制风冷（部分新款水冷可选）Duralife 架构，排量 199.26 cc（缸径×行程 62.0×66.0 mm，压缩比 9.6:1，最大扭矩 13.0–15.5 N·m @ 3,000–3,250 rpm），集成 4 前进挡 + 1 倒挡机构与机油精滤油道。提供三轮整机总成、压铸箱体侧盖及全车大修包。 按原厂同等排量、缸径×行程及车架安装尺寸制造。",
+      "supply_scope": "parts-only",
+      "detail_product_id": "",
+      "model_name_en": "TVS King Deluxe / GS 200 (3-Wheeler — Aftermarket Spare Parts Only)",
+      "model_name_zh": "TVS King Deluxe / GS 200 三轮车（仅供应售后替换配件，不供应整机）",
+      "displacement_cc": "199.26 cc OEM ref. (62.0 × 66.0 mm) · Spare Parts Only",
+      "engine_code": "TVS King 200 Duralife (4F+1R) — Spare Parts Only",
+      "summary_en": "Aftermarket Spare Parts Only (complete TVS King engine assemblies are NOT supplied): CHIXIANG MOTOR supplies die-cast crankcases & side covers, heavy-duty clutches, 4F+1R reverse transmission gears, 66.0 mm crankshafts/rockers, cylinder kits, and overhaul gasket kits for East Africa, Peru & Central America fleets. OEM Reference Benchmark: 199.26 cc Duralife 4-stroke (62.0 × 66.0 mm, 9.6:1, 6.7–7.5 kW, 13.0–15.5 N·m, 4F+1R reverse). Chixiang Delivery Spec: CNC ADC12 crankcases with fine oil filter gallery machining and wear kits per order BOM / PI.",
+      "summary_zh": "仅供应售后替换配件（Aftermarket Spare Parts Only，不供应 TVS 整机总成）：面向东非、秘鲁及中美洲三轮车队稳定提供压铸箱体与侧盖（带机油精滤油道）、重载离合器、4F+1R 倒挡齿轮组、66.0 mm 长行程曲轴/摇臂、套缸及全车大修包。原厂参考参数（OEM Reference Benchmark）：199.26 cc（62.0×66.0 mm / 9.6:1 / 4F+1R）；驰翔交付规格（Chixiang Delivery Spec）：ADC12 精加工箱体及大修配件包按 BOM / PI 确认供货。",
       "core_parts": [
         {
-          "part_name_en": "Complete Replacement Engine Assembly (199.26 cc, 4F+1R Reverse)",
-          "part_name_zh": "TVS King Deluxe / GS 200 整机总成（4F+1R 倒挡）",
-          "category": "complete-engines",
-          "chixiang_pn": "CX-TVS-KING200-ENG",
+          "part_name_en": "Cylinder Kit & Head Assembly (62.0 mm · 199.26 cc Ref.)",
+          "part_name_zh": "套缸与缸头组件（62.0 mm · TVS King 配件专用）",
+          "category": "cylinder-head-kits",
+          "chixiang_pn": "CX-TVS-KING200-CY",
           "oem_ref": "OEM-Spec Equivalent",
-          "material_spec": "199.26 cc (62.0 × 66.0 mm) · Fine Oil Filter Gallery · 4F+1R",
-          "notes_en": "Confirm carburetor vs FI variant and forced air-cooled vs water-cooled edition.",
-          "notes_zh": "订购前请确认化油器/电喷及强制风冷/水冷版本。"
+          "material_spec": "Chixiang Delivery Spec: Matched 62.0 mm cylinder barrel, piston, rings & head castings · OEM ref.: 199.26 cc Duralife",
+          "notes_en": "Aftermarket spare parts only (complete TVS King engines are not supplied). Confirm petrol vs CNG/LPG valve seat requirement.",
+          "notes_zh": "仅供应售后配件（不供整机）；订购前请确认汽油/燃气版本气门座规格。"
         },
         {
           "part_name_en": "Three-Wheeler Die-Cast Crankcases & Side Covers (w/ Oil Filter Gallery)",
@@ -983,7 +983,8 @@
       },
       "included_accessories": [],
       "related_products": [
-        "tvs-king-200-complete-engine"
+        "bajaj-boxer-bm150-complete-engine",
+        "bajaj-boxer-ct100-bm100-complete-engine"
       ],
       "public": true
     },
@@ -1063,10 +1064,8 @@
         }
       },
       "included_accessories": [],
-      "related_products": [
-        "tvs-king-200-complete-engine"
-      ],
-      "public": true
+      "related_products": [],
+      "public": false
     },
     {
       "id": "tvs-king-200-complete-engine",
@@ -1149,10 +1148,8 @@
         }
       },
       "included_accessories": [],
-      "related_products": [
-        "tvs-hlx-150-complete-engine"
-      ],
-      "public": true
+      "related_products": [],
+      "public": false
     },
     {
       "_template_note": "【整机/核心总成示例模板 · public=false 不会生成详情页或写入 sitemap】仅用于整机或独立核心总成；真实图片放 images/bajaj-tvs/ 后按 photos 格式填写，确认无误后再将 public 改为 true。",

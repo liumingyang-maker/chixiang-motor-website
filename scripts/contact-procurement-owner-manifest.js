@@ -83,6 +83,7 @@ const locales = {
     channelHeading: 'Supplemental contact channels',
     formHeading: 'Procurement inquiry form',
     formLead: 'The form is the primary inquiry route. We will review the details before discussing configuration and quotation.',
+    formFileHint: 'Have an Excel parts list, old engine nameplate photo, or installation drawings? Send files directly to sales@chixiangmotor.com or WhatsApp +86 19008225410.',
     fields: {
       name: 'Your name', company: 'Company', contact: 'Primary contact', email: 'Email (optional)',
       country: 'Destination country or market', product: 'Product interest', quantity: 'Expected quantity',
@@ -143,6 +144,7 @@ const locales = {
     channelHeading: 'Canales de contacto complementarios',
     formHeading: 'Formulario de consulta de compras',
     formLead: 'El formulario es el canal principal. Revisaremos los datos antes de tratar la configuración y la cotización.',
+    formFileHint: '¿Tiene lista de repuestos en Excel, foto de la placa del motor usado o planos? Envíelos directo a sales@chixiangmotor.com o WhatsApp +86 19008225410.',
     fields: {
       name: 'Nombre', company: 'Empresa', contact: 'Contacto principal', email: 'Email (opcional)',
       country: 'País o mercado de destino', product: 'Producto de interés', quantity: 'Cantidad estimada',
@@ -203,6 +205,7 @@ const locales = {
     channelHeading: 'Canais de contato complementares',
     formHeading: 'Formulário de consulta de compras',
     formLead: 'O formulário é o canal principal. Analisaremos os dados antes de discutir configuração e cotação.',
+    formFileHint: 'Tem planilha Excel de peças, foto da plaqueta do motor antigo ou desenhos? Envie direto para sales@chixiangmotor.com ou WhatsApp +86 19008225410.',
     fields: {
       name: 'Nome', company: 'Empresa', contact: 'Contato principal', email: 'Email (opcional)',
       country: 'País ou mercado de destino', product: 'Produto de interesse', quantity: 'Quantidade estimada',
@@ -263,6 +266,7 @@ const locales = {
     channelHeading: 'Дополнительные способы связи',
     formHeading: 'Форма запроса для закупки',
     formLead: 'Форма — основной канал запроса. Мы изучим данные до обсуждения конфигурации и предложения.',
+    formFileHint: 'Есть список запчастей в Excel, фото шильдика старого двигателя или чертёж? Пришлите файлы напрямую на sales@chixiangmotor.com или WhatsApp +86 19008225410.',
     fields: {
       name: 'Имя', company: 'Компания', contact: 'Основной контакт', email: 'Email (необязательно)',
       country: 'Страна или целевой рынок', product: 'Интересующая продукция', quantity: 'Планируемое количество',
@@ -323,6 +327,7 @@ const locales = {
     channelHeading: 'قنوات اتصال إضافية',
     formHeading: 'نموذج استفسار المشتريات',
     formLead: 'النموذج هو قناة الاستفسار الأساسية. سنراجع التفاصيل قبل مناقشة التكوين وعرض السعر.',
+    formFileHint: 'هل لديك قائمة قطع غيار بصيغة Excel أو صورة لوحة المحرك القديم أو رسومات فنية؟ أرسلها مباشرة إلى sales@chixiangmotor.com أو واتساب +86 19008225410.',
     fields: {
       name: 'الاسم', company: 'الشركة', contact: 'وسيلة الاتصال الأساسية', email: 'البريد الإلكتروني (اختياري)',
       country: 'بلد أو سوق الوجهة', product: 'المنتج المطلوب', quantity: 'الكمية المتوقعة',
@@ -384,6 +389,7 @@ const locales = {
     channelHeading: 'Canaux de contact directs',
     formHeading: 'Formulaire de demande de devis export',
     formLead: 'Le formulaire est la voie prioritaire pour chiffrer votre commande. Nous vérifions les configurations techniques avant d\'établir la facture proforma.',
+    formFileHint: 'Vous disposez d\'une liste de pièces Excel, photo de plaque moteur ou plans de montage ? Envoyez-les directement à sales@chixiangmotor.com ou WhatsApp +86 19008225410.',
     fields: {
       name: 'Votre nom', company: 'Société', contact: 'Contact principal (WhatsApp / Tél / Email)', email: 'Email (optionnel)',
       country: 'Pays & port de destination', product: 'Famille de produits', quantity: 'Quantité estimée',

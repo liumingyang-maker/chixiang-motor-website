@@ -328,6 +328,11 @@ function renderHorizontal(recordById, locale, language) {
   return `<div class="catalog-table-block" id="cx-models">
         ${table(l, [l.model, l.nominal, l.marketReference, l.cooling, l.start, l.starterPosition, l.clutch, l.gears, l.options], rows)}
       </div>
+      <div class="catalog-table-block" id="horizontal-market-fitment" style="margin-top:2rem;">
+        <h3>${escapeHtml(l.horizontalMarketFitmentHeading)}</h3>
+        ${table(l, l.horizontalMarketFitmentColumns, l.horizontalMarketFitmentRows, { rowHeaderScope: true })}
+        <p style="margin-top:0.85rem;color:var(--text-secondary);line-height:1.7;">${escapeHtml(l.horizontalMarketFitmentNote)}</p>
+      </div>
       <div class="catalog-table-block" id="horizontal-catalog-specs" style="margin-top:2rem;">
         <h3>${escapeHtml(l.horizontalCatalogHeading)}</h3>
         ${table(l, catalogColumns, catalogRows, { rowHeaderScope: true })}
@@ -511,11 +516,17 @@ function replaceProductFamilySchema(html, recordById, route) {
     }
   }
 
+  const horizontalFitmentDesc = {
+    'CX152FMH-5B': 'Honda Wave 110 replacement horizontal engine (106.7–107 mL, Ref. 1P52FMH) with dual-clutch semi-automatic or single-clutch manual options for motorcycles and light tricycles',
+    'CX152FMH-6': '107 mL Wave 110 / Cub horizontal engine (Ref. 1P52FMH) with dual-clutch semi-automatic or manual transmission for two-wheel and light utility platforms',
+    'CX152FMH-5B (130)': 'Direct bolt-on 130cc upgrade engine (123.67 mL, Ref. 1P54FMI) fitting Wave 110 / 110cc dual chassis mounts without frame cutting or welding'
+  };
+
   if (route.family === 'horizontal') {
     for (const variant of horizontalCatalogModels.slice(0, 3)) {
       productNodes.push(buildProductNode({
         name: `${variant.code} (${variant.nominal} Horizontal Engine)`,
-        description: `${variant.code} — Horizontal 10° inclined OHC 4-stroke engine (${variant.actual})`,
+        description: horizontalFitmentDesc[variant.code] || `${variant.code} — Horizontal 10° inclined OHC 4-stroke engine (${variant.actual})`,
         category: categoryName,
         pageUrl: `${pageUrl}#horizontal-catalog-specs`,
         modelNumber: variant.code,
@@ -527,8 +538,9 @@ function replaceProductFamilySchema(html, recordById, route) {
           ['Max Torque', variant.maxTorque],
           ['Compression Ratio', variant.compression],
           ['Cooling System', 'Air-cooled'],
-          ['Clutch Type', 'Automatic wet multi-plate'],
-          ['Transmission', '4-speed constant mesh'],
+          ['Clutch Type', variant.code === 'CX152FMH-5B (130)' ? 'Dual-clutch semi-automatic or single-clutch manual' : 'Dual-clutch semi-automatic / manual wet multi-plate'],
+          ['Transmission', '4-speed constant mesh (optional built-in reverse / 1+1 for tricycle)'],
+          ['Market Fitment', variant.code === 'CX152FMH-5B (130)' ? 'Direct bolt-on 130cc upgrade on Wave 110 / 110cc frame mounts (Ref. 1P54FMI)' : 'Honda Wave 110 / Thai Honda 110 / Cub & light tricycle (Ref. 1P52FMH)'],
           ['Net Weight', variant.weight],
           ['Dimensions', variant.dimensions],
           ...getProductMountingPropertyPairs('horizontal')

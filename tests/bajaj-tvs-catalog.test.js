@@ -12,7 +12,7 @@ const HUB_PAGES = [
   {
     file: 'en/bajaj-tvs-engines-parts.html',
     canonical: 'https://chixiangmotor.com/en/bajaj-tvs-engines-parts',
-    h1: 'Aftermarket Replacement Engines & OEM Cross-Reference Catalog for Bajaj & TVS',
+    h1: 'Bajaj Replacement Engines & Bajaj / TVS Aftermarket Spare Parts',
     lang: 'en'
   },
   {
@@ -129,7 +129,13 @@ test('brand pages filter from the shared catalog and link quote context', () => 
     );
     assert.ok(html.includes('data-btv-category="crankcases"'), `${page.file}: crankcases section`);
     assert.ok(html.includes('data-btv-category="engine-covers"'), `${page.file}: covers section`);
-    assert.ok(html.includes('data-btv-category="complete-engines"'), `${page.file}: engines section`);
+    if (page.brand === 'tvs' && page.lang !== 'zh') {
+      assert.ok(!html.includes('data-btv-category="complete-engines"'), `${page.file}: TVS must not render complete-engines section`);
+      assert.ok(!html.includes('tvs-hlx-150-complete-engine'), `${page.file}: TVS must not link removed HLX complete engine`);
+      assert.ok(!html.includes('tvs-king-200-complete-engine'), `${page.file}: TVS must not link removed King complete engine`);
+    } else if (page.brand !== 'tvs') {
+      assert.ok(html.includes('data-btv-category="complete-engines"'), `${page.file}: engines section`);
+    }
     assert.ok(html.includes(`id="crankcases"`), `${page.file}: crankcases anchor`);
   }
 });

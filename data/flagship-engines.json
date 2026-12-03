@@ -249,7 +249,7 @@
       "family": "HW Water Heavy-Duty Series",
       "family_url": "/en/cg-engine#hw-water-specifications",
       "model": "HW300",
-      "alias": "HW Water / Hanwei 300cc Class",
+      "alias": "174MN-2 / HW Water / Hanwei 300cc Class",
       "nominal_class": "300cc Class",
       "actual_displacement": "275.3 mL",
       "bore_stroke": "74 × 64 mm",
@@ -269,8 +269,8 @@
       "dimensions": "425 × 385 × 530 mm",
       "weight": "39 kg",
       "sku": "CX-HW300-WC",
-      "vehicle_context": "HW300 (300cc Class · 275.3 mL) Heavy-Duty Water-Cooled Cargo-Tricycle Engine",
-      "quick_verdict": "The CHIXIANG HW300 (300cc Class) delivers 275.3 mL actual displacement (74 × 64 mm) with 12.5 kW @ 6,500 rpm and 21 N·m @ 4,500 rpm in a 39 kg net in a 425 × 385 × 530 mm export carton. Equipped with a 1.5 L oil sump, 20-roller one-way starter clutch, and high-output DC magneto, it shares ~80% core parts commonality with HW250.",
+      "vehicle_context": "HW300 (174MN-2 / 300cc Class · 275.3 mL) Heavy-Duty Water-Cooled Cargo-Tricycle Engine",
+      "quick_verdict": "The CHIXIANG HW300 (factory model 174MN-2, commercial 300cc Class) delivers 275.3 mL actual displacement (74 × 64 mm) with 12.5 kW @ 6,500 rpm and 21 N·m @ 4,500 rpm in a 39 kg net in a 425 × 385 × 530 mm export carton. Equipped with a 1.5 L oil sump, 20-roller one-way starter clutch, high-output DC magneto, and a standard 5-speed forward gearbox compatible with external reverse gearboxes, it shares ~80% core parts commonality with HW250.",
       "gallery_images": [
         {
           "src": "images/hw-water-cooled/chixiang-hw300-water-cooled-cargo-tricycle-engine-front-view.webp",
@@ -435,12 +435,12 @@
       ],
       "faqs": [
         {
-          "q": "What is the actual displacement and torque of the CHIXIANG HW300?",
-          "a": "The HW300 (300cc Class) has a 74 × 64 mm bore and stroke, yielding an actual geometric displacement of 275.3 mL. It delivers 12.5 kW @ 6,500 rpm and 21 N·m @ 4,500 rpm with a 10.4 : 1 compression ratio."
+          "q": "What is the actual displacement and torque of the CHIXIANG HW300 (174MN-2)?",
+          "a": "The HW300 (factory designation 174MN-2, commercial 300cc Class) has a 74 × 64 mm bore and stroke, yielding an actual geometric displacement of 275.3 mL. It delivers 12.5 kW @ 6,500 rpm and 21 N·m @ 4,500 rpm with a 10.4 : 1 compression ratio."
         },
         {
           "q": "How does the HW300 differ from standard water-cooled CG250SB engines?",
-          "a": "HW300 is built on the heavy-duty HW Water architecture with auxiliary cylinder cooling fins, a 1.5 L crankcase oil capacity, a 20-roller one-way clutch, and a high-output DC magneto—designed for sustained heavy cargo loads and steep gradients."
+          "a": "HW300 (174MN-2) is built on the heavy-duty HW Water architecture with auxiliary cylinder cooling fins, a 1.5 L crankcase oil capacity, a 20-roller one-way clutch, and a high-output DC magneto—designed for sustained heavy cargo loads and steep gradients."
         },
         {
           "q": "Which spare parts are shared between HW250 and HW300?",
@@ -448,7 +448,7 @@
         },
         {
           "q": "Does the HW300 include a built-in reverse gear?",
-          "a": "No. The HW300 uses a standard 5-speed forward transmission without built-in reverse and is engineered to pair with external cargo-tricycle reverse gearboxes."
+          "a": "No. The HW300 (174MN-2) uses a standard 5-speed forward transmission without built-in reverse and is engineered to pair with external cargo-tricycle reverse gearboxes (optional)."
         },
         {
           "q": "Can I consolidate HW300 complete engines with HW service kits in one container?",
@@ -456,9 +456,9 @@
         }
       ],
       "seo": {
-        "title": "HW300 Water-Cooled 300cc Class Cargo-Tricycle Engine | CHIXIANG MOTOR",
-        "description": "Heavy-duty HW300 (300cc Class, 275.3 mL actual) water-cooled cargo-tricycle engine: 74 × 64 mm, 12.5 kW, 21 N·m, 1.5 L oil sump, 20-roller one-way starter clutch, ~80% HW250/HW300 parts commonality.",
-        "h1": "HW300 Water-Cooled Heavy-Duty Cargo-Tricycle Engine (300cc Class)"
+        "title": "HW300 (174MN-2 / 275.3cc) Water-Cooled 300cc Class Cargo-Tricycle Engine | CHIXIANG MOTOR",
+        "description": "Heavy-duty HW300 (factory code 174MN-2, 300cc Class, 275.3 mL actual) water-cooled cargo-tricycle engine: 74 × 64 mm, 12.5 kW, 21 N·m, 1.5 L oil sump, 20-roller one-way starter clutch, external reverse compatible.",
+        "h1": "HW300 (174MN-2 · 275.3 cc) Water-Cooled Heavy-Duty Cargo-Tricycle Engine"
       }
     },
     {

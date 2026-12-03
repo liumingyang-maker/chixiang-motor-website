@@ -110,12 +110,6 @@ const ROUTE_GROUPS = {
   },
   'bajaj-re-4s-200-complete-engine': {
     en: '/en/bajaj-tvs-engines-parts/bajaj-re-4s-200-complete-engine', fr: '/fr/bajaj-tvs-engines-parts/bajaj-re-4s-200-complete-engine', es: '/es/bajaj-tvs-engines-parts/bajaj-re-4s-200-complete-engine', pt: '/pt/bajaj-tvs-engines-parts/bajaj-re-4s-200-complete-engine', ru: '/ru/bajaj-tvs-engines-parts/bajaj-re-4s-200-complete-engine', ar: '/ar/bajaj-tvs-engines-parts/bajaj-re-4s-200-complete-engine'
-  },
-  'tvs-hlx-150-complete-engine': {
-    en: '/en/bajaj-tvs-engines-parts/tvs-hlx-150-complete-engine', fr: '/fr/bajaj-tvs-engines-parts/tvs-hlx-150-complete-engine', es: '/es/bajaj-tvs-engines-parts/tvs-hlx-150-complete-engine', pt: '/pt/bajaj-tvs-engines-parts/tvs-hlx-150-complete-engine', ru: '/ru/bajaj-tvs-engines-parts/tvs-hlx-150-complete-engine', ar: '/ar/bajaj-tvs-engines-parts/tvs-hlx-150-complete-engine'
-  },
-  'tvs-king-200-complete-engine': {
-    en: '/en/bajaj-tvs-engines-parts/tvs-king-200-complete-engine', fr: '/fr/bajaj-tvs-engines-parts/tvs-king-200-complete-engine', es: '/es/bajaj-tvs-engines-parts/tvs-king-200-complete-engine', pt: '/pt/bajaj-tvs-engines-parts/tvs-king-200-complete-engine', ru: '/ru/bajaj-tvs-engines-parts/tvs-king-200-complete-engine', ar: '/ar/bajaj-tvs-engines-parts/tvs-king-200-complete-engine'
   }
 };
 

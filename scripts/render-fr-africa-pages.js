@@ -258,8 +258,8 @@ function renderAfricaExportSection(waModel, sectionBg = '') {
           <p>Fourniture contractuelle de la facture commerciale, de la liste de colisage et du relevé des modèles et <strong>numéros de série moteur</strong> gravés (certificat d'origine confirmé <strong>sur demande</strong>). Le bordereau de suivi de cargaison <strong>BSC / BESC</strong> est coordonné par l'importateur et son transitaire selon la réglementation locale, avec remise des documents commerciaux requis par l'usine.</p>
         </div>
         <div class="feature-item" style="text-align:left;">
-          <h3>Commande Mixte, Délais &amp; Garantie 60 Jours</h3>
-          <p>MOQ de <strong>50 moteurs</strong> avec <strong>commande mixte de plusieurs modèles</strong> (moteurs complets et pièces détachées dans un même conteneur). Délai habituel ~<strong>10 jours ouvrables</strong> ; test à 100 % au banc chaud et froid avant départ et <strong>garantie de 60 jours</strong> après arrivée au port sur défaut de fabrication vérifié (numéro de série + photo/vidéo).</p>
+          <h3>Commande Mixte, Délais &amp; Garantie Contrat / PI</h3>
+          <p>MOQ de <strong>50 moteurs</strong> avec <strong>commande mixte de plusieurs modèles</strong> (moteurs complets et pièces détachées dans un même conteneur). Délai habituel ~<strong>10 jours ouvrables</strong> ; test à 100 % au banc chaud et froid avant départ et <strong>garantie contre les défauts de fabrication selon le contrat de vente / Facture Proforma (PI)</strong> (numéro de série + photo/vidéo ; remplacement au lot suivant, avoir / Credit Note ou envoi express convenu).</p>
         </div>
       </div>
       <div class="cta-actions" style="justify-content:flex-start;margin-top:1.5rem;">
@@ -605,8 +605,8 @@ function renderFrHorizontalShell() {
   ];
   const emptyFaqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [] };
   return `${renderHead({
-    title: 'Moteurs horizontaux 110 à 150 cm³ (Cub / Jakarta) | CHIXIANG',
-    description: 'Moteurs horizontaux 110/125 cm³ CX152FMH-5B, CX152FMH-6 jusqu\'à 150 cm³ pour motos de type Cub et applications Jakarta compatibles. Pièces moteur Jakarta en conteneur mixte.',
+    title: 'Moteur type Honda Wave / Cub 110 &amp; 130cc Remplacement Direct | Horizontaux 110–150 cm³ | CHIXIANG',
+    description: 'Moteurs horizontaux 110–150 cm³ : moteur type Honda Wave / Cub 110 (double embrayage / semi-automatique 1P52FMH), moteur 130cc remplacement direct sans modification (1P54FMI) et simple embrayage pour moto et tricycle léger avec marche arrière.',
     frPath: '/fr/horizontal-engine',
     enPath: '/en/horizontal-engine',
     ogImage: `${ORIGIN}/images/horizontal-electric-start/chixiang-cx-horizontal-110-125-electric-start-engine-02.webp`,
@@ -617,19 +617,19 @@ function renderFrHorizontalShell() {
 ${renderNav({ activeHref: '/fr/horizontal-engine', quoteHref: '/fr/contact?product_interest=horizontal', langLinks })}
   <section class="page-header">
     <div class="container">
-      <h1>Moteurs horizontaux 110/125 cm³ pour motos de type Cub et applications Jakarta compatibles</h1>
-      <p class="section-subtitle">Moteurs horizontaux CX refroidis par air de 110 à 150 cm³ (106,7 ml à 149,8 ml) avec démarrage électrique / au kick, démarreur supérieur ou inférieur et option boîte 1+1 ou marche arrière.</p>
+      <h1>Moteurs horizontaux 110–150 cm³ (Wave 110, 130cc Direct &amp; Tricycle Léger)</h1>
+      <p class="section-subtitle">Moteur type Honda Wave / Cub 110 (double embrayage / semi-automatique), moteur 130cc remplacement direct sans modification de châssis et simple embrayage pour moto et tricycle léger (Jakarta 110 / 125 compatible).</p>
     </div>
   </section>
   <section class="section">
     <div class="container">
       <div class="about-hero landing-hero">
         <div>
-          <h2>Gamme Horizontale CX (Cub / Jakarta 110–150 cm³)</h2>
-          <p style="color:var(--text-secondary);line-height:1.8;margin-top:1rem;">Conçue pour les motos de type Cub, les applications Jakarta compatibles (Jakarta 110 / 125) et les projets d'assemblage légers, notre gamme horizontale associe moteurs complets et pièces moteur Jakarta (cylindre-piston, culasse, embrayage, faisceau) en commande mixte de plusieurs modèles dès 50 unités, FOB Guangzhou.</p>
+          <h2>Gamme Horizontale CX (Wave 110, Upgrade 130cc &amp; Simple Embrayage 110–150 cm³)</h2>
+          <p style="color:var(--text-secondary);line-height:1.8;margin-top:1rem;">Conçue pour les motos de type Honda Wave / Cub 110, applications Jakarta compatibles et tricycles légers utilitaires, notre gamme horizontale réunit double embrayage semi-automatique, moteur 130cc remplacement direct sans modification des pattes de cadre et simple embrayage pour moto et tricycle léger (marche arrière intégrée / 1+1 en option) dès 50 unités en commande mixte FOB Guangzhou.</p>
           <div class="cta-actions landing-actions" style="justify-content:flex-start;margin-top:2rem;">
             <a href="/fr/contact?product_interest=horizontal" class="btn btn-accent btn-lg">Demander un devis</a>
-            <a href="#cx-models" class="btn btn-primary btn-lg">Comparer les modèles CX</a>
+            <a href="#horizontal-market-fitment" class="btn btn-primary btn-lg">Comparer les versions</a>
             <a href="${escapeHtml(waHref(waModel))}" class="btn btn-whatsapp btn-lg" target="_blank" rel="noopener">WhatsApp</a>
           </div>
         </div>
@@ -667,9 +667,7 @@ function renderFrBtvHub(catalog) {
   const frNames = {
     'bajaj-boxer-ct100-bm100-complete-engine': 'Moteur complet adaptable Bajaj Boxer CT100 / BM100 (99,27 cc OHC)',
     'bajaj-boxer-bm150-complete-engine': 'Moteur complet adaptable Bajaj Boxer BM150 (144,8 cc)',
-    'bajaj-re-4s-200-complete-engine': 'Moteur complet adaptable Bajaj RE 4S / Compact 200 (198,88 cc 4F+1R)',
-    'tvs-hlx-150-complete-engine': 'Moteur complet adaptable TVS HLX 150 / HLX 125 (147,49 cc Ecothrust)',
-    'tvs-king-200-complete-engine': 'Moteur complet adaptable TVS King Deluxe / GS 200 (199,26 cc 4F+1R)'
+    'bajaj-re-4s-200-complete-engine': 'Moteur complet adaptable Bajaj RE 4S / Compact 200 (198,88 cc 4F+1R)'
   };
 
   const productCards = publicProducts.map(product => {
@@ -748,10 +746,14 @@ ${imgHtml}
               </tr>`;
     }).join('\n              ');
 
+    const scopeBadgeFr = hub.supply_scope === 'parts-only'
+      ? '<span class="btv-supply-badge btv-supply-badge--parts">Pièces de rechange uniquement (sans moteur complet TVS)</span>'
+      : '<span class="btv-supply-badge btv-supply-badge--engine">Moteur complet + Pièces</span>';
+
     return `        <div class="catalog-table-block" id="hub-${escapeHtml(hub.id)}" data-btv-model-hub="${escapeHtml(hub.id)}" style="margin-top:2rem;">
           <div class="btv-model-hub-head">
-            <h3>${escapeHtml(hub.model_name_en)} <span style="font-size:0.9rem;font-weight:400;color:var(--text-secondary);">(Cylindrée réf. : ${escapeHtml(hub.displacement_cc || '')} · Code : ${escapeHtml(hub.engine_code || '')})</span></h3>
-            <span class="btv-supply-badge btv-supply-badge--engine">Moteur adaptable + Pièces</span>
+            <h3>${escapeHtml(hub.model_name_en)} <span style="font-size:0.9rem;font-weight:400;color:var(--text-secondary);">(Cylindrée réf. OEM : ${escapeHtml(hub.displacement_cc || '')} · Code : ${escapeHtml(hub.engine_code || '')})</span></h3>
+            ${scopeBadgeFr}
           </div>
           ${linkedBtn}
           <p class="table-scroll-hint">&larr; Glissez horizontalement pour consulter les références OEM et cocher vos pièces &rarr;</p>
@@ -811,10 +813,10 @@ ${imgHtml}
       },
       {
         '@type': 'Question',
-        name: 'Quelles pièces moteur de remplacement fournissez-vous pour Bajaj Boxer BM150 et TVS HLX 150 ?',
+        name: 'Fournissez-vous des moteurs complets et des pièces pour Bajaj Boxer et TVS HLX ?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Nous fournissons les moteurs complets de remplacement ainsi que les pièces clés : culasse complète, kit cylindre-piston, ensemble vilebrequin et bielle, demi-carters moteur gauche et droit, couvercles d\'embrayage/magnéto et pochette complète de joints moteur.'
+          text: 'Pour Bajaj (Boxer CT100/BM100, Boxer BM150 et RE 4S 200), nous fournissons à la fois les moteurs complets et toutes les pièces moteur adaptables (culasse complète, kit cylindre-piston, vilebrequin, demi-carters, joints). Pour TVS (HLX 125/150 et TVS King 200), CHIXIANG MOTOR fournit exclusivement les pièces de rechange moteur (sans moteur complet TVS).'
         }
       },
       {
@@ -829,8 +831,8 @@ ${imgHtml}
   };
 
   return `${renderHead({
-    title: 'Moteurs et pièces Bajaj Boxer BM150 / TVS HLX | CHIXIANG',
-    description: 'Moteurs complets et pièces de rechange adaptables Bajaj Boxer BM150, CT100, RE 4S et TVS HLX 125/150 : culasse complète, kit cylindre-piston, demi-carters moteur gauche et droit, pochette de joints. Références OEM à titre d\'identification.',
+    title: 'Moteurs complets Bajaj Boxer / RE 4S &amp; Pièces adaptables TVS HLX / King | CHIXIANG',
+    description: 'Moteurs complets et pièces adaptables pour Bajaj (CT100, BM150, RE 4S) et pièces de rechange uniquement (sans moteur complet) pour TVS HLX 125/150 et TVS King 200. Références OEM à titre d\'identification.',
     frPath: '/fr/bajaj-tvs-engines-parts',
     enPath: '/en/bajaj-tvs-engines-parts',
     ogImage: `${ORIGIN}/images/parts/chixiang-motorcycle-tricycle-engine-spare-parts-overview.webp`,
@@ -843,8 +845,8 @@ ${renderNav({ activeHref: '/fr/bajaj-tvs-engines-parts', quoteHref: '/fr/contact
   <main>
     <section class="page-header">
       <div class="container">
-        <h1>Moteurs complets et pièces de rechange adaptables Bajaj et TVS</h1>
-        <p class="section-subtitle">Moteurs de remplacement adaptables et pièces détachées (culasse complète, kit cylindre-piston, ensemble vilebrequin et bielle, demi-carters moteur gauche et droit, pochette complète de joints moteur) pour flottes Bajaj Boxer BM150 et TVS HLX 125 / 150. Références OEM citées uniquement à titre d'identification.</p>
+        <h1>Moteurs complets Bajaj &amp; Pièces de rechange adaptables Bajaj / TVS</h1>
+        <p class="section-subtitle">Moteurs complets et pièces détachées adaptables pour Bajaj Boxer (CT100, BM150) et RE 4S, plus pièces détachées de rechange uniquement (sans moteur complet) pour TVS HLX 125/150 et TVS King 200. Références OEM citées uniquement à titre d'identification.</p>
         <div class="cta-actions" style="justify-content:center;margin-top:1.5rem;">
           <a href="#model-hubs" class="btn btn-primary btn-lg">Rechercher une référence OEM</a>
           <a href="/fr/bajaj-tvs-engines-parts/bajaj-boxer-bm150-complete-engine" class="btn btn-outline btn-lg">Fiche Bajaj Boxer BM150</a>
@@ -983,11 +985,11 @@ function renderFrHw300(enginesData, hwPartsData) {
     '@context': 'https://schema.org',
     '@type': 'Product',
     '@id': `${frUrl}#product`,
-    name: 'Moteur complet HW300 (classe 300cc, 275,3 mL) refroidi par eau pour tricycle cargo',
+    name: 'Moteur complet HW300 (174MN-2 · classe 300cc, 275,3 mL) refroidi par eau pour tricycle cargo',
     sku: engine.sku,
-    model: engine.model,
+    model: `${engine.model} / 174MN-2`,
     category: 'Moteurs tricycle cargo refroidis par eau (Série HW Water)',
-    description: `Moteur HW300 classe 300cc à cylindrée réelle ${engine.actual_displacement} (${engine.bore_stroke}) : ${engine.power}, ${engine.torque}, capacité d'huile ${engine.oil_capacity}, roue libre de démarreur à 20 galets et magnéto CC à haut rendement pour tricycle cargo. ~80 % de pièces communes avec le HW250.`,
+    description: `Moteur HW300 (code 174MN-2, classe 300cc, cylindrée réelle ${engine.actual_displacement} / ${engine.bore_stroke}) : ${engine.power}, ${engine.torque}, capacité d'huile ${engine.oil_capacity}, roue libre de démarreur à 20 galets et magnéto CC à haut rendement pour tricycle cargo. Boîte standard 5 vitesses avant (compatible marche arrière externe). ~80 % de pièces communes avec le HW250.`,
     image: engine.gallery_images.map((img, idx) => imgSeo.imageObjectNode(img.src, 'fr', { representativeOfPage: idx === 0 })),
     url: frUrl,
     brand: { '@type': 'Brand', name: 'CHIXIANG MOTOR' },
@@ -1014,7 +1016,7 @@ function renderFrHw300(enginesData, hwPartsData) {
     ['Le HW300 possède-t-il une marche arrière intégrée ?', 'Non. Le HW300 est équipé en standard d\'une boîte à 5 vitesses avant à prise constante et fonctionne avec une boîte de marche arrière externe montée sur le châssis du tricycle cargo.'],
     ['Quelle est la compatibilité de pièces entre HW250 et HW300 ?', 'Environ 80 % des composants principaux (demi-carters, embrayage à 20 rouleaux, arbres de boîte 5 vitesses, pompe à eau, magnéto CC à haut rendement) sont communs entre HW250 et HW300 ; seuls le cylindre, le piston et le vilebrequin diffèrent selon la cylindrée.'],
     ['Fournissez-vous des kits de réfection moteur refroidi par eau dans le même conteneur ?', 'Oui. Vous pouvez commander le moteur complet HW300 et tout kit de réfection moteur refroidi par eau (kit cylindre-piston, culasse, joints, pompe à eau, embrayage) en commande mixte de plusieurs modèles dès 50 unités.'],
-    ['Quelles sont les conditions export vers Abidjan, Douala, Cotonou ou Dakar ?', 'Expédition FOB Guangzhou, Chine (~10 jours ouvrables, garantie 60 jours après arrivée au port). Facture, colisage et numéros de série moteur fournis ; BSC / BESC coordonné par l\'importateur et son transitaire.']
+    ['Quelles sont les conditions export vers Abidjan, Douala, Cotonou ou Dakar ?', 'Expédition FOB Guangzhou, Chine (~10 jours ouvrables ; garantie contre les défauts de fabrication selon le contrat de vente / PI sur numéro de série + photo/vidéo, via remplacement au lot suivant, avoir Credit Note ou envoi express convenu). Facture, colisage et numéros de série moteur fournis ; BSC / BESC coordonné par l\'importateur et son transitaire.']
   ];
 
   const faqSchema = {

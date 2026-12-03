@@ -122,7 +122,7 @@ const CORE_UI = {
     bcHome: 'Accueil', bcProducts: 'Produits', bcAbout: "L'usine", bcNews: 'Guides',
     homeEvidenceBtn: 'Qualité, banc d’essai & certifications',
     homeGuidesBtn: "Guides d'importation Afrique", productsCtaTitle: 'Préparez votre liste de conteneur mixte dès 50 unités',
-    productsCtaBody: 'Combinez moteurs complets CG, CB, horizontaux Cub/Jakarta, HW300 à eau et moteurs/pièces adaptables Bajaj & TVS sous terme FOB Guangzhou.',
+    productsCtaBody: 'Combinez moteurs complets CG, CB, horizontaux Wave 110/130cc/Jakarta, HW300 (174MN-2) à eau, moteurs complets Bajaj et pièces adaptables Bajaj / TVS sous terme FOB Guangzhou.',
     productsCtaQuote: 'Demander un devis export',
     aboutSubheading: "Un seul fabricant responsable, de l'usinage au banc d'essai",
     aboutSubbody: "CHIXIANG MOTOR (Chongqing Chixiang Motorcycle Manufacturing Co., Ltd.) réunit une expérience moteur depuis 2003 et un site industriel dédié à Chongqing depuis 2007. Nos équipes préparent les moteurs complets et pièces de rechange pour importateurs, assembleurs et grossistes en Afrique de l'Ouest et Centrale, Amérique latine et Asie centrale.",
@@ -133,7 +133,7 @@ const CORE_UI = {
     bcHome: 'Inicio', bcProducts: 'Productos', bcAbout: 'Nosotros', bcNews: 'Guías',
     homeEvidenceBtn: 'Consultar Centro de Evidencia',
     homeGuidesBtn: 'Guías de importación Latam', productsCtaTitle: 'Configure su contenedor mixto desde 50 unidades',
-    productsCtaBody: 'Combine motores completos CG varilleros, CB cadenilleros, horizontales 110–150 cc, cargueros HW300 y reemplazos Bajaj & TVS bajo término FOB Guangzhou.',
+    productsCtaBody: 'Combine motores completos CG varilleros, CB cadenilleros, horizontales 110–150 cc, cargueros HW300 (174MN-2), motores Bajaj y repuestos Bajaj / TVS bajo término FOB Guangzhou.',
     productsCtaQuote: 'Solicitar cotización exportación',
     aboutSubheading: 'Un solo fabricante responsable, desde la fundición hasta el banco de pruebas',
     aboutSubbody: 'CHIXIANG MOTOR es la marca de Chongqing Chixiang Motorcycle Manufacturing Co., Ltd. Con experiencia en el sector desde 2003 y empresa registrada en 2007 en Chongqing, suministramos motores completos y repuestos de precisión a importadores y ensambladoras de Perú, Colombia, Ecuador y Centroamérica.',
@@ -144,7 +144,7 @@ const CORE_UI = {
     bcHome: 'Início', bcProducts: 'Produtos', bcAbout: 'Sobre a Fábrica', bcNews: 'Guias',
     homeEvidenceBtn: 'Ver Centro de Evidências',
     homeGuidesBtn: 'Guias de importação África', productsCtaTitle: 'Monte seu contêiner misto a partir de 50 unidades',
-    productsCtaBody: 'Combine motores completos CG vareta, CB OHC, horizontais 110–150 cc, triciclos HW300 a água e reposição Bajaj & TVS em condição FOB Guangzhou.',
+    productsCtaBody: 'Combine motores completos CG vareta, CB OHC, horizontais 110–150 cc, triciclos HW300 (174MN-2) a água, motores Bajaj e peças Bajaj / TVS em condição FOB Guangzhou.',
     productsCtaQuote: 'Solicitar cotação exportação',
     aboutSubheading: 'Um único fabricante responsável, da usinagem ao teste em bancada',
     aboutSubbody: 'CHIXIANG MOTOR (Chongqing Chixiang Motorcycle Manufacturing Co., Ltd.) reúne experiência no setor desde 2003 e unidade industrial registrada em 2007 em Chongqing para atender distribuidores em Angola, Moçambique e América Latina.',
@@ -155,7 +155,7 @@ const CORE_UI = {
     bcHome: 'Главная', bcProducts: 'Продукция', bcAbout: 'О заводе', bcNews: 'Руководства',
     homeEvidenceBtn: 'Качество и документы завода',
     homeGuidesBtn: 'Гиды для импортёров РФ и СНГ', productsCtaTitle: 'Сформируйте смешанный контейнер от 50 моторов',
-    productsCtaBody: 'Комбинируйте штанговые CG, цепные CB OHC, горизонтальные моторы Альфа/Дельта/питбайк, водяные HW300 и аналоги Bajaj & TVS на условиях FOB Гуанчжоу.',
+    productsCtaBody: 'Комбинируйте штанговые CG, цепные CB OHC, горизонтальные моторы 110–150 cc (Wave 110 / 130cc), водяные HW300 (174MN-2), двигатели Bajaj и запчасти Bajaj / TVS на условиях FOB Гуанчжоу.',
     productsCtaQuote: 'Запросить расчёт FOB Гуанчжоу',
     aboutSubheading: 'Единый завод-изготовитель: от литья картера до 100 % стендовых испытаний',
     aboutSubbody: 'CHIXIANG MOTOR (Chongqing Chixiang Motorcycle Manufacturing Co., Ltd.) — производство двигателей в Чунцине с опытом работы в отрасли с 2003 года (юрлицо зарегистрировано в 2007 году) для оптовых поставок в Россию, Казахстан, Узбекистан и страны СНГ.',
@@ -166,7 +166,7 @@ const CORE_UI = {
     bcHome: 'الرئيسية', bcProducts: 'المنتجات', bcAbout: 'عن المصنع', bcNews: 'الأدلة',
     homeEvidenceBtn: 'استعرض مركز الأدلة والداينو',
     homeGuidesBtn: 'أدلة الاستيراد للشرق الأوسط', productsCtaTitle: 'جهز حاوية مختلطة بدءاً من 50 محركاً',
-    productsCtaBody: 'ادمج محركات الأسياخ CG والكاتينة CB والمحركات الأفقية وتروسيكلات HW300 بتبريد المياه وبدائل باجاج و TVS وفق شرط FOB قوانغتشو.',
+    productsCtaBody: 'ادمج محركات الأسياخ CG والكاتينة CB والمحركات الأفقية (110–150 سي سي) وتروسيكلات HW300 (174MN-2) بتبريد المياه ومحركات باجاج وقطع غيار باجاج وTVS وفق شرط FOB قوانغتشو.',
     productsCtaQuote: 'اطلب عرض سعر للتصدير',
     aboutSubheading: 'مصنع واحد مسؤول من تشغيل المعادن حتى الاختبار على المنصة',
     aboutSubbody: 'CHIXIANG MOTOR (Chongqing Chixiang Motorcycle Manufacturing Co., Ltd.) تجمع خبرة تصنيع المحركات منذ عام 2003 مع تسجيل الشركة رسمياً في تشونغتشينغ عام 2007 لتوريد المحركات وقطع الغيار إلى مصر والسودان وشمال أفريقيا والشرق الأوسط.',
@@ -513,8 +513,8 @@ function renderFrFamilyShell(role, activeKey) {
           <div class="parts-hub-card" id="bajaj-tvs-parts">
             <div>
               <span class="btv-supply-badge btv-supply-badge--parts" style="margin-bottom:0.75rem;">Références adaptables &amp; OEM d&#39;identification</span>
-              <h3>Moteurs complets &amp; Pièces adaptables Bajaj / TVS</h3>
-              <p>Demi-carters moteur gauche et droit (36PF0004/36PF0005), culasse complète, kit cylindre-piston, vilebrequin et pochette de joints pour Boxer BM150, CT100, RE 4S et TVS HLX.</p>
+              <h3>Moteurs complets Bajaj &amp; Pièces adaptables Bajaj / TVS</h3>
+              <p>Moteurs complets Bajaj (CT100 / BM150 / RE 4S) et pièces de rechange moteur (demi-carters, culasse, kit cylindre-piston, vilebrequin, pochette de joints) pour Bajaj et TVS HLX / King (TVS : pièces de rechange uniquement).</p>
             </div>
             <div class="cta-actions" style="justify-content:flex-start;">
               <a href="/fr/bajaj-tvs-engines-parts" class="btn btn-primary btn-sm">Catalogue Bajaj / TVS &rarr;</a>

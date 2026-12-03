@@ -41,6 +41,14 @@ const locales = {
       hwNote: 'Single-cylinder, 4-stroke vertical water-cooled architecture with cooling fins, 1.5 L oil capacity, 20-roller one-way starter clutch, and high-output DC magneto. Pressure-splash lubrication, CDI ignition, electric/kick start, manual wet multi-plate clutch. Standard 5-speed forward transmission (compatible with external reverse gearboxes).',
       horizontalCatalogHeading: 'Catalog & Reference Horizontal Specifications (110–150 cc)',
       horizontalCatalogNote: '110/125/130 specs reflect the owner catalog (10° inclined OHC four-stroke, AC CDI ignition, automatic wet multi-plate clutch, 4-speed constant mesh; note CX152FMH-5B (130) is the catalog designation for the 54 × 54 mm square-bore 123.67 ml class); 140 cc (CX1P56FMJ) and 150 cc (CX1P60FMJ) reflect standard YX-class reference metrics (manual or semi-automatic clutch; CX1P60FMJ uses an internal cylinder-head oil circuit with no external oil radiator).',
+      horizontalMarketFitmentHeading: 'Core Configuration & Overseas Market Fitment Matrix (110–150 cc)',
+      horizontalMarketFitmentColumns: ['Version / Market Search', 'Model & Cross-Reference Code', 'Clutch & Transmission', 'Target Vehicles', 'Core B2B Fitment Value'],
+      horizontalMarketFitmentRows: [
+        ['Wave 110 Dual-Clutch / Semi-Automatic', 'CX152FMH-5B / CX152FMH-6 (106.7–107 mL · Ref. 1P52FMH)', 'Dual-clutch / automatic centrifugal semi-automatic, 4-speed', 'Honda Wave 110, Thai Honda 110, C110, Cub & underbone motorcycles', 'Standard OEM-pattern replacement for commuter underbone fleets with upper/lower starter options'],
+        ['Direct Bolt-On 130cc Upgrade', 'CX152FMH-5B (130) (123.67 mL · 54×54 mm · Ref. 1P54FMI)', 'Dual-clutch semi-auto or manual wet multi-plate, 4-speed', 'Wave 110 / 110cc–125cc underbone frames upgrading load & gradeability', 'Direct bolt-on replacement on Wave 110 / 110cc chassis mounts with zero frame cutting or welding'],
+        ['Single-Clutch Motorcycle & Light Tricycle (110–150cc)', 'CX152FMH-5B / CX1P56FMJ (140cc) / CX1P60FMJ (150cc)', 'Single-clutch manual wet multi-plate, 4-speed (optional built-in reverse / 1+1)', 'Two-wheel commuter/pit-bike motorcycles & light cargo tricycles', 'Covers two-wheel manual builds AND light utility tricycles with reverse option in 50-unit mixed loads']
+      ],
+      horizontalMarketFitmentNote: 'Every horizontal configuration above (110cc / 125cc / 130cc / 140cc / 150cc) shares factory 2D dual-mount coordinates (60.5 mm rear / 81 mm up, 170.5 mm rear / 26 mm up) and supports 50-unit mixed-model ordering.',
       packingScopeHeading: 'Standard Export Packing & Accessory Scope',
       packingScopeBody: 'Complete engines ship with the core engine assembly and factory stator/rotor coils. Ancillary items (kick-starter lever, gearshift lever, intake manifold, carburetor such as PZ26/PZ27/PZ30, CDI/regulator/relay kit, and carton or 12-unit palletized export packing) are explicitly confirmed on your order BOM / Proforma Invoice before shipment.'
     },
@@ -98,6 +106,11 @@ const locales = {
     ],
     partsMatrixNote: 'Parts can be consolidated into mixed container orders alongside complete engines (MOQ 50 engines / mixed-order support, ~10 working days regular lead time, FOB Guangzhou or major Chinese ports, manufacturing-defect warranty per executed sales contract / Proforma Invoice (verified via serial number + photo/video: settled via next-order replacement, credit note, or negotiated courier dispatch).',
     faq: {
+      horizontal: [
+        ['Can the 130cc horizontal engine directly replace a Wave 110 / 110cc engine without modifying the frame?', 'Yes. Our 130cc direct bolt-on upgrade (CX152FMH-5B (130), 123.67 mL / Ref. 1P54FMI) shares the exact 2D dual-mount chassis coordinates (60.5 mm rear / 81 mm up, 170.5 mm rear / 26 mm up) and 116.5 mm countershaft offset with standard Honda Wave 110 / 1P52FMH 110cc engines — no cutting or welding required.'],
+        ['How do B2B buyers choose between Dual-Clutch (Semi-Automatic) and Single-Clutch horizontal engines?', 'Choose dual-clutch semi-automatic (CX152FMH-5B / CX152FMH-6) for Honda Wave 110, Thai Honda 110, C110 and Cub commuter bikes; choose single-clutch manual (110–150cc including CX1P56FMJ 140cc and CX1P60FMJ 150cc) for manual-clutch motorcycles, pit bikes, and light cargo tricycles requiring an optional built-in reverse / 1+1 gearbox.'],
+        ['What is the MOQ, starter position range, and mixed-container rule for 110–150cc horizontal engines?', 'Standard wholesale MOQ is 50 units with mixed-model loading across 110cc / 125cc / 130cc / 140cc / 150cc and matching spare parts (~10 working days FOB Guangzhou). Specify upper or lower electric-starter mount and dual vs. single clutch on your PI; manufacturing defects are covered per executed sales contract / Proforma Invoice.']
+      ],
       engine: [
         ['How do you verify frame & driveline fitment?', 'Provide your target model and vehicle setup to verify four core engineering interfaces: mounting lug spacing, output-shaft spline teeth, magneto pole count, and international vs. rotary shift pattern.'],
         ['What OEM/ODM configurations are available?', 'Custom crankcase branding, export carton packaging, starting method, clutch type, and gear pattern (5-speed (1-N-2-3-4-5), rotary, or reverse options) are supported from 50-unit wholesale orders.'],
@@ -126,6 +139,14 @@ const locales = {
       hwNote: 'Arquitectura vertical monocilíndrica de 4 tiempos refrigerada por agua con aletas de enfriamiento, capacidad de aceite de 1,5 L, embrague de 20 rodillos y magneto CC de alta salida. Lubricación por presión y salpicadura, encendido CDI, arranque eléctrico/pedal y embrague manual multidisco húmedo. Transmisión estándar de 5 velocidades hacia adelante (compatible con cajas de reversa externas).',
       horizontalCatalogHeading: 'Especificaciones horizontales de catálogo y referencia (110–150 cc)',
       horizontalCatalogNote: 'Los datos de 110/125/130 cc provienen del catálogo oficial (4 tiempos inclinado 10° OHC, encendido CDI CA, embrague automático multidisco húmedo y 4 velocidades; CX152FMH-5B (130) corresponde a la versión de catálogo con diámetro × carrera cuadrado de 54 × 54 mm y 123.67 ml); 140 cc (CX1P56FMJ) y 150 cc (CX1P60FMJ) corresponden a valores estándar de referencia clase YX (embrague manual o semiautomático; CX1P60FMJ incorpora circuito interno de aceite en culata sin radiador externo).',
+      horizontalMarketFitmentHeading: 'Configuración clave y compatibilidad por mercado (110–150 cc)',
+      horizontalMarketFitmentColumns: ['Versión / Búsqueda en mercado', 'Modelo y código de referencia', 'Embrague y caja', 'Vehículos compatibles', 'Ventaja principal de reposición'],
+      horizontalMarketFitmentRows: [
+        ['Motor tipo Honda Wave 110 (doble embrague / semiautomático)', 'CX152FMH-5B / CX152FMH-6 (106.7–107 mL · Ref. 1P52FMH)', 'Doble embrague / semiautomático centrífugo, 4 velocidades', 'Honda Wave 110, Thai Honda 110, C110 y motos semiautomáticas', 'Repuesto estándar para flotas urbanas y reparto con arranque eléctrico superior o inferior'],
+        ['Motor 130cc reemplazo directo sin modificaciones', 'CX152FMH-5B (130) (123.67 mL · 54×54 mm · Ref. 1P54FMI)', 'Doble embrague semiautomático o embrague manual, 4 velocidades', 'Chasis Wave 110 / 110cc–125cc que requieren mayor empuje en pendiente', 'Mismos puntos de anclaje que el 110cc: instalación directa sin cortar ni soldar el chasis'],
+        ['Embrague sencillo para moto y motocarro / triciclo (110–150 cc)', 'CX152FMH-5B / CX1P56FMJ (140cc) / CX1P60FMJ (150cc)', 'Embrague sencillo manual multidisco, 4 velocidades (reversa integrada o 1+1 opcional)', 'Motocicletas de trabajo, pit bikes y triciclos / motocarros ligeros', 'Cubre motos de dos ruedas con embrague manual y motocarros ligeros con opción de reversa en pedido mixto']
+      ],
+      horizontalMarketFitmentNote: 'Todas estas configuraciones (110 / 125 / 130 / 140 / 150 cc) comparten las cotas de doble soporte del cárter (60.5 mm atrás / 81 mm arriba y 170.5 mm atrás / 26 mm arriba) y admiten pedidos mixtos desde 50 unidades.',
       packingScopeHeading: 'Alcance de empaque y accesorios de exportación',
       packingScopeBody: 'Cada motor se despacha como conjunto base con bobinas de estator/rotor de fábrica. Los accesorios complementarios (pedal de arranque, palanca de cambios, pipa de admisión, carburador tipo PZ26/PZ27/PZ30, kit eléctrico CDI/regulador/relé y empaque en caja o paletizado de 12 unidades) se confirman por escrito en la lista de pedido / Proforma antes del despacho.'
     },
@@ -188,6 +209,11 @@ const locales = {
         ['¿Qué configuraciones OEM/ODM están disponibles?', 'Soportamos marca OEM en cárter, empaque de exportación, tipo de arranque, embrague y patrón de caja desde pedidos mayoristas de 50 unidades.'],
         ['¿Pueden enviarse repuestos junto con los motores?', 'Sí. Kits de cilindro, culatas, embragues y partes eléctricas se consolidan en el mismo contenedor mixto junto con motores completos.']
       ],
+      horizontal: [
+        ['¿El motor 130cc reemplazo directo encaja en un chasis Wave 110 sin modificaciones?', 'Sí. Nuestra versión de 130cc (CX152FMH-5B (130), 123.67 mL / Ref. 1P54FMI) comparte las mismas cotas de doble anclaje al cárter (60.5 mm atrás / 81 mm arriba y 170.5 mm atrás / 26 mm arriba) que el motor tipo Honda Wave 110 (1P52FMH), permitiendo reemplazo directo sin cortar ni soldar soportes.'],
+        ['¿Cuándo elegir doble embrague semiautomático frente a embrague sencillo para moto o motocarro?', 'El doble embrague / semiautomático (CX152FMH-5B / CX152FMH-6) es el estándar para Honda Wave 110, C110 y semiautomáticas urbanas. El embrague sencillo manual (110–150 cc, incluyendo 140cc y 150cc) atiende motocicletas de embrague manual y motocarros / triciclos ligeros con opción de reversa integrada o caja 1+1.'],
+        ['¿Qué opciones de arranque, pedido mínimo y carga mixta ofrecen en 110–150 cc?', 'El MOQ es de 50 unidades con carga mixta entre 110cc / 125cc / 130cc / 140cc / 150cc y repuestos (~10 días hábiles FOB Guangzhou). Puede especificar motor de arranque superior o inferior y garantía conforme al contrato/PI ante defectos de fabricación verificados.']
+      ],
       parts: [
         ['¿Cómo identifican la pieza correcta?', 'Envíe código del motor, nombre de la pieza, foto clara o muestra, cantidad y mercado de destino.'],
         ['¿Cómo se verifica la compatibilidad?', 'Se comprueba según el código del motor, la configuración y la muestra enviada.'],
@@ -211,6 +237,14 @@ const locales = {
       hwNote: 'Arquitetura vertical monocilíndrica de 4 tempos refrigerada a água com aletas, 1,5 L de óleo, embreagem de 20 roletes e magneto CC de alta saída. Lubrificação por pressão e salpico, ignição CDI, partida elétrica/pedal e embreagem manual multidisco úmida. Transmissão padrão de 5 marchas à frente (compatível com caixas de ré externas).',
       horizontalCatalogHeading: 'Especificações horizontais de catálogo e referência (110–150 cc)',
       horizontalCatalogNote: 'Os modelos 110/125/130 cc seguem o catálogo oficial (4 tempos inclinado 10° OHC, ignição CDI CA, embreagem automática multidisco úmida e 4 marchas; CX152FMH-5B (130) é o código de catálogo para a versão quadrada 54 × 54 mm com 123.67 ml); 140 cc (CX1P56FMJ) e 150 cc (CX1P60FMJ) utilizam parâmetros padrão de referência classe YX (embreagem manual ou semiautomática; CX1P60FMJ com circuito interno de óleo no cabeçote e sem radiador externo).',
+      horizontalMarketFitmentHeading: 'Configuração principal e compatibilidade por mercado (110–150 cc)',
+      horizontalMarketFitmentColumns: ['Versão / Busca de mercado', 'Modelo e código de referência', 'Embreagem e câmbio', 'Aplicação em veículos', 'Diferencial técnico no mercado'],
+      horizontalMarketFitmentRows: [
+        ['Motor horizontal tipo Wave 110 / Biz (embreagem dupla / semiautomático)', 'CX152FMH-5B / CX152FMH-6 (106.7–107 mL · Ref. 1P52FMH)', 'Embreagem dupla / centrífuga semiautomática, 4 marchas', 'Honda Wave 110, Thai Honda 110, C110, Biz e ciclomotores', 'Encaixe padrão para frota urbana e reposição com opções de partida elétrica superior ou inferior'],
+        ['Upgrade 130cc substituição direta sem adaptação', 'CX152FMH-5B (130) (123.67 mL · 54×54 mm · Ref. 1P54FMI)', 'Embreagem dupla semiautomática ou embreagem manual, 4 marchas', 'Quadros Wave 110 / 110cc–125cc que buscam maior resposta com carga', 'Mesmos pontos de fixação do motor 110cc: montagem direta sem cortar ou soldar o chassi'],
+        ['Embreagem simples para moto e triciclo leve (110–150 cc)', 'CX152FMH-5B / CX1P56FMJ (140cc) / CX1P60FMJ (150cc)', 'Embreagem simples manual multidisco, 4 marchas (opção de ré integrada ou 1+1)', 'Motocicletas de duas rodas (moped/pit bike) e triciclos leves', 'Atende motos manuais e triciclos utilitários com opção de marcha à ré no mesmo lote misto']
+      ],
+      horizontalMarketFitmentNote: 'Todas as opções horizontais (110 / 125 / 130 / 140 / 150 cc) compartilham a mesma furação dupla no chassi (60.5 mm atrás / 81 mm acima e 170.5 mm atrás / 26 mm acima) e permitem pedido misto a partir de 50 unidades.',
       packingScopeHeading: 'Padrão de embalagem e acessórios de exportação',
       packingScopeBody: 'Os motores completos saem de fábrica com o conjunto principal e bobinas de estator/rotor. Itens complementares (pedal de partida, pedal de câmbio, coletor, carburador como PZ26/PZ27/PZ30, kit CDI/regulador/relé e embalagem em caixa ou palete com 12 unidades) são confirmados expressamente na lista de pedido / Proforma antes do embarque.'
     },
@@ -273,6 +307,11 @@ const locales = {
         ['Quais configurações OEM/ODM estão disponíveis?', 'Oferecemos marca OEM na carcaça, embalagem de exportação, partida, embreagem e câmbio a partir de pedidos de 50 unidades.'],
         ['As peças podem ser enviadas com os motores?', 'Sim. Kits de cilindro, cabeçotes, embreagens e peças elétricas são consolidados no mesmo contêiner misto com os motores completos.']
       ],
+      horizontal: [
+        ['O motor 130cc é substituição direta para quadros Wave 110 / Biz sem adaptação?', 'Sim. O upgrade 130cc (CX152FMH-5B (130), 123.67 mL / Ref. 1P54FMI) mantém os mesmos pontos de fixação de chassi (60.5 mm atrás / 81 mm acima e 170.5 mm atrás / 26 mm acima) dos motores tipo Wave 110 / 1P52FMH — montagem direta sem adaptação ou solda.'],
+        ['Qual a diferença entre embreagem dupla semiautomática e embreagem simples para moto e triciclo?', 'A embreagem dupla / semiautomática equipa motos urbanas Honda Wave 110, Thai Honda 110 e Biz. Já a embreagem simples manual (110–150 cc) atende tanto motos manuais de duas rodas quanto triciclos leves com opção de marcha à ré integrada ou câmbio 1+1.'],
+        ['Como funciona o pedido mínimo (MOQ) e a seleção de partida elétrica de 110 a 150 cc?', 'O MOQ é de 50 unidades com lote misto entre 110cc, 125cc, 130cc, 140cc e 150cc mais peças (~10 dias úteis FOB Guangzhou). Informe se prefere partida elétrica superior ou inferior; cobertura de garantia segue o contrato formal / Proforma Invoice.']
+      ],
       parts: [
         ['Como identificam a peça correta?', 'Envie código do motor, nome da peça, foto clara ou amostra, quantidade e mercado de destino.'],
         ['Como a compatibilidade é verificada?', 'A verificação usa o código do motor, a configuração e a amostra fornecida.'],
@@ -296,6 +335,14 @@ const locales = {
       hwNote: 'Одноцилиндровый 4-тактный вертикальный двигатель с водяным охлаждением и оребрением, объёмом масла 1,5 л, 20-роликовой муфтой, магнето постоянного тока повышенной мощности, смазкой под давлением и разбрызгиванием, зажиганием CDI, электро-/кикстартером и ручным многодисковым сцеплением. Стандартная 5-ступенчатая коробка передач переднего хода (совместима с внешними редукторами реверса).',
       horizontalCatalogHeading: 'Каталожные и справочные характеристики (110–150 см³)',
       horizontalCatalogNote: 'Данные для 110/125/130 см³ взяты из каталога производителя (4-тактный наклон 10°, верхний распредвал, AC CDI, автоматическое многодисковое сцепление, 4 передачи; обозначение каталога CX152FMH-5B (130) соответствует квадратной геометрии 54 × 54 мм и 123.67 мл); для 140 см³ (CX1P56FMJ) и 150 см³ (CX1P60FMJ) приведены стандартные справочные параметры класса YX (ручное или полуавтоматическое сцепление; CX1P60FMJ оснащён внутренним масляным контуром головки без внешнего радиатора).',
+      horizontalMarketFitmentHeading: 'Матрица конфигураций и применимости для зарубежных рынков (110–150 см³)',
+      horizontalMarketFitmentColumns: ['Версия / Запрос рынка', 'Модель и кросс-код', 'Сцепление и КПП', 'Применяемость техники', 'Ключевое преимущество замены'],
+      horizontalMarketFitmentRows: [
+        ['Полуавтомат (двойное сцепление) 110 кубов типа Wave 110', 'CX152FMH-5B / CX152FMH-6 (106.7–107 мл · реф. 1P52FMH)', 'Полуавтомат (двойное центробежное сцепление), 4 передачи', 'Honda Wave 110, Thai Honda 110, C110, мопеды типа Альфа/Дельта и скутеретты', 'Штатная замена без доработок с верхним или нижним положением электростартера'],
+        ['Прямая замена 130cc вместо 110cc без переделок рамы', 'CX152FMH-5B (130) (123.67 мл · 54×54 мм · реф. 1P54FMI)', 'Полуавтомат (двойное сцепление) или механика, 4 передачи', 'Рамы Wave 110 / Альфа-Дельта 110–125 см³ под усиленную тягу', 'Полностью совпадающие уши крепления со 110сс: прямая установка без резки и сварки рамы'],
+        ['Механическое (одинарное) сцепление для мопеда и трицикла (110–150 см³)', 'CX152FMH-5B / CX1P56FMJ (140cc) / CX1P60FMJ (150cc)', 'Механическое (одинарное) сцепление, 4 передачи (опция встроенного реверса / 1+1)', 'Двухколёсные мопеды/питбайки и лёгкие грузовые трициклы', 'Закрывает 2-колёсные модели на механике и лёгкие трициклы с реверсом в одном смешанном контейнере']
+      ],
+      horizontalMarketFitmentNote: 'Все перечисленные версии (110 / 125 / 130 / 140 / 150 см³) имеют единые координаты проушин картера (60.5 мм назад / 81 мм вверх и 170.5 мм назад / 26 мм вверх) и отгружаются в миксе от 50 единиц.',
       packingScopeHeading: 'Комплектация поставки и экспортная упаковка',
       packingScopeBody: 'Базовый двигатель поставляется в сборе со штатным генератором (статор/ротор). Наличие в комплекте кикстартера, лапки КПП, впускного патрубка, карбюратора (например PZ26/PZ27/PZ30), блока CDI/реле-регулятора и формат упаковки (картон/паллета по 12 шт.) фиксируются в спецификации заказа (PI/BOM) до отгрузки.'
     },
@@ -358,6 +405,11 @@ const locales = {
         ['Какие OEM/ODM опции доступны?', 'Доступны брендирование картера, экспортная упаковка, выбор стартера, сцепления и схемы КПП при оптовом заказе от 50 единиц.'],
         ['Можно ли отправить запчасти вместе с двигателями?', 'Да. ЦПГ, головки блока, сцепление и электрика загружаются в один смешанный контейнер вместе с комплектными двигателями.']
       ],
+      horizontal: [
+        ['Встаёт ли двигатель 130cc на раму Wave 110 / 110cc без переделок рамы?', 'Да. Модификация прямой замены 130cc (CX152FMH-5B (130), 123.67 мл / реф. 1P54FMI) имеет идентичные координаты проушин картера (60.5 мм назад / 81 мм вверх и 170.5 мм назад / 26 мм вверх) с моторами типа Wave 110 / 1P52FMH — установка болт-он без сварки и резки кронштейнов.'],
+        ['В чём разница между полуавтоматом (двойным сцеплением) и механикой для мопеда и трицикла?', 'Полуавтомат с двойным центробежным сцеплением подходит для Honda Wave 110, C110 и городских скутеретт. Механическое (одинарное) сцепление 110–150 см³ поставляется для классических мопедов/питбайков и лёгких трициклов с опцией встроенного реверса (задний ход / КПП 1+1).'],
+        ['Каковы MOQ, расположение стартера и условия смешанной загрузки 110–150 см³?', 'Минимальная партия — от 50 штук с миксом разных кубатур (110 / 125 / 130 / 140 / 150 см³) и запчастей в одном контейнере (~10 рабочих дней, FOB Гуанчжоу). Доступны верхний и нижний электростартер; гарантия оформляется по контракту / PI.']
+      ],
       parts: [
         ['Как определить нужную деталь?', 'Пришлите код двигателя, название детали, чёткое фото или образец, количество и рынок назначения.'],
         ['Как проверяется совместимость деталей?', 'Проверка выполняется по коду двигателя, конфигурации и предоставленному образцу.'],
@@ -381,6 +433,14 @@ const locales = {
       hwNote: 'محرك عمودي أحادي الأسطوانة رباعي الأشواط مبرد بالماء مع زعانف تبريد وسعة زيت 1.5 لتر وقابض من 20 بكرة ومغناطيس تيار مستمر عالي الخرج. تزييت بالضغط والطرطشة، إشعال CDI، تشغيل كهربائي/بالقدم، وقابض يدوي متعدد الأقراص رطب. ناقل حركة قياسي بـ 5 سرعات أمامية (متوافق مع علب تروس الرجوع الخارجية).',
       horizontalCatalogHeading: 'مواصفات الكتالوج والمرجع للمحركات الأفقية (110–150 سم³)',
       horizontalCatalogNote: 'بيانات 110/125/130 سم³ وفق الكتالوج الرسمي (رباعي الأشواط مائل 10 درجات بعمود حدبات علوي، إشعال AC CDI، قابض أوتوماتيكي متعدد الأقراص، 4 سرعات؛ مع الإشارة إلى أن CX152FMH-5B (130) هو رمز الكتالوج للنسخة ذات القطر × الشوط المربع 54 × 54 مم وسعة 123.67 مل)؛ وتعتمد فئتا 140 سم³ (CX1P56FMJ) و150 سم³ (CX1P60FMJ) معايير المرجع القياسية لفئة YX (قابض يدوي أو نصف أوتوماتيكي؛ ويضم CX1P60FMJ دائرة زيت داخلية في رأس الأسطوانة دون مبرد خارجي).',
+      horizontalMarketFitmentHeading: 'مصفوفة التكوينات الأساسية والتوافق حسب الأسواق الخارجية (110–150 سي سي)',
+      horizontalMarketFitmentColumns: ['الإصدار / مصطلح السوق', 'الطراز ورمز المرجع', 'القابض وناقل الحركة', 'المركبات المتوافقة', 'ميزة التوريد والتركيب'],
+      horizontalMarketFitmentRows: [
+        ['نسخة Wave 110 (دبل كلتش / نصف أوتوماتيك)', 'CX152FMH-5B / CX152FMH-6 (106.7–107 مل · مرجع 1P52FMH)', 'دبل كلتش / قابض طرد مركزي نصف أوتوماتيكي، 4 سرعات', 'Honda Wave 110 وThai Honda 110 وC110 والدراجات الخفيفة', 'بديل قياسي للأساطيل والتوزيع مع خيار موضع بادئ التشغيل العلوي أو السفلي'],
+        ['بديل مباشر 130 سي سي بدون تعديل الشاسيه', 'CX152FMH-5B (130) (123.67 مل · 54×54 مم · مرجع 1P54FMI)', 'دبل كلتش نصف أوتوماتيكي أو كلتش يدوي، 4 سرعات', 'هياكل Wave 110 / 110–125 سي سي المطلوب ترقية عزمها', 'نفس نقاط تثبيت محرك 110 سي سي تماماً: تركيب مباشر دون قص أو لحام الشاسيه'],
+        ['كلتش واحد للدراجات النارية والتروسيكل الخفيف (110–150 سي سي)', 'CX152FMH-5B / CX1P56FMJ (140cc) / CX1P60FMJ (150cc)', 'كلتش واحد يدوي متعدد الأقراص، 4 سرعات (مع خيار رجوع مدمج أو 1+1)', 'الدراجات النارية ذات العجلتين والتروسيكل الخفيف', 'يغطي الدراجات النارية اليدوية والتروسيكل الخفيف بخيار الرجوع للخلف ضمن طلب مختلط من 50 وحدة']
+      ],
+      horizontalMarketFitmentNote: 'تشترك جميع الفئات الأفقية (110 / 125 / 130 / 140 / 150 سي سي) في نفس إحداثيات نقاط التثبيت المصنعية (60.5 مم خلف / 81 مم أعلى و170.5 مم خلف / 26 مم أعلى) وتقبل الطلب المختلط من 50 محركاً.',
       packingScopeHeading: 'نطاق التغليف التصديري والملحقات القياسية',
       packingScopeBody: 'تُشحن المحركات الكاملة مع الوحدة الأساسية وملفات المغناطيس المصنعية. ويتم تأكيد شمول الملحقات الإضافية (ذراع التشغيل بالقدم، ذراع تبديل السرعات، أنبوب السحب، المكربن مثل PZ26/PZ27/PZ30، وطقم CDI والمنظم، إضافة إلى التغليف الكرتوني أو الطبليات سعة 12 محركاً) خطياً في الفاتورة المبدئية وقائمة الطلب قبل الشحن.'
     },
@@ -443,6 +503,11 @@ const locales = {
         ['ما خيارات OEM/ODM المتاحة؟', 'نوفر علامة OEM على الغلاف وتغليف التصدير وخيارات التشغيل والقابض وناقل الحركة بدءاً من 50 وحدة للطلب المختلط.'],
         ['هل يمكن شحن قطع مطابقة مع المحركات؟', 'نعم، تُشحن أطقم الأسطوانات والرؤوس والقوابض والقطع الكهربائية في نفس الحاوية المختلطة مع المحركات الكاملة.']
       ],
+      horizontal: [
+        ['هل يركب محرك 130 سي سي كبديل مباشر لمحرك Wave 110 بدون تعديل الشاسيه؟', 'نعم. تتطابق نقاط تثبيت محرك الترقية 130 سي سي (CX152FMH-5B (130) سعة 123.67 مل / مرجع 1P54FMI) بنسبة 100% مع محركات Honda Wave 110 / 1P52FMH (60.5 مم خلف / 81 مم أعلى و170.5 مم خلف / 26 مم أعلى)، مما يتيح تركيباً مباشراً دون قص أو لحام.'],
+        ['كيف أختار بين دبل كلتش (نصف أوتوماتيك) وكلتش واحد للدراجات والتروسيكل الخفيف؟', 'نسخة دبل كلتش / نصف أوتوماتيك مثالية لدراجات Honda Wave 110 وC110، بينما تغطي نسخة الكلتش الواحد (110–150 سي سي) كلاً من الدراجات النارية اليدوية والتروسيكل الخفيف مع خيار ترس رجوع مدمج أو ناقل 1+1.'],
+        ['ما شروط الحد الأدنى للطلب وخيارات بادئ التشغيل لمحركات 110–150 سي سي؟', 'الحد الأدنى للطلب 50 وحدة مع إمكانية خلط فئات 110 و125 و130 و140 و150 سي سي مع قطع الغيار في نفس الحاوية (~10 أيام عمل FOB قوانغتشو) وتحديد موضع السلف العلوي أو السفلي، مع ضمان عيوب التصنيع حسب العقد وPI.']
+      ],
       parts: [
         ['كيف يتم تحديد القطعة الصحيحة؟', 'أرسل رمز المحرك واسم القطعة وصورة واضحة أو عينة والكمية وسوق الوجهة.'],
         ['كيف يتم التحقق من توافق القطع؟', 'يتم الفحص حسب رمز المحرك والتكوين والعينة المقدمة.'],
@@ -466,6 +531,14 @@ const locales = {
       hwNote: 'Architecture monocylindre 4 temps verticale refroidie par eau avec ailettes de refroidissement, capacité d\'huile 1,5 L, embrayage à 20 rouleaux et magnéto CC à haut rendement. Lubrification sous pression et barbotage, allumage CDI, démarrage électrique / au kick, embrayage manuel multidisque à bain d\'huile. Boîte standard à 5 vitesses avant (compatible avec boîte de marche arrière externe).',
       horizontalCatalogHeading: 'Spécifications catalogue et référence moteurs horizontaux (110–150 cm³)',
       horizontalCatalogNote: 'Les données 110/125/130 cm³ reflètent le catalogue constructeur (4 temps incliné à 10° OHC, allumage CDI CA, embrayage automatique multidisque à bain d\'huile, boîte 4 vitesses ; CX152FMH-5B (130) désigne la version catalogue à alésage carré 54 × 54 mm et cylindrée réelle 123,67 ml). Les références 140 cm³ (CX1P56FMJ) et 150 cm³ (CX1P60FMJ) correspondent aux mesures standard de classe YX (embrayage manuel ou semi-automatique ; CX1P60FMJ intègre un circuit d\'huile interne dans la culasse sans radiateur externe).',
+      horizontalMarketFitmentHeading: 'Configurations clés et compatibilité marchés export (110–150 cm³)',
+      horizontalMarketFitmentColumns: ['Version / Recherche marché', 'Modèle et code référence', 'Embrayage et boîte', 'Véhicules compatibles', 'Avantage montage B2B'],
+      horizontalMarketFitmentRows: [
+        ['Moteur type Honda Wave / Cub 110 (double embrayage / semi-automatique)', 'CX152FMH-5B / CX152FMH-6 (106,7–107 ml · Réf. 1P52FMH)', 'Double embrayage / semi-automatique centrifuge, 4 vitesses', 'Honda Wave 110, Thai Honda 110, Cub / C110 et Jakarta compatibles', 'Remplacement direct standard pour flottes urbaines avec démarreur haut ou bas'],
+        ['Moteur 130cc remplacement direct sans modification', 'CX152FMH-5B (130) (123,67 ml · 54×54 mm · Réf. 1P54FMI)', 'Double embrayage semi-automatique ou manuel, 4 vitesses', 'Châssis Wave 110 / Cub 110–125 cm³ nécessitant plus de reprise en côte', 'Entraxe identique au 110cc : montage direct sans découpe ni soudure du cadre'],
+        ['Simple embrayage pour moto et tricycle léger (110–150 cm³)', 'CX152FMH-5B / CX1P56FMJ (140cc) / CX1P60FMJ (150cc)', 'Simple embrayage manuel multidisque, 4 vitesses (marche arrière intégrée ou 1+1 en option)', 'Motos deux-roues (Cub/pit bike) et tricycles légers utilitaires', 'Couvre les deux-roues à embrayage manuel et les tricycles légers avec option marche arrière dès 50 unités mixtes']
+      ],
+      horizontalMarketFitmentNote: 'Toutes les configurations horizontales (110 / 125 / 130 / 140 / 150 cm³) partagent les mêmes cotes d\'entraxe (60,5 mm arrière / 81 mm haut et 170,5 mm arrière / 26 mm haut) et sont livrables en commande mixte dès 50 unités.',
       packingScopeHeading: 'Périmètre d\'emballage export et accessoires',
       packingScopeBody: 'Chaque moteur complet est livré avec l\'ensemble moteur principal et le stator/rotor d\'origine usine. Les accessoires périphériques (kick de démarrage, sélecteur de vitesses, pipe d\'admission, carburateur PZ26/PZ27/PZ30, kit CDI/régulateur/relais et emballage carton renforcé ou palette de 12 moteurs) sont confirmés explicitement sur votre facture proforma (BOM) avant expédition.'
     },
@@ -529,9 +602,9 @@ const locales = {
         ['Peut-on inclure des kits de réfection moteur refroidi par eau dans le même conteneur ?', 'Oui. La commande mixte de plusieurs modèles est acceptée dès 50 moteurs : vous pouvez combiner moteurs complets et pièces détachées dans un même conteneur (kit de réfection moteur refroidi par eau, joints, embrayage), expédiés FOB Guangzhou, Chine vers Abidjan, Douala, Cotonou ou Dakar (suivi BSC / BESC coordonné par votre transitaire).']
       ],
       horizontal: [
-        ['Ces moteurs horizontaux conviennent-ils aux motos de type Cub et applications Jakarta ?', 'Oui. Les CX152FMH-5B (106,7 ml) et CX152FMH-6 (107 ml) sont conçus pour les motos de type Cub et applications Jakarta compatibles (Jakarta 110 / 125), avec démarrage électrique / au kick, position démarreur supérieure ou inférieure et option boîte 4 vitesses ou 1+1 avec marche arrière.'],
-        ['Fournissez-vous aussi des pièces moteur Jakarta avec les moteurs complets ?', 'Oui. En commande mixte de plusieurs modèles dès 50 unités, nous fournissons moteurs complets et pièces détachées dans un même conteneur (cylindres-pistons, culasses, embrayages, stators, pochettes de joints), aux conditions FOB Guangzhou vers Abidjan, Douala, Cotonou ou Dakar.'],
-        ['Comment vérifier la compatibilité de montage avant expédition ?', 'Indiquez le modèle (CX152FMH-5B, CX152FMH-6, CX152FMH-5B (130), CX1P56FMJ ou CX1P60FMJ), la position du démarreur électrique (supérieure/inférieure), le type d\'embrayage et le schéma de vitesses. Chaque moteur passe un test au banc chaud/froid à 100 % avant expédition.']
+        ['Le moteur 130cc est-il un remplacement direct sur châssis type Honda Wave / Cub 110 sans modification ?', 'Oui. Notre version 130cc (CX152FMH-5B (130), 123,67 ml / Réf. 1P54FMI) partage exactement les mêmes cotes d\'entraxe (60,5 mm arrière / 81 mm haut et 170,5 mm arrière / 26 mm haut) que le moteur type Honda Wave / Cub 110 (1P52FMH) pour un montage direct sans découpe ni soudure.'],
+        ['Comment choisir entre double embrayage (semi-automatique) et simple embrayage pour moto ou tricycle léger ?', 'Le double embrayage / semi-automatique équipe les motos type Honda Wave / Cub 110 et Jakarta. Le simple embrayage manuel (110–150 cm³) couvre à la fois les motos deux-roues manuelles et les tricycles légers avec option marche arrière intégrée ou boîte 1+1.'],
+        ['Quelles sont les conditions MOQ et options de démarreur sur la gamme horizontale 110–150 cm³ ?', 'MOQ de 50 moteurs en commande mixte (110 / 125 / 130 / 140 / 150 cm³ + pièces détachées, ~10 jours ouvrables FOB Guangzhou). Choix de démarreur supérieur ou inférieur et garantie défauts de fabrication selon contrat / PI.']
       ],
       cb: [
         ['En quoi le moteur CB à arbre à cames en tête diffère-t-il du CG en Afrique ?', 'Le moteur CB à arbre à cames en tête (distribution par chaîne) utilise une chaîne silencieuse et offre moins de vibrations à haut régime sur route que le moteur CG à tiges de culbuteurs, privilégié pour la charge lourde et les moto-taxis ruraux.'],

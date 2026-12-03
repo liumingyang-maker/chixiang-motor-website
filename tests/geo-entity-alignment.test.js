@@ -261,9 +261,9 @@ test('all 6 active export languages enforce single-entity SSOT, defect warranty,
     }
   }
   langs.forEach(walkHtml);
-  assert.ok(htmlFiles.length >= 200, `expected 200+ public HTML files, got ${htmlFiles.length}`);
+  assert.ok(htmlFiles.length >= 195, `expected 195+ public HTML files, got ${htmlFiles.length}`);
 
-  const globalBanned = /Dexie|Chide|德谐|驰德|designated export division|division export désignée|división de exportación designada|divisão de exportação designada|قسم التصدير المعتمد|Approved factory facts|Approved product family information|Approved family configurations|confirm per approved factory spec|60-day warranty|60 Days After Destination Port Arrival|garantie de 60 jours|garantie 60 jours|garantía de 60 días|garantía por 60 días|garantia de 60 dias|гарантия 60 дней|ضمان 60 يوماً|ضمان الـ 60 يوماً|International 5-speed/i;
+  const globalBanned = /Dexie|Chide|德谐|驰德|designated export division|division export désignée|división de exportación designada|divisão de exportação designada|قسم التصدير المعتمد|Approved factory facts|Approved product family information|Approved family configurations|confirm per approved factory spec|60-day warranty|60 Days After Destination Port Arrival|garantie de 60 jours|garantie 60 jours|garantía de 60 días|garantía por 60 días|garantia de 60 dias|гарантия 60 дней|Гарантия 60 дн|ضمان 60 يوماً|ضمان الـ 60 يوماً|International 5-speed/i;
   for (const rel of htmlFiles) {
     const html = read(rel);
     assert.doesNotMatch(html, globalBanned, `${rel}: leaked banned/stale entity or warranty phrase`);
@@ -288,9 +288,9 @@ test('all 6 active export languages enforce single-entity SSOT, defect warranty,
     assert.match(evidence, /href="https:\/\/www\.youtube\.com\/@chixiangmotor"/, `${lang}/evidence.html: missing clickable YouTube link`);
   }
 
-  const hlx = read('en/bajaj-tvs-engines-parts/tvs-hlx-150-complete-engine.html');
-  assert.match(hlx, /CX-TVS-HLX150-ENG/);
-  assert.match(hlx, /124\.53 cc.*spare parts only|HLX 125.*(?:spare parts|Parts only)/is);
+  const enTvs = read('en/tvs-engine-parts.html');
+  assert.doesNotMatch(enTvs, /CX-TVS-HLX150-ENG|CX-TVS-KING200-ENG|tvs-hlx-150-complete-engine|tvs-king-200-complete-engine/);
+  assert.match(enTvs, /Aftermarket Spare Parts Only/i);
 
   // CG150 air-cooled stays 149 cc across all 6 languages; no Torito brand misuse in ES; EN about merges 100%
   assert.match(read('en/about.html'), /<div class="stat-number">100%<\/div>/);
@@ -301,5 +301,25 @@ test('all 6 active export languages enforce single-entity SSOT, defect warranty,
   }
   for (const rel of htmlFiles.filter(f => f.startsWith('es/'))) {
     assert.doesNotMatch(read(rel), /\bTorito\b/i, `${rel}: Torito should be normalized to Bajaj RE 4S aftermarket compatibility`);
+  }
+});
+
+test('v2.1 GEO/SEO & supply-boundary regression: zero 60-day warranty, TVS parts-only, CT100 dual supply, and Wave 110/130cc horizontal coverage', () => {
+  const llms = `${read('llms.txt')}\n${read('llms-full.txt')}`;
+  assert.doesNotMatch(llms, /60-day|60 days|60 jours|CX-TVS-HLX150-ENG|CX-TVS-KING200-ENG|tvs-hlx-150-complete-engine|tvs-king-200-complete-engine/i);
+
+  for (const lang of ['en', 'fr', 'es', 'pt', 'ru', 'ar']) {
+    const tvsPage = read(`${lang}/tvs-engine-parts.html`);
+    assert.doesNotMatch(tvsPage, /tvs-hlx-150-complete-engine|tvs-king-200-complete-engine|CX-TVS-HLX150-ENG|CX-TVS-KING200-ENG/);
+    const bajajPage = read(`${lang}/bajaj-engine-parts.html`);
+    assert.match(bajajPage, /bajaj-boxer-ct100-bm100-complete-engine/);
+    assert.match(bajajPage, /CX-BJ-CT100-ENG/);
+    assert.match(bajajPage, /CX-BJ-CT100-CY|CX-BJ-CT100-CC/);
+  }
+
+  const enHorizontal = read('en/horizontal-engine.html');
+  for (const kw of ['Wave 110', '130cc', 'dual-clutch', 'single-clutch', 'tricycle', '1P52FMH', '110–150']) {
+    assert.ok(enHorizontal.toLowerCase().includes(kw.toLowerCase()), `en/horizontal-engine.html missing keyword: ${kw}`);
+    assert.ok(llms.toLowerCase().includes(kw.toLowerCase()), `llms*.txt missing keyword: ${kw}`);
   }
 });

@@ -536,8 +536,8 @@
           "/zh-cn/contact"
         ],
         [
-          "到港后 60 天质量保障",
-          "凭发动机序列号及图文核实确属制造/装配不良，到目的港后 60 天内随下一柜免费补发对应配件。"
+          "正式合同 / 形式发票（PI）质保",
+          "经发动机钢印号与图文视频核实确属制造/装配不良，按合同/PI约定执行质保（支持下批补发、Credit Note 抵扣或协商快递替换）。"
         ]
       ],
       "guidesTitle": "关联产品矩阵与选型指南",
@@ -654,7 +654,7 @@
           {
             "title": "Moteurs & Pièces adaptables Bajaj / TVS",
             "url": "/fr/bajaj-tvs-engines-parts",
-            "description": "Consolider des moteurs Boxer BM150 ou TVS HLX150 dans le même conteneur."
+            "description": "Consolider moteurs Boxer BM150 / CT100 et pièces détachées adaptables TVS HLX dans le même conteneur."
           },
           {
             "title": "Qualité, banc d’essai et certifications",
@@ -1332,9 +1332,9 @@
             "description": "了解 1.5 L 大油底壳与 20 滚子离合器重载三轮动力。"
           },
           {
-            "title": "Bajaj / TVS 替换整机与核心配件",
+            "title": "Bajaj / TVS 替换整机与配件目录",
             "url": "/zh-cn/bajaj-tvs-engines-parts",
-            "description": "外贸混柜搭配印系 Boxer / TVS HLX 整机与边盖箱体。"
+            "description": "外贸混柜搭配印系 Boxer 整机/配件与 TVS 售后替换配件。"
           },
           {
             "title": "重庆驰翔公开证据与实验室能力",
@@ -1361,7 +1361,7 @@
           },
           {
             "q": "出厂检测与售后质保如何执行？",
-            "a": "每台均经 100% 出厂前冷热机台架全检，并享受目的港到港后 60 天质量保障（凭序列号与图文核实后随下一柜免费补发对应配件）。"
+            "a": "每台均经 100% 出厂前冷热机台架全检，并按正式合同 / 形式发票（PI）执行制造缺陷质保（凭钢印号与图文视频核实后，可下批补发、抵扣或协商快递）。"
           }
         ]
       }
@@ -1370,12 +1370,12 @@
       "fr": {
         "family": "Série Lourde HW Water pour Tricycle Cargo",
         "seo": {
-          "title": "Moteur tricycle 300cc à eau HW300 (275,3 mL) en gros | CHIXIANG MOTOR",
-          "description": "Moteur tricycle cargo HW300 (classe 300cc, cylindrée réelle 275,3 mL) refroidi par eau avec ailettes : 12,5 kW, 21 N·m, carter 1,5 L, roue libre de démarreur à 20 galets, ~80 % pièces communes HW250/HW300.",
-          "h1": "Moteur HW300 refroidi par eau pour tricycle cargo (classe 300cc · 275,3 mL)"
+          "title": "Moteur tricycle HW300 (174MN-2 / 275,3 mL) classe 300cc à eau | CHIXIANG MOTOR",
+          "description": "Moteur tricycle cargo HW300 (code usine 174MN-2, classe 300cc, cylindrée réelle 275,3 mL) refroidi par eau avec ailettes : 12,5 kW, 21 N·m, carter 1,5 L, roue libre à 20 galets, compatible marche arrière externe.",
+          "h1": "Moteur HW300 (174MN-2 · 275,3 mL) refroidi par eau pour tricycle cargo"
         },
-        "vehicle_context": "HW300 (classe 300cc · 275,3 mL) Moteur lourd refroidi par eau pour tricycle cargo",
-        "quick_verdict": "Le CHIXIANG HW300 (classe 300cc, cylindrée réelle exacte 275,3 mL, 74 × 64 mm) développe 12,5 kW @ 6 500 rpm et 21 N·m @ 4 500 rpm dans un bloc de 39 kg (425 × 385 × 530 mm) à refroidissement liquide (eau) avec ailettes. Doté d'un carter d'huile 1,5 L, d'une roue libre de démarreur à 20 galets et d'une magnéto CC haut rendement, il partage ~80 % de ses pièces avec le HW250.",
+        "vehicle_context": "HW300 (174MN-2 · classe 300cc · 275,3 mL) Moteur lourd refroidi par eau pour tricycle cargo",
+        "quick_verdict": "Le CHIXIANG HW300 (code usine 174MN-2, classe commerciale 300cc, cylindrée réelle exacte 275,3 mL, 74 × 64 mm) développe 12,5 kW @ 6 500 rpm et 21 N·m @ 4,500 rpm dans un bloc de 39 kg (425 × 385 × 530 mm) à refroidissement liquide (eau) avec ailettes. Doté d'un carter d'huile 1,5 L, d'une roue libre à 20 galets et d'une boîte 5 vitesses avant compatible marche arrière externe, il partage ~80 % de ses pièces avec le HW250.",
         "cooling": "Refroidissement liquide (eau) avec ailettes de cylindre",
         "cooling_clutch": "Refroidissement liquide (eau) · Roue libre 20 galets",
         "transmission": "Boîte 5 vitesses avant standard (compatible avec boîte de marche arrière externe)",
@@ -1481,12 +1481,12 @@
       "es": {
         "family": "Serie Pesada HW Water para Trimoto de Carga",
         "seo": {
-          "title": "Motor carguero HW300 (275.3 mL) enfriado por agua | CHIXIANG MOTOR",
-          "description": "Motor HW300 (clase 300cc, cilindrada real 275.3 mL) enfriado por agua con aletas para trimoto de carga / motocarro: 12.5 kW, 21 N·m, cárter 1.5 L, embrague 20 rodillos.",
-          "h1": "Motor carguero HW300 enfriado por agua (clase 300cc · 275.3 mL)"
+          "title": "Motor carguero HW300 (174MN-2 / 275.3 mL) clase 300cc por agua | CHIXIANG MOTOR",
+          "description": "Motor HW300 (código 174MN-2, clase 300cc, cilindrada real 275.3 mL) enfriado por agua con aletas para motocarro: 12.5 kW, 21 N·m, cárter 1.5 L, embrague 20 rodillos y compatible con caja de reversa externa.",
+          "h1": "Motor carguero HW300 (174MN-2 · 275.3 mL) enfriado por agua"
         },
-        "vehicle_context": "Motor pesado HW300 (275.3 mL) enfriado por agua para trimoto de carga / motocarro",
-        "quick_verdict": "El CHIXIANG HW300 (clase 300cc, cilindrada real exacta 275.3 mL, 74 × 64 mm) desarrolla 12.5 kW @ 6,500 rpm y 21 N·m @ 4,500 rpm en 39 kg (425 × 385 × 530 mm), refrigerado por agua con aletas en el cilindro. Incorpora cárter de 1.5 L, embrague de arranque reforzado de 20 rodillos, magneto CC de alta salida y ~80 % de piezas compatibles con HW250.",
+        "vehicle_context": "Motor pesado HW300 (174MN-2 · clase 300cc · 275.3 mL) enfriado por agua para trimoto / motocarro",
+        "quick_verdict": "El CHIXIANG HW300 (código de fábrica 174MN-2, clase comercial 300cc, cilindrada real exacta 275.3 mL, 74 × 64 mm) desarrolla 12.5 kW @ 6,500 rpm y 21 N·m @ 4,500 rpm en 39 kg (425 × 385 × 530 mm), refrigerado por agua con aletas en el cilindro. Incorpora cárter de 1.5 L, embrague de 20 rodillos, magneto CC y caja de 5 velocidades adelante compatible con caja de reversa externa.",
         "cooling": "Enfriado por agua con aletas de enfriamiento",
         "cooling_clutch": "Agua con aletas · Embrague 20 rodillos",
         "transmission": "5 velocidades adelante (compatible con caja de reversa externa)",
@@ -1592,12 +1592,12 @@
       "pt": {
         "family": "Série Pesada HW Water para Triciclo de Carga",
         "seo": {
-          "title": "Motor triciclo de carga HW300 (275.3 mL) refrigerado a água | CHIXIANG MOTOR",
-          "description": "Motor pesado HW300 (classe 300cc, cilindrada real 275.3 mL) refrigerado a água com aletas para triciclo de carga: 12.5 kW, 21 N·m, cárter 1.5 L, placa 20 roletes.",
-          "h1": "Motor pesado HW300 refrigerado a água para triciclo de carga (classe 300cc · 275.3 mL)"
+          "title": "Motor triciclo de carga HW300 (174MN-2 / 275.3 mL) classe 300cc a água | CHIXIANG MOTOR",
+          "description": "Motor pesado HW300 (código 174MN-2, classe 300cc, cilindrada real 275.3 mL) refrigerado a água com aletas para triciclo: 12.5 kW, 21 N·m, cárter 1.5 L, placa 20 roletes e compatível com caixa de ré externa.",
+          "h1": "Motor pesado HW300 (174MN-2 · 275.3 mL) refrigerado a água para triciclo"
         },
-        "vehicle_context": "Motor HW300 (275.3 mL) refrigerado a água para triciclo de carga e motocarro",
-        "quick_verdict": "O CHIXIANG HW300 (classe 300cc, cilindrada real exata de 275.3 mL, 74 × 64 mm) entrega 12.5 kW @ 6,500 rpm e 21 N·m @ 4,500 rpm em 39 kg (425 × 385 × 530 mm), com refrigeração a água e aletas no cilindro. Traz cárter de 1.5 L, embreagem de partida de 20 roletes, magneto CC de alta saída e ~80 % de peças compartilhadas com o HW250.",
+        "vehicle_context": "Motor HW300 (174MN-2 · classe 300cc · 275.3 mL) refrigerado a água para triciclo de carga",
+        "quick_verdict": "O CHIXIANG HW300 (código de fábrica 174MN-2, classe 300cc, cilindrada real exata de 275.3 mL, 74 × 64 mm) entrega 12.5 kW @ 6,500 rpm e 21 N·m @ 4,500 rpm em 39 kg (425 × 385 × 530 mm), com refrigeração a água e aletas. Traz cárter de 1.5 L, placa de partida de 20 roletes e câmbio de 5 marchas à frente compatível com caixa de ré externa.",
         "cooling": "Refrigerado a água com aletas de arrefecimento",
         "cooling_clutch": "Água com aletas · Placa 20 roletes",
         "transmission": "5 marchas à frente (compatível com caixa de ré externa)",
@@ -1703,12 +1703,12 @@
       "ru": {
         "family": "Тяжёлая серия HW Water для грузовых трициклов",
         "seo": {
-          "title": "Двигатель HW300 (275.3 мл) водяного охлаждения для трицикла | CHIXIANG MOTOR",
-          "description": "Тяжёлый двигатель HW300 (класс 300cc, реальный объём 275.3 мл) с водяным охлаждением и оребрением для грузового трицикла: 12.5 кВт, 21 Н·м, картер 1.5 л, муфта 20 роликов.",
-          "h1": "Двигатель HW300 с водяным охлаждением для грузовых трициклов (класс 300cc · 275.3 мл)"
+          "title": "Двигатель HW300 (174MN-2 / 275.3 мл) водяного охлаждения для трицикла | CHIXIANG MOTOR",
+          "description": "Тяжёлый двигатель HW300 (индекс 174MN-2, класс 300cc, фактический объём 275.3 мл) с водяным охлаждением и оребрением для трицикла: 12.5 кВт, 21 Н·м, картер 1.5 л, муфта 20 роликов, под внешний редуктор реверса.",
+          "h1": "Двигатель HW300 (174MN-2 · 275.3 мл) с водяным охлаждением для грузовых трициклов"
         },
-        "vehicle_context": "HW300 (275.3 мл) тяжёлый двигатель водяного охлаждения для грузового трицикла / муравья",
-        "quick_verdict": "CHIXIANG HW300 (класс 300cc, точный объём 275.3 мл при 74 × 64 мм) развивает 12.5 kW @ 6,500 rpm и 21 N·m @ 4,500 rpm при весе 39 кг (425 × 385 × 530 мм). Оснащён цилиндром с рёбрами и водяным охлаждением, увеличенным картером на 1.5 л, усиленной муфтой на 20 роликов и разделяет ~80 % запчастей с HW250.",
+        "vehicle_context": "HW300 (174MN-2 · класс 300cc · 275.3 мл) тяжёлый двигатель водяного охлаждения для трицикла",
+        "quick_verdict": "CHIXIANG HW300 (заводской индекс 174MN-2, класс 300cc, точный объём 275.3 мл при 74 × 64 мм) развивает 12.5 kW @ 6,500 rpm и 21 N·m @ 4,500 rpm при весе 39 кг (425 × 385 × 530 мм). Оснащён цилиндром с рёбрами, картером 1.5 л, 20-роликовой муфтой и 5-ст. КПП вперёд под внешний редуктор реверса.",
         "cooling": "Водяное охлаждение с оребрением цилиндра",
         "cooling_clutch": "Водяное с оребрением · 20 роликов",
         "transmission": "Стандартная 5-ст. КПП вперёд (под внешний редуктор реверса)",
@@ -1814,12 +1814,12 @@
       "ar": {
         "family": "فئة HW Water للخدمة الشاقة للتروسيكلات",
         "seo": {
-          "title": "محرك تروسيكل HW300 تبريد مياه (275.3 مل) للخدمة الشاقة | CHIXIANG MOTOR",
-          "description": "محرك تروسيكل شحن HW300 (فئة 300cc، السعة الفعلية 275.3 مل) تبريد مياه مع زعانف: 12.5 kW، 21 N·m، كارتيرة زيت 1.5 لتر، بلي مارش 20 بكرة، ~80% قطع مشتركة مع HW250.",
-          "h1": "محرك تروسيكل شحن HW300 تبريد مياه للخدمة الشاقة (فئة 300cc · 275.3 مل)"
+          "title": "محرك تروسيكل HW300 (174MN-2 / 275.3 مل) تبريد مياه | CHIXIANG MOTOR",
+          "description": "محرك تروسيكل شحن HW300 (رمز المصنع 174MN-2، فئة 300cc، السعة الفعلية 275.3 مل) تبريد مياه مع زعانف: 12.5 kW، 21 N·m، كارتيرة 1.5 لتر، بلي مارش 20 بكرة ومتوافق مع كرونة/فتيس الرجوع الخارجي.",
+          "h1": "محرك تروسيكل شحن HW300 (174MN-2 · 275.3 مل) تبريد مياه للخدمة الشاقة"
         },
-        "vehicle_context": "محرك HW300 (فئة 300cc · 275.3 مل) للتروسيكلات الثقيلة والتريبورتور",
-        "quick_verdict": "يقدم محرك CHIXIANG HW300 (فئة 300cc بسعة فعلية دقيقة 275.3 مل ومقاس 74 × 64 مم) قدرة 12.5 kW @ 6,500 rpm وعزم 21 N·m @ 4,500 rpm بوزن 39 كجم (425 × 385 × 530 مم). مزود بأسطوانة تبريد مياه مع زعانف، وكارتيرة زيت 1.5 لتر، وبلي مارش مقوى 20 بكرة، ويشترك في ~80% من القطع الأساسية مع HW250.",
+        "vehicle_context": "محرك HW300 (174MN-2 · فئة 300cc · 275.3 مل) للتروسيكلات الثقيلة والتريبورتور",
+        "quick_verdict": "يقدم محرك CHIXIANG HW300 (رمز المصنع 174MN-2، فئة 300cc بسعة فعلية 275.3 مل ومقاس 74 × 64 مم) قدرة 12.5 kW @ 6,500 rpm وعزم 21 N·m @ 4,500 rpm بوزن 39 كجم (425 × 385 × 530 مم). مزود بكارتيرة 1.5 لتر وبلي مارش 20 بكرة و5 سرعات أمامية متوافق مع علبة الرجوع الخارجية.",
         "cooling": "تبريد مياه مع زعانف تبريد بالأسطوانة",
         "cooling_clutch": "تبريد مياه بزعانف · دبرياج 20 بكرة",
         "transmission": "5 سرعات أمامية قياسية (متوافق مع كرونة/فتيس الرجوع الخارجي)",
@@ -2029,7 +2029,7 @@
           },
           {
             "q": "能否将 HW300 整机与原厂随柜大修包同柜混装采购？",
-            "a": "可以。标准 MOQ 50 台起支持跨车型与 HW 配件套件同柜混装（常规约 10 个工作日交货，FOB 广州/国内发货），享受 100% 冷热全检及到港后 60 天质保。"
+            "a": "可以。标准 MOQ 50 台起支持跨车型与 HW 配件套件同柜混装（常规约 10 个工作日交货，FOB 广州/国内发货），100% 冷热全检，并按正式合同 / 形式发票（PI）执行制造缺陷质保。"
           }
         ]
       }
@@ -2848,7 +2848,7 @@
           },
           {
             "q": "起订量与交货条款如何规定？",
-            "a": "50 台起批支持混柜，常规约 10 个工作日发货（FOB 广州/国内发货），到港后享受 60 天质量保障。"
+            "a": "50 台起批支持混柜，常规约 10 个工作日发货（FOB 广州/国内发货），制造缺陷按正式合同 / PI 条款质保。"
           }
         ]
       }
@@ -3666,7 +3666,7 @@
           },
           {
             "q": "起订量、交期和质保政策如何？",
-            "a": "50 台起批支持混装，常规约 10 个工作日交货，100% 冷热台架全检，到港后 60 天质量保障。"
+            "a": "50 台起批支持混装，常规约 10 个工作日交货，100% 冷热台架全检，制造缺陷质保按正式合同 / 形式发票（PI）约定执行。"
           }
         ]
       }

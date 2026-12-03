@@ -65,8 +65,8 @@ function expandLinks(htmlFragment, lang) {
       bm150: 'bajaj-boxer-bm150-complete-engine',
       ct100: 'bajaj-boxer-ct100-bm100-complete-engine',
       re4s: 'bajaj-re-4s-200-complete-engine',
-      hlx150: 'tvs-hlx-150-complete-engine',
-      king200: 'tvs-king-200-complete-engine',
+      hlx150: 'btv-tvs',
+      king200: 'btv-tvs',
       loading: '20gp-40hq-motorcycle-engine-container-loading-guide',
       clutch: 'hw300-20-roller-vs-16-roller-starter-clutch',
       packaging: 'motorcycle-engine-export-packaging-moq-50-mixed-loading-guide'

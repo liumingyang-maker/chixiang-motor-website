@@ -49,7 +49,7 @@
       "h1": "Moteurs & pièces adaptables Bajaj Boxer CT100/BM150, RE 4S et TVS HLX/King : checklist avant commande",
       "metaLine": "Publié : Novembre 2026 · Guide Fitment & Sourcing B2B — CHIXIANG MOTOR",
       "verdictLabel": "Verdict rapide",
-      "verdictHtml": "CHIXIANG MOTOR fabrique des moteurs complets, demi-carters et pièces de rechange <strong>adaptables (aftermarket indépendant)</strong> compatibles en cotes et interfaces avec les flottes Bajaj Boxer CT100/BM100, BM150, RE 4S/Compact 200, TVS HLX 150 &amp; HLX 125 (pièces) et TVS King 200 — testés au banc 100 % et livrés en conteneur mixte dès 50 unités FOB Guangzhou.",
+      "verdictHtml": "CHIXIANG MOTOR fabrique des moteurs complets et pièces de rechange <strong>adaptables (aftermarket indépendant)</strong> pour Bajaj Boxer CT100/BM100, BM150 et RE 4S/Compact 200, et fournit <strong>exclusivement les pièces détachées de rechange (sans moteur complet)</strong> pour TVS HLX 125 / 150 et TVS King 200 — avec test au banc 100 % et conteneur mixte dès 50 unités FOB Guangzhou.",
       "sections": [
         {
           "heading": "1. Matrice technique & références OEM (à titre d'identification)",
@@ -95,39 +95,39 @@
                 "RE 4S / 200 DTS-i (selon préfixe)"
               ],
               [
-                "TVS HLX 150 (moteur complet) / HLX 125 (pièces) Ecothrust (2 roues)",
-                "147,49 cc & 124,53 cc air",
-                "HLX 150 : 57,0 × 57,8 mm",
-                "HLX 150 : 8,9 kW @ 7 500 ; 12,3 N·m @ 5 000",
-                "9,7 ± 0,3 : 1 ; 4 ou 5 vitesses",
-                "Fixations & stator dédiés",
-                "TVS HLX 150 (moteur complet) / HLX 125 (pièces) Ecothrust"
+                "TVS HLX 150 / HLX 125 Ecothrust (Pièces détachées uniquement)",
+                "Réf. OEM 147,49 cc & 124,53 cc air (pièces uniquement)",
+                "HLX 150 : 57,0 × 57,8 mm (réf. OEM)",
+                "Réf. OEM 8,9 kW @ 7 500 ; 12,3 N·m @ 5 000",
+                "4 ou 5 vitesses (pièces carter/boîte uniquement)",
+                "Pièces de rechange uniquement (sans moteur complet)",
+                "TVS HLX 150 / HLX 125 (Aftermarket Spare Parts Only)"
               ],
               [
-                "TVS King Deluxe / GS 200 (3 roues)",
-                "199,26 cc Duralife",
-                "62,0 × 66,0 mm",
-                "6,7–7,5 kW ; 13,0–15,5 N·m",
-                "9,6 ± 0,3 : 1 (essence / GNC-GPL) ; 4F+1R",
-                "Marche arrière intégrée ; galerie filtre fin",
-                "TVS King Deluxe / GS 200"
+                "TVS King Deluxe / GS 200 (Pièces détachées uniquement)",
+                "Réf. OEM 199,26 cc Duralife (pièces uniquement)",
+                "62,0 × 66,0 mm (réf. OEM)",
+                "Réf. OEM 6,7–7,5 kW ; 13,0–15,5 N·m",
+                "4F+1R (pièces boîte/réducteur uniquement)",
+                "Carters, galerie filtre, pochette joints (sans moteur complet)",
+                "TVS King Deluxe / GS 200 (Aftermarket Spare Parts Only)"
               ]
             ]
           },
           "bullets": [
-            "<strong>Gamme <a href=\"{btv-bajaj}\">Bajaj adaptable</a></strong> : Moteurs complets + demi-carters moteur gauche/droite (36PF0004, 36PF0005), couvercles 36PF0008, culasse complète, kit cylindre-piston et pochettes de joints.",
-            "<strong>Gamme <a href=\"{btv-tvs}\">TVS adaptable</a></strong> : Assemblages complets HLX 150 (8,9 kW) / HLX 125 et TVS King 200 (4F+1R)."
+            "<strong>Gamme <a href=\"{btv-bajaj}\">Bajaj adaptable</a></strong> : Moteurs complets (CT100 / BM100, BM150, RE 4S 200) + demi-carters moteur gauche/droite (36PF0004, 36PF0005), couvercles 36PF0008, culasse complète, kit cylindre-piston et pochettes de joints.",
+            "<strong>Gamme <a href=\"{btv-tvs}\">TVS adaptable (pièces détachées uniquement)</a></strong> : Tous les modèles TVS (HLX 125, HLX 150, TVS King 200) sont fournis exclusivement en pièces de rechange adaptables (sans moteur complet)."
           ]
         },
         {
           "heading": "2. Checklist d'interface en 5 points avant lancement usine",
           "bullets": [
-            "<strong>1) Préfixe moteur & fonderie</strong> : Relevez les codes gravés (ex. 99,27 vs 102 cc sur CT100 ; 124,53 vs 147,49 cc sur HLX).",
-            "<strong>2) Carburant essence vs GNC/GPL</strong> : Sur RE 4S 200 et TVS King 200, précisez le carburant pour adapter culasse et sièges de soupapes.",
+            "<strong>1) Préfixe moteur & fonderie</strong> : Relevez les codes gravés (ex. 99,27 vs 102 cc sur CT100 ; 124,53 vs 147,49 cc sur HLX pour les pièces).",
+            "<strong>2) Carburant essence vs GNC/GPL</strong> : Sur RE 4S 200 (moteur complet & pièces) et TVS King 200 (pièces uniquement), précisez le carburant pour culasse et sièges de soupapes.",
             "<strong>3) Pignon de sortie & arbre de renvoi</strong> : Vérifiez le pas 428-14T sur Boxer, la cannelure du sélecteur (4 vs 5 vitesses) et les brides différentielles sur 3 roues.",
             "<strong>4) Faisceau électrique & allumage</strong> : Contrôlez les broches CDI, l'indicateur de rapport et la sortie stator / magnéto.",
             "<strong>5) Chambre de marche arrière & graissage</strong> : Confirmez les tringleries 4F+1R et la capacité d'huile (1,0 L sur CT100) avant validation.",
-            "Précision SKU : Le moteur complet adaptable <code>CX-TVS-HLX150-ENG</code> concerne exclusivement le TVS HLX 150 (réf. OEM 147,49 cc) ; le TVS HLX 125 (124,53 cc) est fourni en pièces détachées uniquement."
+            "Périmètre TVS (pièces uniquement) : CHIXIANG MOTOR fournit exclusivement des pièces détachées de rechange pour TVS HLX 125, TVS HLX 150 et TVS King 200 (aucun moteur complet TVS fourni) ; seuls les modèles Bajaj Boxer CT100, BM150 et RE 4S sont livrés en moteurs complets + pièces."
           ]
         },
         {
@@ -142,7 +142,7 @@
       "regionalFieldBox": {
         "title": "Rotation flotte moto-taxi en Afrique francophone",
         "items": [
-          "Les pièces les plus demandées à combiner avec vos moteurs complets Boxer BM150 / TVS HLX150 sont les <strong>demi-carters moteur (36PF0004/36PF0005), la culasse complète, le kit cylindre-piston, le vilebrequin et les pochettes de joints</strong>.",
+          "Les pièces les plus demandées à combiner avec vos moteurs complets Boxer BM150 / CT100 sont les <strong>demi-carters moteur (36PF0004/36PF0005), la culasse complète, le kit cylindre-piston, le vilebrequin et les pochettes de joints</strong> (y compris pour les flottes TVS HLX / King en pièces détachées uniquement).",
           "CHIXIANG précise toujours qu'il s'agit de pièces <strong>adaptables de remplacement</strong> (et non d'origine constructeur), avec références citées à titre d'identification technique et facturation export conforme pour BSC/BESC."
         ]
       },
@@ -182,7 +182,7 @@
       "h1": "Motores de Reemplazo Bajaj Boxer CT100/BM150, Bajaj RE 4S y TVS HLX/King: Checklist de Compatibilidad OEM",
       "metaLine": "Publicado: Noviembre 2026 · Guía de Compatibilidad B2B — CHIXIANG MOTOR",
       "verdictLabel": "Veredicto rápido",
-      "verdictHtml": "CHIXIANG MOTOR fabrica motores completos, cárteres y repuestos <strong>equivalentes de mercado independiente (aftermarket)</strong> compatibles con las plataformas Bajaj Boxer CT100/BM100, BM150, Bajaj Bajaj RE 4S/Compact 200, TVS HLX 150 y HLX 125 (solo repuestos) y TVS King 200 — con prueba 100 % en banco frío/caliente y carga mixta desde 50 unidades FOB Guangzhou.",
+      "verdictHtml": "CHIXIANG MOTOR fabrica motores completos, cárteres y repuestos <strong>equivalentes de mercado independiente (aftermarket)</strong> para Bajaj Boxer CT100/BM100, BM150 y Bajaj RE 4S/Compact 200, y suministra <strong>únicamente repuestos de reemplazo (sin motor completo)</strong> para TVS HLX 125 / 150 y TVS King 200 — con prueba 100 % en banco frío/caliente y carga mixta desde 50 unidades FOB Guangzhou.",
       "sections": [
         {
           "heading": "1. Matriz de especificaciones y cruce de códigos OEM",
@@ -228,39 +228,39 @@
                 "RE 4S / 200 DTS-i (según prefijo)"
               ],
               [
-                "TVS HLX 150 (completo) / HLX 125 (solo repuestos) Ecothrust (2 ruedas)",
-                "147.49 cc y 124.53 cc aire",
-                "HLX 150: 57.0 × 57.8 mm",
-                "HLX 150: 8.9 kW @ 7,500; 12.3 N·m @ 5,000",
-                "9.7 ± 0.3 : 1; 4 o 5 vel.",
-                "Anclajes y estator dedicados",
-                "TVS HLX 150 (completo) / HLX 125 (solo repuestos) Ecothrust"
+                "TVS HLX 150 / HLX 125 Ecothrust (Solo repuestos)",
+                "Ref. OEM 147.49 cc y 124.53 cc aire (solo repuestos)",
+                "HLX 150: 57.0 × 57.8 mm (ref. OEM)",
+                "Ref. OEM 8.9 kW @ 7,500; 12.3 N·m @ 5,000",
+                "4 o 5 vel. (solo repuestos de caja/cárter)",
+                "Solo repuestos aftermarket (sin motor completo)",
+                "TVS HLX 150 / HLX 125 (Aftermarket Spare Parts Only)"
               ],
               [
-                "TVS King Deluxe / GS 200 (Mototaxi)",
-                "199.26 cc Duralife",
-                "62.0 × 66.0 mm",
-                "6.7–7.5 kW; 13.0–15.5 N·m",
-                "9.6 ± 0.3 : 1 (gasolina / GNV-GLP); 4F+1R",
-                "Reversa integrada; filtro fino",
-                "TVS King Deluxe / GS 200"
+                "TVS King Deluxe / GS 200 (Solo repuestos)",
+                "Ref. OEM 199.26 cc Duralife (solo repuestos)",
+                "62.0 × 66.0 mm (ref. OEM)",
+                "Ref. OEM 6.7–7.5 kW; 13.0–15.5 N·m",
+                "4F+1R (solo repuestos de caja/reversa)",
+                "Solo repuestos aftermarket (sin motor completo)",
+                "TVS King Deluxe / GS 200 (Aftermarket Spare Parts Only)"
               ]
             ]
           },
           "bullets": [
-            "<strong>Línea <a href=\"{btv-bajaj}\">reemplazos Bajaj</a></strong>: Motores completos, mitades de cárter 36PF0004 / 36PF0005, tapas 36PF0008, culata, cilindro y pistón, y juegos de empaques.",
-            "<strong>Línea <a href=\"{btv-tvs}\">reemplazos TVS</a></strong>: Ensambles completos HLX 150 (8.9 kW) / HLX 125 y TVS King 200 (4F+1R)."
+            "<strong>Línea <a href=\"{btv-bajaj}\">reemplazos Bajaj</a></strong>: Motores completos (CT100 / BM100, BM150, RE 4S 200) y mitades de cárter 36PF0004 / 36PF0005, tapas 36PF0008, culata, cilindro y pistón, y juegos de empaques.",
+            "<strong>Línea <a href=\"{btv-tvs}\">repuestos TVS (solo repuestos)</a></strong>: Todos los modelos TVS (HLX 125, HLX 150 y TVS King 200) se suministran únicamente en repuestos aftermarket (no se venden motores completos TVS)."
           ]
         },
         {
           "heading": "2. Lista de verificación técnica en 5 puntos",
           "bullets": [
-            "<strong>1) Prefijo y código de cárter</strong>: Distinga 99.27 vs 102 cc en CT100 y 124.53 vs 147.49 cc en HLX.",
-            "<strong>2) Combustible (Gasolina vs GNV/GLP)</strong>: En Bajaj RE 4S y TVS King 200 especifique gasolina o gas para ajustar cámara de combustión y válvulas.",
+            "<strong>1) Prefijo y código de cárter</strong>: Distinga 99.27 vs 102 cc en CT100 y 124.53 vs 147.49 cc en HLX (para selección de repuestos).",
+            "<strong>2) Combustible (Gasolina vs GNV/GLP)</strong>: En Bajaj RE 4S (motor completo y repuestos) y TVS King 200 (solo repuestos), especifique gasolina o gas para ajustar culata y válvulas.",
             "<strong>3) Piñón, estrías y brida de salida</strong>: Valide paso 428-14T en Boxer, eje de cambios y acoplamiento diferencial en 3 ruedas.",
             "<strong>4) Conectores de arnés y magneto</strong>: Confirme pines de CDI/ECU, neutro/indicador de marcha y carga del estator.",
             "<strong>5) Cámara de reversa y lubricación</strong>: Revise varillaje 4F+1R y volumen de aceite (1.0 L en CT100).",
-            "Precisión de SKU: El motor completo <code>CX-TVS-HLX150-ENG</code> corresponde exclusivamente a TVS HLX 150 (ref. OEM 147.49 cc); TVS HLX 125 (124.53 cc) se suministra únicamente en repuestos."
+            "Alcance TVS (solo repuestos): CHIXIANG MOTOR suministra exclusivamente repuestos de reemplazo aftermarket para TVS HLX 125, HLX 150 y TVS King 200 (sin motor completo TVS); solo la línea Bajaj (CT100/BM100, BM150, RE 4S 200) incluye motores completos + repuestos."
           ]
         },
         {
@@ -315,7 +315,7 @@
       "h1": "Motores de Reposição Bajaj Boxer CT100/BM150, RE 4S & TVS HLX/King: Checklist de Compatibilidade OEM",
       "metaLine": "Publicado: Novembro 2026 · Guia Técnico B2B — CHIXIANG MOTOR",
       "verdictLabel": "Resumo rápido",
-      "verdictHtml": "A CHIXIANG MOTOR fabrica motores completos, carcaças e peças de <strong>reposição aftermarket independente</strong> compatíveis em dimensões e interfaces com Bajaj Boxer CT100/BM100, BM150, RE 4S/Compact 200, TVS HLX 150 e HLX 125 (apenas peças) e TVS King 200 — testados 100 % em bancada e enviados em contêiner misto desde 50 unidades FOB Guangzhou.",
+      "verdictHtml": "A CHIXIANG MOTOR fabrica motores completos, carcaças e peças de <strong>reposição aftermarket independente</strong> para Bajaj Boxer CT100/BM100, BM150 e RE 4S/Compact 200, e fornece <strong>exclusivamente peças de reposição (sem motor completo)</strong> para TVS HLX 125 / 150 e TVS King 200 — testados 100 % em bancada e enviados em contêiner misto desde 50 unidades FOB Guangzhou.",
       "sections": [
         {
           "heading": "1. Matriz de especificações e referência cruzada OEM",
@@ -361,39 +361,39 @@
                 "RE 4S / 200 DTS-i"
               ],
               [
-                "TVS HLX 150 (completo) / HLX 125 (apenas peças) Ecothrust",
-                "147,49 cc & 124,53 cc ar",
-                "HLX 150: 57,0 × 57,8 mm",
-                "HLX 150: 8,9 kW @ 7.500; 12,3 N·m @ 5.000",
-                "9,7 ± 0,3 : 1; 4 ou 5 marchas",
-                "Suportes e estator dedicados",
-                "TVS HLX 150 (completo) / HLX 125 (apenas peças) Ecothrust"
+                "TVS HLX 150 / HLX 125 Ecothrust (Apenas peças)",
+                "Ref. OEM 147,49 cc e 124,53 cc ar (apenas peças)",
+                "HLX 150: 57,0 × 57,8 mm (ref. OEM)",
+                "Ref. OEM 8,9 kW @ 7.500; 12,3 N·m @ 5.000",
+                "4 ou 5 marchas (peças de câmbio/carcaça)",
+                "Apenas peças de reposição (sem motor completo)",
+                "TVS HLX 150 / HLX 125 (Aftermarket Spare Parts Only)"
               ],
               [
-                "TVS King Deluxe / GS 200 (3 rodas)",
-                "199,26 cc Duralife",
-                "62,0 × 66,0 mm",
-                "6,7–7,5 kW; 13,0–15,5 N·m",
-                "9,6 ± 0,3 : 1 (gasolina / GNV-GLP); 4F+1R",
-                "Ré integrada; galeria filtro fino",
-                "TVS King Deluxe / GS 200"
+                "TVS King Deluxe / GS 200 (Apenas peças)",
+                "Ref. OEM 199,26 cc Duralife (apenas peças)",
+                "62,0 × 66,0 mm (ref. OEM)",
+                "Ref. OEM 6,7–7,5 kW; 13,0–15,5 N·m",
+                "4F+1R (peças de câmbio/ré apenas)",
+                "Apenas peças de reposição (sem motor completo)",
+                "TVS King Deluxe / GS 200 (Aftermarket Spare Parts Only)"
               ]
             ]
           },
           "bullets": [
-            "<strong>Linha <a href=\"{btv-bajaj}\">reposição Bajaj</a></strong>: Motores completos, meias-carcaças 36PF0004 / 36PF0005, tampas, cabeçote, cilindro e juntas.",
-            "<strong>Linha <a href=\"{btv-tvs}\">reposição TVS</a></strong>: Conjuntos completos HLX 150 (completo) / HLX 125 (apenas peças) e TVS King 200."
+            "<strong>Linha <a href=\"{btv-bajaj}\">reposição Bajaj</a></strong>: Motores completos (CT100 / BM100, BM150, RE 4S 200), meias-carcaças 36PF0004 / 36PF0005, tampas, cabeçote, cilindro e juntas.",
+            "<strong>Linha <a href=\"{btv-tvs}\">peças TVS (apenas peças)</a></strong>: Todos os modelos TVS (HLX 125, HLX 150 e TVS King 200) são fornecidos apenas como peças de reposição aftermarket (não fornecemos motor completo TVS)."
           ]
         },
         {
           "heading": "2. Checklist técnico em 5 pontos antes da produção",
           "bullets": [
-            "<strong>1) Prefixo do motor</strong>: Confirme 99,27 vs 102 cc (CT100) e 124,53 vs 147,49 cc (HLX).",
-            "<strong>2) Combustível</strong>: Para RE 4S e TVS King 200, informe gasolina vs GNV/GLP.",
+            "<strong>1) Prefixo do motor</strong>: Confirme 99,27 vs 102 cc (CT100) e 124,53 vs 147,49 cc (HLX para peças).",
+            "<strong>2) Combustível</strong>: Para RE 4S (motor completo/peças) e TVS King 200 (apenas peças), informe gasolina vs GNV/GLP.",
             "<strong>3) Pinhão & flange de saída</strong>: Confira 428-14T (Boxer), estrias de eixo e flange diferencial nos 3 rodas.",
             "<strong>4) Chicote elétrico</strong>: Valide conectores CDI, sensor de marchas e saída do estator.",
             "<strong>5) Câmara de ré & óleo</strong>: Confirme haste 4F+1R e volume de óleo (1,0 L no CT100).",
-            "Nota de SKU: O motor completo <code>CX-TVS-HLX150-ENG</code> aplica-se exclusivamente à TVS HLX 150 (ref. OEM 147,49 cc); a TVS HLX 125 (124,53 cc) é atendida apenas em peças."
+            "Escopo TVS (apenas peças): A CHIXIANG MOTOR fornece apenas peças de reposição aftermarket para TVS HLX 125, HLX 150 e TVS King 200 (sem motor completo TVS); somente os modelos Bajaj (CT100/BM100, BM150, RE 4S 200) têm fornecimento de motor completo + peças."
           ]
         },
         {
@@ -407,7 +407,7 @@
       "regionalFieldBox": {
         "title": "Frotas de mototáxi / kupapata em Angola & Moçambique",
         "items": [
-          "Distribuidores em Luanda e Maputo combinam motores completos Boxer BM150 / TVS HLX com carcaças 36PF0004/36PF0005, kits cilindro e juntas para atendimento rápido de frotas.",
+          "Distribuidores em Luanda e Maputo combinam motores completos Boxer BM150 / CT100 com carcaças 36PF0004/36PF0005, kits cilindro e peças de reposição TVS HLX/King (apenas peças para TVS) para atendimento rápido de frotas.",
           "Todos os códigos OEM são citados apenas como referência técnica de compatibilidade para peças independentes, com documentação completa para <strong>CNCA / ARCCLA</strong>."
         ]
       },
@@ -447,7 +447,7 @@
       "h1": "Двигатели замены Bajaj Boxer CT100/BM150, RE 4S и TVS HLX/King: чек-лист OEM-совместимости",
       "metaLine": "Опубликовано: Ноябрь 2026 · Технический гид B2B — CHIXIANG MOTOR",
       "verdictLabel": "Краткий ответ",
-      "verdictHtml": "CHIXIANG MOTOR производит независимые <strong>двигатели, картеры и запчасти замены</strong> с геометрией посадки Bajaj Boxer CT100/BM100, BM150, RE 4S/Compact 200, TVS HLX 150 и HLX 125 (только запчасти) и TVS King 200 — со 100 % стендовыми испытаниями и смешанной отгрузкой от 50 моторов FOB Гуанчжоу (включая подготовку под ж/д и автодоставку сборных грузов).",
+      "verdictHtml": "CHIXIANG MOTOR производит независимые <strong>двигатели, картеры и запчасти замены</strong> для Bajaj Boxer CT100/BM100, BM150 и RE 4S/Compact 200, а для платформ TVS HLX 125 / 150 и TVS King 200 поставляет <strong>исключительно запасные части (без двигателей в сборе)</strong> — со 100 % стендовыми испытаниями и смешанной отгрузкой от 50 моторов FOB Гуанчжоу (включая подготовку под ж/д и автодоставку сборных грузов).",
       "sections": [
         {
           "heading": "1. Сводная матрица характеристик и OEM-кодов",
@@ -493,39 +493,39 @@
                 "RE 4S / 200 DTS-i"
               ],
               [
-                "TVS HLX 150 (в сборе) и HLX 125 (запчасти) Ecothrust",
-                "147,49 и 124,53 см³ воздух",
-                "HLX 150: 57,0 × 57,8 мм",
-                "HLX 150: 8,9 кВт @ 7 500; 12,3 Н·м @ 5 000",
-                "9,7 ± 0,3 : 1; 4 или 5 КПП",
-                "Штатные кронштейны и статор",
-                "TVS HLX 150 (в сборе) и HLX 125 (запчасти) Ecothrust"
+                "TVS HLX 150 / HLX 125 Ecothrust (Только запчасти)",
+                "OEM-ориентир 147,49 и 124,53 см³ (только запчасти)",
+                "HLX 150: 57,0 × 57,8 мм (ориентир OEM)",
+                "OEM-ориентир 8,9 кВт @ 7 500; 12,3 Н·м @ 5 000",
+                "4 или 5 КПП (детали КПП и картера)",
+                "Только запчасти (без двигателей в сборе)",
+                "TVS HLX 150 / HLX 125 (Aftermarket Spare Parts Only)"
               ],
               [
-                "TVS King Deluxe / GS 200 (3 кол.)",
-                "199,26 см³ Duralife",
-                "62,0 × 66,0 мм",
-                "6,7–7,5 кВт; 13,0–15,5 Н·м",
-                "9,6 ± 0,3 : 1 (бензин/газ); 4F+1R",
-                "Встроенный реверс; маслоканал",
-                "TVS King Deluxe / GS 200"
+                "TVS King Deluxe / GS 200 (Только запчасти)",
+                "OEM-ориентир 199,26 см³ Duralife (только запчасти)",
+                "62,0 × 66,0 мм (ориентир OEM)",
+                "OEM-ориентир 6,7–7,5 кВт; 13,0–15,5 Н·м",
+                "4F+1R (детали КПП и реверса)",
+                "Только запчасти (без двигателей в сборе)",
+                "TVS King Deluxe / GS 200 (Aftermarket Spare Parts Only)"
               ]
             ]
           },
           "bullets": [
-            "<strong>Раздел <a href=\"{btv-bajaj}\">запчастей Bajaj</a></strong>: Моторы в сборе, половинки картера 36PF0004/36PF0005, крышки, ГБЦ, ЦПГ и комплекты прокладок.",
-            "<strong>Раздел <a href=\"{btv-tvs}\">запчастей TVS</a></strong>: Двигатели в сборе HLX 150 (в сборе) и HLX 125 (запчасти) и TVS King 200."
+            "<strong>Раздел <a href=\"{btv-bajaj}\">запчастей и моторов Bajaj</a></strong>: Моторы в сборе (CT100 / BM100, BM150, RE 4S 200), половинки картера 36PF0004/36PF0005, крышки, ГБЦ, ЦПГ и комплекты прокладок.",
+            "<strong>Раздел <a href=\"{btv-tvs}\">запчастей TVS (только запчасти)</a></strong>: Для всех моделей TVS (HLX 125, HLX 150 и TVS King 200) поставляются исключительно запасные части (двигатели TVS в сборе не поставляются)."
           ]
         },
         {
           "heading": "2. Чек-лист из 5 инженерных пунктов перед заказом",
           "bullets": [
-            "<strong>1) Индекс двигателя и отливки</strong>: Уточняйте 99,27 против 102 см³ на CT100 и 124,53 против 147,49 см³ на HLX.",
-            "<strong>2) Тип топлива (бензин / пропан-метан)</strong>: Для RE 4S и TVS King 200 указывайте топливо заранее.",
+            "<strong>1) Индекс двигателя и отливки</strong>: Уточняйте 99,27 против 102 см³ на CT100 и 124,53 против 147,49 см³ для запчастей HLX.",
+            "<strong>2) Тип топлива (бензин / пропан-метан)</strong>: Для RE 4S (двигатель/запчасти) и запчастей TVS King 200 указывайте топливо заранее.",
             "<strong>3) Ведущая звезда и шлицы</strong>: Проверьте шаг 428-14T, шлиц вала КПП и фланец привода 3-колёсных моделей.",
             "<strong>4) Проводка и зажигание</strong>: Сверьте разъёмы CDI, датчика передач и катушек магнето.",
             "<strong>5) Камера реверса и смазка</strong>: Подтвердите тяги 4F+1R и объём масла (1,0 л на CT100).",
-            "Уточнение по SKU: Агрегат в сборе <code>CX-TVS-HLX150-ENG</code> относится только к TVS HLX 150 (OEM-ориентир 147.49 cc); для TVS HLX 125 (124.53 cc) поставляются только запчасти."
+            "Политика поставок TVS: CHIXIANG MOTOR поставляет исключительно запчасти для TVS HLX 125, HLX 150 и TVS King 200 (без агрегатов в сборе); комплектные двигатели + запчасти поставляются по линейке Bajaj (CT100/BM100, BM150, RE 4S 200)."
           ]
         },
         {
@@ -578,7 +578,7 @@
       "h1": "محركات وقطع غيار بديل باجاج بوكسر و RE 4S و TVS HLX/King: قائمة التحقق OEM",
       "metaLine": "نُشر: نوفمبر 2026 · دليل المطابقة الهندسية B2B — CHIXIANG MOTOR",
       "verdictLabel": "الملخص السريع",
-      "verdictHtml": "تصنّع CHIXIANG MOTOR محركات كاملة وفخذتين كارتيرة وقطع غيار <strong>بديلة مستقلة (Aftermarket)</strong> مطابقة لأبعاد ومواصفات باجاج بوكسر CT100/BM100 و BM150 وتوك توك RE 4S و TVS HLX 150 و HLX 125 (قطع غيار فقط) و TVS King 200 — باختبار 100% بارد وساخن وشحن مختلط من 50 محركاً FOB قوانغتشو.",
+      "verdictHtml": "تصنّع CHIXIANG MOTOR محركات كاملة وفخذتين كارتيرة وقطع غيار <strong>بديلة مستقلة (Aftermarket)</strong> لطرازات باجاج بوكسر CT100/BM100 و BM150 وتوك توك RE 4S، بينما تورّد <strong>قطع غيار بديلة فقط (دون محركات كاملة)</strong> لجميع موديلات TVS HLX 125 / 150 و TVS King 200 — باختبار 100% بارد وساخن وشحن مختلط من 50 محركاً FOB قوانغتشو.",
       "sections": [
         {
           "heading": "1. مصفوفة المواصفات ومطابقة أرقام OEM المرجعية",
@@ -624,39 +624,39 @@
                 "RE 4S / 200 DTS-i"
               ],
               [
-                "TVS HLX 150 (محرك كامل) و HLX 125 (قطع غيار فقط)",
-                "147.49 و 124.53 سي سي هواء",
-                "HLX 150: 57.0 × 57.8 مم",
-                "8.9 كيلوواط @ 7,500؛ 12.3 نيوتن·متر @ 5,000",
-                "9.7 ± 0.3 : 1؛ 4 أو 5 سرعات",
-                "قواعد وستاتور مطابق",
-                "TVS HLX 150 (محرك كامل) و HLX 125 (قطع غيار فقط) Ecothrust"
+                "TVS HLX 150 / HLX 125 Ecothrust (قطع غيار فقط)",
+                "مرجع OEM: 147.49 و124.53 سي سي (قطع غيار فقط)",
+                "HLX 150: 57.0 × 57.8 مم (مرجع OEM)",
+                "مرجع OEM: 8.9 كيلوواط @ 7,500؛ 12.3 نيوتن·متر @ 5,000",
+                "4 أو 5 سرعات (قطع غيار الكارتيرة والفتيس فقط)",
+                "قطع غيار بديلة فقط (لا تتوفر محركات كاملة)",
+                "TVS HLX 150 / HLX 125 (Aftermarket Spare Parts Only)"
               ],
               [
-                "TVS King 200 (توك توك)",
-                "199.26 سي سي Duralife",
-                "62.0 × 66.0 مم",
-                "6.7–7.5 كيلوواط؛ 13.0–15.5 نيوتن·متر",
-                "9.6 ± 0.3 : 1 (بنزين/غاز)؛ 4F+1R",
-                "رجوع مدمج؛ فلتر زيت دقيق",
-                "TVS King Deluxe / GS 200"
+                "TVS King Deluxe / GS 200 (قطع غيار فقط)",
+                "مرجع OEM: 199.26 سي سي Duralife (قطع غيار فقط)",
+                "62.0 × 66.0 مم (مرجع OEM)",
+                "مرجع OEM: 6.7–7.5 كيلوواط؛ 13.0–15.5 نيوتن·متر",
+                "4F+1R (قطع غيار التروس والرجوع فقط)",
+                "قطع غيار بديلة فقط (لا تتوفر محركات كاملة)",
+                "TVS King Deluxe / GS 200 (Aftermarket Spare Parts Only)"
               ]
             ]
           },
           "bullets": [
-            "<strong>قسم <a href=\"{btv-bajaj}\">قطع باجاج</a></strong>: محركات كاملة، فخذتين الكارتيرة 36PF0004/36PF0005، أغطية، وش سلندر، سلندر وشنبر، وطقم جوانات.",
-            "<strong>قسم <a href=\"{btv-tvs}\">قطع TVS</a></strong>: محركات HLX 150/125 و TVS King 200."
+            "<strong>قسم <a href=\"{btv-bajaj}\">محركات وقطع باجاج</a></strong>: محركات كاملة (CT100 / BM100 و BM150 و RE 4S 200)، فخذتين الكارتيرة 36PF0004/36PF0005، أغطية، وش سلندر، سلندر وشنبر، وطقم جوانات.",
+            "<strong>قسم <a href=\"{btv-tvs}\">قطع TVS (قطع غيار فقط)</a></strong>: جميع موديلات TVS (HLX 125 و HLX 150 و TVS King 200) متاحة كقطع غيار بديلة فقط دون توريد محركات كاملة."
           ]
         },
         {
           "heading": "2. قائمة التحقق الهندسية من 5 نقاط",
           "bullets": [
-            "<strong>1) الكود المطبوع على الكارتيرة</strong>: التمييز بين 99.27 و102 سي سي في CT100 وبين 124.53 و147.49 سي سي في HLX.",
-            "<strong>2) نوع الوقود (بنزين أم غاز طبيعي)</strong>: ضروري لتوك توك RE 4S و TVS King 200.",
+            "<strong>1) الكود المطبوع على الكارتيرة</strong>: التمييز بين 99.27 و102 سي سي في CT100 وبين 124.53 و147.49 سي سي عند طلب قطع غيار HLX.",
+            "<strong>2) نوع الوقود (بنزين أم غاز طبيعي)</strong>: ضروري لتوك توك RE 4S (محرك كامل وقطع) وقطع غيار TVS King 200.",
             "<strong>3) الترس الأمامي وعمود الدوران</strong>: التأكد من ترس 428-14T وفلانشة الدفرنس في التوك توك.",
             "<strong>4) فيش الضفيرة والماغنيتو</strong>: مراجعة أطراف CDI ومبين الغيارات.",
             "<strong>5) غرفة الرجوع وسعة الزيت</strong>: تأكيد ذراع 4F+1R وحجم الزيت (1.0 لتر في CT100).",
-            "توضيح المرجع: المحرك الكامل <code>CX-TVS-HLX150-ENG</code> مخصص لطراز TVS HLX 150 فقط (مرجع OEM 147.49 cc)، بينما يُورّد طراز TVS HLX 125 (124.53 cc) كقطع غيار فقط."
+            "نطاق توريد TVS (قطع غيار فقط): توفر CHIXIANG MOTOR قطع غيار بديلة فقط لطرازات TVS HLX 125 و HLX 150 و TVS King 200 (لا تتوفر محركات كاملة)، بينما يتوفر المحرك الكامل مع القطع لطرازات باجاج CT100 و BM150 و RE 4S."
           ]
         },
         {

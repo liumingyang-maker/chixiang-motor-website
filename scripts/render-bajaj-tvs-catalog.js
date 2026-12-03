@@ -327,14 +327,21 @@ function renderBrandCards(catalog, lang) {
       const href = brandHref(brand, lang);
       let desc;
       let label;
+      const isTvs = brand.id === 'tvs';
       if (lang === 'zh') {
-        desc = `适用于 ${name} 车型的发动机与配件。按车型或配件类别浏览，提交料号与采购数量获取报价。`;
+        desc = isTvs
+          ? 'TVS HLX 125 / 150 及 TVS King 200 专供售后核心配件（不提供 TVS 整机）。按车型或配件类别浏览并提交料号获取报价。'
+          : '适用于 Bajaj CT100 / BM150 / RE 4S 的整机总成与全系核心配件。按车型或配件类别浏览，提交料号与采购数量获取报价。';
         label = '查看产品';
       } else if (loc && loc.hub) {
-        desc = loc.hub.brandDescTpl.replace('{brand}', name);
+        desc = isTvs
+          ? (loc.tvsBrand ? loc.tvsBrand.description : loc.hub.brandDescTpl.replace('{brand}', name))
+          : (loc.bajajBrand ? loc.bajajBrand.description : loc.hub.brandDescTpl.replace('{brand}', name));
         label = loc.hub.viewBrandCta;
       } else {
-        desc = `Engines and parts for ${name} motorcycles. Browse by model or part category, then send part numbers and quantities for a quote.`;
+        desc = isTvs
+          ? 'Aftermarket spare parts ONLY for TVS HLX 125 / 150 and TVS King 200 (cylinder kits, cylinder heads, crankcases, crankshafts, seals — complete TVS engines are not supplied).'
+          : 'Complete aftermarket engine assemblies (Boxer CT100 / BM150 / RE 4S) and full-line core spare parts for Bajaj motorcycles and three-wheelers.';
         label = 'View Products';
       }
       return `        <div class="feature-item" data-btv-brand="${escapeAttr(brand.id)}">
@@ -586,7 +593,9 @@ ${renderBrandCards(catalog, lang)}
         </div>
       </section>`);
   }
-  const CORE_CATEGORY_IDS = new Set(['crankcases', 'engine-covers', 'complete-engines']);
+  const coreIds = page.brand === 'tvs'
+    ? new Set(['crankcases', 'engine-covers'])
+    : new Set(['crankcases', 'engine-covers', 'complete-engines']);
   const order = [
     'complete-engines',
     'crankcases',
@@ -604,12 +613,13 @@ ${renderBrandCards(catalog, lang)}
       return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
     });
   for (const category of categories) {
+    if (page.brand === 'tvs' && category.id === 'complete-engines') continue;
     const hasProducts = publicProducts(catalog).some((p) => {
       if (p.category !== category.id) return false;
       if (page.brand && !(p.vehicle_brands || []).includes(page.brand)) return false;
       return true;
     });
-    if (!CORE_CATEGORY_IDS.has(category.id) && !hasProducts) continue;
+    if (!coreIds.has(category.id) && !hasProducts) continue;
     parts.push(renderCategorySection(catalog, category, lang, page.brand, detailSet));
   }
   const modelHubsHtml = renderModelHubsSection(catalog, lang, page.brand);
@@ -740,7 +750,7 @@ ${renderNavbar(lang, page.role, 'parts', quoteHref)}
     <section class="page-header"><div class="container">
       <nav class="breadcrumb entity-breadcrumb" aria-label="Breadcrumb">${breadcrumb}</nav>
       <h1>${escapeHtml(metaBlock.h1)}</h1>
-      <p class="section-subtitle">${escapeHtml(loc.hub.lead)}</p>
+      <p class="section-subtitle">${escapeHtml(page.mode === 'brand' ? metaBlock.description : loc.hub.lead)}</p>
       <div class="cta-actions" style="justify-content:center;margin-top:1.5rem;">
         <a href="#model-hubs" class="btn btn-primary btn-lg">${escapeHtml(ui.hubSectionTitle)}</a>
         <a href="${escapeAttr(quoteHref)}" class="btn btn-accent btn-lg">${escapeHtml(chrome.nav.quote)}</a>
@@ -1088,7 +1098,7 @@ function detailPageHtml(catalog, product, lang) {
   const evLabel = isZh ? '查看证据中心' : (ui ? ui.evidenceLink : 'View Evidence Center');
   const contactProc = isZh ? '联系采购' : (ui ? ui.contactProc : 'Contact Procurement');
   const termsLine = isZh
-    ? '标准 MOQ：50 台（支持跨平台混批） · 标准交期：约 10 个工作日 · 贸易条款：FOB 广州（可协调中国其他主要港口） · 质保：到港后 60 天'
+    ? '标准 MOQ：50 台（支持跨平台混批） · 标准交期：约 10 个工作日 · 贸易条款：FOB 广州（可协调中国其他主要港口） · 质保：制造缺陷质保按正式销售合同 / PI 约定执行（凭序列号及照片/视频核实）'
     : (ui ? ui.termsLine : 'Standard MOQ: 50 Units (Mixed Models Supported) · Lead Time: ~10 Working Days · Export Term: FOB Guangzhou (Other Major Chinese Ports Available) · Warranty: Manufacturing-defect warranty per formal sales contract / Proforma Invoice (verified via serial no. + photo/video: next-order parts, credit note, or negotiated courier)');
   const disclaimerLine = isZh
     ? '说明：Bajaj®、TVS® 品牌与车型名称仅用于原厂适配参考。Chixiang Motor 供应独立售后替换发动机与核心零部件。'

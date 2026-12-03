@@ -208,16 +208,23 @@ test('Bajaj Boxer CT100 / BM100 live product page and model hub publish OEM spec
   assert.ok(bajajBrand.includes('36PF0004'), 'Bajaj brand page must include verified BM150 OEM crankcase PN');
 
   const tvsBrand = read('en/tvs-engine-parts.html');
-  assert.ok(tvsBrand.includes('tvs-hlx-150-complete-engine'), 'TVS brand page must link HLX 150 engine');
-  assert.ok(tvsBrand.includes('tvs-king-200-complete-engine'), 'TVS brand page must link TVS King engine');
-  assert.ok(tvsBrand.includes('147.49 cc'), 'TVS brand page must publish HLX 150 displacement');
-  assert.ok(tvsBrand.includes('199.26 cc'), 'TVS brand page must publish TVS King displacement');
+  assert.ok(!tvsBrand.includes('tvs-hlx-150-complete-engine'), 'TVS brand page must NOT offer complete HLX 150 engine');
+  assert.ok(!tvsBrand.includes('tvs-king-200-complete-engine'), 'TVS brand page must NOT offer complete TVS King engine');
+  assert.ok(!tvsBrand.includes('CX-TVS-HLX150-ENG') && !tvsBrand.includes('CX-TVS-KING200-ENG'), 'TVS brand page must NOT list complete TVS engine SKUs');
+  assert.match(tvsBrand, /Aftermarket Spare Parts Only/i, 'TVS brand page must state Aftermarket Spare Parts Only');
+  assert.ok(tvsBrand.includes('147.49 cc'), 'TVS brand page must list HLX 150 OEM ref displacement');
+  assert.ok(tvsBrand.includes('199.26 cc'), 'TVS brand page must list TVS King OEM ref displacement');
+
+  for (const retired of [
+    'en/bajaj-tvs-engines-parts/tvs-hlx-150-complete-engine.html',
+    'en/bajaj-tvs-engines-parts/tvs-king-200-complete-engine.html'
+  ]) {
+    assert.equal(fs.existsSync(path.join(root, retired)), false, `${retired} must be removed (TVS parts only)`);
+  }
 
   const modelChecks = [
     ['en/bajaj-tvs-engines-parts/bajaj-boxer-bm150-complete-engine.html', ['144.8 cc', '56.0 × 58.8 mm', '36PF0004', '"@type": "Product"']],
-    ['en/bajaj-tvs-engines-parts/bajaj-re-4s-200-complete-engine.html', ['198.88 cc', '63.5 × 62.8 mm', '4 Forward + 1 Reverse', 'bajaj-re-4s-200-starter-side.webp', 'bajaj-re-4s-200-clutch-interface.webp', '"@type": "Product"']],
-    ['en/bajaj-tvs-engines-parts/tvs-hlx-150-complete-engine.html', ['147.49 cc', '57.0 × 57.8 mm', '8.9 kW (11.93 HP) @ 7,500 rpm', '12.3 N·m @ 5,000 rpm', '"@type": "Product"']],
-    ['en/bajaj-tvs-engines-parts/tvs-king-200-complete-engine.html', ['199.26 cc', '62.0 × 66.0 mm', '4 Forward + 1 Reverse', '9.6 ± 0.3 : 1', '"@type": "Product"']]
+    ['en/bajaj-tvs-engines-parts/bajaj-re-4s-200-complete-engine.html', ['198.88 cc', '63.5 × 62.8 mm', '4 Forward + 1 Reverse', 'bajaj-re-4s-200-starter-side.webp', 'bajaj-re-4s-200-clutch-interface.webp', '"@type": "Product"']]
   ];
   for (const [rel, needles] of modelChecks) {
     const html = read(rel);

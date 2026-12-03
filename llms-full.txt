@@ -46,7 +46,7 @@
 |---|---|---|---|---|---|---|---|---|
 | HW200 | 200cc Class | 197.0 mL | 63.5 × 62.2 mm | 10.5 kW @ 7,500 rpm | 15 N·m @ 6,000 rpm | 9.2 : 1 | 38 kg | 425 × 385 × 530 mm |
 | HW250 | 250cc Class | 246.3 mL | 70 × 64 mm | 11.5 kW @ 7,000 rpm | 19.5 N·m @ 5,000 rpm | 10.1–10.5 : 1 | 38.1 kg | 425 × 385 × 530 mm |
-| HW300 | 300cc Class | 275.3 mL | 74 × 64 mm | 12.5 kW @ 6,500 rpm | 21 N·m @ 4,500 rpm | 10.4 : 1 | 39 kg | 425 × 385 × 530 mm |
+| HW300 (174MN-2) | 300cc Class | 275.3 mL | 74 × 64 mm | 12.5 kW @ 6,500 rpm | 21 N·m @ 4,500 rpm | 10.4 : 1 | 39 kg | 425 × 385 × 530 mm |
 | HW350 | 350cc Class | 300.3 mL | 76 × 66.2 mm | 13 kW @ 6,500 rpm | 22.5 N·m @ 4,500 rpm | 10.4 : 1 | 40.4 kg | 425 × 385 × 530 mm |
 
 ### 3.3a Flagship Engine Product Pages & 2D Mounting Blueprints
@@ -56,7 +56,7 @@
 - CG150 Air-Cooled 149 cc (CX162FMJ): https://chixiangmotor.com/en/cg-engine/cg150-air-cooled-engine
 - CG200 Air-Cooled 197.0 cc (CX163FML): https://chixiangmotor.com/en/cg-engine/cg200-air-cooled-engine
 - CG250SB Water-Cooled 246.3 cc: https://chixiangmotor.com/en/cg-engine/cg250sb-water-cooled-engine
-- HW300 Water-Cooled 300cc Class (275.3 mL actual): https://chixiangmotor.com/en/cg-engine/hw300-water-cooled-engine
+- HW300 Water-Cooled 300cc Class (174MN-2 / 275.3 mL actual): https://chixiangmotor.com/en/cg-engine/hw300-water-cooled-engine
 - Bajaj Boxer BM150 Replacement Engine (144.8 cc): https://chixiangmotor.com/en/bajaj-tvs-engines-parts/bajaj-boxer-bm150-complete-engine
 
 ### 3.4 CB Series (https://chixiangmotor.com/en/cb-engine)
@@ -76,11 +76,17 @@
 | CX1P56FMJ | 140 cc | 140 ml | 56 × 57 mm | 8.2 kW @ 8,000 rpm | 10.2 N·m @ 7,500 rpm | 9.8 : 1 | 21 kg | 460 × 300 × 260 mm | Manual or semi-automatic |
 | CX1P60FMJ | 150 cc | 149.8 ml | 60 × 53 mm | 10.2 kW @ 9,500 rpm | 11.2 N·m @ 8,000 rpm | 9.9 : 1 | 22 kg | 435 × 285 × 235 mm | Manual or semi-automatic (internal oil circuit, no external oil radiator) |
 
+#### Horizontal Engine Core Configuration & Market Fitment Matrix (110–150 cc)
+- **Honda Wave 110 Dual-Clutch / Semi-Automatic** (`CX152FMH-5B` / `CX152FMH-6`, `106.7–107 mL`, Ref. `1P52FMH`): Dual-clutch / semi-automatic centrifugal clutch, 4-speed constant mesh, upper or lower electric starter options for Honda Wave 110, Thai Honda 110, C110, and Cub commuters.
+- **Direct Bolt-On 130cc Upgrade** (`CX152FMH-5B (130)`, `123.67 mL`, `54 × 54 mm`, Ref. `1P54FMI`): Dual-clutch semi-auto or single-clutch manual, 4-speed; exact shared 2D chassis mounts with Wave 110 / 110cc (`60.5 mm rear / 81 mm up`, `170.5 mm rear / 26 mm up`) for zero-modification bolt-on upgrades.
+- **Single-Clutch Motorcycle & Light Tricycle (110–150 cc)** (`CX152FMH-5B` / `CX1P56FMJ 140cc` / `CX1P60FMJ 150cc`): Manual single-clutch wet multi-plate, 4-speed with optional built-in reverse / `1+1` gearbox covering two-wheel manual motorcycles/pit bikes AND light cargo tricycles.
+- **B2B Horizontal FAQ Highlights**: (1) 130cc (`1P54FMI`) mounts drop-in onto Wave 110 / `1P52FMH` frames without welding; (2) Dual-clutch semi-auto targets Wave 110 commuters whereas Single-clutch 110–150cc covers manual motorcycles & light tricycles (built-in reverse optional); (3) MOQ 50 units supports mixed displacement loading (`110 / 125 / 130 / 140 / 150 cc` + spare parts) with specified upper/lower electric starter.
+
 ### 3.6 AC320 (175MN) ATV/UTV Engine (https://chixiangmotor.com/en/ac320-atv-engine)
 - 287.2 cc liquid-cooled single-cylinder 4-stroke · 75 × 65 mm · CDI · CVT L-H-N-R with built-in reverse · Reinforced 5-jaw centrifugal clutch
 
-## 4. Bajaj & TVS Aftermarket Replacement Engines & OEM Cross-Reference
-- Complete engines built to OEM-equivalent displacement, bore × stroke, and mounting dimensions.
+## 4. Bajaj Replacement Engines & Bajaj / TVS Aftermarket Spare Parts (OEM Cross-Reference)
+- Supply boundary: Complete replacement engine assemblies AND full-line spare parts are supplied for **Bajaj Boxer CT100/BM100, Boxer BM150, and Bajaj RE 4S 200**. **TVS (HLX 125, HLX 150, and TVS King 200)** is supported strictly with **aftermarket spare parts ONLY (no complete TVS engines supplied)**. Technical tables clearly distinguish OEM Reference Benchmark values vs. Chixiang Delivery Spec.
 
 ### Bajaj Boxer CT100 / Boxer BM100 (99.27 cc (53.0 × 45.0 mm) / 102 cc (47.0 × 58.8 mm) opt. · CT100 / BM100 OHC (DU10 / DD10 / PF Ref.))
 | Part Name | Category | Chixiang PN | OEM Ref. | Material / Spec |
@@ -114,20 +120,20 @@
 | Cylinder Block & Piston Kit (63.5 mm) | cylinder-head-kits | CX-BJ-RE200-CY | OEM-Spec Equivalent | 63.5 mm Bore Alloy Block + Forged/Cast Piston Rings |
 | Timing Chain, Tensioner & Overhaul Gasket Kit | crankshaft-timing | CX-BJ-RE200-TM | OEM-Spec Equivalent | High-Tensile Timing Chain + Heat-Resistant Gasket Kit |
 
-### TVS HLX 150 (Complete Engine) & HLX 125 (Spare Parts Only) (147.49 cc ref. · 57.0 × 57.8 mm · OEM Ref. Benchmark)
+### TVS HLX 150 / HLX 125 (Aftermarket Spare Parts Only — No Complete Engine Supplied) (OEM ref.: 147.49 cc & 124.53 cc · 57.0 × 57.8 mm)
 | Part Name | Category | Chixiang PN | OEM Ref. | Material / Spec |
 |---|---|---|---|---|
-| Complete Replacement Engine Assembly (TVS HLX 150 Fitment) | complete-engines | CX-TVS-HLX150-ENG | OEM-Spec Equivalent | 147.49 cc ref. (57.0 × 57.8 mm) · HLX 150 complete engine fitment; HLX 125 aftermarket spare parts only · Export ready |
+| Cylinder Block & Piston Kit (57.0 mm · HLX 150 Spare Part) | cylinder-head-kits | CX-TVS-HLX150-CY | OEM-Spec Equivalent | Spare Parts Only · No complete TVS HLX 150 or HLX 125 engine supplied |
 | Left & Right Middle Crankcases (HLX 150 / 125) | crankcases | CX-TVS-HLX-CC | OEM-Spec Equivalent | ADC12 Die-Cast Aluminum · High-Precision Bearing Seats |
 | Clutch Cover, Magneto Cover & Cam Chain Cover | engine-covers | CX-TVS-HLX-CV | OEM-Spec Equivalent | Die-Cast Aluminum · Heat & Impact Resistant |
 | Crankshaft & Connecting Rod Assembly (57.8 mm Stroke) | crankshaft-timing | CX-TVS-HLX-CS | OEM-Spec Equivalent | Forged Steel Crankshaft · Reinforced Pin & Bearing |
 | Cylinder Head Assembly (57.0 mm Platform) | cylinder-head-kits | CX-TVS-HLX-HD | OEM-Spec Equivalent | Aluminum Alloy Cylinder Head · Pre-Assembled Valves Optional |
 | Gearshift Drum, Shifter Forks & Overhaul Gasket Kit | clutch-transmission | CX-TVS-HLX-TR | OEM-Spec Equivalent | Hardened Alloy Steel Shift Drum/Forks + Seal Kit |
 
-### TVS King Deluxe / GS 200 (3-Wheeler) (199.26 cc (62.0 × 66.0 mm) · TVS King 200 Duralife (4F+1R))
+### TVS King Deluxe / GS 200 (3-Wheeler — Aftermarket Spare Parts Only) (OEM ref.: 199.26 cc, 62.0 × 66.0 mm, 4F+1R)
 | Part Name | Category | Chixiang PN | OEM Ref. | Material / Spec |
 |---|---|---|---|---|
-| Complete Replacement Engine Assembly (199.26 cc, 4F+1R Reverse) | complete-engines | CX-TVS-KING200-ENG | OEM-Spec Equivalent | 199.26 cc (62.0 × 66.0 mm) · Fine Oil Filter Gallery · 4F+1R |
+| Cylinder Block & Piston Kit (62.0 mm · King 200 Spare Part) | cylinder-head-kits | CX-TVS-KING200-CY | OEM-Spec Equivalent | Spare Parts Only · Fine Oil Filter Spec (No complete TVS King 200 engine) |
 | Three-Wheeler Die-Cast Crankcases & Side Covers (w/ Oil Filter Gallery) | crankcases | CX-TVS-KING200-CC | OEM-Spec Equivalent | ADC12 High-Pressure Die-Casting · Precision Oil Passage Machining |
 | Heavy-Duty Clutch Assembly & Reverse Transmission Gears | clutch-transmission | CX-TVS-KING200-TR | OEM-Spec Equivalent | Wet Multi-Plate Clutch + Fork-and-Cam 4F+1R Gears |
 | Long-Stroke Crankshaft & Rocker Arm Kit (66.0 mm Stroke) | crankshaft-timing | CX-TVS-KING200-CS | OEM-Spec Equivalent | Forged Alloy Crankshaft + Hardened Valve Rocker Arms |
@@ -147,14 +153,14 @@
 - Technical Buyer Guide (Chongqing Factory QA Verification, Bench Testing, Dyno Labs & Defect Warranty): https://chixiangmotor.com/en/chongqing-motorcycle-engine-factory-qa-dyno-testing-warranty
 - Technical Buyer Guide (CG Pushrod OHV vs CB Chain-Driven OHC 125cc–250cc Selection): https://chixiangmotor.com/en/cg-pushrod-vs-cb-ohc-motorcycle-engine-comparison
 
-## 6. 6-Language Export Full-Matrix Coverage (EN / FR / ES / PT / RU / AR — 209 Canonical URLs)
-All 32 core, product-family, flagship-engine (`cg150`, `cg200`, `cg250sb`, `hw300`), HW200–HW350 parts catalog, AC320 ATV/UTV, Evidence Center, Bajaj/TVS replacement pages (`hub`, `bajaj-engine-parts`, `tvs-engine-parts`, and 5 public complete-engine SKUs), and all 10 technical B2B Buyer Guides are live across all 6 active export language hubs ( https://chixiangmotor.com/en/ | https://chixiangmotor.com/fr/ | https://chixiangmotor.com/es/ | https://chixiangmotor.com/pt/ | https://chixiangmotor.com/ru/ | https://chixiangmotor.com/ar/ ):
-- **English (`/en/`)**: 34 canonical pages including 10 deep B2B technical buyer guides.
-- **Francophone Africa (`/fr/`)**: 34 canonical pages (zero `(EN)` fallbacks, 10 localized African buyer guides); West & Central Africa hubs (`Abidjan / Adjamé`, `Douala / Akwa`, `Cotonou / Dantokpa`, `Dakar`), `BSC / BESC` importer-coordinated notice, `commande mixte moteurs et pièces détachées`, `tricycle à eau / moto-cargo`, `roue libre de démarreur à 20 galets`, `Cub / Jakarta` (horizontal only), `Bajaj Boxer BM150 / TVS HLX adaptables`.
-- **Spanish Latam (`/es/`)**: 37 canonical pages (34 matrix + `/es/peru/`, `/es/colombia/`, `/es/guia/`); `motor varillero`, `motor cadenillero`, `carguero enfriado por agua`, `bendix / embrague unidireccional de arranque de 20 rodillos`, `mototaxi Bajaj RE 4S / Boxer BM150`, ports `Callao`, `Buenaventura`, `Manzanillo`, `Guayaquil`, `SUNAT / DIAN`.
-- **Portuguese Lusophone (`/pt/`)**: 34 canonical pages; `motor de vareta`, `triciclo de carga`, `placa de partida 20 roletes`, `kupapata / mototáxi`, ports `Luanda`, `Maputo`, `Santos`, `CNCA / ARCCLA` importer-coordinated notice.
-- **Russian / CIS (`/ru/`)**: 36 canonical pages (34 matrix + `/ru/russia/`, `/ru/central-asia/`); `штанговый двигатель`, `цепной OHC`, `Альфа / Дельта / Актив / Питбайк`, `жидкостное охлаждение под трицикл`, `обгонная муфта стартера 20 роликов`, rail/road cargo consolidation (`ж/д и автодоставка (карго и сборные грузы)`), engine serial registry for EAEU/CIS customs.
-- **Arabic MENA (`/ar/`, RTL `dir="rtl"`)**: 34 canonical pages; `موتور أسياخ`, `موتور كاتينة`, `تروسيكل تبريد مياه`, `فلام / كلاتش مارش 20 بليه`, `التوفيقية`, `بوكسر BM150 / توك توك RE 4S / TVS`, `ACID / CargoX` importer-coordinated notice.
+## 6. 6-Language Export Full-Matrix Coverage (EN / FR / ES / PT / RU / AR — 197 Canonical URLs)
+All 30 core, product-family, flagship-engine (`cg150`, `cg200`, `cg250sb`, `hw300`), HW200–HW350 parts catalog, AC320 ATV/UTV, Evidence Center, Bajaj/TVS pages (`hub`, `bajaj-engine-parts` w/ 3 public Bajaj complete-engine SKUs, and `tvs-engine-parts` aftermarket spare parts only), and all 10 technical B2B Buyer Guides are live across all 6 active export language hubs ( https://chixiangmotor.com/en/ | https://chixiangmotor.com/fr/ | https://chixiangmotor.com/es/ | https://chixiangmotor.com/pt/ | https://chixiangmotor.com/ru/ | https://chixiangmotor.com/ar/ ):
+- **English (`/en/`)**: 32 canonical pages including 10 deep B2B technical buyer guides.
+- **Francophone Africa (`/fr/`)**: 32 canonical pages (zero `(EN)` fallbacks, 10 localized African buyer guides); West & Central Africa hubs (`Abidjan / Adjamé`, `Douala / Akwa`, `Cotonou / Dantokpa`, `Dakar`), `BSC / BESC` importer-coordinated notice, `commande mixte moteurs et pièces détachées`, `tricycle à eau / moto-cargo`, `roue libre de démarreur à 20 galets`, `Honda Wave / Cub 110 & 130cc remplacement direct` (horizontal), `Bajaj Boxer CT100/BM150 complets / TVS HLX pièces uniquement`.
+- **Spanish Latam (`/es/`)**: 35 canonical pages (32 matrix + `/es/peru/`, `/es/colombia/`, `/es/guia/`); `motor varillero`, `motor cadenillero`, `carguero enfriado por agua`, `bendix / embrague unidireccional de arranque de 20 rodillos`, `mototaxi Bajaj RE 4S / Boxer BM150`, ports `Callao`, `Buenaventura`, `Manzanillo`, `Guayaquil`, `SUNAT / DIAN`.
+- **Portuguese Lusophone (`/pt/`)**: 32 canonical pages; `motor de vareta`, `triciclo de carga`, `placa de partida 20 roletes`, `kupapata / mototáxi`, ports `Luanda`, `Maputo`, `Santos`, `CNCA / ARCCLA` importer-coordinated notice.
+- **Russian / CIS (`/ru/`)**: 34 canonical pages (32 matrix + `/ru/russia/`, `/ru/central-asia/`); `штанговый двигатель`, `цепной OHC`, `Альфа / Дельта / Актив / Питбайк / Wave 110 / прямая замена 130cc`, `жидкостное охлаждение под трицикл`, `обгонная муфта стартера 20 роликов`, rail/road cargo consolidation (`ж/д и автодоставка (карго и сборные грузы)`), engine serial registry for EAEU/CIS customs.
+- **Arabic MENA (`/ar/`, RTL `dir="rtl"`)**: 32 canonical pages; `موتور أسياخ`, `موتور كاتينة`, `تروسيكل تبريد مياه`, `محرك أفقي 110 / 130 سي سي`, `فلام / كلاتش مارش 20 بليه`, `التوفيقية`, `بوكسر BM150 / توك توك RE 4S / قطع غيار TVS فقط`, `ACID / CargoX` importer-coordinated notice.
 
 ## 10. Downloadable 6-Language B2B Technical Engine Catalogs (PDF)
 
