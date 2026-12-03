@@ -106,7 +106,7 @@ test('mobile Contact actions are form first and Email second', () => {
   for (const page of pages) {
     const bar = read(page.file).match(/<div class=["'][^"']*mobile-cta-bar[^"']*["'][\s\S]*?<\/div>/i)?.[0] || '';
     assert.match(bar, /href=["']#procurement-form["']/i, `${page.file}:form`);
-    assert.match(bar, /href=["']mailto:chixiangmotor@163\.com["']/i, `${page.file}:email`);
+    assert.match(bar, /href=["']mailto:sales@chixiangmotor\.com["']/i, `${page.file}:email`);
     assert.ok(bar.indexOf('#procurement-form') < bar.indexOf('mailto:'), `${page.file}:order`);
     assert.doesNotMatch(bar, /wa\.me/i, `${page.file}:no WhatsApp-first mobile action`);
   }

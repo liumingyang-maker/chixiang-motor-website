@@ -354,7 +354,8 @@ test('the page answers the procurement questions in raw HTML', () => {
   assert.ok(page.includes('99 %'));
   assert.ok(page.includes('15 000 m\u00b2'));
   assert.ok(page.includes('100</strong><span>collaborateurs'));
-  assert.ok(page.includes('chixiangmotor@163.com'));
+  assert.ok(page.includes('sales@chixiangmotor.com'));
+  assert.ok(!page.includes('chixiangmotor@163.com'));
   assert.ok((page.match(/<details/g) || []).length >= 5, 'a real FAQ of at least five answers');
   assert.ok(!page.includes('class="al-faq"><div'), 'FAQ answers live in HTML, not in generated markup');
 });

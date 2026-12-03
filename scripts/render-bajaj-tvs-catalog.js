@@ -1142,7 +1142,7 @@ function detailPageHtml(catalog, product, lang) {
       <div class="footer-grid">
         <div class="footer-col"><h4>${isZh ? '关于' : 'Chongqing Chixiang Motorcycle Manufacturing Co., Ltd.'}</h4><p>${isZh ? '重庆驰翔摩托车制造有限公司<br>CHIXIANG MOTOR<br>重庆高新区含谷片区' : 'CHIXIANG MOTOR &middot; Motorcycle engine industry experience since 2003. Company registered in 2007.'}</p></div>
         <div class="footer-col"><h4>${isZh ? '产品' : 'Quick Links'}</h4><a href="${home}">${homeLabel}</a><br><a href="${productsCrumb}">${productsCrumbLabel}</a><br><a href="${hub}">${hubLabel}</a><br><a href="${contact}">${isZh ? '联系我们' : 'Contact'}</a></div>
-        <div class="footer-col"><h4>${isZh ? '联系' : 'Contact'}</h4><p>${isZh ? '电话/微信: +86 19008225410<br>邮箱: chixiangmotor@163.com' : 'Tel/WhatsApp: +86 19008225410<br>Email: chixiangmotor@163.com'}</p></div>
+        <div class="footer-col"><h4>${isZh ? '联系' : 'Contact'}</h4><p>${isZh ? '电话/微信: +86 19008225410<br>邮箱: sales@chixiangmotor.com' : 'Tel/WhatsApp: +86 19008225410<br>Email: sales@chixiangmotor.com'}</p></div>
       </div>
       <div class="footer-bottom"><span>&copy; 2026 ${isZh ? '重庆驰翔摩托车制造有限公司 (CHIXIANG MOTOR)' : 'Chongqing Chixiang Motorcycle Manufacturing Co., Ltd. (CHIXIANG MOTOR) &middot; Export documentation and delivery terms are governed by the formal sales contract / Proforma Invoice.'}</span></div>
     </div>

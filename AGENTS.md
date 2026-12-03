@@ -30,7 +30,7 @@
   - 第三方公开可查证记录：中国实用新型专利 `CN221406869U`（2024）与 `CN221435312U`（2024）、2023 年第 86 届广州全国摩配会展位 `2T85`、重庆高新区 2024 科技型企业公示；
   - 月产能：`10,000+ units/month`；
   - 质检能力：`100% pre-shipment hot and cold bench testing`（全检出厂冷热机测试 + 双实验室测功机/尾气/金相检验，不再使用未审计 `99% first-pass yield`）；
-  - 联系渠道：`chixiangmotor@163.com`、`+86 19008225410`（Tel / WhatsApp）、官方 YouTube `@chixiangmotor`。
+  - 联系渠道：`sales@chixiangmotor.com`、`+86 19008225410`（Tel / WhatsApp）、官方 YouTube `@chixiangmotor`。
 - **标准 B2B 批发政策口径**：
   - 整机标准起订量 `50 units`（支持多型号混批装柜）；常规配置交期约 `10 working days`；标准出口贸易条款 `FOB Guangzhou`（支持中国其他主要港口及俄语区铁路/汽运集货按单协商）；制造缺陷质保（凭发动机钢印号及清晰图文/视频核实）周期按正式销售合同 / PI 约定执行（考虑合理清关与到货检验窗口，长期合作客户可协商），赔付支持**随下一批订单补发、账面抵扣（Credit Note）或协商快递直发核实替换件**；出口单证与装箱清单按订单 BOM / PI 确认。
 - **产品事实源与已核定参数**（见 `docs/geo-entity/fact-calibration/ENGINE_SPEC_MASTER.csv`）：

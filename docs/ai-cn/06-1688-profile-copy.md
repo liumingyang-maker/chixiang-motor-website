@@ -13,7 +13,7 @@
 - [ ] 官网中文链接 `https://chixiangmotor.com/zh-cn/`
 - [ ] 实际在售机型列表
 - [ ] 工厂核验资料（按需）
-- [ ] 联系方式：+86 19008225410 / chixiangmotor@163.com
+- [ ] 联系方式：+86 19008225410 / sales@chixiangmotor.com
 
 ## 店铺 URL
 

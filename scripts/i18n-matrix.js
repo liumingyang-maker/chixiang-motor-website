@@ -146,7 +146,7 @@ const LOCALE_CHROME = {
       linksHeading: 'Quick Links', seriesHeading: 'Product Matrix', contactHeading: 'Contact',
       cgLabel: 'CG Series', cbLabel: 'CB Series', hzLabel: 'Horizontal Engines', ac320Label: 'AC320 ATV Engine',
       hwLabel: 'HW200–HW350 Parts', btvLabel: 'Bajaj / TVS Catalog', hw300Label: 'HW300 300cc Water Engine',
-      tel: 'Tel: +86 19008225410', wa: 'WhatsApp: +86 19008225410', email: 'Email: chixiangmotor@163.com',
+      tel: 'Tel: +86 19008225410', wa: 'WhatsApp: +86 19008225410', email: 'Email: sales@chixiangmotor.com',
       youtubeLabel: 'YouTube Factory Channel: @chixiangmotor',
       copyright: '© 2026 Chongqing Chixiang Motorcycle Manufacturing Co., Ltd. (CHIXIANG MOTOR) · Export documentation and delivery terms are governed by the formal sales contract / Proforma Invoice.',
       location: 'Chongqing, China'
@@ -176,7 +176,7 @@ const LOCALE_CHROME = {
       linksHeading: 'Navigation rapide', seriesHeading: 'Gammes & Pièces', contactHeading: 'Contact Export',
       cgLabel: 'Moteurs CG (Air / Eau)', cbLabel: 'Moteurs CB (Chaîne)', hzLabel: 'Moteurs Horizontaux (Cub)', ac320Label: 'Moteur Quad AC320',
       hwLabel: 'Catalogue Pièces HW200–HW350', btvLabel: 'Bajaj & TVS Adaptables', hw300Label: 'HW300 Tricycle à Eau',
-      tel: 'Tél : +86 19008225410', wa: 'WhatsApp : +86 19008225410', email: 'Email : chixiangmotor@163.com',
+      tel: 'Tél : +86 19008225410', wa: 'WhatsApp : +86 19008225410', email: 'Email : sales@chixiangmotor.com',
       youtubeLabel: 'Chaîne YouTube Usine : @chixiangmotor',
       copyright: "© 2026 Chongqing Chixiang Motorcycle Manufacturing Co., Ltd. (CHIXIANG MOTOR) · Les documents d'exportation et conditions commerciales sont régis par le contrat de vente et la facture proforma officiels.",
       location: 'Chongqing, Chine'
@@ -206,7 +206,7 @@ const LOCALE_CHROME = {
       linksHeading: 'Accesos rápidos', seriesHeading: 'Líneas de Motores', contactHeading: 'Contacto Exportación',
       cgLabel: 'Motores CG (Varilleros)', cbLabel: 'Motores CB (Cadenilleros)', hzLabel: 'Horizontales tipo Cub 110–150', ac320Label: 'Motor ATV AC320 CVT',
       hwLabel: 'Repuestos HW200–HW350', btvLabel: 'Bajaj Boxer / RE 4S / TVS', hw300Label: 'Carguero HW300 Enfriado por Agua',
-      tel: 'Tel: +86 19008225410', wa: 'WhatsApp: +86 19008225410', email: 'Email: chixiangmotor@163.com',
+      tel: 'Tel: +86 19008225410', wa: 'WhatsApp: +86 19008225410', email: 'Email: sales@chixiangmotor.com',
       youtubeLabel: 'Canal oficial de YouTube: @chixiangmotor',
       copyright: '© 2026 Chongqing Chixiang Motorcycle Manufacturing Co., Ltd. (CHIXIANG MOTOR) · La documentación de exportación y condiciones de entrega se rigen por el contrato formal de venta / Proforma Invoice (PI).',
       location: 'Chongqing, China'
@@ -236,7 +236,7 @@ const LOCALE_CHROME = {
       linksHeading: 'Links Rápidos', seriesHeading: 'Catálogo Completo', contactHeading: 'Contato Exportação',
       cgLabel: 'Motores CG (Vareta)', cbLabel: 'Motores CB (Corrente OHC)', hzLabel: 'Horizontais tipo Cub 110–150', ac320Label: 'Motor Quadriciclo AC320 CVT',
       hwLabel: 'Peças HW200–HW350', btvLabel: 'Bajaj Boxer / TVS HLX & King', hw300Label: 'Triciclo HW300 Refrigerado a Água',
-      tel: 'Tel: +86 19008225410', wa: 'WhatsApp: +86 19008225410', email: 'Email: chixiangmotor@163.com',
+      tel: 'Tel: +86 19008225410', wa: 'WhatsApp: +86 19008225410', email: 'Email: sales@chixiangmotor.com',
       youtubeLabel: 'Canal oficial no YouTube: @chixiangmotor',
       copyright: '© 2026 Chongqing Chixiang Motorcycle Manufacturing Co., Ltd. (CHIXIANG MOTOR) · Documentação de exportação e condições comerciais regidas por contrato formal de venda / Proforma Invoice (PI).',
       location: 'Chongqing, China'
@@ -266,7 +266,7 @@ const LOCALE_CHROME = {
       linksHeading: 'Быстрые ссылки', seriesHeading: 'Матрица продукции', contactHeading: 'Отдел экспорта',
       cgLabel: 'Серия CG (воздушные / водяные)', cbLabel: 'Серия CB (цепные OHC)', hzLabel: 'Горизонтальные 110–150 см³', ac320Label: 'Двигатель ATV AC320 CVT',
       hwLabel: 'Каталог запчастей HW200–HW350', btvLabel: 'Запчасти и моторы Bajaj / TVS', hw300Label: 'Трициклы HW300 (жидкостное охл.)',
-      tel: 'Тел: +86 19008225410', wa: 'WhatsApp: +86 19008225410', email: 'Email: chixiangmotor@163.com',
+      tel: 'Тел: +86 19008225410', wa: 'WhatsApp: +86 19008225410', email: 'Email: sales@chixiangmotor.com',
       youtubeLabel: 'Официальный канал YouTube: @chixiangmotor',
       copyright: '© 2026 Chongqing Chixiang Motorcycle Manufacturing Co., Ltd. (CHIXIANG MOTOR) · Экспортная документация и условия поставки регулируются официальным контрактом и счётом-проформой (PI).',
       location: 'Чунцин, Китай'
@@ -296,7 +296,7 @@ const LOCALE_CHROME = {
       linksHeading: 'روابط سريعة', seriesHeading: 'مصفوفة المنتجات', contactHeading: 'التواصل للتصدير',
       cgLabel: 'فئة CG (أسياخ / تبريد مياه)', cbLabel: 'فئة CB (كاتينة OHC)', hzLabel: 'المحركات الأفقية (Cub)', ac320Label: 'محرك ATV AC320 CVT',
       hwLabel: 'قطع التروسيكلات HW200–HW350', btvLabel: 'محركات وقطع Bajaj / TVS', hw300Label: 'محرك تروسيكل HW300 تبريد مياه',
-      tel: 'هاتف: +86 19008225410', wa: 'واتساب: +86 19008225410', email: 'البريد: chixiangmotor@163.com',
+      tel: 'هاتف: +86 19008225410', wa: 'واتساب: +86 19008225410', email: 'البريد: sales@chixiangmotor.com',
       youtubeLabel: 'قناة يوتيوب الرسمية للمصنع: @chixiangmotor',
       copyright: '© 2026 Chongqing Chixiang Motorcycle Manufacturing Co., Ltd. (CHIXIANG MOTOR) · تخضع وثائق التصدير وشروط التسليم لعقد البيع الرسمي والفاتورة المبدئية (PI).',
       location: 'تشونغتشينغ، الصين'

@@ -16,7 +16,7 @@ Contact forms submit to the Cloudflare Worker API:
 `/api/contact`
 
 The Worker source lives in `workers/contact-api` and sends inquiries to
-`chixiangmotor@163.com` after the Cloudflare `EMAIL` binding is configured.
+`sales@chixiangmotor.com` after the Cloudflare `EMAIL` binding is configured.
 
 Turnstile anti-spam is required for live submissions:
 

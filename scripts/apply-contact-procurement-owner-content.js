@@ -54,7 +54,7 @@ function renderChannels(l) {
     ? 'https://wa.me/8619008225410?text=' + encodeURIComponent('Bonjour, je suis importateur / grossiste en [pays]. Je souhaite un devis FOB Guangzhou pour : Modèle : CG150 / CG200 / HW300 / BM150 | Quantité : [nombre] | Pièces détachées : [oui/non] | Port : [Abidjan / Douala / Cotonou / Dakar].')
     : 'https://wa.me/8619008225410';
   const channelHtml = {
-    email: `<a data-contact-channel="email" href="mailto:chixiangmotor@163.com"><strong>${escapeHtml(l.channels.email)}</strong><span>chixiangmotor@163.com</span></a>`,
+    email: `<a data-contact-channel="email" href="mailto:sales@chixiangmotor.com"><strong>${escapeHtml(l.channels.email)}</strong><span>sales@chixiangmotor.com</span></a>`,
     wechat: `<div class="contact-channel" data-contact-channel="wechat"><strong>${escapeHtml(l.channels.wechat)}</strong><img src="../images/contact-channels/wechat-qr.webp" alt="${escapeHtml(l.wechatQrAlt)}" width="90" height="90" loading="lazy" decoding="async"></div>`,
     whatsapp: `<a data-contact-channel="whatsapp" href="${waText}" target="_blank" rel="noopener"><strong>${escapeHtml(l.channels.whatsapp)}</strong><span>+86 19008225410</span></a>`,
     phone: `<a data-contact-channel="phone" href="tel:+8619008225410"><strong>${escapeHtml(l.channels.phone)}</strong><span>+86 19008225410</span></a>`
@@ -163,7 +163,7 @@ function renderOwner(route, l) {
 function renderMobileBar(l) {
   return `<div class="mobile-cta-bar">
     <a href="#procurement-form" class="btn btn-quote">${escapeHtml(l.actions.form)}</a>
-    <a href="mailto:chixiangmotor@163.com" class="btn btn-email">${escapeHtml(l.actions.email)}</a>
+    <a href="mailto:sales@chixiangmotor.com" class="btn btn-email">${escapeHtml(l.actions.email)}</a>
   </div>`;
 }
 

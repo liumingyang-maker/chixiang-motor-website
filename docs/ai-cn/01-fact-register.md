@@ -18,7 +18,7 @@
 | F-11 | ISO9001 / 高企 / CCC | 证书所属主体 | website_existing | owned_website | /en/about | 可按主体与型号核对资料 | 未见原件不公开编号/全系获证 | 流程说明 true |
 | F-12 | 「2025 国家高新技术企业」 | 待核实 | verification_required | government | 公示/备案差异 | 仅内部线索 | **不得对外宣称已获认定** | false |
 | F-13 | 整车 / CKD·SKD 为筹备中 | — | website_existing | owned_website | /en/products | 非现货批发 | 不得标 InStock/Offer | true |
-| F-14 | 接触方式：+86 19008225410 / chixiangmotor@163.com / 微信二维码 | 重庆驰翔摩托车制造有限公司 | website_existing | owned_website | /en/contact | 现有公开联系渠道 | 不新编其他号码 | true |
+| F-14 | 接触方式：+86 19008225410 / sales@chixiangmotor.com / 微信二维码 | 重庆驰翔摩托车制造有限公司 | website_existing | owned_website | /en/contact | 现有公开联系渠道 | 不新编其他号码 | true |
 
 ## 高风险禁写
 

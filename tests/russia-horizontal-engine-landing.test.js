@@ -70,7 +70,7 @@ test('uses a brand-and-form-only header and form-first hero actions', () => {
   assert.match(heroLinks[0][0], /data-source-cta="hero_inquiry"/);
   assert.equal(
     getAttribute(heroLinks[1][0], 'href'),
-    'mailto:chixiangmotor@163.com'
+    'mailto:sales@chixiangmotor.com'
   );
   assert.doesNotMatch(hero[0], /wa\.me|WhatsApp|WeChat|data-whatsapp-model/i);
   assert.doesNotMatch(hero[0], /Образц|от 3 двигател/i);
@@ -214,7 +214,7 @@ test('embeds a qualified same-page inquiry form', () => {
   assert.match(form[0], /data-whatsapp-fallback="false"/);
   assert.match(
     form[0],
-    /data-message-fallback="[^"]*chixiangmotor@163\.com[^"]*"/
+    /data-message-fallback="[^"]*sales@chixiangmotor\.com[^"]*"/
   );
 
   for (const field of ['name', 'company', 'contact', 'quantity', 'freight_forwarder']) {
@@ -262,7 +262,7 @@ test('orders the mobile actions as inquiry then Email without messenger links', 
   assert.match(links[0][0], /data-source-cta="sticky_inquiry"/);
   assert.equal(
     getAttribute(links[1][0], 'href'),
-    'mailto:chixiangmotor@163.com'
+    'mailto:sales@chixiangmotor.com'
   );
   assert.doesNotMatch(sticky[0], /wa\.me|WhatsApp|WeChat/i);
 });
@@ -283,7 +283,7 @@ test('orders direct contacts as Email, WeChat, then one supplemental WhatsApp li
     .map(match => match[0]);
   const emailLink = contactLinks.find(link => /<span>Email<\/span>/i.test(link));
   assert.ok(emailLink, 'missing direct Email link');
-  assert.equal(getAttribute(emailLink, 'href'), 'mailto:chixiangmotor@163.com');
+  assert.equal(getAttribute(emailLink, 'href'), 'mailto:sales@chixiangmotor.com');
   assert.match(
     contacts[0],
     /<span>WeChat<\/span>[\s\S]*?<strong>19008225410<\/strong>/i

@@ -109,7 +109,7 @@ const locales = {
         ['Can parts ship with engine orders?', 'Yes. Overhaul kits, wear parts, and engine assemblies consolidate directly in 50-unit+ mixed wholesale containers.']
       ]
     },
-    paths: { products: '/en/products', about: '/en/about', contact: '/en/contact', email: 'mailto:chixiangmotor@163.com' }
+    paths: { products: '/en/products', about: '/en/about', contact: '/en/contact', email: 'mailto:sales@chixiangmotor.com' }
   },
   es: {
     labels: {
@@ -194,7 +194,7 @@ const locales = {
         ['¿Pueden combinar repuestos con un pedido de motores?', 'Sí, después de confirmar el modelo y las cantidades requeridas.']
       ]
     },
-    paths: { products: '/es/products', about: '/es/about', contact: '/es/contacto', email: 'mailto:chixiangmotor@163.com' }
+    paths: { products: '/es/products', about: '/es/about', contact: '/es/contacto', email: 'mailto:sales@chixiangmotor.com' }
   },
   pt: {
     labels: {
@@ -279,7 +279,7 @@ const locales = {
         ['As peças podem acompanhar um pedido de motores?', 'Sim, depois da confirmação do modelo e das quantidades necessárias.']
       ]
     },
-    paths: { products: '/pt/products', about: '/pt/about', contact: '/pt/contato', email: 'mailto:chixiangmotor@163.com' }
+    paths: { products: '/pt/products', about: '/pt/about', contact: '/pt/contato', email: 'mailto:sales@chixiangmotor.com' }
   },
   ru: {
     labels: {
@@ -364,7 +364,7 @@ const locales = {
         ['Можно ли объединить детали с заказом двигателей?', 'Да, после подтверждения модели и требуемого количества.']
       ]
     },
-    paths: { products: '/ru/products', about: '/ru/about', contact: '/ru/kontakty', email: 'mailto:chixiangmotor@163.com' }
+    paths: { products: '/ru/products', about: '/ru/about', contact: '/ru/kontakty', email: 'mailto:sales@chixiangmotor.com' }
   },
   ar: {
     labels: {
@@ -449,7 +449,7 @@ const locales = {
         ['هل يمكن دمج القطع مع طلب المحركات؟', 'نعم، بعد تأكيد الطراز والكميات المطلوبة.']
       ]
     },
-    paths: { products: '/ar/products', about: '/ar/about', contact: '/ar/contact', email: 'mailto:chixiangmotor@163.com' }
+    paths: { products: '/ar/products', about: '/ar/about', contact: '/ar/contact', email: 'mailto:sales@chixiangmotor.com' }
   },
   fr: {
     labels: {
@@ -545,7 +545,7 @@ const locales = {
         ['Quels documents export et garantie s\'appliquent ?', 'Facture commerciale, liste de colisage et relevé de séries moteur fournis ; le suivi BSC / BESC est coordonné par votre transitaire. Garantie défauts de fabrication selon contrat de vente / PI sur pièces validées (lot suivant, avoir Credit Note ou envoi express).']
       ]
     },
-    paths: { products: '/fr/products', about: '/fr/about', contact: '/fr/contact', email: 'mailto:chixiangmotor@163.com' }
+    paths: { products: '/fr/products', about: '/fr/about', contact: '/fr/contact', email: 'mailto:sales@chixiangmotor.com' }
   }
 };
 

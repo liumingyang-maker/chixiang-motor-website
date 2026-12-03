@@ -113,7 +113,7 @@ const locales = {
       validation: 'Please complete all required fields.',
       turnstile: 'Please complete the security verification.',
       spam: 'Submission could not be accepted.',
-      fallback: 'We could not send the form. Your information has been kept. Please retry or email chixiangmotor@163.com.'
+      fallback: 'We could not send the form. Your information has been kept. Please retry or email sales@chixiangmotor.com.'
     }
   },
   es: {
@@ -173,7 +173,7 @@ const locales = {
       validation: 'Complete todos los campos obligatorios.',
       turnstile: 'Complete la verificación de seguridad.',
       spam: 'No se pudo aceptar el envío.',
-      fallback: 'No pudimos enviar el formulario. Sus datos se han conservado. Inténtelo de nuevo o escriba a chixiangmotor@163.com.'
+      fallback: 'No pudimos enviar el formulario. Sus datos se han conservado. Inténtelo de nuevo o escriba a sales@chixiangmotor.com.'
     }
   },
   pt: {
@@ -233,7 +233,7 @@ const locales = {
       validation: 'Preencha todos os campos obrigatórios.',
       turnstile: 'Conclua a verificação de segurança.',
       spam: 'Não foi possível aceitar o envio.',
-      fallback: 'Não foi possível enviar o formulário. Seus dados foram mantidos. Tente novamente ou envie um email para chixiangmotor@163.com.'
+      fallback: 'Não foi possível enviar o formulário. Seus dados foram mantidos. Tente novamente ou envie um email para sales@chixiangmotor.com.'
     }
   },
   ru: {
@@ -293,7 +293,7 @@ const locales = {
       validation: 'Заполните все обязательные поля.',
       turnstile: 'Пройдите проверку безопасности.',
       spam: 'Не удалось принять отправку.',
-      fallback: 'Форму не удалось отправить. Введённые данные сохранены. Повторите попытку или напишите на chixiangmotor@163.com.'
+      fallback: 'Форму не удалось отправить. Введённые данные сохранены. Повторите попытку или напишите на sales@chixiangmotor.com.'
     }
   },
   ar: {
@@ -353,7 +353,7 @@ const locales = {
       validation: 'يرجى إكمال جميع الحقول المطلوبة.',
       turnstile: 'يرجى إكمال التحقق الأمني.',
       spam: 'تعذر قبول الإرسال.',
-      fallback: 'تعذر إرسال النموذج. تم الاحتفاظ بالبيانات. حاول مرة أخرى أو راسل chixiangmotor@163.com.'
+      fallback: 'تعذر إرسال النموذج. تم الاحتفاظ بالبيانات. حاول مرة أخرى أو راسل sales@chixiangmotor.com.'
     }
   },
   fr: {
@@ -420,7 +420,7 @@ const locales = {
       validation: 'Veuillez remplir tous les champs obligatoires.',
       turnstile: 'Veuillez valider la vérification de sécurité.',
       spam: 'L\'envoi n\'a pas pu être accepté.',
-      fallback: 'L\'envoi du formulaire a échoué. Vos données ont été conservées. Réessayez ou écrivez à chixiangmotor@163.com.'
+      fallback: 'L\'envoi du formulaire a échoué. Vos données ont été conservées. Réessayez ou écrivez à sales@chixiangmotor.com.'
     }
   }
 };

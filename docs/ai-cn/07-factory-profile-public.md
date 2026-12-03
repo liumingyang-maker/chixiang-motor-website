@@ -42,4 +42,4 @@
 
 ## 联系
 
-电话/微信 +86 19008225410 · 邮箱 chixiangmotor@163.com
+电话/微信 +86 19008225410 · 邮箱 sales@chixiangmotor.com

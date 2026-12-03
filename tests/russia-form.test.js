@@ -357,7 +357,7 @@ test('network failure respects page-level WhatsApp fallback opt-out', async () =
     quantity: '10',
     requirements: 'Нужны 10 двигателей CB150'
   };
-  const fallbackMessage = 'Не удалось отправить форму. Напишите нам: chixiangmotor@163.com.';
+  const fallbackMessage = 'Не удалось отправить форму. Напишите нам: sales@chixiangmotor.com.';
   const { form, listeners } = createFormDom(Object.assign({ message: undefined }, retainedFields));
   form.setAttribute('data-whatsapp-fallback', 'false');
   form.setAttribute('data-message-fallback', fallbackMessage);
@@ -382,7 +382,7 @@ test('network failure respects page-level WhatsApp fallback opt-out', async () =
 
 for (const statusCode of [400, 500]) {
   test('Worker ' + statusCode + ' respects page-level WhatsApp fallback opt-out', async () => {
-    const fallbackMessage = 'Ошибка отправки. Напишите нам: chixiangmotor@163.com.';
+    const fallbackMessage = 'Ошибка отправки. Напишите нам: sales@chixiangmotor.com.';
     const retainedFields = { name: 'Иван Петров', requirements: 'Нужны двигатели CB150' };
     const { form, listeners } = createFormDom(Object.assign({ message: undefined }, retainedFields));
     form.setAttribute('data-whatsapp-fallback', 'false');

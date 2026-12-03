@@ -125,7 +125,7 @@ function orgSchemaBlock(withContactPoint = false) {
     org.contactPoint = {
       '@type': 'ContactPoint',
       telephone: '+86-19008225410',
-      email: 'chixiangmotor@163.com',
+      email: 'sales@chixiangmotor.com',
       contactType: 'sales',
       availableLanguage: ['en', 'fr', 'es', 'pt', 'ru', 'ar']
     };
@@ -275,7 +275,7 @@ function renderFooter({ waModel, quoteHref = '/fr/contact', extraScripts = [], i
   const mobileBar = isContactPage
     ? `  <div class="mobile-cta-bar">
     <a href="#procurement-form" class="btn btn-quote">Formulaire</a>
-    <a href="mailto:chixiangmotor@163.com" class="btn btn-email">Email</a>
+    <a href="mailto:sales@chixiangmotor.com" class="btn btn-email">Email</a>
   </div>`
     : `  <div class="mobile-cta-bar">
     <a href="${escapeHtml(waUrl)}" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp</a>
@@ -315,7 +315,7 @@ function renderFooter({ waModel, quoteHref = '/fr/contact', extraScripts = [], i
         <div class="footer-col">
           <h4>Contact Export</h4>
           <p>Tél / WhatsApp : +86 19008225410</p>
-          <p style="margin-top:0.35rem;">Email : chixiangmotor@163.com</p>
+          <p style="margin-top:0.35rem;">Email : sales@chixiangmotor.com</p>
           <p style="margin-top:0.35rem;color:var(--text-secondary);">Ports cibles : Abidjan · Douala · Cotonou · Dakar</p>
           <div style="display:flex;gap:1rem;margin-top:0.75rem;">
             <div style="text-align:center;">

@@ -74,6 +74,7 @@ function orgSchemaNode() {
     alternateName: 'Chixiang Motor',
     url: `${ORIGIN}/`,
     logo: `${ORIGIN}/images/logo.webp`,
+    email: 'sales@chixiangmotor.com',
     foundingDate: '2007',
     sameAs: officialSameAs,
     address: {
@@ -810,7 +811,7 @@ function patchFrShellChrome(html, role, activeKey, quoteHref, waUrl) {
   if (role === 'contact') {
     footerBlock = footerBlock.replace(
       /<div class="mobile-cta-bar">[\s\S]*?<\/div>/,
-      '<div class="mobile-cta-bar">\n    <a href="#procurement-form" class="btn btn-quote">Formulaire</a>\n    <a href="mailto:chixiangmotor@163.com" class="btn btn-email">Email</a>\n  </div>'
+      '<div class="mobile-cta-bar">\n    <a href="#procurement-form" class="btn btn-quote">Formulaire</a>\n    <a href="mailto:sales@chixiangmotor.com" class="btn btn-email">Email</a>\n  </div>'
     );
   }
   out = out.replace(/  <footer class="footer">[\s\S]*?(?=<\/body>)/, `${footerBlock}\n`);

@@ -183,6 +183,7 @@ function renderSharedHead(engine, lang, seo, quickVerdict, familyName, faqs, spe
         alternateName: 'Chixiang Motor',
         url: `${ORIGIN}/`,
         logo: `${ORIGIN}/images/logo.webp`,
+        email: 'sales@chixiangmotor.com',
         foundingDate: '2007',
         description: lang === 'zh-cn'
           ? '重庆驰翔摩托车制造有限公司，始于2003年摩托车及三轮车发动机制造经验。'

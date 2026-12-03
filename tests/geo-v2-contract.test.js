@@ -56,7 +56,7 @@ test('v2.0 SSOT CSVs publish unified capacity, bench-testing, address, and engin
   assert.match(byId.get('capability-mixed-model-orders').candidate_master_value, /10 working days/);
   assert.match(byId.get('capability-mixed-model-orders').candidate_master_value, /FOB Guangzhou/);
   assert.match(byId.get('capability-mixed-model-orders').candidate_master_value, /manufacturing-defect warranty/i);
-  assert.match(byId.get('contact-sales-email').candidate_master_value, /chixiangmotor@163\.com/);
+  assert.match(byId.get('contact-sales-email').candidate_master_value, /sales@chixiangmotor\.com/);
   assert.equal(
     byId.get('address-registered').candidate_master_value,
     'No. 1-2, Building 7, No. 1000 Gaoteng Avenue, Hangu Town, Jiulongpo District, Chongqing, China'
@@ -96,7 +96,8 @@ test('llms.txt and llms-full.txt stay synchronized with SSOT facts and live site
     assert.match(content, /Baishiyi/i);
     assert.match(content, /https:\/\/www\.youtube\.com\/@chixiangmotor/);
     assert.doesNotMatch(content, /60-day warranty|60 Days After Destination Port Arrival|designated export division/i);
-    assert.match(content, /chixiangmotor@163\.com/);
+    assert.match(content, /sales@chixiangmotor\.com/);
+    assert.ok(!content.includes('chixiangmotor@163.com'), `${file}: must not contain deprecated 163 email`);
     assert.match(content, /10 kW @ 7,500 rpm/);
     assert.match(content, /13\.5 N·m @ 6,500 rpm/);
     assert.match(content, /CX152FMH-5B/);
@@ -110,6 +111,19 @@ test('llms.txt and llms-full.txt stay synchronized with SSOT facts and live site
       assert.ok(fs.existsSync(path.join(root, target)), `${file}: broken URL ${url} -> ${target}`);
     }
   }
+
+  // Ensure every canonical public HTML page has migrated away from chixiangmotor@163.com
+  const sm = read('sitemap.xml');
+  const htmlUrls = [...sm.matchAll(/<loc>(https:\/\/chixiangmotor\.com\/[^<]+)<\/loc>/g)]
+    .map((m) => m[1])
+    .filter((u) => !u.endsWith('.pdf'));
+  for (const url of htmlUrls) {
+    const file = sourceFileForUrl(url);
+    const html = read(file);
+    assert.ok(!html.includes('chixiangmotor@163.com'), `${file}: contains deprecated chixiangmotor@163.com`);
+  }
+  const enHome = read('en/index.html');
+  assert.match(enHome, /"@type": "ContactPoint"[\s\S]*?"email": "sales@chixiangmotor\.com"/);
 });
 
 test('all 6-locale engine family pages publish Product + PropertyValue engineering specs without banned Offer/Review markup', () => {
