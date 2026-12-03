@@ -77,7 +77,7 @@ test('buildInquiryEmail includes the sales inbox and source page', () => {
     site_language: 'pt'
   });
 
-  assert.equal(email.to, 'chixiangmotor@163.com');
+  assert.equal(email.to, 'liumingyang19990530@gmail.com');
   assert.equal(email.from, 'inquiry@chixiangmotor.com');
   assert.match(email.subject, /New Chixiang Motor Inquiry/);
   assert.match(email.text, /Carlos Rivera/);

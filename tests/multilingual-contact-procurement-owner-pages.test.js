@@ -141,7 +141,7 @@ test('conversion and delivery implementation files preserve required API, Turnst
   assert.match(ym, /ym-submit-leadform/);
 
   const handler = read('workers/contact-api/src/contact-handler.mjs');
-  assert.match(handler, /chixiangmotor@163\.com/);
+  assert.match(handler, /liumingyang19990530@gmail\.com/);
   assert.match(handler, /TURNSTILE_SITEVERIFY_URL/);
   assert.match(handler, /export\s+function\s+validateInquiry/);
 

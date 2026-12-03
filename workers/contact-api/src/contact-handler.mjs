@@ -1,8 +1,8 @@
-const SALES_INBOX = 'chixiangmotor@163.com';
+const SALES_INBOX = 'liumingyang19990530@gmail.com';
 const SENDER = 'inquiry@chixiangmotor.com';
 const TURNSTILE_SITEVERIFY_URL = 'https://challenges.cloudflare.com/turnstile/v0/siteverify';
 const TURNSTILE_TIMEOUT_MS = 4000;
-const EMAIL_SEND_TIMEOUT_MS = 8000;
+const EMAIL_SEND_TIMEOUT_MS = 20000;
 const ALLOWED_ORIGINS = new Set([
   'https://chixiangmotor.com',
   'https://www.chixiangmotor.com',
