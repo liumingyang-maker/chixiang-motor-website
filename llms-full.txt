@@ -102,7 +102,7 @@
 - Catalog Hub & 6-Language Interactive BOM: https://chixiangmotor.com/en/bajaj-engine-parts#ct100-bom-catalog (available across EN / FR / ES / PT / RU / AR)
 - Complete Engine Page: https://chixiangmotor.com/en/bajaj-tvs-engines-parts/bajaj-boxer-ct100-bm100-complete-engine (`CX-BJ-CT100-ENG`)
 - Supply Capability: Complete CT100 / Boxer 100 engine assembly + 127-item OEM-matched BOM spare parts (`78` core parts + `49` full-engine fasteners) for mixed-container export from 50 complete units or consolidated spares orders.
-- Key Verified OEM-Matched Parameters: `99.27cc / 53.0×45.0mm` bore & stroke, `25H-90L timing chain`, `22×32×5 mm oil seal` (output countershaft), `6203/6201/6001 bearings` (ISO deep-groove main & gearbox bearings), `M6/M7×212 & 204 mm cylinder studs` (A/B stepped cylinder head studs), M10×1.0 spark plug (C7HSA / CR7HSA spec), `CX-CT100-078` 15T splined front drive sprocket.
+- Key Verified OEM-Matched Parameters: `99.27cc / 53.0×45.0mm` bore & stroke, `25H-90L (90-link / 90 Links) timing chain`, `22×32×5 mm oil seal` (output countershaft), `6203/6201/6001 bearings` (ISO deep-groove main & gearbox bearings), `M6/M7×212 & 204 mm cylinder studs` (A/B stepped cylinder head studs), M10×1.0 spark plug (C7HSA / CR7HSA spec), `CX-CT100-078` 15T splined front drive sprocket.
 - 8 Engine Systems Covered:
   1. `crankcase-covers` (10 items): LH/RH shot-blasted crankcases, Bajaj-specific RH clutch & LH magneto covers, rear plastic sprocket cover, hex/slotted timing plugs, oil dipstick, upper/lower chain guard plates.
   2. `cylinder-head-valvetrain` (14 items): SOHC 2-valve head casting, IN/EX valves, camshaft, roller rocker arms, `25H-90L timing chain`, tensioner blade/guide/adjuster, CD timing cover, tappet covers, valve seals & springs.

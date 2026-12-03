@@ -91,6 +91,8 @@ test('all 6 language Bajaj brand & CT100 detail pages render BOM UI, bidirection
     assert.ok(bajajHtml.includes('data-ct100-bom-schema'), `${lang}: missing CT100 BOM ItemList schema`);
     assert.ok(bajajHtml.includes('CX-CT100-078'), `${lang}: missing CX-CT100-078`);
     assert.ok(bajajHtml.includes('CX-CT100-F49'), `${lang}: missing 49th fastener F49`);
+    assert.ok(bajajHtml.includes('<details class="ct100-fastener-details" id="ct100FastenerDetails">'), `${lang}: fastener table must use semantic <details>`);
+    assert.ok(!bajajHtml.includes('id="ct100FastenerTableWrap" hidden'), `${lang}: fastener table must not use hidden/display:none`);
     assert.ok(bajajHtml.includes('sales@chixiangmotor.com'), `${lang}: missing sales email`);
     assert.ok(bajajHtml.includes('19008225410'), `${lang}: missing WhatsApp number`);
     assert.ok(bajajHtml.includes(`/${lang}/bajaj-tvs-engines-parts/bajaj-boxer-ct100-bm100-complete-engine`), `${lang}: missing link to CT100 detail page`);
@@ -176,8 +178,8 @@ test('ct100-bom-catalog.js filters by system tab, searches specs/Chinese keyword
   const searchInput = makeEl();
   const countEl = makeEl();
   const fastenerBlock = makeEl();
-  const fastenerToggle = makeEl({ 'aria-expanded': 'false' });
-  const fastenerWrap = makeEl({ hidden: true });
+  const fastenerDetails = makeEl({ open: false });
+  const fastenerToggle = makeEl();
   const basket = makeEl({ hidden: true });
   const basketCount = makeEl();
   const basketForm = makeEl();
@@ -213,7 +215,7 @@ test('ct100-bom-catalog.js filters by system tab, searches specs/Chinese keyword
       querySelector: (sel) => (sel === '[data-ct100-catalog]' ? rootEl : null),
       getElementById: (id) => ({
         ct100FastenerBlock: fastenerBlock,
-        ct100FastenerTableWrap: fastenerWrap,
+        ct100FastenerDetails: fastenerDetails,
         ct100QuoteBasket: basket
       }[id] || null)
     },
@@ -236,7 +238,7 @@ test('ct100-bom-catalog.js filters by system tab, searches specs/Chinese keyword
   searchInput.value = 'm7';
   searchInput.trigger('input');
   assert.equal(rowF43.hidden, false);
-  assert.equal(fastenerWrap.hidden, false, 'fastener table auto-expands on fastener search match');
+  assert.equal(fastenerDetails.open, true, 'fastener <details> auto-opens on fastener search match');
 
   // 3. Batch quote submit
   cb078.checked = true;

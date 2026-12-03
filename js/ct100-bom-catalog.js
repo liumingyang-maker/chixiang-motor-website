@@ -16,8 +16,8 @@
   var coreCards = Array.prototype.slice.call(root.querySelectorAll('#ct100CoreGrid [data-ct100-card]'));
   var fastenerBlock = document.getElementById('ct100FastenerBlock');
   var fastenerRows = Array.prototype.slice.call(root.querySelectorAll('[data-ct100-fastener-row]'));
+  var fastenerDetails = document.getElementById('ct100FastenerDetails');
   var fastenerToggle = root.querySelector('[data-ct100-fasteners-toggle]');
-  var fastenerTableWrap = document.getElementById('ct100FastenerTableWrap');
   var checkboxes = Array.prototype.slice.call(root.querySelectorAll('.ct100-part-checkbox'));
   var basket = document.getElementById('ct100QuoteBasket');
   var basketCount = basket && basket.querySelector('[data-ct100-basket-count]');
@@ -29,11 +29,15 @@
   var labelShow = root.getAttribute('data-toggle-show') || 'Expand 49-Item Fastener Specification Table';
   var labelHide = root.getAttribute('data-toggle-hide') || 'Collapse 49-Item Fastener Specification Table';
 
+  function syncFastenerToggleLabel() {
+    if (!fastenerDetails || !fastenerToggle) return;
+    fastenerToggle.textContent = fastenerDetails.open ? labelHide : labelShow;
+  }
+
   function setFastenerTableOpen(open) {
-    if (!fastenerTableWrap || !fastenerToggle) return;
-    fastenerTableWrap.hidden = !open;
-    fastenerToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-    fastenerToggle.textContent = open ? labelHide : labelShow;
+    if (!fastenerDetails) return;
+    fastenerDetails.open = Boolean(open);
+    syncFastenerToggleLabel();
   }
 
   function applyFilters() {
@@ -93,11 +97,8 @@
     searchInput.addEventListener('input', applyFilters);
   }
 
-  if (fastenerToggle) {
-    fastenerToggle.addEventListener('click', function () {
-      var currentlyOpen = fastenerToggle.getAttribute('aria-expanded') === 'true';
-      setFastenerTableOpen(!currentlyOpen);
-    });
+  if (fastenerDetails) {
+    fastenerDetails.addEventListener('toggle', syncFastenerToggleLabel);
   }
 
   // Multi-angle image thumbnail switcher

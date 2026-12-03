@@ -125,7 +125,9 @@ function renderCt100BomSection(root, lang, helpers) {
   const systems = catalog.systems || [];
   const sysMap = new Map(systems.map((s) => [s.id, s]));
   const counts = systemCounts(catalog.parts || []);
-  const coreParts = (catalog.parts || []).filter((p) => !p.is_fastener);
+  const coreParts = (catalog.parts || [])
+    .filter((p) => !p.is_fastener)
+    .sort((a, b) => Number((b.images || []).length > 0) - Number((a.images || []).length > 0));
   const fastenerParts = (catalog.parts || []).filter((p) => p.is_fastener);
 
   const eng = catalog.complete_engine;
@@ -211,19 +213,21 @@ ${coreCardsHtml}
                   <input type="checkbox" class="ct100-part-checkbox" data-ct100-id="CX-CT100-FASTENER-KIT" data-ct100-name="${escapeAttr(t.fastenerKitTitle)}" data-ct100-spec="49-item M6/M7x212 & 204 mm cylinder studs, bolts, nuts, washers & clips">
                   <span>${escapeHtml(t.fastenerPickAll)}</span>
                 </label>
-                <button type="button" class="btn btn-outline btn-sm" id="ct100FastenerToggle" data-ct100-fasteners-toggle aria-expanded="false">${escapeHtml(t.fastenerToggleShow)}</button>
               </div>
             </div>
-            <div class="responsive-table-wrap ct100-fastener-table-wrap" id="ct100FastenerTableWrap" hidden tabindex="0">
-              <table class="specs-table catalog-spec-table btv-bom-table ct100-fastener-table">
-                <thead>
-                  <tr>${t.fastenerCols.map((c) => `<th>${escapeHtml(c)}</th>`).join('')}</tr>
-                </thead>
-                <tbody>
-                ${fastenerRowsHtml}
-                </tbody>
-              </table>
-            </div>
+            <details class="ct100-fastener-details" id="ct100FastenerDetails">
+              <summary class="btn btn-outline btn-sm ct100-fastener-summary" id="ct100FastenerToggle" data-ct100-fasteners-toggle>${escapeHtml(t.fastenerToggleShow)}</summary>
+              <div class="responsive-table-wrap ct100-fastener-table-wrap" id="ct100FastenerTableWrap" tabindex="0">
+                <table class="specs-table catalog-spec-table btv-bom-table ct100-fastener-table">
+                  <thead>
+                    <tr>${t.fastenerCols.map((c) => `<th>${escapeHtml(c)}</th>`).join('')}</tr>
+                  </thead>
+                  <tbody>
+                  ${fastenerRowsHtml}
+                  </tbody>
+                </table>
+              </div>
+            </details>
           </div>
           <div class="btv-quote-basket ct100-quote-basket" id="ct100QuoteBasket" hidden>
             <div class="btv-quote-basket__info">
