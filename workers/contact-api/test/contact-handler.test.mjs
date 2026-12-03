@@ -178,11 +178,9 @@ test('handleContactRequest rejects failed Turnstile verification', async () => {
   assert.match((await response.json()).error, /anti-spam/i);
 });
 
-test('handleContactRequest returns a stable error code when email delivery fails', async () => {
+test('handleContactRequest returns a stable error code when email binding is missing', async () => {
   const verify = turnstileEnv();
-  verify.env.EMAIL.send = async () => {
-    throw new Error('Sender domain is not enabled.');
-  };
+  delete verify.env.EMAIL;
 
   const response = await handleContactRequest(
     formRequest({
@@ -199,6 +197,167 @@ test('handleContactRequest returns a stable error code when email delivery fails
   assert.equal(response.status, 502);
   const payload = await response.json();
   assert.equal(payload.code, 'email_delivery_failed');
+});
+
+test('handleContactRequest returns 200 immediately while email sends via ctx.waitUntil', async () => {
+  const sent = [];
+  const pending = [];
+  const verify = turnstileEnv(sent);
+  let releaseSend;
+  const sendGate = new Promise((resolve) => {
+    releaseSend = resolve;
+  });
+
+  verify.env.EMAIL.send = async (message) => {
+    await sendGate;
+    sent.push(message);
+  };
+
+  const response = await handleContactRequest(
+    formRequest({
+      name: 'Carlos Rivera',
+      contact: '+55 11 99999-0000',
+      product: 'CG engine',
+      message: 'Please quote 100 CG150 engines for Brazil.',
+      'cf-turnstile-response': 'valid-token'
+    }),
+    verify.env,
+    {
+      fetch: verify.fetch,
+      ctx: {
+        waitUntil(promise) {
+          pending.push(promise);
+        }
+      }
+    }
+  );
+
+  assert.equal(response.status, 200);
+  assert.equal((await response.json()).ok, true);
+  assert.equal(pending.length, 1);
+  assert.equal(sent.length, 0, 'response should resolve before slow email send finishes');
+
+  releaseSend();
+  await Promise.all(pending);
+  assert.equal(sent.length, 1);
+});
+
+test('handleContactRequest logs background email failure without blocking 200 response', async () => {
+  const pending = [];
+  const logged = [];
+  const originalError = console.error;
+  console.error = (...args) => logged.push(args);
+
+  try {
+    const verify = turnstileEnv();
+    verify.env.EMAIL.send = async () => {
+      throw new Error('Sender domain is not enabled.');
+    };
+
+    const response = await handleContactRequest(
+      formRequest({
+        name: 'TEST Central Asia',
+        contact: '+86 10000000000',
+        product: 'CG Water',
+        message: 'Test only.',
+        'cf-turnstile-response': 'valid-token'
+      }),
+      verify.env,
+      {
+        fetch: verify.fetch,
+        ctx: {
+          waitUntil(promise) {
+            pending.push(promise);
+          }
+        }
+      }
+    );
+
+    assert.equal(response.status, 200);
+    assert.equal((await response.json()).ok, true);
+    assert.equal(pending.length, 1);
+
+    await Promise.all(pending);
+    assert.equal(logged.length, 1);
+    assert.equal(logged[0][0], 'Contact email delivery failed.');
+    assert.match(logged[0][1].message, /Sender domain is not enabled/);
+  } finally {
+    console.error = originalError;
+  }
+});
+
+test('handleContactRequest enforces Turnstile timeout and aborts stalled verification', async () => {
+  const sent = [];
+  const verify = turnstileEnv(sent);
+  let aborted = false;
+
+  const response = await handleContactRequest(
+    formRequest({
+      name: 'Carlos Rivera',
+      contact: '+55 11 99999-0000',
+      product: 'CG engine',
+      message: 'Please quote 100 CG150 engines for Brazil.',
+      'cf-turnstile-response': 'valid-token'
+    }),
+    verify.env,
+    {
+      turnstileTimeoutMs: 25,
+      fetch(_url, init) {
+        return new Promise((_resolve, reject) => {
+          init.signal?.addEventListener('abort', () => {
+            aborted = true;
+            reject(new Error('Aborted'));
+          });
+        });
+      }
+    }
+  );
+
+  assert.equal(response.status, 502);
+  assert.equal(aborted, true);
+  assert.equal(sent.length, 0);
+  assert.match((await response.json()).error, /temporarily unavailable/i);
+});
+
+test('handleContactRequest bounds background email delivery with timeout', async () => {
+  const pending = [];
+  const logged = [];
+  const originalError = console.error;
+  console.error = (...args) => logged.push(args);
+
+  try {
+    const verify = turnstileEnv();
+    verify.env.EMAIL.send = () => new Promise(() => {});
+
+    const response = await handleContactRequest(
+      formRequest({
+        name: 'Carlos Rivera',
+        contact: '+55 11 99999-0000',
+        product: 'CG engine',
+        message: 'Please quote 100 CG150 engines for Brazil.',
+        'cf-turnstile-response': 'valid-token'
+      }),
+      verify.env,
+      {
+        fetch: verify.fetch,
+        emailTimeoutMs: 25,
+        ctx: {
+          waitUntil(promise) {
+            pending.push(promise);
+          }
+        }
+      }
+    );
+
+    assert.equal(response.status, 200);
+    assert.equal(pending.length, 1);
+
+    await Promise.all(pending);
+    assert.equal(logged.length, 1);
+    assert.match(logged[0][1].message, /timed out after 25ms/i);
+  } finally {
+    console.error = originalError;
+  }
 });
 
 test('validateInquiry rejects spam in requirements field (buy cheap viagra)', () => {

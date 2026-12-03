@@ -1,6 +1,8 @@
 const SALES_INBOX = 'chixiangmotor@163.com';
 const SENDER = 'inquiry@chixiangmotor.com';
 const TURNSTILE_SITEVERIFY_URL = 'https://challenges.cloudflare.com/turnstile/v0/siteverify';
+const TURNSTILE_TIMEOUT_MS = 4000;
+const EMAIL_SEND_TIMEOUT_MS = 8000;
 const ALLOWED_ORIGINS = new Set([
   'https://chixiangmotor.com',
   'https://www.chixiangmotor.com',
@@ -210,6 +212,19 @@ async function parseRequestBody(request) {
   throw new Error('Unsupported content type.');
 }
 
+function withTimeout(promise, timeoutMs, timeoutMessage) {
+  let timerId;
+  const timeoutPromise = new Promise((_, reject) => {
+    timerId = setTimeout(() => {
+      reject(new Error(timeoutMessage));
+    }, timeoutMs);
+  });
+
+  return Promise.race([promise, timeoutPromise]).finally(() => {
+    clearTimeout(timerId);
+  });
+}
+
 async function sendInquiryEmail(email, env) {
   if (!env || !env.EMAIL || typeof env.EMAIL.send !== 'function') {
     throw new Error('Email binding is not configured.');
@@ -218,7 +233,13 @@ async function sendInquiryEmail(email, env) {
   await env.EMAIL.send(email);
 }
 
-async function verifyTurnstile(fields, request, env, fetcher = fetch) {
+async function verifyTurnstile(
+  fields,
+  request,
+  env,
+  fetcher = fetch,
+  timeoutMs = TURNSTILE_TIMEOUT_MS
+) {
   const token = getTurnstileToken(fields);
 
   if (!token) {
@@ -238,18 +259,38 @@ async function verifyTurnstile(fields, request, env, fetcher = fetch) {
     body.set('remoteip', remoteIp);
   }
 
+  const controller = typeof AbortController === 'function' ? new AbortController() : null;
+  let timerId;
   try {
-    const response = await fetcher(TURNSTILE_SITEVERIFY_URL, {
-      method: 'POST',
-      body
+    const verifyPromise = (async () => {
+      const response = await fetcher(TURNSTILE_SITEVERIFY_URL, {
+        method: 'POST',
+        body,
+        ...(controller ? { signal: controller.signal } : {})
+      });
+      const result = await response.json();
+      return { response, result };
+    })();
+
+    const timeoutPromise = new Promise((_, reject) => {
+      timerId = setTimeout(() => {
+        const timeoutError = new Error('Turnstile verification timed out.');
+        if (controller) {
+          controller.abort(timeoutError);
+        }
+        reject(timeoutError);
+      }, timeoutMs);
     });
-    const result = await response.json();
+
+    const { response, result } = await Promise.race([verifyPromise, timeoutPromise]);
 
     if (!response.ok || !result.success) {
       return { ok: false, status: 400, error: 'Anti-spam check failed. Please try again.' };
     }
   } catch {
     return { ok: false, status: 502, error: 'Anti-spam check is temporarily unavailable.' };
+  } finally {
+    clearTimeout(timerId);
   }
 
   return { ok: true };
@@ -278,18 +319,22 @@ export async function handleContactRequest(request, env = {}, options = {}) {
     return jsonResponse({ ok: false, error: validation.error }, 400, origin);
   }
 
-  const turnstile = await verifyTurnstile(fields, request, env, options.fetch || fetch);
+  const turnstileTimeoutMs = options.turnstileTimeoutMs ?? TURNSTILE_TIMEOUT_MS;
+  const turnstile = await verifyTurnstile(
+    fields,
+    request,
+    env,
+    options.fetch || fetch,
+    turnstileTimeoutMs
+  );
   if (!turnstile.ok) {
     return jsonResponse({ ok: false, error: turnstile.error }, turnstile.status, origin);
   }
 
-  try {
-    await sendInquiryEmail(buildInquiryEmail(fields), env);
-  } catch (error) {
-    // Log the delivery provider's reason without logging the inquirer's contact data.
+  if (!env || !env.EMAIL || typeof env.EMAIL.send !== 'function') {
     console.error('Contact email delivery failed.', {
-      name: error instanceof Error ? error.name : 'UnknownError',
-      message: error instanceof Error ? error.message : String(error)
+      name: 'ConfigurationError',
+      message: 'Email binding is not configured.'
     });
 
     return jsonResponse({
@@ -297,6 +342,33 @@ export async function handleContactRequest(request, env = {}, options = {}) {
       code: 'email_delivery_failed',
       error: 'Email service unavailable.'
     }, 502, origin);
+  }
+
+  const inquiryEmail = buildInquiryEmail(fields);
+  const emailTimeoutMs = options.emailTimeoutMs ?? EMAIL_SEND_TIMEOUT_MS;
+  const backgroundDelivery = Promise.allSettled([
+    withTimeout(
+      sendInquiryEmail(inquiryEmail, env),
+      emailTimeoutMs,
+      `Email delivery timed out after ${emailTimeoutMs}ms.`
+    )
+  ]).then((results) => {
+    for (const result of results) {
+      if (result.status === 'rejected') {
+        const error = result.reason;
+        // Log the delivery provider's reason without logging the inquirer's contact data.
+        console.error('Contact email delivery failed.', {
+          name: error instanceof Error ? error.name : 'UnknownError',
+          message: error instanceof Error ? error.message : String(error)
+        });
+      }
+    }
+  });
+
+  if (options.ctx && typeof options.ctx.waitUntil === 'function') {
+    options.ctx.waitUntil(backgroundDelivery);
+  } else {
+    void backgroundDelivery;
   }
 
   return jsonResponse({ ok: true }, 200, origin);
