@@ -12,6 +12,7 @@ const path = require('node:path');
 const { officialSameAs } = require('./site-entity-manifest');
 const { applyToHtml } = require('./apply-site-entity-schema');
 const imgSeo = require('./lib/image-seo-helper');
+const ct100Bom = require('./lib/ct100-bom-renderer');
 const {
   ORIGIN,
   LANGS,
@@ -624,6 +625,17 @@ ${renderBrandCards(catalog, lang)}
   }
   const modelHubsHtml = renderModelHubsSection(catalog, lang, page.brand);
   if (modelHubsHtml) parts.push(modelHubsHtml);
+  if (page.brand === 'bajaj' && !IS_ISOLATED) {
+    const ct100Html = ct100Bom.renderCt100BomSection(root, mLang(lang), {
+      escapeHtml,
+      escapeAttr,
+      rolePath,
+      contactPath,
+      waHref,
+      imgSeo
+    });
+    if (ct100Html) parts.push(ct100Html);
+  }
   return `${CATALOG_START}\n${parts.join('\n')}\n${CATALOG_END}`;
 }
 
@@ -707,7 +719,17 @@ function fullHubBrandHtml(catalog, page, detailSet) {
     ? `<a href="${rolePath('home', lang)}">${escapeHtml(chrome.nav.home)}</a><span aria-hidden="true">/</span><a href="${rolePath('products', lang)}">${escapeHtml(chrome.nav.products)}</a><span aria-hidden="true">/</span><span aria-current="page">${escapeHtml(metaBlock.h1)}</span>`
     : `<a href="${rolePath('home', lang)}">${escapeHtml(chrome.nav.home)}</a><span aria-hidden="true">/</span><a href="${rolePath('products', lang)}">${escapeHtml(chrome.nav.products)}</a><span aria-hidden="true">/</span><a href="${rolePath('btv-hub', lang)}">${escapeHtml(ui.backHub)}</a><span aria-hidden="true">/</span><span aria-current="page">${escapeHtml(metaBlock.h1)}</span>`;
 
+  const ct100Schema = page.brand === 'bajaj'
+    ? ct100Bom.buildCt100BomSchema(root, lang, { ORIGIN, rolePath, imgSeo })
+    : null;
+  const ct100SchemaTag = ct100Schema
+    ? `\n  <script type="application/ld+json" data-ct100-bom-schema>\n${JSON.stringify(ct100Schema, null, 2)}\n  </script>`
+    : '';
+  const extraScripts = page.brand === 'bajaj' && ct100Schema
+    ? ['/js/btv-catalog-basket.js', '/js/ct100-bom-catalog.js']
+    : ['/js/btv-catalog-basket.js'];
   const ogImage = (visibleProducts.find((p) => p.photos && p.photos[0] && p.photos[0].src)?.photos[0].src) || 'images/parts/chixiang-motorcycle-tricycle-engine-spare-parts-overview.webp';
+
   return `<!DOCTYPE html>
 <html lang="${lang}"${dirAttr}>
 <head>
@@ -741,7 +763,7 @@ ${JSON.stringify(orgGraph, null, 2)}
   </script>
   <script type="application/ld+json" data-product-family-schema>
 ${JSON.stringify(itemListGraph, null, 2)}
-  </script>
+  </script>${ct100SchemaTag}
 </head>
 <body class="btv-page">
 ${renderMobileNav(lang, page.role, quoteHref)}
@@ -776,7 +798,7 @@ ${procCards}
       <p style="margin-top:1rem;font-size:0.85rem;color:var(--text-muted);max-width:760px;margin-left:auto;margin-right:auto;">${escapeHtml(ui.disclaimer)}</p>
     </div></section>
   </main>
-${renderFooter(lang, waUrl, quoteHref, ['/js/btv-catalog-basket.js'])}
+${renderFooter(lang, waUrl, quoteHref, extraScripts)}
 </body>
 </html>
 `;
@@ -873,15 +895,38 @@ function detailPageHtml(catalog, product, lang) {
       </table></div></section>`
     : '';
 
-  const photosTitle = isZh ? '产品照片' : (ui ? ui.detailPhotosTitle : 'Product photos');
-  const photosHtml = (product.photos || []).length
-    ? `<section class="section" style="background:var(--bg-secondary);"><div class="container"><h2 class="section-title">${escapeHtml(photosTitle)}</h2>
+  const isCt100Detail = product.id === 'bajaj-boxer-ct100-bm100-complete-engine' && !IS_ISOLATED && ct100Bom.loadCt100Catalog(root);
+  const ct100Loc = isCt100Detail ? (ct100Bom.loadBomLocales()[matrixCode] || ct100Bom.loadBomLocales().en) : null;
+  const photosTitle = isCt100Detail ? ct100Loc.detailGalleryTitle : (isZh ? '产品照片' : (ui ? ui.detailPhotosTitle : 'Product photos'));
+  let photosHtml = '';
+  if ((product.photos || []).length) {
+    if (isCt100Detail) {
+      const p0 = product.photos[0];
+      const p0Alt = lang === 'en' ? (p0.alt_en || name) : imgSeo.getAlt(p0.src, matrixCode, name);
+      const p0Cap = lang === 'en' ? (p0.alt_en || p0Alt) : imgSeo.getCaption(p0.src, matrixCode, p0Alt);
+      const thumbs = product.photos.map((photo, idx) => {
+        const alt = lang === 'en' ? (photo.alt_en || name) : imgSeo.getAlt(photo.src, matrixCode, name);
+        const cap = lang === 'en' ? (photo.alt_en || alt) : imgSeo.getCaption(photo.src, matrixCode, alt);
+        const thumbImg = imgSeo.renderCardImg(photo.src, matrixCode, { alt });
+        return `<button type="button" class="flagship-thumb" data-flagship-thumb data-src="/${escapeAttr(imgSeo.resolveFile(photo.src))}" data-alt="${escapeAttr(alt)}" data-caption="${escapeAttr(cap)}" aria-pressed="${idx === 0 ? 'true' : 'false'}">${thumbImg}</button>`;
+      }).join('');
+      photosHtml = `<section class="section" style="background:var(--bg-secondary);"><div class="container"><h2 class="section-title">${escapeHtml(photosTitle)}</h2>
+      <div class="flagship-gallery" style="max-width:780px;margin:1.25rem auto 0;">
+        <figure class="flagship-gallery-main" style="margin:0;">
+          <img id="flagshipMainImg" src="/${escapeAttr(imgSeo.resolveFile(p0.src))}" alt="${escapeAttr(p0Alt)}" width="1200" height="1200" loading="eager" fetchpriority="high" decoding="async">
+          <figcaption class="flagship-gallery-caption" id="flagshipMainCaption">${escapeHtml(p0Cap)}</figcaption>
+        </figure>
+        <div class="flagship-thumbs" role="group" aria-label="${escapeAttr(photosTitle)}">${thumbs}</div>
+      </div></div></section>`;
+    } else {
+      photosHtml = `<section class="section" style="background:var(--bg-secondary);"><div class="container"><h2 class="section-title">${escapeHtml(photosTitle)}</h2>
       <div class="products-grid">${(product.photos || []).map((photo) => {
         const alt = isZh ? (photo.alt_zh || name) : (lang === 'en' ? (photo.alt_en || name) : imgSeo.getAlt(photo.src, matrixCode, name));
         const cap = isZh ? (photo.alt_zh || '') : (lang === 'en' ? (photo.alt_en || alt) : imgSeo.getCaption(photo.src, matrixCode, alt));
         return `<figure class="product-card" style="margin:0;"><div class="product-img has-img">${imgSeo.renderCardImg(photo.src, matrixCode, { alt })}</div><figcaption class="product-info"><p>${escapeHtml(cap)}</p></figcaption></figure>`;
-      }).join('')}</div></div></section>`
-    : '';
+      }).join('')}</div></div></section>`;
+    }
+  }
 
   const accessoriesHtml = (product.included_accessories || []).length
     ? `<p style="margin-top:1rem;color:var(--text-secondary);">${isZh ? '随附配件：' : escapeHtml((ui ? ui.includedAcc : 'Included accessories:') + ' ')}${escapeHtml((product.included_accessories || []).map((a) => (isZh ? a.name_zh : a.name_en)).join(' · '))}</p>`
@@ -920,6 +965,14 @@ function detailPageHtml(catalog, product, lang) {
     manufacturer: { '@id': `${ORIGIN}/#organization` },
     ...(product.part_number ? { sku: product.part_number, mpn: product.part_number } : {}),
     ...(photoObjects.length ? { image: photoObjects } : {}),
+    ...(isCt100Detail ? {
+      isRelatedTo: {
+        '@type': 'ItemList',
+        '@id': `${ORIGIN}${rolePath('btv-bajaj', matrixCode)}#ct100-bom-catalog`,
+        name: ct100Loc.sectionTitle,
+        url: `${ORIGIN}${rolePath('btv-bajaj', matrixCode)}#ct100-bom-catalog`
+      }
+    } : {}),
     ...(specRows.length ? {
       additionalProperty: specRows.map(([k, v]) => ({
         '@type': 'PropertyValue',
@@ -1145,8 +1198,9 @@ function detailPageHtml(catalog, product, lang) {
   </nav>`;
     })();
 
+  const useGalleryScripts = Boolean(bm150Loc || isCt100Detail);
   const footerShell = !IS_ISOLATED
-    ? renderFooter(matrixCode, waUrl, quoteHref, bm150Loc ? ['/js/flagship-engine-page.js'] : [])
+    ? renderFooter(matrixCode, waUrl, quoteHref, useGalleryScripts ? ['/js/flagship-engine-page.js'] : [])
     : `  <footer class="footer">
     <div class="container">
       <div class="footer-grid">
@@ -1159,6 +1213,16 @@ function detailPageHtml(catalog, product, lang) {
   </footer>
   <script src="/js/main.js" defer></script>
   <script src="/js/core-menu-accessibility.js" defer></script>${bm150Loc ? '\n  <script src="/js/flagship-engine-page.js" defer></script>' : ''}`;
+
+  const ct100DetailHtml = isCt100Detail
+    ? `\n${ct100Bom.renderCt100DetailEnhancement(root, matrixCode, { escapeHtml, escapeAttr, rolePath })}`
+    : '';
+  const lightboxHtml = isCt100Detail
+    ? `\n  <div class="flagship-lightbox" id="flagshipLightbox" aria-hidden="true" role="dialog" aria-label="${escapeAttr(photosTitle)}">
+    <button type="button" class="flagship-lightbox-close" id="flagshipLightboxClose" aria-label="Close">&times;</button>
+    <img id="flagshipLightboxImg" src="/${escapeAttr(imgSeo.resolveFile(product.photos[0].src))}" alt="${escapeAttr(lang === 'en' ? (product.photos[0].alt_en || name) : imgSeo.getAlt(product.photos[0].src, matrixCode, name))}" width="1200" height="1200" loading="lazy" decoding="async">
+  </div>`
+    : '';
 
   return `<!DOCTYPE html>
 ${DETAIL_MARKER}
@@ -1207,7 +1271,7 @@ ${navShell}
       <p class="section-subtitle">${escapeHtml(desc)}</p>
     </div></section>
 ${photosHtml}
-${specsHtml}
+${specsHtml}${ct100DetailHtml}
 ${flagshipHtml}
     <section class="cta-section"><div class="container">
       <h2>${escapeHtml(ctaTitle)}</h2>
@@ -1218,7 +1282,7 @@ ${flagshipHtml}
       <p style="margin-top:1rem;font-size:0.85rem;color:var(--text-muted);">${escapeHtml(disclaimerLine)}</p>
     </div></section>
   </main>
-${footerShell}
+${footerShell}${lightboxHtml}
 </body>
 </html>
 `;
@@ -1367,6 +1431,33 @@ function syncSitemapDetails(catalog) {
   return { changed, next: out };
 }
 
+function patchBajajEnEnhancements(html) {
+  const ct100Schema = ct100Bom.buildCt100BomSchema(root, 'en', { ORIGIN, rolePath, imgSeo });
+  if (!ct100Schema) return html;
+  const loc = ct100Bom.loadBomLocales().en;
+  let out = html
+    .replace(/<title>[\s\S]*?<\/title>/i, `<title>${escapeHtml(loc.seo.title)}</title>`)
+    .replace(/<meta name="description" content="[^"]*">/i, `<meta name="description" content="${escapeAttr(loc.seo.description)}">`)
+    .replace(/<meta property="og:title" content="[^"]*">/i, `<meta property="og:title" content="${escapeAttr(loc.seo.title)}">`)
+    .replace(/<meta property="og:description" content="[^"]*">/i, `<meta property="og:description" content="${escapeAttr(loc.seo.description)}">`)
+    .replace(/<meta property="og:image" content="[^"]*">/i, `<meta property="og:image" content="${ORIGIN}/images/bajaj-ct100/bajaj-ct100-engine-assembly-right-side-overview.webp">`);
+
+  const schemaBlock = `<script type="application/ld+json" data-ct100-bom-schema>\n${JSON.stringify(ct100Schema, null, 2)}\n  </script>`;
+  if (/<script\s+type="application\/ld\+json"\s+data-ct100-bom-schema>[\s\S]*?<\/script>/i.test(out)) {
+    out = out.replace(/<script\s+type="application\/ld\+json"\s+data-ct100-bom-schema>[\s\S]*?<\/script>/i, schemaBlock);
+  } else {
+    out = out.replace(/<script\s+type="application\/ld\+json"\s+data-site-entity-graph>/i, `${schemaBlock}\n  <script type="application/ld+json" data-site-entity-graph>`);
+  }
+
+  if (!out.includes('/js/ct100-bom-catalog.js')) {
+    out = out.replace(
+      '<script src="/js/btv-catalog-basket.js" defer></script>',
+      '<script src="/js/btv-catalog-basket.js" defer></script>\n  <script src="/js/ct100-bom-catalog.js" defer></script>'
+    );
+  }
+  return out;
+}
+
 function main() {
   const catalog = readCatalog();
   const errors = validateCatalog(catalog);
@@ -1392,6 +1483,9 @@ function main() {
     try {
       next = replaceRegion(html, replacement);
       next = patchHeadHreflangs(next, page.role);
+      if (page.brand === 'bajaj' && !IS_ISOLATED) {
+        next = patchBajajEnEnhancements(next);
+      }
       next = toNewlines(next, nl);
     } catch (error) {
       changes.push({ file: page.file, error: error.message });

@@ -559,6 +559,18 @@
       ],
       "photos": [
         {
+          "src": "images/bajaj-ct100/bajaj-ct100-engine-assembly-right-side-overview.webp",
+          "alt_en": "CHIXIANG MOTOR Complete Replacement Engine for Bajaj CT100 / Boxer 100, right-side clutch cover overview",
+          "alt_zh": "重庆驰翔 Bajaj CT100 / Boxer 100 整机总成右侧离合器总览实拍",
+          "view": "right-overview"
+        },
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-engine-assembly-left-side-overview.webp",
+          "alt_en": "CHIXIANG MOTOR Complete Replacement Engine for Bajaj CT100 / Boxer 100, left-side magneto and sprocket overview",
+          "alt_zh": "重庆驰翔 Bajaj CT100 / Boxer 100 整机总成左侧磁电机总览实拍",
+          "view": "left-overview"
+        },
+        {
           "src": "images/bajaj-tvs/bajaj-boxer-ct100-bm100-clutch-side.webp",
           "alt_en": "CHIXIANG MOTOR replacement complete engine for Bajaj Boxer CT100 / BM100 clutch side view",
           "alt_zh": "重庆驰翔适配 Bajaj Boxer CT100 / BM100 发动机总成右侧离合器边盖实拍",

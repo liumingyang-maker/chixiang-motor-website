@@ -1,0 +1,3646 @@
+{
+  "version": 1,
+  "updated": "2026-12-03",
+  "catalog_meta": {
+    "brand": "CHIXIANG MOTOR",
+    "engine_family": "Bajaj CT100 / Boxer 100 (99.27cc Air-Cooled 4-Stroke SOHC)",
+    "oem_reference_specs": {
+      "displacement": "99.27 cc (100cc class)",
+      "bore_x_stroke": "53.0 mm x 45.0 mm",
+      "valvetrain": "SOHC, 2-valve, roller rocker arms, 25H-90L timing chain",
+      "transmission": "4-speed constant mesh (N-1-2-3-4)",
+      "spark_plug": "M10x1.0 mm thread, 12.7 mm reach (C7HSA / CR7HSA)",
+      "main_bearings": "ISO 6203 / 6201 / 6001"
+    },
+    "sanitized": true,
+    "finalized": true,
+    "total_items": 127,
+    "core_parts_count": 78,
+    "fastener_kit_count": 49,
+    "pictured_parts_count": 33,
+    "total_webp_photos": 54,
+    "system_groups": [
+      "crankcase-covers",
+      "cylinder-head-valvetrain",
+      "cylinder-piston-crankshaft",
+      "clutch-primary-drive",
+      "transmission-shifting",
+      "lubrication-bearings",
+      "electrical-magneto",
+      "gaskets-seals-fasteners"
+    ]
+  },
+  "complete_engine": {
+    "part_id": "CX-BJ-CT100-ENG",
+    "detail_product_id": "bajaj-boxer-ct100-bm100-complete-engine",
+    "oem_ref": "DU10 / DD10 / PF Ref.",
+    "name_zh": "Bajaj CT100 / Boxer 100 整机总成（99.27 cc 单缸风冷 SOHC·4挡脚启动）",
+    "name_en": "Complete Replacement Engine for Bajaj CT100 / Boxer 100 (99.27 cc Air-Cooled SOHC)",
+    "name_fr": "Moteur complet adaptable Bajaj CT100 / Boxer 100 (99,27 cm³ SOHC 4 vitesses)",
+    "name_es": "Motor completo de reemplazo Bajaj CT100 / Boxer 100 (99,27 cc SOHC 4 velocidades)",
+    "name_pt": "Motor completo de reposição Bajaj CT100 / Boxer 100 (99,27 cc SOHC 4 marchas)",
+    "name_ru": "Двигатель в сборе для Bajaj CT100 / Boxer 100 (99,27 см³ SOHC, 4-ступ.)",
+    "name_ar": "محرك بديل كامل لباجاج CT100 / بوكسر 100 (99.27 سم³ SOHC 4 سرعات)",
+    "images": [
+      {
+        "src": "images/bajaj-ct100/bajaj-ct100-engine-assembly-right-side-overview.webp",
+        "view": "right-overview",
+        "width": 800,
+        "height": 800,
+        "bytes": 29676,
+        "alt": {
+          "en": "CHIXIANG MOTOR Complete Replacement Engine for Bajaj CT100 / Boxer 100, right-side clutch cover overview",
+          "fr": "Moteur complet adaptable Bajaj CT100 / Boxer 100 vue latérale droite (carter embrayage) — CHIXIANG MOTOR",
+          "es": "Motor completo de reemplazo Bajaj CT100 / Boxer 100 vista lateral derecha (tapa de embrague) — CHIXIANG MOTOR",
+          "pt": "Motor completo de reposição Bajaj CT100 / Boxer 100 vista lateral direita (tampa de embreagem) — CHIXIANG MOTOR",
+          "ru": "Двигатель в сборе для Bajaj CT100 / Boxer 100, общий вид справа (крышка сцепления) — CHIXIANG MOTOR",
+          "ar": "محرك بديل كامل لباجاج CT100 / بوكسر 100 منظر جانبي أيمن (غطاء الدبرياج) — CHIXIANG MOTOR"
+        }
+      },
+      {
+        "src": "images/bajaj-ct100/bajaj-ct100-engine-assembly-left-side-overview.webp",
+        "view": "left-overview",
+        "width": 800,
+        "height": 800,
+        "bytes": 33336,
+        "alt": {
+          "en": "CHIXIANG MOTOR Complete Replacement Engine for Bajaj CT100 / Boxer 100, left-side magneto and sprocket overview",
+          "fr": "Moteur complet adaptable Bajaj CT100 / Boxer 100 vue latérale gauche (magnéto et pignon) — CHIXIANG MOTOR",
+          "es": "Motor completo de reemplazo Bajaj CT100 / Boxer 100 vista lateral izquierda (magneto y piñón) — CHIXIANG MOTOR",
+          "pt": "Motor completo de reposição Bajaj CT100 / Boxer 100 vista lateral esquerda (magneto e pinhão) — CHIXIANG MOTOR",
+          "ru": "Двигатель в сборе для Bajaj CT100 / Boxer 100, общий вид слева (магнето и ведущая звезда) — CHIXIANG MOTOR",
+          "ar": "محرك بديل كامل لباجاج CT100 / بوكسر 100 منظر جانبي أيسر (المغناطيس وترس الجر) — CHIXIANG MOTOR"
+        }
+      }
+    ]
+  },
+  "systems": [
+    {
+      "id": "crankcase-covers",
+      "name_zh": "箱体与边盖",
+      "name_en": "Crankcase & Covers",
+      "name_fr": "Demi-carters & Couvercles",
+      "name_es": "Cárter y Tapas Laterales",
+      "name_pt": "Carcaça e Tampas Laterais",
+      "name_ru": "Картер и боковые крышки",
+      "name_ar": "الكارتيرة والأغطية الجانبية",
+      "desc_en": "Shot-blasted LH/RH crankcase halves, Bajaj-specific clutch & magneto covers, timing plugs, and chain guard plates.",
+      "desc_fr": "Demi-carters moteur grenaillés, couvercles embrayage/magnéto spécifiques Bajaj, bouchons de calage et plaques de chaîne.",
+      "desc_es": "Cárteres izquierdo y derecho granallados, tapas de embrague/magneto específicas Bajaj, tapones de tiempo y guardacadenas.",
+      "desc_pt": "Carcaças esquerda/direita jateadas, tampas de embreagem/magneto específicas Bajaj, tampões de ponto e protetores.",
+      "desc_ru": "Половинки картера (дробеструй), крышки сцепления/магнето Bajaj, смотровые пробки ГРМ и защитные пластины цепи.",
+      "desc_ar": "أنصاف الكارتيرة المسفوعة وأغطية الدبرياج والمغناطيس الخاصة بباجاج وطبات التوقيت وصفائح الجنزير."
+    },
+    {
+      "id": "cylinder-head-valvetrain",
+      "name_zh": "缸头与配气",
+      "name_en": "Cylinder Head & Valvetrain",
+      "name_fr": "Culasse & Distribution SOHC",
+      "name_es": "Culata y Distribución SOHC",
+      "name_pt": "Cabeçote e Comando SOHC",
+      "name_ru": "ГБЦ и привод ГРМ (SOHC)",
+      "name_ar": "وش السلندر وتقسيمة الصمامات",
+      "desc_en": "Air-cooled SOHC 2-valve head casting, roller rocker arms, IN/EX valves, camshaft, 25H-90L timing chain, and tensioner kit.",
+      "desc_fr": "Culasse SOHC 2 soupapes, culbuteurs à rouleaux, soupapes IN/EX, arbre à cames, chaîne de distribution 25H-90L et tendeur.",
+      "desc_es": "Culata SOHC 2 válvulas, balancines de rodillo, válvulas IN/EX, árbol de levas, cadenilla 25H-90L, guías y tensor.",
+      "desc_pt": "Cabeçote SOHC 2 válvulas, balancins roletados, válvulas IN/EX, comando, corrente 25H-90 elos e kit tensor.",
+      "desc_ru": "ГБЦ SOHC 2 клапана, роликовые рокеры, клапаны IN/EX, распредвал, цепь ГРМ 25H-90 звеньев и натяжитель.",
+      "desc_ar": "وش سلندر SOHC صمامين، عصافير برولمان، صمامات السحب والعادم، عمود الكامات، جنزير الكاتينة 25H-90 والشدادات."
+    },
+    {
+      "id": "cylinder-piston-crankshaft",
+      "name_zh": "缸体曲轴",
+      "name_en": "Cylinder, Piston & Crankshaft",
+      "name_fr": "Cylindre, Piston & Vilebrequin",
+      "name_es": "Cilindro, Pistón y Cigüeñal",
+      "name_pt": "Cilindro, Pistão e Virabrequim",
+      "name_ru": "ЦПГ и коленвал (КШМ)",
+      "name_ar": "السلندر والبستم وعمود الكرنك",
+      "desc_en": "53.0 mm standard-bore gloss-black cylinder block, 53.0 mm piston & ring kit, 45.0 mm stroke crankshaft, centrifugal oil rotor, and intake pipe.",
+      "desc_fr": "Kit cylindre-piston alésage 53,0 mm, jeu de segments, vilebrequin et bielle course 45,0 mm, rotor centrifuge et pipe d’admission.",
+      "desc_es": "Cilindro y pistón diámetro estándar 53,0 mm, anillos, cigüeñal carrera 45,0 mm, rotor centrífugo y múltiple de admisión.",
+      "desc_pt": "Kit cilindro e pistão 53,0 mm, anéis, virabrequim curso 45,0 mm, rotor centrífugo de óleo e coletor de admissão.",
+      "desc_ru": "ЦПГ 53,0 мм (цилиндр, поршень, кольца), коленвал с шатуном (ход 45,0 мм), центробежный ротор и впускной патрубок.",
+      "desc_ar": "طقم سلندر وبستم وشنابر 53.0 مم، عمود الكرنك شوط 45.0 مم، فلتر الزيت الطارد وماسورة السحب."
+    },
+    {
+      "id": "clutch-primary-drive",
+      "name_zh": "离合主动齿",
+      "name_en": "Clutch & Primary Drive",
+      "name_fr": "Embrayage & Transmission Primaire",
+      "name_es": "Embrague y Transmisión Primaria",
+      "name_pt": "Embreagem e Transmissão Primária",
+      "name_ru": "Сцепление и первичная передача",
+      "name_ar": "الدبرياج والترس الأولي",
+      "desc_en": "Wet multi-plate clutch assembly, keyed crankshaft primary drive pinion gear, clutch release cam lever, and cable holder.",
+      "desc_fr": "Embrayage multidisque complet, pignon primaire à clavette sur vilebrequin, came de débrayage et patte de câble.",
+      "desc_es": "Embrague húmedo multidisco completo, piñón primario de cigüeñal con chavetero, leva de embrague y soporte de guaya.",
+      "desc_pt": "Embreagem multidisco completa, engrenagem primária chavetada, came acionador e suporte do cabo de embreagem.",
+      "desc_ru": "Многодисковое сцепление в сборе, ведущая шестерня коленвала со шпоночным пазом, рычаг выжима и кронштейн троса.",
+      "desc_ar": "مجموعة الدبرياج متعددة الأقراص، ترس الكرنك الأولي بخابور، ذراع فصل الدبرياج وشريحة السلك."
+    },
+    {
+      "id": "transmission-shifting",
+      "name_zh": "变速起动",
+      "name_en": "4-Speed Transmission & Kick-Start",
+      "name_fr": "Boîte 4 Vitesses & Démarrage Kick",
+      "name_es": "Transmisión 4 Vel. y Arranque",
+      "name_pt": "Câmbio 4 Marchas e Partida Kick",
+      "name_ru": "4-ступ. КПП и кикстартер",
+      "name_ar": "الجير 4 سرعات وعمود المانافيلا",
+      "desc_en": "4-speed constant-mesh main/counter shafts with bearings, shift drum, shift spindle, stopper arm, kick shaft, 15T front sprocket & lock plate.",
+      "desc_fr": "Arbres primaire/secondaire 4 vitesses avec roulements, tambour sélecteur, axe sélecteur, arbre de kick, pignon 15 dents et plaquette.",
+      "desc_es": "Ejes primario/secundario de 4 velocidades con rodamientos, tambor selector, eje de cambios, eje de arranque, piñón 15T y seguro.",
+      "desc_pt": "Eixos primário/secundário 4 marchas com rolamentos, tambor seletor, eixo de marchas, eixo kick, pinhão 15T e trava.",
+      "desc_ru": "Валы КПП 4-ступ. в сборе с подшипниками, копирный вал, вал переключения, вал кикстартера, ведущая звезда 15T и стопор.",
+      "desc_ar": "أشجار الجير 4 سرعات بالرولمان، طبلة وعمود الغيارات، عمود المانافيلا، ترس السحب 15 سنّة وصفيحة القفل."
+    },
+    {
+      "id": "lubrication-bearings",
+      "name_zh": "润滑轴承",
+      "name_en": "Lubrication & ISO Bearings",
+      "name_fr": "Lubrification & Roulements ISO",
+      "name_es": "Lubricación y Rodamientos ISO",
+      "name_pt": "Lubrificação e Rolamentos ISO",
+      "name_ru": "Система смазки и подшипники ISO",
+      "name_ar": "دائرة التزييت ورولمان البلي ISO",
+      "desc_en": "Trochoid oil pump, nylon driven gear, external steel oil feed pipe, ISO 6203 / 6201 / 6001 deep-groove ball bearings, and needle bearings.",
+      "desc_fr": "Pompe à huile trochoïdale, pignon nylon, tube d’huile externe brasé et roulements ISO 6203 / 6201 / 6001 + cages à aiguilles.",
+      "desc_es": "Bomba de aceite trocoidal, piñón de nylon, tubo metálico externo de aceite y rodamientos ISO 6203 / 6201 / 6001 y de agujas.",
+      "desc_pt": "Bomba de óleo trocoidal, engrenagem de nylon, tubo externo de óleo e rolamentos ISO 6203 / 6201 / 6001 + agulhas.",
+      "desc_ru": "Маслонасос, нейлоновая шестерня, наружная маслоподающая трубка и подшипники ISO 6203 / 6201 / 6001 + игольчатые.",
+      "desc_ar": "طلمبة الزيت، ترس نايلون، ماسورة الزيت الخارجية ورولمان بلي قياسي ISO 6203 / 6201 / 6001 ورولمان الإبر."
+    },
+    {
+      "id": "electrical-magneto",
+      "name_zh": "磁电机电装",
+      "name_en": "Electrical & Magneto",
+      "name_fr": "Allumage Magnéto & Faisceau",
+      "name_es": "Magneto y Sistema Eléctrico",
+      "name_pt": "Magneto e Sistema Elétrico",
+      "name_ru": "Магнето и электрика",
+      "name_ar": "المغناطيس والضفيرة الكهربائية",
+      "desc_en": "Complete magneto stator & riveted flywheel rotor assembly, M10×1.0 spark plug (C7HSA/CR7HSA), and gear position indicator harness.",
+      "desc_fr": "Ensemble stator et volant magnétique, bougie M10×1,0 (C7HSA/CR7HSA) et capteur d’indicateur de rapport engagé.",
+      "desc_es": "Conjunto estator y volante magnético, bujía M10×1,0 (C7HSA/CR7HSA) y ramal sensor indicador de cambios.",
+      "desc_pt": "Conjunto estator e volante magnético, vela M10×1,0 (C7HSA/CR7HSA) e chicote sensor indicador de marchas.",
+      "desc_ru": "Магнето (статор и ротор в сборе), свеча зажигания M10×1,0 (C7HSA/CR7HSA) и датчик индикатора передач.",
+      "desc_ar": "مجموعة ملف المغناطيس والحدافة، بوجيه M10×1.0 (C7HSA/CR7HSA) وحساس وضفيرة بيان الغيارات."
+    },
+    {
+      "id": "gaskets-seals-fasteners",
+      "name_zh": "垫片油封与全机紧固件包",
+      "name_en": "Gaskets, Oil Seals & 49-Item Fastener Kit",
+      "name_fr": "Joints, Joints Spi & Kit 49 Visserie Moteur",
+      "name_es": "Empaques, Retenes y Kit 49 Sujetadores",
+      "name_pt": "Juntas, Retentores e Kit 49 Fixadores",
+      "name_ru": "Прокладки, сальники и комплект крепежа (49 поз.)",
+      "name_ar": "الجوانات والأويل سيل وطقم 49 مسمار وجويط",
+      "desc_en": "Full overhaul gasket set, 22×32×5 mm countershaft & kick/shift oil seals, dowel pins, plus the complete 49-item M6/M7×212 & 204 mm fastener pack.",
+      "desc_fr": "Pochette de joints complète, joints spi 22×32×5 mm, goupilles de centrage et kit complet de 49 goujons M6/M7×212 & 204 mm et boulonnerie.",
+      "desc_es": "Juego completo de empaques, retenedores 22×32×5 mm, pines guía y paquete completo de 49 pernos y espárragos M6/M7×212 y 204 mm.",
+      "desc_pt": "Jogo completo de juntas, retentores 22×32×5 mm, pinos guia e pacote completo de 49 prisioneiros M6/M7×212 e 204 mm e parafusos.",
+      "desc_ru": "Полный комплект прокладок, сальники (включая 22×32×5 мм), штифты и полный набор крепежа (49 позиций: шпильки M6/M7×212/204 мм и болты).",
+      "desc_ar": "طقم جوانات العمرة الكامل، أويل سيل 22×32×5 مم، تيل السنترة وطقم 49 مسمار وجويط كامل (بما في ذلك جوايط M6/M7×212 و 204 مم)."
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "CX-CT100-001",
+      "system_group": "crankcase-covers",
+      "unit": "set",
+      "qty_per_engine": 1,
+      "key_spec": "LH + RH crankcase halves, shot-blasted aluminum casting, 53.0 mm cylinder bore throat",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-crankcase-halves-set-shot-blasted",
+      "name_zh": "左右曲轴箱体（中箱，抛丸银白）",
+      "name_en": "Crankcase Assembly (LH & RH Halves, Shot-Blasted Aluminum)",
+      "name_fr": "Carter Moteur Complet (Gauche et Droit, Grenaillé)",
+      "name_es": "Cárter de Motor Completo (Izquierdo y Derecho, Granallado)",
+      "name_pt": "Conjunto de Carcaça do Motor (Lado Esq. e Dir., Alumínio Jateado)",
+      "name_ru": "Картер двигателя в сборе (левая и правая половинки, дробеструйный алюминий)",
+      "name_ar": "مجموعة الكارتيرة كاملة (فخذة يمين وشمال، ألومنيوم مسفوع)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-002",
+      "system_group": "crankcase-covers",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Bajaj dedicated casting, silver-white finish",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-rh-clutch-cover-silver",
+      "name_zh": "右大盖（BAJAJ 专用）",
+      "name_en": "RH Clutch Crankcase Cover (Bajaj Specific, Silver-White)",
+      "name_fr": "Carter Embrayage Droit (Spécifique Bajaj, Blanc Argenté)",
+      "name_es": "Tapa Derecha de Embrague (Específica Bajaj, Blanco Plateado)",
+      "name_pt": "Tampa Direita da Embreagem (Específica Bajaj, Prata)",
+      "name_ru": "Правая крышка сцепления (специальная для Bajaj, серебристая)",
+      "name_ar": "غطاء الدبرياج الأيمن (خاص بباجاج، فضي)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-003",
+      "system_group": "crankcase-covers",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Bajaj dedicated casting, silver-white finish",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-lh-front-magneto-cover-silver",
+      "name_zh": "左前盖（BAJAJ 专用）",
+      "name_en": "LH Front Magneto Cover (Bajaj Specific, Silver-White)",
+      "name_fr": "Carter Allumage Gauche Avant (Spécifique Bajaj, Blanc Argenté)",
+      "name_es": "Tapa Izquierda Delantera de Magneto (Específica Bajaj, Blanco Plateado)",
+      "name_pt": "Tampa Esquerda Dianteira do Magneto (Específica Bajaj, Prata)",
+      "name_ru": "Левая передняя крышка магнето (специальная для Bajaj, серебристая)",
+      "name_ar": "غطاء المغناطيس الأمامي الأيسر (خاص بباجاج، فضي)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-004",
+      "system_group": "crankcase-covers",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Circular inspection/decorative cap mounted on RH clutch cover",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-rh-clutch-cover-decorative-cap",
+      "name_zh": "右大盖装饰盖（离合器盖圆盖）",
+      "name_en": "RH Clutch Cover Decorative Inspection Cap",
+      "name_fr": "Cache Décoratif de Carter Embrayage Droit",
+      "name_es": "Tapa Decorativa de Cubierta de Embrague Derecha",
+      "name_pt": "Tampa Decorativa de Inspeção da Embreagem (Lado Direito)",
+      "name_ru": "Декоративная круглая крышка правой крышки сцепления",
+      "name_ar": "غطاء فحص دائري مزخرف لغطاء الدبرياج الأيمن",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-005",
+      "system_group": "crankcase-covers",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Plastic chain/sprocket cover",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100",
+        "Bajaj CT110"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-lh-rear-sprocket-cover-plastic",
+      "name_zh": "左后盖（链轮护盖，塑料）",
+      "name_en": "LH Rear Sprocket Cover (Plastic, Silver-White)",
+      "name_fr": "Carter Pignon Arrière Gauche (Plastique)",
+      "name_es": "Tapa Trasera Izquierda de Piñón (Plástico)",
+      "name_pt": "Tampa Traseira Esquerda do Pinhão (Plástico, Prata)",
+      "name_ru": "Левая задняя крышка ведущей звезды (пластик, серебристая)",
+      "name_ar": "غطاء ترس الجر الخلفي الأيسر (بلاستيك، فضي)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-006",
+      "system_group": "crankcase-covers",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "External hex crankshaft turning cap on LH magneto cover (with O-ring groove)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100",
+        "Bajaj CT110"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-large-timing-inspection-cap-hex",
+      "name_zh": "大视孔盖（外六角，磁电机中心盖）",
+      "name_en": "Large Crankshaft Center Inspection Cap (External Hex, Silver-White)",
+      "name_fr": "Grand Bouchon de Regard Calage (Hexagonal Extérieur)",
+      "name_es": "Tapón Grande de Inspección de Tiempo (Hexagonal Exterior)",
+      "name_pt": "Tampão Grande de Inspeção do Virabrequim (Sextavado Externo)",
+      "name_ru": "Большая пробка смотрового окна коленвала (наружный шестигранник)",
+      "name_ar": "طبة فحص الكرنك الكبيرة (مسدسة خارجية)",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-timing-inspection-caps-on-magneto-cover.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 21682,
+          "alt": {
+            "en": "CHIXIANG MOTOR Large Crankshaft Center Inspection Cap (External Hex, Silver-White) for Bajaj CT100 Boxer 100, hex and slotted inspection caps on the cover",
+            "fr": "Grand Bouchon de Regard Calage (Hexagonal Extérieur) CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, bouchons de regard hexagonal et à fente sur le carter",
+            "es": "Tapón Grande de Inspección de Tiempo (Hexagonal Exterior) CHIXIANG MOTOR para Bajaj CT100 Boxer 100, tapones de inspección hexagonal y ranurado en la tapa",
+            "pt": "Tampão Grande de Inspeção do Virabrequim (Sextavado Externo) para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ru": "Большая пробка смотрового окна коленвала (наружный шестигранник) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ar": "طبة فحص الكرنك الكبيرة (مسدسة خارجية) لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-007",
+      "system_group": "crankcase-covers",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Flat-slot flywheel timing mark inspection cap on LH magneto cover",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100",
+        "Bajaj CT110"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-small-timing-inspection-cap-flat",
+      "name_zh": "小视孔盖（一字平口，正时观察盖）",
+      "name_en": "Small Timing Mark Inspection Cap (Flat Slot, Silver-White)",
+      "name_fr": "Petit Bouchon de Regard Calage (Fente Plate)",
+      "name_es": "Tapón Pequeño de Inspección de Tiempo (Ranura Plana)",
+      "name_pt": "Tampão Pequeno de Ponto de Ignição (Fenda Reta)",
+      "name_ru": "Малая пробка метки зажигания / ГРМ (прямой шлиц)",
+      "name_ar": "طبة فحص علامة التوقيت الصغيرة (شق عادي)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-008",
+      "system_group": "crankcase-covers",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Crankcase oil filler gauge",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100",
+        "Bajaj CT110"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-oil-dipstick-filler-plug",
+      "name_zh": "机油尺（机油塞）",
+      "name_en": "Oil Level Dipstick / Filler Plug",
+      "name_fr": "Jauge de Niveau d'Huile / Bouchon",
+      "name_es": "Bayoneta Medidora / Tapón de Aceite",
+      "name_pt": "Vareta Medidora / Tampão de Óleo do Motor",
+      "name_ru": "Щуп уровня масла / маслозаливная пробка",
+      "name_ar": "مقاس مستوى الزيت / طبة تعبئة الزيت",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-009",
+      "system_group": "transmission-shifting",
+      "unit": "set",
+      "qty_per_engine": 1,
+      "key_spec": "Complete kick-start spindle assembly",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-kick-starter-shaft-assembly",
+      "name_zh": "起动轴总成",
+      "name_en": "Kick Starter Shaft Assembly",
+      "name_fr": "Arbre de Kick Complet",
+      "name_es": "Eje de Arranque Completo (Patada)",
+      "name_pt": "Conjunto do Eixo de Partida (Pedal Kick)",
+      "name_ru": "Вал кикстартера в сборе",
+      "name_ar": "مجموعة عمود المانافيلا (التشغيل بالقدم)",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-kick-starter-shaft-assembly-ratchet-spring.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 15410,
+          "alt": {
+            "en": "CHIXIANG MOTOR Kick Starter Shaft Assembly for Bajaj CT100 Boxer 100, kick shaft with ratchet gear, return spring and nylon collar",
+            "fr": "Arbre de Kick Complet CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, arbre de kick avec rochet, ressort et bague nylon",
+            "es": "Eje de Arranque Completo (Patada) CHIXIANG MOTOR para Bajaj CT100 Boxer 100, eje de arranque con trinquete, resorte y casquillo",
+            "pt": "Conjunto do Eixo de Partida (Pedal Kick) para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ru": "Вал кикстартера в сборе для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ar": "مجموعة عمود المانافيلا (التشغيل بالقدم) لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-010",
+      "system_group": "transmission-shifting",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "4-speed constant-mesh shift drum (N-1-2-3-4 shift pattern)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-gear-shift-drum",
+      "name_zh": "变速鼓（4挡换挡鼓）",
+      "name_en": "4-Speed Gear Shift Drum (Cam Drum)",
+      "name_fr": "Tambour de Sélection de Vitesses",
+      "name_es": "Tambor Selector de Cambios",
+      "name_pt": "Tambor Seletor de Marchas (4 Velocidades)",
+      "name_ru": "Копирный вал (барабан переключения 4 передач)",
+      "name_ar": "طبلة الغيارات (سليكتور 4 سرعات)",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-gear-shift-drum-with-stopper-arm.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 27484,
+          "alt": {
+            "en": "CHIXIANG MOTOR 4-Speed Gear Shift Drum (Cam Drum) for Bajaj CT100 Boxer 100, shift drum shown with stopper arm and pins (view 1)",
+            "fr": "Tambour de Sélection de Vitesses CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, tambour de sélection avec doigt de verrouillage et axes (vue 1)",
+            "es": "Tambor Selector de Cambios CHIXIANG MOTOR para Bajaj CT100 Boxer 100, tambor de cambios con brazo tope y pasadores (vista 1)",
+            "pt": "Tambor Seletor de Marchas (4 Velocidades) para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 1)",
+            "ru": "Копирный вал (барабан переключения 4 передач) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 1)",
+            "ar": "طبلة الغيارات (سليكتور 4 سرعات) لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 1)"
+          }
+        },
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-gear-shift-drum-stopper-arm-top-view.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 33880,
+          "alt": {
+            "en": "CHIXIANG MOTOR 4-Speed Gear Shift Drum (Cam Drum) for Bajaj CT100 Boxer 100, shift drum with stopper arm, top view (view 2)",
+            "fr": "Tambour de Sélection de Vitesses CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, tambour de sélection avec doigt, vue de dessus (vue 2)",
+            "es": "Tambor Selector de Cambios CHIXIANG MOTOR para Bajaj CT100 Boxer 100, tambor de cambios con brazo tope, vista superior (vista 2)",
+            "pt": "Tambor Seletor de Marchas (4 Velocidades) para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 2)",
+            "ru": "Копирный вал (барабан переключения 4 передач) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 2)",
+            "ar": "طبلة الغيارات (سليكتور 4 سرعات) لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 2)"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-011",
+      "system_group": "transmission-shifting",
+      "unit": "set",
+      "qty_per_engine": 1,
+      "key_spec": "Complete 4-speed gearset with pre-installed bearings, fits Bajaj CT100 / Boxer 100 / CT110",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100",
+        "Bajaj CT110"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-transmission-main-counter-shaft-set-with-bearings",
+      "name_zh": "变速箱主副轴总成（带轴承，4挡）",
+      "name_en": "4-Speed Transmission Main & Counter Shaft Assembly (With Bearings)",
+      "name_fr": "Ensemble Arbre Primaire et Secondaire de Boîte (Avec Roulements)",
+      "name_es": "Conjunto de Eje Primario y Secundario de Transmisión (Con Rodamientos)",
+      "name_pt": "Conjunto de Eixo Primário e Secundário do Câmbio 4 Marchas (com Rolamentos)",
+      "name_ru": "Первичный и вторичный валы КПП 4-ступ. в сборе (с подшипниками)",
+      "name_ar": "مجموعة عمود الإدارة والأشجار للجير 4 سرعات (بالرولمان بلي)",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-transmission-main-counter-shaft-set.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 25928,
+          "alt": {
+            "en": "CHIXIANG MOTOR 4-Speed Transmission Main & Counter Shaft Assembly (With Bearings) for Bajaj CT100 Boxer 100, main and counter shafts with gears",
+            "fr": "Ensemble Arbre Primaire et Secondaire de Boîte (Avec Roulements) CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, arbres primaire et secondaire avec pignons",
+            "es": "Conjunto de Eje Primario y Secundario de Transmisión (Con Rodamientos) CHIXIANG MOTOR para Bajaj CT100 Boxer 100, ejes primario y secundario con engranajes",
+            "pt": "Conjunto de Eixo Primário e Secundário do Câmbio 4 Marchas (com Rolamentos) para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ru": "Первичный и вторичный валы КПП 4-ступ. в сборе (с подшипниками) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ar": "مجموعة عمود الإدارة والأشجار للجير 4 سرعات (بالرولمان بلي) لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-012",
+      "system_group": "cylinder-piston-crankshaft",
+      "unit": "set",
+      "qty_per_engine": 1,
+      "key_spec": "45.0 mm OEM stroke crankshaft assembly (6203 main bearing journal), fits Bajaj CT100 / Boxer 100 / CT110",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100",
+        "Bajaj CT110"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-crankshaft-connecting-rod-assembly",
+      "name_zh": "曲轴连杆总成（45.0mm 行程）",
+      "name_en": "Crankshaft & Connecting Rod Assembly (45.0 mm Stroke)",
+      "name_fr": "Vilebrequin Complet avec Bielle",
+      "name_es": "Cigüeñal Completo con Biela",
+      "name_pt": "Conjunto Virabrequim e Biela (Curso 45,0 mm)",
+      "name_ru": "Коленвал с шатуном в сборе (ход поршня 45,0 мм)",
+      "name_ar": "مجموعة عمود الكرنك وذراع التوصيل (شوط 45.0 مم)",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-crankshaft-connecting-rod-assembly-forged.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 14826,
+          "alt": {
+            "en": "CHIXIANG MOTOR Crankshaft & Connecting Rod Assembly (45.0 mm Stroke) for Bajaj CT100 Boxer 100, forged crankshaft with connecting rod",
+            "fr": "Vilebrequin Complet avec Bielle CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, vilebrequin forgé avec bielle",
+            "es": "Cigüeñal Completo con Biela CHIXIANG MOTOR para Bajaj CT100 Boxer 100, cigüeñal forjado con biela",
+            "pt": "Conjunto Virabrequim e Biela (Curso 45,0 mm) para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ru": "Коленвал с шатуном в сборе (ход поршня 45,0 мм) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ar": "مجموعة عمود الكرنك وذراع التوصيل (شوط 45.0 مم) لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-013",
+      "system_group": "lubrication-bearings",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Trochoid lubrication pump",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100",
+        "Bajaj CT110"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-engine-oil-pump-assembly",
+      "name_zh": "机油泵总成",
+      "name_en": "Engine Oil Pump Assembly",
+      "name_fr": "Pompe à Huile Moteur",
+      "name_es": "Bomba de Aceite de Motor",
+      "name_pt": "Bomba de Óleo do Motor Completa",
+      "name_ru": "Масляный насос двигателя в сборе",
+      "name_ar": "طلمبة زيت المحرك كاملة",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-engine-oil-pump-assembly-nylon-gear.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 22220,
+          "alt": {
+            "en": "CHIXIANG MOTOR Engine Oil Pump Assembly for Bajaj CT100 Boxer 100, oil pump body with nylon gear",
+            "fr": "Pompe à Huile Moteur CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, corps de pompe à huile avec pignon nylon",
+            "es": "Bomba de Aceite de Motor CHIXIANG MOTOR para Bajaj CT100 Boxer 100, cuerpo de bomba de aceite con engranaje de nylon",
+            "pt": "Bomba de Óleo do Motor Completa para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ru": "Масляный насос двигателя в сборе для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ar": "طلمبة زيت المحرك كاملة لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-014",
+      "system_group": "cylinder-piston-crankshaft",
+      "unit": "set",
+      "qty_per_engine": 1,
+      "key_spec": "Crankshaft-end rotor and cover set",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-centrifugal-oil-filter-rotor-cover",
+      "name_zh": "平衡轮及盖（离心滤油转子组件）",
+      "name_en": "Centrifugal Oil Filter Rotor & Cover (Balancer Rotor)",
+      "name_fr": "Rotor de Filtre à Huile Centrifuge et Couvercle",
+      "name_es": "Rotor de Filtro Centrífugo de Aceite y Tapa",
+      "name_pt": "Rotor Centrífugo de Óleo e Tampa (Balanceador)",
+      "name_ru": "Центробежный масляный фильтр (ротор) с крышкой",
+      "name_ar": "فلتر الزيت الطارد المركزي والغطاء",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-centrifugal-oil-filter-rotor-keyed-bore.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 64854,
+          "alt": {
+            "en": "CHIXIANG MOTOR Centrifugal Oil Filter Rotor & Cover (Balancer Rotor) for Bajaj CT100 Boxer 100, cast round rotor with keyed bore and three holes (view 1)",
+            "fr": "Rotor de Filtre à Huile Centrifuge et Couvercle CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, rotor rond en fonte avec rainure et trois trous (vue 1)",
+            "es": "Rotor de Filtro Centrífugo de Aceite y Tapa CHIXIANG MOTOR para Bajaj CT100 Boxer 100, rotor redondo fundido con chavetero y tres agujeros (vista 1)",
+            "pt": "Rotor Centrífugo de Óleo e Tampa (Balanceador) para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 1)",
+            "ru": "Центробежный масляный фильтр (ротор) с крышкой для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 1)",
+            "ar": "فلتر الزيت الطارد المركزي والغطاء لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 1)"
+          }
+        },
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-centrifugal-oil-filter-rotor-hub-side.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 41776,
+          "alt": {
+            "en": "CHIXIANG MOTOR Centrifugal Oil Filter Rotor & Cover (Balancer Rotor) for Bajaj CT100 Boxer 100, rotor hub side with keyed bore, laser marked (view 2)",
+            "fr": "Rotor de Filtre à Huile Centrifuge et Couvercle CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, côté moyeu du rotor avec rainure, marquage laser (vue 2)",
+            "es": "Rotor de Filtro Centrífugo de Aceite y Tapa CHIXIANG MOTOR para Bajaj CT100 Boxer 100, lado del cubo del rotor con chavetero, marcado láser (vista 2)",
+            "pt": "Rotor Centrífugo de Óleo e Tampa (Balanceador) para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 2)",
+            "ru": "Центробежный масляный фильтр (ротор) с крышкой для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 2)",
+            "ar": "فلتر الزيت الطارد المركزي والغطاء لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 2)"
+          }
+        },
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-centrifugal-oil-filter-rotor-cover-3hole.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 31070,
+          "alt": {
+            "en": "CHIXIANG MOTOR Centrifugal Oil Filter Rotor & Cover (Balancer Rotor) for Bajaj CT100 Boxer 100, cast round cover with three holes (view 3)",
+            "fr": "Rotor de Filtre à Huile Centrifuge et Couvercle CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, couvercle rond en fonte à trois trous (vue 3)",
+            "es": "Rotor de Filtro Centrífugo de Aceite y Tapa CHIXIANG MOTOR para Bajaj CT100 Boxer 100, tapa redonda fundida con tres agujeros (vista 3)",
+            "pt": "Rotor Centrífugo de Óleo e Tampa (Balanceador) para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 3)",
+            "ru": "Центробежный масляный фильтр (ротор) с крышкой для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 3)",
+            "ar": "فلتر الزيت الطارد المركزي والغطاء لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 3)"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-015",
+      "system_group": "transmission-shifting",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Gearshift spindle arm",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-gear-shift-shaft-spindle",
+      "name_zh": "变速轴（换挡臂轴）",
+      "name_en": "Gear Shift Shaft / Selector Spindle",
+      "name_fr": "Axe de Sélecteur de Vitesses",
+      "name_es": "Eje de Cambios / Palanca Selectora",
+      "name_pt": "Eixo Seletor de Marchas / Alavanca Interna",
+      "name_ru": "Вал переключения передач (с рычагом и пружиной)",
+      "name_ar": "عمود نقل الحركة / محور الغيارات",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-gear-shift-shaft-spindle-return-spring-side.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 10022,
+          "alt": {
+            "en": "CHIXIANG MOTOR Gear Shift Shaft / Selector Spindle for Bajaj CT100 Boxer 100, long spindle with return spring and stamped arm, side view (view 1)",
+            "fr": "Axe de Sélecteur de Vitesses CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, long axe avec ressort de rappel et bras embouti, vue latérale (vue 1)",
+            "es": "Eje de Cambios / Palanca Selectora CHIXIANG MOTOR para Bajaj CT100 Boxer 100, eje largo con resorte de retorno y brazo estampado, vista lateral (vista 1)",
+            "pt": "Eixo Seletor de Marchas / Alavanca Interna para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 1)",
+            "ru": "Вал переключения передач (с рычагом и пружиной) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 1)",
+            "ar": "عمود نقل الحركة / محور الغيارات لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 1)"
+          }
+        },
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-gear-shift-shaft-spindle-lever-end.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 9402,
+          "alt": {
+            "en": "CHIXIANG MOTOR Gear Shift Shaft / Selector Spindle for Bajaj CT100 Boxer 100, spindle seen from the lever end (view 2)",
+            "fr": "Axe de Sélecteur de Vitesses CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, axe vu depuis le côté levier (vue 2)",
+            "es": "Eje de Cambios / Palanca Selectora CHIXIANG MOTOR para Bajaj CT100 Boxer 100, eje visto desde el extremo de la palanca (vista 2)",
+            "pt": "Eixo Seletor de Marchas / Alavanca Interna para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 2)",
+            "ru": "Вал переключения передач (с рычагом и пружиной) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 2)",
+            "ar": "عمود نقل الحركة / محور الغيارات لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 2)"
+          }
+        },
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-gear-shift-shaft-spindle-splined-full.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 10578,
+          "alt": {
+            "en": "CHIXIANG MOTOR Gear Shift Shaft / Selector Spindle for Bajaj CT100 Boxer 100, full shift spindle with spline end, return spring and arm (view 3)",
+            "fr": "Axe de Sélecteur de Vitesses CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, axe de sélecteur complet avec cannelures, ressort et bras (vue 3)",
+            "es": "Eje de Cambios / Palanca Selectora CHIXIANG MOTOR para Bajaj CT100 Boxer 100, eje selector completo con estriado, resorte y brazo (vista 3)",
+            "pt": "Eixo Seletor de Marchas / Alavanca Interna para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 3)",
+            "ru": "Вал переключения передач (с рычагом и пружиной) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 3)",
+            "ar": "عمود نقل الحركة / محور الغيارات لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 3)"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-016",
+      "system_group": "clutch-primary-drive",
+      "unit": "set",
+      "qty_per_engine": 1,
+      "key_spec": "Wet multi-plate clutch complete",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-complete-clutch-assembly",
+      "name_zh": "离合器总成",
+      "name_en": "Complete Multi-Plate Clutch Assembly",
+      "name_fr": "Ensemble Embrayage Complet",
+      "name_es": "Conjunto Completo de Embrague",
+      "name_pt": "Conjunto Completo de Embreagem Multidisco",
+      "name_ru": "Сцепление многодисковое в сборе",
+      "name_ar": "مجموعة الدبرياج متعددة الأقراص كاملة",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-clutch-assembly-pressure-plate-springs.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 35692,
+          "alt": {
+            "en": "CHIXIANG MOTOR Complete Multi-Plate Clutch Assembly for Bajaj CT100 Boxer 100, clutch pressure plate with springs and ring gear (view 1)",
+            "fr": "Ensemble Embrayage Complet CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, plateau de pression avec ressorts et couronne (vue 1)",
+            "es": "Conjunto Completo de Embrague CHIXIANG MOTOR para Bajaj CT100 Boxer 100, placa de presión de embrague con resortes y corona (vista 1)",
+            "pt": "Conjunto Completo de Embreagem Multidisco para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 1)",
+            "ru": "Сцепление многодисковое в сборе для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 1)",
+            "ar": "مجموعة الدبرياج متعددة الأقراص كاملة لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 1)"
+          }
+        },
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-complete-clutch-assembly-blue-bolts.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 58008,
+          "alt": {
+            "en": "CHIXIANG MOTOR Complete Multi-Plate Clutch Assembly for Bajaj CT100 Boxer 100, complete clutch assembly with blue zinc bolts (view 2)",
+            "fr": "Ensemble Embrayage Complet CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, embrayage complet avec boulons zingués bleus (vue 2)",
+            "es": "Conjunto Completo de Embrague CHIXIANG MOTOR para Bajaj CT100 Boxer 100, embrague completo con pernos zincados azules (vista 2)",
+            "pt": "Conjunto Completo de Embreagem Multidisco para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 2)",
+            "ru": "Сцепление многодисковое в сборе для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 2)",
+            "ar": "مجموعة الدبرياج متعددة الأقراص كاملة لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 2)"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-017",
+      "system_group": "clutch-primary-drive",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Keyway primary drive pinion gear",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-crankshaft-primary-drive-gear",
+      "name_zh": "曲轴主动齿",
+      "name_en": "Crankshaft Primary Drive Gear",
+      "name_fr": "Pignon Primaire de Vilebrequin",
+      "name_es": "Piñón Primario de Cigüeñal",
+      "name_pt": "Engrenagem Motora Primária do Virabrequim",
+      "name_ru": "Ведущая шестерня коленвала (первичная передача)",
+      "name_ar": "ترس الإدارة الأولي للكرنك",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-crankshaft-primary-drive-gear-keyway-bore.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 13370,
+          "alt": {
+            "en": "CHIXIANG MOTOR Crankshaft Primary Drive Gear for Bajaj CT100 Boxer 100, straight-tooth pinion gear with keyway bore (view 1)",
+            "fr": "Pignon Primaire de Vilebrequin CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, pignon à denture droite avec rainure de clavette (vue 1)",
+            "es": "Piñón Primario de Cigüeñal CHIXIANG MOTOR para Bajaj CT100 Boxer 100, piñón de dientes rectos con chavetero (vista 1)",
+            "pt": "Engrenagem Motora Primária do Virabrequim para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 1)",
+            "ru": "Ведущая шестерня коленвала (первичная передача) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 1)",
+            "ar": "ترس الإدارة الأولي للكرنك لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 1)"
+          }
+        },
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-crankshaft-primary-drive-gear-keyway-bore-2.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 15060,
+          "alt": {
+            "en": "CHIXIANG MOTOR Crankshaft Primary Drive Gear for Bajaj CT100 Boxer 100, straight-tooth pinion gear with keyway bore (view 2)",
+            "fr": "Pignon Primaire de Vilebrequin CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, pignon à denture droite avec rainure (vue 2)",
+            "es": "Piñón Primario de Cigüeñal CHIXIANG MOTOR para Bajaj CT100 Boxer 100, piñón de dientes rectos con chavetero (vista 2)",
+            "pt": "Engrenagem Motora Primária do Virabrequim para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 2)",
+            "ru": "Ведущая шестерня коленвала (первичная передача) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 2)",
+            "ar": "ترس الإدارة الأولي للكرنك لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 2)"
+          }
+        },
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-crankshaft-primary-drive-gear-marked.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 19012,
+          "alt": {
+            "en": "CHIXIANG MOTOR Crankshaft Primary Drive Gear for Bajaj CT100 Boxer 100, keyed straight-tooth pinion gear with stamped marks (view 3)",
+            "fr": "Pignon Primaire de Vilebrequin CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, pignon avec rainure et marquages (vue 3)",
+            "es": "Piñón Primario de Cigüeñal CHIXIANG MOTOR para Bajaj CT100 Boxer 100, piñón con chavetero y marcas grabadas (vista 3)",
+            "pt": "Engrenagem Motora Primária do Virabrequim para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 3)",
+            "ru": "Ведущая шестерня коленвала (первичная передача) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 3)",
+            "ar": "ترس الإدارة الأولي للكرنك لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 3)"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-018",
+      "system_group": "lubrication-bearings",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Reinforced nylon oil pump gear",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-oil-pump-nylon-gear",
+      "name_zh": "油泵驱动齿轮（尼龙）",
+      "name_en": "Oil Pump Driven Gear (Nylon)",
+      "name_fr": "Pignon de Pompe à Huile (Nylon)",
+      "name_es": "Engranaje de Bomba de Aceite (Nylon)",
+      "name_pt": "Engrenagem Movida da Bomba de Óleo (Nylon)",
+      "name_ru": "Ведомая шестерня маслонасоса (нейлон)",
+      "name_ar": "ترس قيادة طلمبة الزيت (نايلون مقوى)",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-oil-pump-nylon-gear-retainer-plate.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 35494,
+          "alt": {
+            "en": "CHIXIANG MOTOR Oil Pump Driven Gear (Nylon) for Bajaj CT100 Boxer 100, nylon oil pump gear with retainer plate",
+            "fr": "Pignon de Pompe à Huile (Nylon) CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, pignon nylon de pompe à huile avec plaque",
+            "es": "Engranaje de Bomba de Aceite (Nylon) CHIXIANG MOTOR para Bajaj CT100 Boxer 100, engranaje de nylon de bomba de aceite con placa",
+            "pt": "Engrenagem Movida da Bomba de Óleo (Nylon) para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ru": "Ведомая шестерня маслонасоса (нейлон) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ar": "ترس قيادة طلمبة الزيت (نايلون مقوى) لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-019",
+      "system_group": "electrical-magneto",
+      "unit": "set",
+      "qty_per_engine": 1,
+      "key_spec": "Complete stator coil + flywheel rotor",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-magneto-stator-rotor-assembly",
+      "name_zh": "磁电机总成（定子+转子）",
+      "name_en": "Magneto Stator & Flywheel Rotor Assembly",
+      "name_fr": "Ensemble Allumage Magnéto (Stator et Volant)",
+      "name_es": "Conjunto de Magneto (Estator y Volante)",
+      "name_pt": "Conjunto de Magneto (Estator e Rotor Volante)",
+      "name_ru": "Генератор магнето в сборе (статор и ротор)",
+      "name_ar": "مجموعة المغناطيس (الملف والحدافة الدوارة)",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-magneto-flywheel-rotor-riveted-disc.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 88040,
+          "alt": {
+            "en": "CHIXIANG MOTOR Magneto Stator & Flywheel Rotor Assembly for Bajaj CT100 Boxer 100, riveted steel disc with keyed hub (view 1)",
+            "fr": "Ensemble Allumage Magnéto (Stator et Volant) CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, disque en acier riveté avec moyeu à rainure (vue 1)",
+            "es": "Conjunto de Magneto (Estator y Volante) CHIXIANG MOTOR para Bajaj CT100 Boxer 100, disco de acero remachado con cubo con chavetero (vista 1)",
+            "pt": "Conjunto de Magneto (Estator e Rotor Volante) para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 1)",
+            "ru": "Генератор магнето в сборе (статор и ротор) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 1)",
+            "ar": "مجموعة المغناطيس (الملف والحدافة الدوارة) لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 1)"
+          }
+        },
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-magneto-flywheel-rotor-hub-keyway.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 47166,
+          "alt": {
+            "en": "CHIXIANG MOTOR Magneto Stator & Flywheel Rotor Assembly for Bajaj CT100 Boxer 100, rotor disc showing keyed hub and rivets (view 2)",
+            "fr": "Ensemble Allumage Magnéto (Stator et Volant) CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, disque du rotor avec moyeu à rainure et rivets (vue 2)",
+            "es": "Conjunto de Magneto (Estator y Volante) CHIXIANG MOTOR para Bajaj CT100 Boxer 100, disco del rotor con cubo con chavetero y remaches (vista 2)",
+            "pt": "Conjunto de Magneto (Estator e Rotor Volante) para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 2)",
+            "ru": "Генератор магнето в сборе (статор и ротор) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 2)",
+            "ar": "مجموعة المغناطيس (الملف والحدافة الدوارة) لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 2)"
+          }
+        },
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-magneto-stator-coils-harness.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 18160,
+          "alt": {
+            "en": "CHIXIANG MOTOR Magneto Stator & Flywheel Rotor Assembly for Bajaj CT100 Boxer 100, stator with copper coils, pickup and harness (view 3)",
+            "fr": "Ensemble Allumage Magnéto (Stator et Volant) CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, stator avec bobines cuivre, capteur et faisceau (vue 3)",
+            "es": "Conjunto de Magneto (Estator y Volante) CHIXIANG MOTOR para Bajaj CT100 Boxer 100, estator con bobinas de cobre, sensor y cableado (vista 3)",
+            "pt": "Conjunto de Magneto (Estator e Rotor Volante) para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 3)",
+            "ru": "Генератор магнето в сборе (статор и ротор) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 3)",
+            "ar": "مجموعة المغناطيس (الملف والحدافة الدوارة) لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 3)"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-020",
+      "system_group": "cylinder-piston-crankshaft",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "53.0 mm standard bore, 99.27cc air-cooled cast cylinder block, gloss black finish",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-cylinder-block-gloss-black",
+      "name_zh": "BAJAJ100 风冷气缸体（53.0mm 缸径，亮黑）",
+      "name_en": "Air-Cooled Cylinder Block (53.0 mm Bore, Gloss Black)",
+      "name_fr": "Cylindre Refroidi par Air (Noir Brillant)",
+      "name_es": "Bloque de Cilindro Refrigerado por Aire (Negro Brillante)",
+      "name_pt": "Cilindro Refrigerado a Ar (Diâmetro 53,0 mm, Preto Brilhante)",
+      "name_ru": "Цилиндр воздушного охлаждения (диаметр 53,0 мм, чёрный глянец)",
+      "name_ar": "أسطوانة سلندر تبريد هواء (قطر 53.0 مم، أسود لامع)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-021",
+      "system_group": "cylinder-piston-crankshaft",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "53.0 mm standard bore piston matched to Bajaj CT100 / Boxer 100 cylinder",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-piston-assembly",
+      "name_zh": "BAJAJ100 活塞套件（53.0mm，含活塞销及卡簧）",
+      "name_en": "Piston Kit (53.0 mm Bore, Piston, Wrist Pin & Circlips)",
+      "name_fr": "Piston Moteur Bajaj 100",
+      "name_es": "Pistón de Motor Bajaj 100",
+      "name_pt": "Kit Pistão (53,0 mm, com Pino e Travas)",
+      "name_ru": "Поршневой комплект (53,0 мм: поршень, палец, стопорные кольца)",
+      "name_ar": "طقم البستم (قطر 53.0 مم، بستم وبنز وتيل)",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-piston-kit-wrist-pin-underside.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 31134,
+          "alt": {
+            "en": "CHIXIANG MOTOR Piston Kit (53.0 mm Bore, Piston, Wrist Pin & Circlips) for Bajaj CT100 Boxer 100, piston with wrist pin, underside view",
+            "fr": "Piston Moteur Bajaj 100 CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, piston avec axe, vue de l'intérieur",
+            "es": "Pistón de Motor Bajaj 100 CHIXIANG MOTOR para Bajaj CT100 Boxer 100, pistón con pasador, vista interior",
+            "pt": "Kit Pistão (53,0 mm, com Pino e Travas) para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ru": "Поршневой комплект (53,0 мм: поршень, палец, стопорные кольца) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ar": "طقم البستم (قطر 53.0 مم، بستم وبنز وتيل) لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-022",
+      "system_group": "cylinder-piston-crankshaft",
+      "unit": "set",
+      "qty_per_engine": 1,
+      "key_spec": "53.0 mm compression + oil control ring set for Bajaj CT100 / Boxer 100",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-piston-ring-set",
+      "name_zh": "BAJAJ100 活塞环组（53.0mm 标准缸径）",
+      "name_en": "Piston Ring Set (53.0 mm Standard Bore)",
+      "name_fr": "Jeu de Segments de Piston",
+      "name_es": "Juego de Anillos de Pistón",
+      "name_pt": "Jogo de Anéis do Pistão (53,0 mm Padrão)",
+      "name_ru": "Комплект поршневых колец (стандарт 53,0 мм)",
+      "name_ar": "طقم شنابر البستم (مقاس قياسي 53.0 مم)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-023",
+      "system_group": "cylinder-head-valvetrain",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Air-cooled SOHC 2-valve cylinder head for roller rocker valvetrain, M10 spark plug port",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-cylinder-head",
+      "name_zh": "BAJAJ100 气缸头本体（SOHC 两气门）",
+      "name_en": "Cylinder Head Casting / Body (SOHC 2-Valve)",
+      "name_fr": "Culasse Moteur Bajaj 100",
+      "name_es": "Culata de Cilindro Bajaj 100",
+      "name_pt": "Cabeçote do Motor (SOHC 2 Válvulas)",
+      "name_ru": "Головка блока цилиндров / ГБЦ (SOHC 2 клапана)",
+      "name_ar": "وش السلندر / رأس الأسطوانة (SOHC صمامين)",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-cylinder-head-bottom-valves-sprocket.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 19970,
+          "alt": {
+            "en": "CHIXIANG MOTOR Cylinder Head Casting / Body (SOHC 2-Valve) for Bajaj CT100 Boxer 100, cylinder head underside with valves and timing sprocket (view 1)",
+            "fr": "Culasse Moteur Bajaj 100 CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, culasse vue de dessous avec soupapes et pignon de distribution (vue 1)",
+            "es": "Culata de Cilindro Bajaj 100 CHIXIANG MOTOR para Bajaj CT100 Boxer 100, culata por debajo con válvulas y piñón de distribución (vista 1)",
+            "pt": "Cabeçote do Motor (SOHC 2 Válvulas) para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 1)",
+            "ru": "Головка блока цилиндров / ГБЦ (SOHC 2 клапана) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 1)",
+            "ar": "وش السلندر / رأس الأسطوانة (SOHC صمامين) لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 1)"
+          }
+        },
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-cylinder-head-spark-plug-installed.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 20500,
+          "alt": {
+            "en": "CHIXIANG MOTOR Cylinder Head Casting / Body (SOHC 2-Valve) for Bajaj CT100 Boxer 100, cylinder head side view with spark plug fitted (view 2)",
+            "fr": "Culasse Moteur Bajaj 100 CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, culasse de côté avec bougie montée (vue 2)",
+            "es": "Culata de Cilindro Bajaj 100 CHIXIANG MOTOR para Bajaj CT100 Boxer 100, culata de lado con bujía montada (vista 2)",
+            "pt": "Cabeçote do Motor (SOHC 2 Válvulas) para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 2)",
+            "ru": "Головка блока цилиндров / ГБЦ (SOHC 2 клапана) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 2)",
+            "ar": "وش السلندر / رأس الأسطوانة (SOHC صمامين) لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 2)"
+          }
+        },
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-cylinder-head-side-timing-sprocket.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 16772,
+          "alt": {
+            "en": "CHIXIANG MOTOR Cylinder Head Casting / Body (SOHC 2-Valve) for Bajaj CT100 Boxer 100, cylinder head side view with timing sprocket (view 3)",
+            "fr": "Culasse Moteur Bajaj 100 CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, culasse de côté avec pignon de distribution (vue 3)",
+            "es": "Culata de Cilindro Bajaj 100 CHIXIANG MOTOR para Bajaj CT100 Boxer 100, culata de lado con piñón de distribución (vista 3)",
+            "pt": "Cabeçote do Motor (SOHC 2 Válvulas) para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 3)",
+            "ru": "Головка блока цилиндров / ГБЦ (SOHC 2 клапана) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 3)",
+            "ar": "وش السلندر / رأس الأسطوانة (SOHC صمامين) لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 3)"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-024",
+      "system_group": "cylinder-head-valvetrain",
+      "unit": "pair",
+      "qty_per_engine": 1,
+      "key_spec": "1 intake + 1 exhaust valve",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-intake-exhaust-valve-pair",
+      "name_zh": "BAJAJ100 进排气门",
+      "name_en": "Intake & Exhaust Valve Set (Pair)",
+      "name_fr": "Jeu de Soupapes Admission et Échappement",
+      "name_es": "Juego de Válvulas de Admisión y Escape",
+      "name_pt": "Par de Válvulas de Admissão e Escape",
+      "name_ru": "Комплект клапанов (впускной и выпускной)",
+      "name_ar": "طقم صمامات السحب والعادم (زوج)",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-intake-exhaust-valve-pair-in-ex-marked.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 20808,
+          "alt": {
+            "en": "CHIXIANG MOTOR Intake & Exhaust Valve Set (Pair) for Bajaj CT100 Boxer 100, valve heads marked IN and EX (view 1)",
+            "fr": "Jeu de Soupapes Admission et Échappement CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, têtes de soupapes marquées IN et EX (vue 1)",
+            "es": "Juego de Válvulas de Admisión y Escape CHIXIANG MOTOR para Bajaj CT100 Boxer 100, cabezas de válvula marcadas IN y EX (vista 1)",
+            "pt": "Par de Válvulas de Admissão e Escape para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 1)",
+            "ru": "Комплект клапанов (впускной и выпускной) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 1)",
+            "ar": "طقم صمامات السحب والعادم (زوج) لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 1)"
+          }
+        },
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-intake-exhaust-valve-pair-side.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 9446,
+          "alt": {
+            "en": "CHIXIANG MOTOR Intake & Exhaust Valve Set (Pair) for Bajaj CT100 Boxer 100, intake and exhaust valve pair (view 2)",
+            "fr": "Jeu de Soupapes Admission et Échappement CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, paire de soupapes admission et échappement (vue 2)",
+            "es": "Juego de Válvulas de Admisión y Escape CHIXIANG MOTOR para Bajaj CT100 Boxer 100, par de válvulas de admisión y escape (vista 2)",
+            "pt": "Par de Válvulas de Admissão e Escape para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 2)",
+            "ru": "Комплект клапанов (впускной и выпускной) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 2)",
+            "ar": "طقم صمامات السحب والعادم (زوج) لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 2)"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-025",
+      "system_group": "cylinder-head-valvetrain",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "OHC camshaft for roller rocker valvetrain",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-camshaft-assembly",
+      "name_zh": "BAJAJ100 凸轮轴",
+      "name_en": "Camshaft Assembly",
+      "name_fr": "Arbre à Cames Bajaj 100",
+      "name_es": "Árbol de Levas Bajaj 100",
+      "name_pt": "Árvore de Comando de Válvulas (Comando)",
+      "name_ru": "Распределительный вал (распредвал)",
+      "name_ar": "عمود الكامات",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-camshaft-assembly-end-view.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 11564,
+          "alt": {
+            "en": "CHIXIANG MOTOR Camshaft Assembly for Bajaj CT100 Boxer 100, camshaft seen end-on showing cam lobes",
+            "fr": "Arbre à Cames Bajaj 100 CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, arbre à cames vu de bout avec les lobes",
+            "es": "Árbol de Levas Bajaj 100 CHIXIANG MOTOR para Bajaj CT100 Boxer 100, árbol de levas visto de frente con los lóbulos",
+            "pt": "Árvore de Comando de Válvulas (Comando) para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ru": "Распределительный вал (распредвал) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ar": "عمود الكامات لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-026",
+      "system_group": "cylinder-head-valvetrain",
+      "unit": "pair",
+      "qty_per_engine": 1,
+      "key_spec": "Low-friction roller-bearing rocker arms with tappet adjusters",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-roller-rocker-arm-pair",
+      "name_zh": "滚子摇臂（对）",
+      "name_en": "Roller Rocker Arm Pair (Intake & Exhaust)",
+      "name_fr": "Paire de Culbuteurs à Galet",
+      "name_es": "Par de Balancines con Rodillo",
+      "name_pt": "Par de Balancins Roletados (Admissão e Escape)",
+      "name_ru": "Комплект роликовых коромысел (рокеров, пара)",
+      "name_ar": "طقم عصفورة صمام برولمان (زوج)",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-roller-rocker-arm-pair-adjusters.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 20574,
+          "alt": {
+            "en": "CHIXIANG MOTOR Roller Rocker Arm Pair (Intake & Exhaust) for Bajaj CT100 Boxer 100, pair of roller rocker arms with adjusters",
+            "fr": "Paire de Culbuteurs à Galet CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, paire de culbuteurs à galet avec vis de réglage",
+            "es": "Par de Balancines con Rodillo CHIXIANG MOTOR para Bajaj CT100 Boxer 100, par de balancines con rodillo y tornillo de ajuste",
+            "pt": "Par de Balancins Roletados (Admissão e Escape) para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ru": "Комплект роликовых коромысел (рокеров, пара) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ar": "طقم عصفورة صمام برولمان (زوج) لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-027",
+      "system_group": "cylinder-head-valvetrain",
+      "unit": "pair",
+      "qty_per_engine": 1,
+      "key_spec": "Heat-resistant valve stem seals",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-valve-stem-oil-seal",
+      "name_zh": "气门油封",
+      "name_en": "Valve Stem Oil Seal Set",
+      "name_fr": "Joints de Queue de Soupape",
+      "name_es": "Retenes / Sellos de Válvula",
+      "name_pt": "Jogo de Retentores de Haste de Válvula",
+      "name_ru": "Маслосъёмные колпачки клапанов (комплект)",
+      "name_ar": "طقم كاوتش / أويل سيل الصمامات",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-028",
+      "system_group": "cylinder-head-valvetrain",
+      "unit": "set",
+      "qty_per_engine": 1,
+      "key_spec": "Cylinder head tappet covers (4x M6x20 bolts)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-valve-tappet-cover-set",
+      "name_zh": "BAJAJ100 气门盖",
+      "name_en": "Valve Tappet Inspection Cover Set",
+      "name_fr": "Couvercles de Culbuteurs",
+      "name_es": "Tapas de Reglaje de Válvulas",
+      "name_pt": "Conjunto de Tampas de Inspeção de Tuchos / Válvulas",
+      "name_ru": "Крышки регулировки клапанов (комплект)",
+      "name_ar": "طقم أغطية التاكيهات (فحص الصمامات)",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-valve-tappet-cover-oval-oring-groove.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 43672,
+          "alt": {
+            "en": "CHIXIANG MOTOR Valve Tappet Inspection Cover Set for Bajaj CT100 Boxer 100, oval tappet cover inside with O-ring (view 1)",
+            "fr": "Couvercles de Culbuteurs CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, couvercle oblong de culbuteurs côté intérieur avec joint torique (vue 1)",
+            "es": "Tapas de Reglaje de Válvulas CHIXIANG MOTOR para Bajaj CT100 Boxer 100, tapa ovalada de válvulas por dentro con junta tórica (vista 1)",
+            "pt": "Conjunto de Tampas de Inspeção de Tuchos / Válvulas para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 1)",
+            "ru": "Крышки регулировки клапанов (комплект) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 1)",
+            "ar": "طقم أغطية التاكيهات (فحص الصمامات) لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 1)"
+          }
+        },
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-valve-tappet-cover-oval-outer.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 50468,
+          "alt": {
+            "en": "CHIXIANG MOTOR Valve Tappet Inspection Cover Set for Bajaj CT100 Boxer 100, oval tappet cover, outer side (view 2)",
+            "fr": "Couvercles de Culbuteurs CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, couvercle oblong de culbuteurs, face extérieure (vue 2)",
+            "es": "Tapas de Reglaje de Válvulas CHIXIANG MOTOR para Bajaj CT100 Boxer 100, tapa ovalada de válvulas, cara exterior (vista 2)",
+            "pt": "Conjunto de Tampas de Inspeção de Tuchos / Válvulas para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 2)",
+            "ru": "Крышки регулировки клапанов (комплект) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 2)",
+            "ar": "طقم أغطية التاكيهات (فحص الصمامات) لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 2)"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-029",
+      "system_group": "cylinder-head-valvetrain",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Cylinder head timing sprocket cover (2x M6x20 bolts)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-camshaft-timing-side-cover",
+      "name_zh": "BAJAJ100 正时盖（CD 盖）",
+      "name_en": "Camshaft Timing Side Cover (CD Cover)",
+      "name_fr": "Couvercle Latéral de Distribution",
+      "name_es": "Tapa Lateral de Distribución / Árbol de Levas",
+      "name_pt": "Tampa Lateral de Comando / Sincronismo (Tampa CD)",
+      "name_ru": "Боковая крышка распредвала / шестерни ГРМ (крышка CD)",
+      "name_ar": "غطاء تقسيمة الكامة الجانبي (غطاء CD)",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-camshaft-timing-side-cover-ohc-embossed.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 54974,
+          "alt": {
+            "en": "CHIXIANG MOTOR Camshaft Timing Side Cover (CD Cover) for Bajaj CT100 Boxer 100, round cover with embossed OHC logo and two bolt ears",
+            "fr": "Couvercle Latéral de Distribution CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, couvercle rond avec logo OHC en relief et deux pattes",
+            "es": "Tapa Lateral de Distribución / Árbol de Levas CHIXIANG MOTOR para Bajaj CT100 Boxer 100, tapa redonda con logo OHC en relieve y dos orejas",
+            "pt": "Tampa Lateral de Comando / Sincronismo (Tampa CD) para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ru": "Боковая крышка распредвала / шестерни ГРМ (крышка CD) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ar": "غطاء تقسيمة الكامة الجانبي (غطاء CD) لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-030",
+      "system_group": "cylinder-piston-crankshaft",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Intake manifold connecting carburetor to cylinder head",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-intake-manifold-pipe",
+      "name_zh": "BAJAJ100 进气管",
+      "name_en": "Carburetor Intake Manifold Pipe",
+      "name_fr": "Pipe d'Admission Carburateur",
+      "name_es": "Tubo / Múltiple de Admisión",
+      "name_pt": "Coletor de Admissão do Carburador",
+      "name_ru": "Впускной патрубок карбюратора",
+      "name_ar": "ماسورة السحب (مانيفولد الكربراتير)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-031",
+      "system_group": "cylinder-head-valvetrain",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "25H pitch, 90-link silent/roller cam timing chain for Bajaj CT100 / Boxer 100",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-timing-chain-90-links",
+      "name_zh": "BAJAJ100 正时链条（25H-90节）",
+      "name_en": "Cam Timing Chain (25H-90 Links)",
+      "name_fr": "Chaîne de Distribution (90 Maillons)",
+      "name_es": "Cadena de Distribución / Tiempo (90 Eslabones)",
+      "name_pt": "Corrente de Comando (25H-90 Elos)",
+      "name_ru": "Цепь ГРМ (25H-90 звеньев)",
+      "name_ar": "جنزير الكاتينة / التوقيت (25H-90 عقلة)",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-timing-chain-90-links-folded.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 21354,
+          "alt": {
+            "en": "CHIXIANG MOTOR Cam Timing Chain (25H-90 Links) for Bajaj CT100 Boxer 100, timing chain folded",
+            "fr": "Chaîne de Distribution (90 Maillons) CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, chaîne de distribution pliée",
+            "es": "Cadena de Distribución / Tiempo (90 Eslabones) CHIXIANG MOTOR para Bajaj CT100 Boxer 100, cadena de distribución doblada",
+            "pt": "Corrente de Comando (25H-90 Elos) para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ru": "Цепь ГРМ (25H-90 звеньев) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ar": "جنزير الكاتينة / التوقيت (25H-90 عقلة) لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-032",
+      "system_group": "electrical-magneto",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "M10x1.0 mm thread, 12.7 mm reach, 16 mm hex (C7HSA / CR7HSA equivalent)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-spark-plug-70-type",
+      "name_zh": "火花塞（M10×1.0 细牙，C7HSA/CR7HSA 规格）",
+      "name_en": "Spark Plug (M10×1.0 Thread, C7HSA / CR7HSA Spec)",
+      "name_fr": "Bougie d'Allumage (Filetage M10×1.0, Type C7HSA / CR7HSA)",
+      "name_es": "Bujía de Encendido (Rosca M10×1.0, Tipo C7HSA / CR7HSA)",
+      "name_pt": "Vela de Ignição (Rosca M10×1,0, Especificação C7HSA / CR7HSA)",
+      "name_ru": "Свеча зажигания (резьба M10×1,0, аналог C7HSA / CR7HSA)",
+      "name_ar": "بوجيه إشعال (قلاووظ M10×1.0 مواصفة C7HSA / CR7HSA)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-033",
+      "system_group": "cylinder-head-valvetrain",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Secured by 3x M5x12 bolts",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-camshaft-timing-sprocket",
+      "name_zh": "BAJAJ100 正时链轮（正时齿）",
+      "name_en": "Camshaft Timing Sprocket Gear",
+      "name_fr": "Pignon de Distribution Arbre à Cames",
+      "name_es": "Piñón / Corona de Árbol de Levas",
+      "name_pt": "Engrenagem de Sincronismo do Comando (Coroa Comando)",
+      "name_ru": "Звезда распредвала (звёздочка ГРМ)",
+      "name_ar": "ترس الكاتينة العلوي (ترس عمود الكامات)",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-camshaft-timing-sprocket-keyed-6-hole.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 42296,
+          "alt": {
+            "en": "CHIXIANG MOTOR Camshaft Timing Sprocket Gear for Bajaj CT100 Boxer 100, keyed sprocket with six lightening holes",
+            "fr": "Pignon de Distribution Arbre à Cames CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, pignon avec rainure et six trous d'allègement",
+            "es": "Piñón / Corona de Árbol de Levas CHIXIANG MOTOR para Bajaj CT100 Boxer 100, piñón con chavetero y seis agujeros",
+            "pt": "Engrenagem de Sincronismo do Comando (Coroa Comando) para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ru": "Звезда распредвала (звёздочка ГРМ) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ar": "ترس الكاتينة العلوي (ترس عمود الكامات) لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-034",
+      "system_group": "lubrication-bearings",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "ISO 6203 ball bearing",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-engine-bearing-6203",
+      "name_zh": "发动机轴承 6203",
+      "name_en": "Deep Groove Ball Bearing 6203",
+      "name_fr": "Roulement à Billes 6203",
+      "name_es": "Rodamiento / Balero 6203",
+      "name_pt": "Rolamento de Esferas 6203 (ISO)",
+      "name_ru": "Шарикоподшипник радиальный 6203",
+      "name_ar": "رولمان بلي كروي قياسي 6203",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-engine-bearing-6203-laser-marked.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 38360,
+          "alt": {
+            "en": "CHIXIANG MOTOR Deep Groove Ball Bearing 6203 for Bajaj CT100 Boxer 100, 6203 ball bearing, laser marked",
+            "fr": "Roulement à Billes 6203 CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, roulement 6203 marqué laser",
+            "es": "Rodamiento / Balero 6203 CHIXIANG MOTOR para Bajaj CT100 Boxer 100, rodamiento 6203 marcado láser",
+            "pt": "Rolamento de Esferas 6203 (ISO) para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ru": "Шарикоподшипник радиальный 6203 для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ar": "رولمان بلي كروي قياسي 6203 لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-035",
+      "system_group": "lubrication-bearings",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "ISO 6201 ball bearing",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-engine-bearing-6201",
+      "name_zh": "发动机轴承 6201",
+      "name_en": "Deep Groove Ball Bearing 6201",
+      "name_fr": "Roulement à Billes 6201",
+      "name_es": "Rodamiento / Balero 6201",
+      "name_pt": "Rolamento de Esferas 6201 (ISO)",
+      "name_ru": "Шарикоподшипник радиальный 6201",
+      "name_ar": "رولمان بلي كروي قياسي 6201",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-036",
+      "system_group": "lubrication-bearings",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "ISO 6001 ball bearing",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-engine-bearing-6001",
+      "name_zh": "发动机轴承 6001",
+      "name_en": "Deep Groove Ball Bearing 6001",
+      "name_fr": "Roulement à Billes 6001",
+      "name_es": "Rodamiento / Balero 6001",
+      "name_pt": "Rolamento de Esferas 6001 (ISO)",
+      "name_ru": "Шарикоподшипник радиальный 6001",
+      "name_ar": "رولمان بلي كروي قياسي 6001",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-037",
+      "system_group": "lubrication-bearings",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Engine needle roller bearing",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-needle-roller-bearing",
+      "name_zh": "滚针轴承",
+      "name_en": "Transmission / Crankcase Needle Roller Bearing",
+      "name_fr": "Roulement à Aiguilles",
+      "name_es": "Rodamiento de Agujas",
+      "name_pt": "Rolamento de Agulhas da Carcaça / Câmbio",
+      "name_ru": "Игольчатый подшипник КПП / картера",
+      "name_ar": "رولمان إبر للجيربوكس / الكارتيرة",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-038",
+      "system_group": "cylinder-head-valvetrain",
+      "unit": "set",
+      "qty_per_engine": 1,
+      "key_spec": "Timing chain tensioner slider + fixed guide",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-timing-chain-guide-tensioner-blade",
+      "name_zh": "正时链张紧条与导向板",
+      "name_en": "Timing Chain Tensioner Blade & Guide Rail Set",
+      "name_fr": "Guide et Patin Tendeur de Chaîne de Distribution",
+      "name_es": "Guía y Patín Tensor de Cadena de Distribución",
+      "name_pt": "Kit Guia e Tensor Deslizante da Corrente de Comando",
+      "name_ru": "Башмак натяжителя и успокоитель цепи ГРМ (комплект)",
+      "name_ar": "طقم مسطرة وشداد جنزير الكاتينة",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-timing-chain-tensioner-blade-guide.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 14090,
+          "alt": {
+            "en": "CHIXIANG MOTOR Timing Chain Tensioner Blade & Guide Rail Set for Bajaj CT100 Boxer 100, timing chain tensioner blade and guide rail",
+            "fr": "Guide et Patin Tendeur de Chaîne de Distribution CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, patin tendeur et guide de chaîne de distribution",
+            "es": "Guía y Patín Tensor de Cadena de Distribución CHIXIANG MOTOR para Bajaj CT100 Boxer 100, patín tensor y guía de cadena de distribución",
+            "pt": "Kit Guia e Tensor Deslizante da Corrente de Comando para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ru": "Башмак натяжителя и успокоитель цепи ГРМ (комплект) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ar": "طقم مسطرة وشداد جنزير الكاتينة لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-039",
+      "system_group": "cylinder-head-valvetrain",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Mounted with 2x M6x25 flange bolts",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-timing-chain-tensioner-assembly",
+      "name_zh": "正时链张紧器",
+      "name_en": "Timing Chain Tensioner Adjuster Assembly",
+      "name_fr": "Tendeur de Chaîne de Distribution",
+      "name_es": "Tensor Automático de Cadena de Distribución",
+      "name_pt": "Conjunto Acionador Tensor da Corrente de Comando",
+      "name_ru": "Натяжитель цепи ГРМ в сборе",
+      "name_ar": "مجموعة شداد جنزير الكاتينة الأوتوماتيك",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-040",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Part of full engine gasket kit",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-rh-clutch-cover-gasket",
+      "name_zh": "右大盖纸垫",
+      "name_en": "RH Clutch Cover Gasket",
+      "name_fr": "Joint de Carter Embrayage Droit",
+      "name_es": "Empaque / Junta de Tapa Derecha de Embrague",
+      "name_pt": "Junta da Tampa Direita da Embreagem",
+      "name_ru": "Прокладка правой крышки сцепления",
+      "name_ar": "جوان غطاء الدبرياج الأيمن",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-041",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Part of full engine gasket kit",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-lh-magneto-cover-gasket",
+      "name_zh": "左前盖纸垫",
+      "name_en": "LH Magneto Cover Gasket",
+      "name_fr": "Joint de Carter Allumage Gauche",
+      "name_es": "Empaque / Junta de Tapa Izquierda de Magneto",
+      "name_pt": "Junta da Tampa Esquerda do Magneto",
+      "name_ru": "Прокладка левой крышки магнето",
+      "name_ar": "جوان غطاء المغناطيس الأيسر",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-042",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Cylinder block base paper gasket",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-cylinder-base-gasket",
+      "name_zh": "气缸底纸垫",
+      "name_en": "Cylinder Base Gasket",
+      "name_fr": "Joint d'Embase de Cylindre",
+      "name_es": "Empaque / Junta Base de Cilindro",
+      "name_pt": "Junta da Base do Cilindro",
+      "name_ru": "Прокладка под цилиндр (нижняя)",
+      "name_ar": "جوان قاعدة السلندر",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-043",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "53.0 mm bore high-compression cylinder head gasket",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-cylinder-head-gasket",
+      "name_zh": "气缸床（缸头垫，53.0mm 缸径）",
+      "name_en": "Cylinder Head Gasket (53.0 mm Bore)",
+      "name_fr": "Joint de Culasse",
+      "name_es": "Empaque / Junta de Culata",
+      "name_pt": "Junta do Cabeçote (Diâmetro 53,0 mm)",
+      "name_ru": "Прокладка ГБЦ (диаметр 53,0 мм)",
+      "name_ar": "جوان وش السلندر (قطر 53.0 مم)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-044",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Timing side cover paper gasket",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-timing-side-cover-gasket",
+      "name_zh": "正时盖纸垫",
+      "name_en": "Camshaft Timing Side Cover Gasket",
+      "name_fr": "Joint de Couvercle de Distribution",
+      "name_es": "Empaque / Junta de Tapa de Distribución",
+      "name_pt": "Junta da Tampa Lateral de Comando (CD)",
+      "name_ru": "Прокладка боковой крышки ГРМ (CD)",
+      "name_ar": "جوان غطاء الكاتينة الجانبي",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-045",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Tensioner mounting base gasket",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-chain-tensioner-gasket",
+      "name_zh": "张紧器纸垫",
+      "name_en": "Timing Chain Tensioner Gasket",
+      "name_fr": "Joint de Tendeur de Chaîne",
+      "name_es": "Empaque / Junta de Tensor de Cadena",
+      "name_pt": "Junta da Base do Tensor de Corrente",
+      "name_ru": "Прокладка натяжителя цепи ГРМ",
+      "name_ar": "جوان قاعدة شداد الجنزير",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-046",
+      "system_group": "cylinder-head-valvetrain",
+      "unit": "set",
+      "qty_per_engine": 1,
+      "key_spec": "Intake & exhaust valve springs",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100",
+        "Bajaj CT110"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-valve-spring-set",
+      "name_zh": "气门弹簧",
+      "name_en": "Valve Spring Set",
+      "name_fr": "Ressorts de Soupape",
+      "name_es": "Resortes de Válvula",
+      "name_pt": "Jogo de Molas de Válvula",
+      "name_ru": "Комплект пружин клапанов",
+      "name_ar": "طقم سوست الصمامات",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-valve-spring-set-pair-black.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 15926,
+          "alt": {
+            "en": "CHIXIANG MOTOR Valve Spring Set for Bajaj CT100 Boxer 100, pair of black helical valve springs",
+            "fr": "Ressorts de Soupape CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, paire de ressorts hélicoïdaux noirs",
+            "es": "Resortes de Válvula CHIXIANG MOTOR para Bajaj CT100 Boxer 100, par de resortes helicoidales negros",
+            "pt": "Jogo de Molas de Válvula para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ru": "Комплект пружин клапанов для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ar": "طقم سوست الصمامات لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-047",
+      "system_group": "transmission-shifting",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Gearshift inhibitor plate return spring",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100",
+        "Bajaj CT110"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-gear-shift-stopper-spring",
+      "name_zh": "变速定位板弹簧",
+      "name_en": "Gear Shift Stopper Plate Spring",
+      "name_fr": "Ressort de Doigt de Verrouillage Boîte",
+      "name_es": "Resorte de Placa Tope de Cambios",
+      "name_pt": "Mola de Retorno da Placa Limitadora de Marchas",
+      "name_ru": "Пружина фиксатора переключения передач",
+      "name_ar": "سوستة صفيحة تثبيت الغيارات",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-048",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Rubber oil seal for kick spindle",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-kick-starter-shaft-oil-seal",
+      "name_zh": "起动轴油封",
+      "name_en": "Kick Starter Shaft Oil Seal",
+      "name_fr": "Joint Spi d'Arbre de Kick",
+      "name_es": "Retén de Aceite de Eje de Arranque",
+      "name_pt": "Retentor de Óleo do Eixo de Partida (Kick)",
+      "name_ru": "Сальник вала кикстартера",
+      "name_ar": "أويل سيل عمود المانافيلا",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-049",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Rubber oil seal for gearshift lever shaft",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-gear-shift-shaft-oil-seal",
+      "name_zh": "换挡臂油封",
+      "name_en": "Gear Shift Shaft Oil Seal",
+      "name_fr": "Joint Spi d'Axe de Sélecteur",
+      "name_es": "Retén de Aceite de Eje de Cambios",
+      "name_pt": "Retentor de Óleo do Eixo Seletor de Marchas",
+      "name_ru": "Сальник вала переключения передач",
+      "name_ar": "أويل سيل عمود عصا الغيارات",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-050",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "22x32x5 mm countershaft sprocket oil seal",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-countershaft-oil-seal-22x32x5",
+      "name_zh": "副轴油封（22×32×5）",
+      "name_en": "Output Countershaft Oil Seal (22×32×5 mm)",
+      "name_fr": "Joint Spi d'Arbre de Sortie (22×32×5 mm)",
+      "name_es": "Retén de Aceite Eje de Salida / Piñón (22×32×5 mm)",
+      "name_pt": "Retentor de Óleo do Eixo de Saída (22×32×5 mm)",
+      "name_ru": "Сальник вторичного вала ведущей звезды (22×32×5 мм)",
+      "name_ar": "أويل سيل عمود الجر الخارجي (22×32×5 مم)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-051",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Clutch actuator arm oil seal",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-clutch-lever-oil-seal",
+      "name_zh": "离合器操纵杆油封",
+      "name_en": "Clutch Release Lever Oil Seal",
+      "name_fr": "Joint Spi de Biellette d'Embrayage",
+      "name_es": "Retén de Aceite de Leva de Embrague",
+      "name_pt": "Retentor de Óleo da Alavanca de Embreagem",
+      "name_ru": "Сальник рычага выжима сцепления",
+      "name_ar": "أويل سيل ذراع سحب الدبرياج",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-052",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "RH cover oil level window",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-oil-level-sight-glass",
+      "name_zh": "机油观察镜",
+      "name_en": "Oil Level Inspection Sight Glass",
+      "name_fr": "Hublot de Niveau d'Huile",
+      "name_es": "Mirilla de Nivel de Aceite",
+      "name_pt": "Visor de Nível de Óleo (Olho Mágico)",
+      "name_ru": "Смотровое окно уровня масла",
+      "name_ar": "عدسة فحص مستوى الزيت",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-053",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "set",
+      "qty_per_engine": 1,
+      "key_spec": "Heat-resistant rubber O-ring",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-valve-cover-o-ring",
+      "name_zh": "气门盖 O 型圈",
+      "name_en": "Valve Tappet Cover O-Ring Seal",
+      "name_fr": "Joint Torique de Couvercle Culbuteurs",
+      "name_es": "O-Ring de Tapa de Válvulas",
+      "name_pt": "Anel O-Ring da Tampa de Válvulas",
+      "name_ru": "Уплотнительное кольцо O-Ring крышки клапанов",
+      "name_ar": "حلقة O-Ring لغطاء التاكيهات",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-054",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Timing inspection cover O-ring",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-timing-cover-o-ring",
+      "name_zh": "正时盖 O 型圈",
+      "name_en": "Timing Side Cover O-Ring Seal",
+      "name_fr": "Joint Torique de Couvercle Distribution",
+      "name_es": "O-Ring de Tapa de Distribución",
+      "name_pt": "Anel O-Ring da Tampa Lateral de Comando",
+      "name_ru": "Уплотнительное кольцо O-Ring крышки ГРМ",
+      "name_ar": "حلقة O-Ring لغطاء التوقيت الجانبي",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-055",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Thermal insulator between carburetor & intake manifold",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-carburetor-insulator-spacer-bakelite",
+      "name_zh": "化油器进气隔热胶木块",
+      "name_en": "Carburetor Intake Insulator Spacer (Bakelite Block)",
+      "name_fr": "Entretoise Isolante de Carburateur (Bakélite)",
+      "name_es": "Aislante Térmico de Carburador (Baquelita)",
+      "name_pt": "Espaçador Isolante Térmico do Carburador (Baquelite)",
+      "name_ru": "Термоизоляционная проставка карбюратора (текстолит/бакелит)",
+      "name_ar": "فيبر عازل حراري للكربراتير",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-056",
+      "system_group": "clutch-primary-drive",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Stamped steel clutch cable retainer",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-clutch-cable-holder-plate",
+      "name_zh": "离合器拉线定位板",
+      "name_en": "Clutch Cable Holder Bracket Plate",
+      "name_fr": "Support de Câble d'Embrayage",
+      "name_es": "Placa Soporte de Cable de Embrague",
+      "name_pt": "Suporte Fixador do Cabo de Embreagem",
+      "name_ru": "Кронштейн крепления троса сцепления",
+      "name_ar": "شريحة تثبيت سلك الدبرياج",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-057",
+      "system_group": "transmission-shifting",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Gearshift mechanism positioning plate",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-gear-shift-positioning-plate",
+      "name_zh": "变速定位板",
+      "name_en": "Gear Shift Stopper / Guide Plate",
+      "name_fr": "Plaque de Butée Sélecteur de Vitesses",
+      "name_es": "Placa Tope de Selector de Cambios",
+      "name_pt": "Placa Limitadora / Guia do Seletor de Marchas",
+      "name_ru": "Пластина фиксатора механизма переключения передач",
+      "name_ar": "صفيحة توجيه وتثبيت الغيارات",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-058",
+      "system_group": "crankcase-covers",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Stamped steel crankcase front sprocket chain guard plate (upper/front position)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-chain-stopper-guard-plate",
+      "name_zh": "链条限位板（上/前护板）",
+      "name_en": "Drive Chain Guard Plate (Upper / Front)",
+      "name_fr": "Plaque de Maintien de Chaîne",
+      "name_es": "Placa Limitadora / Guía de Cadena",
+      "name_pt": "Chapa Protetora da Corrente de Transmissão (Superior / Dianteira)",
+      "name_ru": "Защитная пластина приводной цепи (верхняя / передняя)",
+      "name_ar": "صفيحة حماية الجنزير (علوية / أمامية)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-059",
+      "system_group": "cylinder-head-valvetrain",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Secures camshaft in cylinder head",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-camshaft-retainer-plate",
+      "name_zh": "凸轮轴定位板",
+      "name_en": "Camshaft Bearing Retainer / Stopper Plate",
+      "name_fr": "Plaque d'Arrêt d'Arbre à Cames",
+      "name_es": "Placa Retenedora de Árbol de Levas",
+      "name_pt": "Placa Retentora de Rolamento do Comando de Válvulas",
+      "name_ru": "Упорная пластина подшипника распредвала",
+      "name_ar": "صفيحة تثبيت رولمان عمود الكامات",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-camshaft-retainer-plate-arc-2hole.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 36064,
+          "alt": {
+            "en": "CHIXIANG MOTOR Camshaft Bearing Retainer / Stopper Plate for Bajaj CT100 Boxer 100, black arc-shaped retainer plate with two holes",
+            "fr": "Plaque d'Arrêt d'Arbre à Cames CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, plaque de retenue cintrée noire à deux trous",
+            "es": "Placa Retenedora de Árbol de Levas CHIXIANG MOTOR para Bajaj CT100 Boxer 100, placa retenedora arqueada negra con dos agujeros",
+            "pt": "Placa Retentora de Rolamento do Comando de Válvulas para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ru": "Упорная пластина подшипника распредвала для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ar": "صفيحة تثبيت رولمان عمود الكامات لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-060",
+      "system_group": "crankcase-covers",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Stamped steel crankcase front sprocket chain guard plate (lower/rear position)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-chain-stopper-guard-plate-2",
+      "name_zh": "链条限位板（下/后护板）",
+      "name_en": "Drive Chain Guard Plate (Lower / Rear)",
+      "name_fr": "Plaque de Maintien de Chaîne (Secondaire)",
+      "name_es": "Placa Limitadora de Cadena (Secundaria)",
+      "name_pt": "Chapa Protetora da Corrente de Transmissão (Inferior / Traseira)",
+      "name_ru": "Защитная пластина приводной цепи (нижняя / задняя)",
+      "name_ar": "صفيحة حماية الجنزير (سفلية / خلفية)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-061",
+      "system_group": "transmission-shifting",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Splined output countershaft sprocket retainer plate (secured with 2x M6x8 bolts)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-front-sprocket-locking-plate",
+      "name_zh": "主动链轮固定板（副轴小飞轮锁片）",
+      "name_en": "Front Drive Sprocket Locking Plate",
+      "name_fr": "Plaquette de Fixation Pignon de Sortie",
+      "name_es": "Placa Fijadora de Piñón de Salida",
+      "name_pt": "Trava / Placa Fixadora do Pinhão de Saída",
+      "name_ru": "Стопорная пластина ведущей звезды (с фиксаторными ушками)",
+      "name_ar": "صفيحة قفل ترس الجر الأمامي",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-front-sprocket-locking-plate-tab.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 33540,
+          "alt": {
+            "en": "CHIXIANG MOTOR Front Drive Sprocket Locking Plate for Bajaj CT100 Boxer 100, small locking plate with square tab",
+            "fr": "Plaquette de Fixation Pignon de Sortie CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, petite plaque de fixation avec languette",
+            "es": "Placa Fijadora de Piñón de Salida CHIXIANG MOTOR para Bajaj CT100 Boxer 100, placa fijadora pequeña con lengüeta",
+            "pt": "Trava / Placa Fixadora do Pinhão de Saída para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ru": "Стопорная пластина ведущей звезды (с фиксаторными ушками) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ar": "صفيحة قفل ترس الجر الأمامي لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-062",
+      "system_group": "lubrication-bearings",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Crankcase bearing lock plate",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-bearing-retainer-plate",
+      "name_zh": "轴承压板",
+      "name_en": "Transmission Bearing Retainer Plate",
+      "name_fr": "Plaque de Maintien de Roulement",
+      "name_es": "Placa Retenedora de Rodamiento",
+      "name_pt": "Placa Retentora de Rolamento da Carcaça",
+      "name_ru": "Прижимная пластина подшипника картера",
+      "name_ar": "صفيحة حجز رولمان الكارتيرة",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-063",
+      "system_group": "clutch-primary-drive",
+      "unit": "set",
+      "qty_per_engine": 1,
+      "key_spec": "RH cover clutch release cam lever assembly",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-clutch-release-camshaft-assembly",
+      "name_zh": "离合器凸轮轴组件（离合操纵杆）",
+      "name_en": "Clutch Release Camshaft / Actuator Arm Assembly",
+      "name_fr": "Axe de Came de Débrayage",
+      "name_es": "Eje Leva Accionador de Embrague",
+      "name_pt": "Conjunto Eixo Came / Alavanca Atuadora da Embreagem",
+      "name_ru": "Рычаг / вал выжима сцепления в сборе",
+      "name_ar": "مجموعة ذراع تفعيل وفصل الدبرياج",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-clutch-release-camshaft-lever.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 37486,
+          "alt": {
+            "en": "CHIXIANG MOTOR Clutch Release Camshaft / Actuator Arm Assembly for Bajaj CT100 Boxer 100, cast clutch release cam lever (view 1)",
+            "fr": "Axe de Came de Débrayage CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, axe de came de débrayage en fonte (vue 1)",
+            "es": "Eje Leva Accionador de Embrague CHIXIANG MOTOR para Bajaj CT100 Boxer 100, eje leva de embrague fundido (vista 1)",
+            "pt": "Conjunto Eixo Came / Alavanca Atuadora da Embreagem para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 1)",
+            "ru": "Рычаг / вал выжима сцепления в сборе для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 1)",
+            "ar": "مجموعة ذراع تفعيل وفصل الدبرياج لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 1)"
+          }
+        },
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-clutch-release-camshaft-assembly-2.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 19374,
+          "alt": {
+            "en": "CHIXIANG MOTOR Clutch Release Camshaft / Actuator Arm Assembly for Bajaj CT100 Boxer 100, clutch release cam lever, second view (view 2)",
+            "fr": "Axe de Came de Débrayage CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, axe de came de débrayage, seconde vue (vue 2)",
+            "es": "Eje Leva Accionador de Embrague CHIXIANG MOTOR para Bajaj CT100 Boxer 100, eje leva de embrague, segunda vista (vista 2)",
+            "pt": "Conjunto Eixo Came / Alavanca Atuadora da Embreagem para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 2)",
+            "ru": "Рычаг / вал выжима сцепления в сборе для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 2)",
+            "ar": "مجموعة ذراع تفعيل وفصل الدبرياج لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 2)"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-064",
+      "system_group": "transmission-shifting",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Kickstarter ratchet mechanism guide",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-kick-ratchet-guide-plate",
+      "name_zh": "起动棘轮导向板",
+      "name_en": "Kick Starter Ratchet Guide Plate",
+      "name_fr": "Plaque Guide de Rochet de Kick",
+      "name_es": "Placa Guía de Trinquete de Arranque",
+      "name_pt": "Placa Guia da Catraca do Eixo de Partida",
+      "name_ru": "Направляющая пластина храповика кикстартера",
+      "name_ar": "صفيحة توجيه سقاطة المانافيلا",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-kick-ratchet-guide-lever-plate.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 19218,
+          "alt": {
+            "en": "CHIXIANG MOTOR Kick Starter Ratchet Guide Plate for Bajaj CT100 Boxer 100, stamped hook lever plate (view 1)",
+            "fr": "Plaque Guide de Rochet de Kick CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, plaque levier à crochet emboutie (vue 1)",
+            "es": "Placa Guía de Trinquete de Arranque CHIXIANG MOTOR para Bajaj CT100 Boxer 100, placa palanca con gancho estampada (vista 1)",
+            "pt": "Placa Guia da Catraca do Eixo de Partida para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 1)",
+            "ru": "Направляющая пластина храповика кикстартера для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 1)",
+            "ar": "صفيحة توجيه سقاطة المانافيلا لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 1)"
+          }
+        },
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-kick-ratchet-guide-lever-plate-2.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 11474,
+          "alt": {
+            "en": "CHIXIANG MOTOR Kick Starter Ratchet Guide Plate for Bajaj CT100 Boxer 100, stamped hook lever plate, second view (view 2)",
+            "fr": "Plaque Guide de Rochet de Kick CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, plaque levier à crochet, seconde vue (vue 2)",
+            "es": "Placa Guía de Trinquete de Arranque CHIXIANG MOTOR para Bajaj CT100 Boxer 100, placa palanca con gancho, segunda vista (vista 2)",
+            "pt": "Placa Guia da Catraca do Eixo de Partida para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 2)",
+            "ru": "Направляющая пластина храповика кикстартера для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 2)",
+            "ar": "صفيحة توجيه سقاطة المانافيلا لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 2)"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-065",
+      "system_group": "transmission-shifting",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Precision spacer bushing for shift plate",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-shift-plate-collar-bushing",
+      "name_zh": "定位板衬套",
+      "name_en": "Shift Stopper Plate Collar Bushing",
+      "name_fr": "Entretoise de Doigt de Verrouillage",
+      "name_es": "Buje de Placa Tope de Cambios",
+      "name_pt": "Bucha Espaçadora da Placa Limitadora de Marchas",
+      "name_ru": "Втулка ограничительной пластины переключения передач",
+      "name_ar": "جلبة المباعدة لصفيحة الغيارات",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-066",
+      "system_group": "transmission-shifting",
+      "unit": "set",
+      "qty_per_engine": 1,
+      "key_spec": "Roller stopper arm for shift drum detent",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-shift-drum-stopper-arm-assembly",
+      "name_zh": "变速鼓定位板组件（星形定位臂）",
+      "name_en": "Shift Drum Stopper Arm Assembly",
+      "name_fr": "Ensemble Doigt de Verrouillage Tambour",
+      "name_es": "Conjunto Brazo Tope de Tambor de Cambios",
+      "name_pt": "Conjunto Braço Limitador com Rolete do Tambor Seletor",
+      "name_ru": "Фиксирующий рычаг с роликом копирного вала в сборе",
+      "name_ar": "مجموعة ذراع التثبيت ببكرة لطبلة الغيارات",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-shift-drum-stopper-arm-roller-spring.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 16216,
+          "alt": {
+            "en": "CHIXIANG MOTOR Shift Drum Stopper Arm Assembly for Bajaj CT100 Boxer 100, roller stopper arm with spring (view 1)",
+            "fr": "Ensemble Doigt de Verrouillage Tambour CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, doigt de verrouillage à galet avec ressort (vue 1)",
+            "es": "Conjunto Brazo Tope de Tambor de Cambios CHIXIANG MOTOR para Bajaj CT100 Boxer 100, brazo tope con rodillo y resorte (vista 1)",
+            "pt": "Conjunto Braço Limitador com Rolete do Tambor Seletor para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 1)",
+            "ru": "Фиксирующий рычаг с роликом копирного вала в сборе для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 1)",
+            "ar": "مجموعة ذراع التثبيت ببكرة لطبلة الغيارات لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 1)"
+          }
+        },
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-shift-drum-stopper-arm-spring-washer.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 20926,
+          "alt": {
+            "en": "CHIXIANG MOTOR Shift Drum Stopper Arm Assembly for Bajaj CT100 Boxer 100, shift drum stopper arm with roller, return spring and washer (view 2)",
+            "fr": "Ensemble Doigt de Verrouillage Tambour CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, doigt de verrouillage de tambour avec galet, ressort et rondelle (vue 2)",
+            "es": "Conjunto Brazo Tope de Tambor de Cambios CHIXIANG MOTOR para Bajaj CT100 Boxer 100, brazo tope del tambor de cambios con rodillo, resorte y arandela (vista 2)",
+            "pt": "Conjunto Braço Limitador com Rolete do Tambor Seletor para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 2)",
+            "ru": "Фиксирующий рычаг с роликом копирного вала в сборе для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 2)",
+            "ar": "مجموعة ذراع التثبيت ببكرة لطبلة الغيارات لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 2)"
+          }
+        },
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-shift-drum-stopper-arm-spring-washer-2.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 12980,
+          "alt": {
+            "en": "CHIXIANG MOTOR Shift Drum Stopper Arm Assembly for Bajaj CT100 Boxer 100, shift drum stopper arm set, second view (view 3)",
+            "fr": "Ensemble Doigt de Verrouillage Tambour CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, ensemble doigt de verrouillage de tambour, seconde vue (vue 3)",
+            "es": "Conjunto Brazo Tope de Tambor de Cambios CHIXIANG MOTOR para Bajaj CT100 Boxer 100, juego de brazo tope del tambor de cambios, segunda vista (vista 3)",
+            "pt": "Conjunto Braço Limitador com Rolete do Tambor Seletor para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 3)",
+            "ru": "Фиксирующий рычаг с роликом копирного вала в сборе для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 3)",
+            "ar": "مجموعة ذراع التثبيت ببكرة لطبلة الغيارات لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 3)"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-067",
+      "system_group": "transmission-shifting",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Spacer washer for shift drum stopper",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-shift-drum-stopper-washer",
+      "name_zh": "变速鼓定位板垫圈",
+      "name_en": "Shift Drum Stopper Plate Washer",
+      "name_fr": "Rondelle de Doigt de Verrouillage Tambour",
+      "name_es": "Arandela de Placa Tope de Tambor",
+      "name_pt": "Arruela Espaçadora do Limitador do Tambor Seletor",
+      "name_ru": "Шайба ограничителя копирного вала",
+      "name_ar": "وردة المباعدة لذراع طبلة الغيارات",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-068",
+      "system_group": "lubrication-bearings",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Brazed steel banjo oil delivery tube with bracket",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-external-oil-feed-pipe",
+      "name_zh": "发动机外部机油管",
+      "name_en": "External Engine Oil Feed Pipe (Metal Tube)",
+      "name_fr": "Tuyau Métallique Externe d'Alimentation d'Huile",
+      "name_es": "Tubo Metálico Externo de Lubricación de Aceite",
+      "name_pt": "Tubo Externo de Alimentação de Óleo do Motor (Metálico)",
+      "name_ru": "Наружная металлическая маслоподающая трубка двигателя",
+      "name_ar": "ماسورة تغذية الزيت الخارجية المعدنية",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-external-oil-feed-pipe-banjo-ends.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 6402,
+          "alt": {
+            "en": "CHIXIANG MOTOR External Engine Oil Feed Pipe (Metal Tube) for Bajaj CT100 Boxer 100, bent oil pipe with banjo ends and bracket (view 1)",
+            "fr": "Tuyau Métallique Externe d'Alimentation d'Huile CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, tuyau d'huile cintré avec raccords banjo et support (vue 1)",
+            "es": "Tubo Metálico Externo de Lubricación de Aceite CHIXIANG MOTOR para Bajaj CT100 Boxer 100, tubo de aceite doblado con racores banjo y soporte (vista 1)",
+            "pt": "Tubo Externo de Alimentação de Óleo do Motor (Metálico) para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 1)",
+            "ru": "Наружная металлическая маслоподающая трубка двигателя для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 1)",
+            "ar": "ماسورة تغذية الزيت الخارجية المعدنية لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 1)"
+          }
+        },
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-external-oil-feed-pipe-full-length.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 7360,
+          "alt": {
+            "en": "CHIXIANG MOTOR External Engine Oil Feed Pipe (Metal Tube) for Bajaj CT100 Boxer 100, external oil feed pipe, full length (view 2)",
+            "fr": "Tuyau Métallique Externe d'Alimentation d'Huile CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, tuyau d'huile externe, vue complète (vue 2)",
+            "es": "Tubo Metálico Externo de Lubricación de Aceite CHIXIANG MOTOR para Bajaj CT100 Boxer 100, tubo externo de aceite, vista completa (vista 2)",
+            "pt": "Tubo Externo de Alimentação de Óleo do Motor (Metálico) para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (vista 2)",
+            "ru": "Наружная металлическая маслоподающая трубка двигателя для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR (ракурс 2)",
+            "ar": "ماسورة تغذية الزيت الخارجية المعدنية لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR (منظر 2)"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-069",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 2,
+      "key_spec": "10x14 mm crankcase alignment dowel pin",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-crankcase-dowel-pin-10x14",
+      "name_zh": "箱体定位销（10×14）",
+      "name_en": "Crankcase Dowel Pin (10×14 mm)",
+      "name_fr": "Pion de Centrage Carter (10×14 mm)",
+      "name_es": "Pasador Guía de Cárter (10×14 mm)",
+      "name_pt": "Pino Guia da Carcaça do Motor (10×14 mm)",
+      "name_ru": "Направляющий штифт картера (10×14 мм)",
+      "name_ar": "تيلة سنترة الكارتيرة (10×14 مم)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-070",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 4,
+      "key_spec": "8x14 mm dowel pin (2x RH cover + 2x LH cover)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-side-cover-dowel-pin-8x14",
+      "name_zh": "左右边盖定位销（8×14）",
+      "name_en": "Side Cover Dowel Pin (8×14 mm, LH & RH Covers)",
+      "name_fr": "Pion de Centrage Carters Latéraux (8×14 mm)",
+      "name_es": "Pasador Guía de Tapas Laterales (8×14 mm)",
+      "name_pt": "Pino Guia das Tampas Laterais (8×14 mm)",
+      "name_ru": "Направляющий штифт боковых крышек (8×14 мм)",
+      "name_ar": "تيلة سنترة الأغطية الجانبية (8×14 مم)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-071",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 2,
+      "key_spec": "8x12 mm cylinder alignment dowel pin",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-cylinder-dowel-pin-8x12",
+      "name_zh": "缸体定位销（8×12）",
+      "name_en": "Cylinder Block Dowel Pin (8×12 mm)",
+      "name_fr": "Pion de Centrage Cylindre (8×12 mm)",
+      "name_es": "Pasador Guía de Cilindro (8×12 mm)",
+      "name_pt": "Pino Guia da Base do Cilindro (8×12 mm)",
+      "name_ru": "Направляющий штифт блока цилиндра (8×12 мм)",
+      "name_ar": "تيلة سنترة قاعدة السلندر (8×12 مم)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-072",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 2,
+      "key_spec": "8x14 mm cylinder-to-head dowel pin",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-cylinder-dowel-pin-8x14",
+      "name_zh": "缸体定位销（8×14）",
+      "name_en": "Cylinder Block Dowel Pin (8×14 mm)",
+      "name_fr": "Pion de Centrage Cylindre (8×14 mm)",
+      "name_es": "Pasador Guía de Cilindro (8×14 mm)",
+      "name_pt": "Pino Guia Cilindro-Cabeçote (8×14 mm)",
+      "name_ru": "Направляющий штифт цилиндр–ГБЦ (8×14 мм)",
+      "name_ar": "تيلة سنترة السلندر بالوش (8×14 مم)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-073",
+      "system_group": "cylinder-head-valvetrain",
+      "unit": "pair",
+      "qty_per_engine": 2,
+      "key_spec": "Hardened steel rocker arm pivot pin",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-rocker-arm-shaft-pin",
+      "name_zh": "摇臂销（摇臂轴）",
+      "name_en": "Rocker Arm Shaft / Pin",
+      "name_fr": "Axe de Culbuteur",
+      "name_es": "Eje / Pasador de Balancín",
+      "name_pt": "Pino / Eixo dos Balancins de Válvula",
+      "name_ru": "Ось коромысел клапанов (палец рокера)",
+      "name_ar": "بنز / محور عصفورة الصمامات",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-rocker-arm-shaft-pin-pair.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 13970,
+          "alt": {
+            "en": "CHIXIANG MOTOR Rocker Arm Shaft / Pin for Bajaj CT100 Boxer 100, pair of hardened rocker shaft pins",
+            "fr": "Axe de Culbuteur CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, paire d'axes de culbuteur trempés",
+            "es": "Eje / Pasador de Balancín CHIXIANG MOTOR para Bajaj CT100 Boxer 100, par de ejes de balancín templados",
+            "pt": "Pino / Eixo dos Balancins de Válvula para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ru": "Ось коромысел клапанов (палец рокера) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ar": "بنز / محور عصفورة الصمامات لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-074",
+      "system_group": "electrical-magneto",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Neutral & gear position sensor wire harness",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-gear-position-indicator-harness",
+      "name_zh": "档显线（档位传感器线束）",
+      "name_en": "Gear Position Indicator Switch & Wire Harness",
+      "name_fr": "Contacteur et Faisceau Indicateur de Rapport",
+      "name_es": "Sensor e Indicador de Cambios con Cable",
+      "name_pt": "Sensor Indicador de Marchas e Chicote Elétrico",
+      "name_ru": "Датчик индикатора нейтрали / передач со жгутом проводов",
+      "name_ar": "حساس وضفيرة لمبة الغيارات والنيوترال",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-075",
+      "system_group": "transmission-shifting",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "External spline kick-start pedal",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-kick-start-lever-pedal",
+      "name_zh": "起动杆（脚踏起动杆）",
+      "name_en": "Kick Start Lever Pedal",
+      "name_fr": "Pédale de Kick",
+      "name_es": "Palanca / Pedal de Arranque",
+      "name_pt": "Pedal da Alavanca de Partida (Kick)",
+      "name_ru": "Рычаг кикстартера (педаль заводной лапки)",
+      "name_ar": "ذراع / دواسة تشغيل المانافيلا",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-076",
+      "system_group": "transmission-shifting",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "External foot gearshift lever",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-gear-shift-lever-pedal",
+      "name_zh": "变档杆（脚踏换挡杆）",
+      "name_en": "Gear Shift Lever Pedal",
+      "name_fr": "Pédale de Sélecteur de Vitesses",
+      "name_es": "Palanca / Pedal de Cambios",
+      "name_pt": "Pedal Seletor de Marchas",
+      "name_ru": "Лапка переключения передач",
+      "name_ar": "دواسة تغيير الغيارات",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-077",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Crankcase oil vapor breather tube",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-crankcase-breather-hose",
+      "name_zh": "曲轴箱废气管（通气管）",
+      "name_en": "Crankcase Breather Vent Hose",
+      "name_fr": "Durite de Reniflard Carter Moteur",
+      "name_es": "Manguera de Respiradero de Cárter",
+      "name_pt": "Mangueira de Respiro da Carcaça do Motor",
+      "name_ru": "Шланг сапуна картера двигателя",
+      "name_ar": "خرطوم تنفيس الكارتيرة",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F01",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 6,
+      "key_spec": "M6x20, Blue/White Zinc Plated, Valve cover (4) & timing CD cover (2)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-hex-flange-bolt-m6x20-zinc",
+      "name_zh": "GB/T 5787 六角法兰面螺栓 M6×20（气门盖4颗、CD盖2颗）",
+      "name_en": "Hex Flange Bolt (GB/T 5787) M6x20 — Valve cover (4) & timing CD cover (2)",
+      "name_fr": "Boulon Hexagonal à Embase M6x20",
+      "name_es": "Perno Hexagonal con Brida M6x20",
+      "name_pt": "Parafuso Flange Sextavado M6×20 (Tampa de Válvulas e CD)",
+      "name_ru": "Болт фланцевый M6×20 (крышки клапанов и ГРМ)",
+      "name_ar": "مسمار بشفة مسدس M6×20 (غطاء التاكيهات والـ CD)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F02",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 4,
+      "key_spec": "M6x25, Blue/White Zinc Plated, Chain tensioner (2) & intake pipe (2)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-hex-flange-bolt-m6x25-zinc",
+      "name_zh": "GB/T 5787 六角法兰面螺栓 M6×25（张紧器2颗、进气管2颗）",
+      "name_en": "Hex Flange Bolt (GB/T 5787) M6x25 — Chain tensioner (2) & intake pipe (2)",
+      "name_fr": "Boulon Hexagonal à Embase M6x25",
+      "name_es": "Perno Hexagonal con Brida M6x25",
+      "name_pt": "Parafuso Flange Sextavado M6×25 (Tensor e Coletor)",
+      "name_ru": "Болт фланцевый M6×25 (натяжитель и впуск)",
+      "name_ar": "مسمار بشفة مسدس M6×25 (الشداد ومانيفولد السحب)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F03",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 10,
+      "key_spec": "M6x35, Blue/White Zinc Plated, RH clutch cover (10)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-hex-flange-bolt-m6x35-zinc",
+      "name_zh": "GB/T 5787 六角法兰面螺栓 M6×35（右大盖10颗）",
+      "name_en": "Hex Flange Bolt (GB/T 5787) M6x35 — RH clutch cover (10)",
+      "name_fr": "Boulon Hexagonal à Embase M6x35",
+      "name_es": "Perno Hexagonal con Brida M6x35",
+      "name_pt": "Parafuso Flange Sextavado M6×35 (Tampa Direita Embreagem)",
+      "name_ru": "Болт фланцевый M6×35 (правая крышка сцепления)",
+      "name_ar": "مسمار بشفة مسدس M6×35 (غطاء الدبرياج الأيمن)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F04",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 6,
+      "key_spec": "M6x30, Blue/White Zinc Plated, LH front magneto cover (6)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-hex-flange-bolt-m6x30-zinc",
+      "name_zh": "GB/T 5787 六角法兰面螺栓 M6×30（左前盖6颗）",
+      "name_en": "Hex Flange Bolt (GB/T 5787) M6x30 — LH front magneto cover (6)",
+      "name_fr": "Boulon Hexagonal à Embase M6x30",
+      "name_es": "Perno Hexagonal con Brida M6x30",
+      "name_pt": "Parafuso Flange Sextavado M6×30 (Tampa Esquerda Magneto)",
+      "name_ru": "Болт фланцевый M6×30 (левая крышка магнето)",
+      "name_ar": "مسمار بشفة مسدس M6×30 (غطاء المغناطيس الأيسر)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F05",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "M6x35, Chrome Plated, LH rear sprocket cover (1, packed accessory)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-hex-flange-bolt-m6x35-chrome",
+      "name_zh": "GB/T 5787 六角法兰面螺栓 M6×35（左后盖1颗（打包件））",
+      "name_en": "Hex Flange Bolt (GB/T 5787) M6x35 — LH rear sprocket cover (1, packed accessory)",
+      "name_fr": "Boulon Hexagonal à Embase M6x35",
+      "name_es": "Perno Hexagonal con Brida M6x35",
+      "name_pt": "Parafuso Flange Sextavado M6×35 (Tampa Traseira Pinhão)",
+      "name_ru": "Болт фланцевый M6×35 (задняя крышка звезды)",
+      "name_ar": "مسمار بشفة مسدس M6×35 (غطاء ترس الجر الخلفي)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F06",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 4,
+      "key_spec": "M6x40, Chrome Plated, RH clutch cover (4)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-hex-flange-bolt-m6x40-chrome",
+      "name_zh": "GB/T 5787 六角法兰面螺栓 M6×40（右大盖4颗）",
+      "name_en": "Hex Flange Bolt (GB/T 5787) M6x40 — RH clutch cover (4)",
+      "name_fr": "Boulon Hexagonal à Embase M6x40",
+      "name_es": "Perno Hexagonal con Brida M6x40",
+      "name_pt": "Parafuso Flange Sextavado M6×40 (Tampa Direita Embreagem)",
+      "name_ru": "Болт фланцевый M6×40 (правая крышка сцепления)",
+      "name_ar": "مسمار بشفة مسدس M6×40 (غطاء الدبرياج الأيمن)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F07",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "M6x50, Chrome Plated, Crankcase (1)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-hex-flange-bolt-m6x50-chrome",
+      "name_zh": "GB/T 5787 六角法兰面螺栓 M6×50（箱体1颗）",
+      "name_en": "Hex Flange Bolt (GB/T 5787) M6x50 — Crankcase (1)",
+      "name_fr": "Boulon Hexagonal à Embase M6x50",
+      "name_es": "Perno Hexagonal con Brida M6x50",
+      "name_pt": "Parafuso Flange Sextavado M6×50 (Carcaça)",
+      "name_ru": "Болт фланцевый M6×50 (картер)",
+      "name_ar": "مسمار بشفة مسدس M6×50 (الكارتيرة)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F08",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "M6x60, Chrome Plated, Crankcase (1)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-hex-flange-bolt-m6x60-chrome",
+      "name_zh": "GB/T 5787 六角法兰面螺栓 M6×60（箱体1颗）",
+      "name_en": "Hex Flange Bolt (GB/T 5787) M6x60 — Crankcase (1)",
+      "name_fr": "Boulon Hexagonal à Embase M6x60",
+      "name_es": "Perno Hexagonal con Brida M6x60",
+      "name_pt": "Parafuso Flange Sextavado M6×60 (Carcaça)",
+      "name_ru": "Болт фланцевый M6×60 (картер)",
+      "name_ar": "مسمار بشفة مسدس M6×60 (الكارتيرة)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F09",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 7,
+      "key_spec": "M6x65, Chrome Plated, Crankcase (5), RH cover (1), LH cover (1)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-hex-flange-bolt-m6x65-chrome",
+      "name_zh": "GB/T 5787 六角法兰面螺栓 M6×65（箱体5颗，右大盖1颗，左前盖1颗）",
+      "name_en": "Hex Flange Bolt (GB/T 5787) M6x65 — Crankcase (5), RH cover (1), LH cover (1)",
+      "name_fr": "Boulon Hexagonal à Embase M6x65",
+      "name_es": "Perno Hexagonal con Brida M6x65",
+      "name_pt": "Parafuso Flange Sextavado M6×65 (Carcaça e Tampas)",
+      "name_ru": "Болт фланцевый M6×65 (картер и крышки)",
+      "name_ar": "مسمار بشفة مسدس M6×65 (الكارتيرة والأغطية)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F10",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "M6x80, Chrome Plated, RH clutch cover (1)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-hex-flange-bolt-m6x80-chrome",
+      "name_zh": "GB/T 5787 六角法兰面螺栓 M6×80（右大盖1颗）",
+      "name_en": "Hex Flange Bolt (GB/T 5787) M6x80 — RH clutch cover (1)",
+      "name_fr": "Boulon Hexagonal à Embase M6x80",
+      "name_es": "Perno Hexagonal con Brida M6x80",
+      "name_pt": "Parafuso Flange Sextavado M6×80 (Tampa Direita)",
+      "name_ru": "Болт фланцевый M6×80 (правая крышка)",
+      "name_ar": "مسمار بشفة مسدس M6×80 (الغطاء الأيمن)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F11",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "M6x85, Chrome Plated, RH clutch cover (1)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-hex-flange-bolt-m6x85-chrome",
+      "name_zh": "GB/T 5787 六角法兰面螺栓 M6×85（右大盖1颗）",
+      "name_en": "Hex Flange Bolt (GB/T 5787) M6x85 — RH clutch cover (1)",
+      "name_fr": "Boulon Hexagonal à Embase M6x85",
+      "name_es": "Perno Hexagonal con Brida M6x85",
+      "name_pt": "Parafuso Flange Sextavado M6×85 (Tampa Direita)",
+      "name_ru": "Болт фланцевый M6×85 (правая крышка)",
+      "name_ar": "مسمار بشفة مسدس M6×85 (الغطاء الأيمن)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F12",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "M6x90, Chrome Plated, RH clutch cover (1)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-hex-flange-bolt-m6x90-chrome",
+      "name_zh": "GB/T 5787 六角法兰面螺栓 M6×90（右大盖1颗）",
+      "name_en": "Hex Flange Bolt (GB/T 5787) M6x90 — RH clutch cover (1)",
+      "name_fr": "Boulon Hexagonal à Embase M6x90",
+      "name_es": "Perno Hexagonal con Brida M6x90",
+      "name_pt": "Parafuso Flange Sextavado M6×90 (Tampa Direita)",
+      "name_ru": "Болт фланцевый M6×90 (правая крышка)",
+      "name_ar": "مسمار بشفة مسدس M6×90 (الغطاء الأيمن)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F13",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "M6x30, Chrome Plated, Cylinder block connection (1, cross-slotted)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-hex-bolt-m6x30-chrome",
+      "name_zh": "GB/T 5783 全螺纹六角螺栓 M6×30（缸体连接1颗(带十字)）",
+      "name_en": "Full-Thread Hex Bolt (GB/T 5783) M6x30 — Cylinder block connection (1, cross-slotted)",
+      "name_fr": "Boulon Hexagonal Filetage Total M6x30",
+      "name_es": "Perno Hexagonal Rosca Completa M6x30",
+      "name_pt": "Parafuso Rosca Total M6×30 (Fixação do Cilindro)",
+      "name_ru": "Болт с полной резьбой M6×30 (крепление цилиндра)",
+      "name_ar": "مسمار قلاووظ كامل M6×30 (تثبيت السلندر)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F14",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "M6x23, Chrome Plated, Cylinder head connection (1)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-hex-bolt-m6x23-chrome",
+      "name_zh": "GB/T 5783 全螺纹六角螺栓 M6×23（缸头连接1颗）",
+      "name_en": "Full-Thread Hex Bolt (GB/T 5783) M6x23 — Cylinder head connection (1)",
+      "name_fr": "Boulon Hexagonal Filetage Total M6x23",
+      "name_es": "Perno Hexagonal Rosca Completa M6x23",
+      "name_pt": "Parafuso Rosca Total M6×23 (Fixação do Cabeçote)",
+      "name_ru": "Болт с полной резьбой M6×23 (крепление ГБЦ)",
+      "name_ar": "مسمار قلاووظ كامل M6×23 (تثبيت وش السلندر)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F15",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 2,
+      "key_spec": "M5x12, White Zinc Plated, Gear sensor (2, with spring washer)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-countersunk-screw-m5x12",
+      "name_zh": "GB/T 819 十字槽沉头螺钉 M5×12（传感器2颗带弹垫）",
+      "name_en": "Countersunk Cross Screw (GB/T 819) M5x12 — Gear sensor (2, with spring washer)",
+      "name_fr": "Vis Fraisée Cruciforme M5x12",
+      "name_es": "Tornillo Avellanado Cruz M5x12",
+      "name_pt": "Parafuso Cabeça Escareada M5×12 (Sensor de Marchas)",
+      "name_ru": "Винт потайной M5×12 (датчик передач)",
+      "name_ar": "مسمار غاطس صليبة M5×12 (حساس الغيارات)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F16",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "M5x8, White Zinc Plated, Sensor wire clamp plate (1)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-countersunk-screw-m5x8",
+      "name_zh": "GB/T 819 十字槽沉头螺钉 M5×8（传感器压线板1颗）",
+      "name_en": "Countersunk Cross Screw (GB/T 819) M5x8 — Sensor wire clamp plate (1)",
+      "name_fr": "Vis Fraisée Cruciforme M5x8",
+      "name_es": "Tornillo Avellanado Cruz M5x8",
+      "name_pt": "Parafuso Cabeça Escareada M5×8 (Presilha do Sensor)",
+      "name_ru": "Винт потайной M5×8 (планка провода датчика)",
+      "name_ar": "مسمار غاطس صليبة M5×8 (تثبيت سلك الحساس)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F17",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 3,
+      "key_spec": "M6x30, White Zinc Plated, Oil pump mounting (3)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-countersunk-screw-m6x30",
+      "name_zh": "GB/T 819 十字槽沉头螺钉 M6×30（机油泵）",
+      "name_en": "Countersunk Cross Screw (GB/T 819) M6x30 — Oil pump mounting (3)",
+      "name_fr": "Vis Fraisée Cruciforme M6x30",
+      "name_es": "Tornillo Avellanado Cruz M6x30",
+      "name_pt": "Parafuso Cabeça Escareada M6×30 (Bomba de Óleo)",
+      "name_ru": "Винт потайной M6×30 (масляный насос)",
+      "name_ar": "مسمار غاطس صليبة M6×30 (طلمبة الزيت)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F18",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 2,
+      "key_spec": "M6x16, White Zinc Plated, Oil baffle plate (2)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-pan-head-screw-m6x16",
+      "name_zh": "GB/T 818 十字槽盘头螺钉 M6×16（封油盘2颗）",
+      "name_en": "Pan Head Cross Screw (GB/T 818) M6x16 — Oil baffle plate (2)",
+      "name_fr": "Vis Tête Bombée Cruciforme M6x16",
+      "name_es": "Tornillo Cabeza Alomada Cruz M6x16",
+      "name_pt": "Parafuso Cabeça Panela M6×16 (Defletor de Óleo)",
+      "name_ru": "Винт полукруглый M6×16 (маслоотражатель)",
+      "name_ar": "مسمار صليبة M6×16 (صفيحة حجز الزيت)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F19",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 2,
+      "key_spec": "M6x8, White Zinc Plated, Front sprocket lock plate (2)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-hex-bolt-m6x8",
+      "name_zh": "GB/T 5783 全螺纹六角螺栓 M6×8（小飞螺丝2颗）",
+      "name_en": "Full-Thread Hex Bolt (GB/T 5783) M6x8 — Front sprocket lock plate (2)",
+      "name_fr": "Boulon Hexagonal Filetage Total M6x8",
+      "name_es": "Perno Hexagonal Rosca Completa M6x8",
+      "name_pt": "Parafuso Rosca Total M6×8 (Trava do Pinhão)",
+      "name_ru": "Болт с полной резьбой M6×8 (фиксатор звезды)",
+      "name_ar": "مسمار قلاووظ كامل M6×8 (تثبيت قفل ترس الجر)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F20",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 4,
+      "key_spec": "M6x25, White Zinc Plated, Intake manifold (4, packed accessory)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-hex-bolt-m6x25",
+      "name_zh": "GB/T 5783 全螺纹六角螺栓 M6×25（进气管4颗(打包件)）",
+      "name_en": "Full-Thread Hex Bolt (GB/T 5783) M6x25 — Intake manifold (4, packed accessory)",
+      "name_fr": "Boulon Hexagonal Filetage Total M6x25",
+      "name_es": "Perno Hexagonal Rosca Completa M6x25",
+      "name_pt": "Parafuso Rosca Total M6×25 (Coletor de Admissão)",
+      "name_ru": "Болт с полной резьбой M6×25 (впускной патрубок)",
+      "name_ar": "مسمار قلاووظ كامل M6×25 (مانيفولد السحب)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F21",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "M6x110, Chrome Plated, Cylinder head long bolt (1)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-heavy-hex-flange-bolt-m6x110-chrome",
+      "name_zh": "GB/T 5789 加大系列六角法兰面螺栓 M6×110（缸头用）",
+      "name_en": "Heavy Hex Flange Bolt (GB/T 5789) M6x110 — Cylinder head long bolt (1)",
+      "name_fr": "Boulon Hexagonal à Embase Large M6x110",
+      "name_es": "Perno Hexagonal Brida Larga M6x110",
+      "name_pt": "Parafuso Flange Reforçado M6×110 (Longo do Cabeçote)",
+      "name_ru": "Болт фланцевый удлинённый M6×110 (ГБЦ)",
+      "name_ar": "مسمار طويل بشفة M6×110 (وش السلندر)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F22",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Flywheel locking nut",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-magneto-flywheel-lock-nut",
+      "name_zh": "磁电机锁紧螺母",
+      "name_en": "Magneto Flywheel Lock Nut",
+      "name_fr": "Écrou de Volant Magnéto",
+      "name_es": "Tuerca de Volante Magneto",
+      "name_pt": "Porca Travante do Volante do Magneto",
+      "name_ru": "Гайка фиксации ротора магнето",
+      "name_ar": "صامولة قفل حدافة المغناطيس",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F23",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Crankcase oil drain plug",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-oil-drain-plug-bolt",
+      "name_zh": "发动机放油螺栓",
+      "name_en": "Engine Oil Drain Plug Bolt",
+      "name_fr": "Bouchon de Vidange d'Huile",
+      "name_es": "Tapón / Perno de Drenaje de Aceite",
+      "name_pt": "Bujão de Dreno de Óleo do Motor",
+      "name_ru": "Болт слива масла (сливная пробка картера)",
+      "name_ar": "طبة تفريغ زيت المحرك",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F24",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Timing chain tensioner pivot bolt",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-tensioner-arm-bolt",
+      "name_zh": "张紧杆螺栓",
+      "name_en": "Timing Chain Tensioner Arm Bolt",
+      "name_fr": "Boulon de Bras Tendeur",
+      "name_es": "Perno de Brazo Tensor",
+      "name_pt": "Parafuso Pivô do Braço Tensor da Corrente",
+      "name_ru": "Болт рычага натяжителя цепи ГРМ",
+      "name_ar": "مسمار محور ذراع شداد الجنزير",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F25",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Chain tensioner arm shaft",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-tensioner-arm-pivot-spindle",
+      "name_zh": "张紧臂芯轴",
+      "name_en": "Tensioner Arm Pivot Spindle",
+      "name_fr": "Axe de Bras Tendeur",
+      "name_es": "Eje Pivote de Brazo Tensor",
+      "name_pt": "Eixo Pivô do Braço Tensor",
+      "name_ru": "Ось рычага натяжителя цепи",
+      "name_ar": "بنز محور ذراع الشداد",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F26",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "6x28 mm guide roller spindle",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-guide-roller-spindle-6x28",
+      "name_zh": "导向轮芯轴",
+      "name_en": "Chain Guide Roller Spindle (6×28 mm)",
+      "name_fr": "Axe de Galet Guide Chaîne (6×28 mm)",
+      "name_es": "Eje de Rodillo Guía de Cadena (6×28 mm)",
+      "name_pt": "Eixo do Rolete Guia da Corrente (6×28 mm)",
+      "name_ru": "Ось направляющего ролика цепи (6×28 мм)",
+      "name_ar": "بنز بكرة توجيه الجنزير (6×28 مم)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F27",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "M6x16 hex socket screw",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-hex-socket-screw-m6x16",
+      "name_zh": "内六角螺钉（M6×16）",
+      "name_en": "Hex Socket Cap Screw (M6×16)",
+      "name_fr": "Vis BTR Six Pans Creux (M6×16)",
+      "name_es": "Tornillo Allen Hexagonal (M6×16)",
+      "name_pt": "Parafuso Allen Cilíndrico M6×16",
+      "name_ru": "Винт с внутренним шестигранником M6×16",
+      "name_ar": "مسمار ألنكيه M6×16",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F28",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "M6x14 oil pump roller spindle screw",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-oil-roller-hex-socket-screw-m6x14",
+      "name_zh": "机油轮芯轴内六角螺钉（M6×14）",
+      "name_en": "Oil Pump Roller Hex Socket Screw (M6×14)",
+      "name_fr": "Vis BTR Axe Pompe Huile (M6×14)",
+      "name_es": "Tornillo Allen Eje Bomba Aceite (M6×14)",
+      "name_pt": "Parafuso Allen do Rolete da Bomba de Óleo (M6×14)",
+      "name_ru": "Винт с внутр. шестигранником ролика маслонасоса M6×14",
+      "name_ar": "مسمار ألنكيه لبكرة طلمبة الزيت M6×14",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F29",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 3,
+      "key_spec": "M5x12 yellow zinc timing gear bolt, Yellow Zinc Plated",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-timing-sprocket-bolt-m5x12",
+      "name_zh": "正时链轮固定螺栓（M5×12）",
+      "name_en": "Cam Timing Sprocket Bolt (M5×12)",
+      "name_fr": "Boulon de Pignon de Distribution (M5×12)",
+      "name_es": "Perno de Piñón de Distribución (M5×12)",
+      "name_pt": "Parafuso da Coroa do Comando (M5×12)",
+      "name_ru": "Болт звёздочки распредвала (M5×12)",
+      "name_ar": "مسمار تثبيت ترس الكاتينة (M5×12)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F30",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 2,
+      "key_spec": "M6x32 muffler exhaust stud, White Zinc Plated",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-exhaust-stud-bolt-m6x32",
+      "name_zh": "排气管双头螺栓（M6×32）",
+      "name_en": "Exhaust Manifold Stud Bolt (M6×32)",
+      "name_fr": "Goujon d'Échappement (M6×32)",
+      "name_es": "Espárrago de Escape (M6×32)",
+      "name_pt": "Prisioneiro do Escapamento (M6×32)",
+      "name_ru": "Шпилька крепления глушителя (M6×32)",
+      "name_ar": "جويط الشكمان المزدوج (M6×32)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F31",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Pivot bolt securing shift drum stopper arm assembly to crankcase",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-shift-arm-stopper-bolt",
+      "name_zh": "换挡臂定位螺栓",
+      "name_en": "Gear Shift Arm Stopper Bolt",
+      "name_fr": "Boulon de Butée Sélecteur",
+      "name_es": "Perno Tope de Brazo de Cambios",
+      "name_pt": "Parafuso Fixador do Braço Limitador de Marchas",
+      "name_ru": "Болт фиксатора рычага копирного вала",
+      "name_ar": "مسمار تثبيت ذراع طبلة الغيارات",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F32",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 2,
+      "key_spec": "External retaining circlips for transmission main & counter shafts",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-gear-retaining-circlip",
+      "name_zh": "主从动齿轮卡圈（挡圈）",
+      "name_en": "Transmission Gear Retaining Circlip",
+      "name_fr": "Circlip de Maintien Pignon Boîte",
+      "name_es": "Anillo de Retención / Seguro de Engranaje",
+      "name_pt": "Anel Elástico Trava das Engrenagens do Câmbio",
+      "name_ru": "Стопорное кольцо шестерён КПП",
+      "name_ar": "تيلة تثبيت تروس الجيربوكس",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F33",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Rectangular locating/sealing washer for cylinder stud oil passage",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-cylinder-rectangular-washer",
+      "name_zh": "缸体矩形垫圈",
+      "name_en": "Cylinder Rectangular Washer",
+      "name_fr": "Rondelle Rectangulaire de Cylindre",
+      "name_es": "Arandela Rectangular de Cilindro",
+      "name_pt": "Arruela Retangular da Passagem de Óleo do Cilindro",
+      "name_ru": "Прямоугольная шайба масляного канала цилиндра",
+      "name_ar": "وردة مستطيلة لمسار زيت السلندر",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F34",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Ø7 mm solid copper sealing washer (cylinder head oil gallery stud)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-cylinder-head-copper-washer-7mm",
+      "name_zh": "缸盖铜垫片（Ø7）",
+      "name_en": "Cylinder Head Copper Sealing Washer (Ø7 mm)",
+      "name_fr": "Rondelle Cuivre de Culasse (Ø7 mm)",
+      "name_es": "Arandela de Cobre de Culata (Ø7 mm)",
+      "name_pt": "Arruela de Vedação em Cobre do Cabeçote (Ø7 mm)",
+      "name_ru": "Медная уплотнительная шайба ГБЦ (Ø7 мм)",
+      "name_ar": "وردة نحاس مانعة للتسريب لوش السلندر (Ø7 مم)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F35",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 3,
+      "key_spec": "Ø7 mm steel connecting washer, White Zinc Plated",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-cylinder-head-steel-washer-7mm",
+      "name_zh": "缸头连接铁垫片（Ø7）",
+      "name_en": "Cylinder Head Steel Washer (Ø7 mm)",
+      "name_fr": "Rondelle Acier (Ø7 mm)",
+      "name_es": "Arandela de Acero (Ø7 mm)",
+      "name_pt": "Arruela de Aço do Prisioneiro do Cabeçote (Ø7 mm)",
+      "name_ru": "Стальная шайба крепления ГБЦ (Ø7 мм)",
+      "name_ar": "وردة صلب لوصلة وش السلندر (Ø7 مم)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F36",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Ø8 mm aluminum sealing washer, White Zinc Plated",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-guide-plate-aluminum-washer-8mm",
+      "name_zh": "导向板铝垫片（Ø8）",
+      "name_en": "Chain Guide Aluminum Sealing Washer (Ø8 mm)",
+      "name_fr": "Rondelle Aluminium Guide (Ø8 mm)",
+      "name_es": "Arandela de Aluminio Guía (Ø8 mm)",
+      "name_pt": "Arruela de Alumínio do Guia de Corrente (Ø8 mm)",
+      "name_ru": "Алюминиевая уплотнительная шайба направляющей (Ø8 мм)",
+      "name_ar": "وردة ألومنيوم لمسطرة الجنزير (Ø8 مم)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F37",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Ø6 mm cylinder head through-bolt aluminum washer, White Zinc Plated",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-cylinder-head-aluminum-washer-6mm",
+      "name_zh": "缸头穿心铝垫片（Ø6）",
+      "name_en": "Cylinder Head Bolt Aluminum Washer (Ø6 mm)",
+      "name_fr": "Rondelle Aluminium Culasse (Ø6 mm)",
+      "name_es": "Arandela de Aluminio Culata (Ø6 mm)",
+      "name_pt": "Arruela de Alumínio do Parafuso do Cabeçote (Ø6 mm)",
+      "name_ru": "Алюминиевая шайба болта ГБЦ (Ø6 мм)",
+      "name_ar": "وردة ألومنيوم لمسمار وش السلندر (Ø6 مم)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F38",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Ø12 mm tensioner rod aluminum sealing washer, White Zinc Plated",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-tensioner-bolt-aluminum-washer-12mm",
+      "name_zh": "张紧杆铝垫片（Ø12）",
+      "name_en": "Tensioner Bolt Aluminum Washer (Ø12 mm)",
+      "name_fr": "Rondelle Aluminium Tendeur (Ø12 mm)",
+      "name_es": "Arandela de Aluminio Tensor (Ø12 mm)",
+      "name_pt": "Arruela de Alumínio do Parafuso do Tensor (Ø12 mm)",
+      "name_ru": "Алюминиевая шайба болта натяжителя (Ø12 мм)",
+      "name_ar": "وردة ألومنيوم لمسمار الشداد (Ø12 مم)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F39",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Ø14 mm oil drain bolt aluminum crush washer, White Zinc Plated",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-oil-drain-aluminum-washer-14mm",
+      "name_zh": "放油螺栓铝垫片（Ø14）",
+      "name_en": "Oil Drain Plug Aluminum Crush Washer (Ø14 mm)",
+      "name_fr": "Rondelle Aluminium Bouchon Vidange (Ø14 mm)",
+      "name_es": "Arandela de Aluminio Tapón Aceite (Ø14 mm)",
+      "name_pt": "Arruela de Alumínio do Bujão de Dreno (Ø14 mm)",
+      "name_ru": "Алюминиевая шайба сливной пробки (Ø14 мм)",
+      "name_ar": "وردة ألومنيوم لطبة تفريغ الزيت (Ø14 مم)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F40",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 2,
+      "key_spec": "Black oxide outer valve spring seat",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-outer-valve-spring-seat",
+      "name_zh": "气门弹簧外座圈",
+      "name_en": "Outer Valve Spring Seat Washer",
+      "name_fr": "Siège Extérieur de Ressort de Soupape",
+      "name_es": "Asiento Exterior de Resorte de Válvula",
+      "name_pt": "Assento Externo da Mola de Válvula",
+      "name_ru": "Наружная опорная шайба пружины клапана",
+      "name_ar": "قاعدة سوستة الصمام الخارجية",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-valve-spring-seat-washer-pair-black-oxide.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 11610,
+          "alt": {
+            "en": "CHIXIANG MOTOR Outer Valve Spring Seat Washer for Bajaj CT100 Boxer 100, two black-oxide valve spring seat washers",
+            "fr": "Siège Extérieur de Ressort de Soupape CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, deux sièges de ressort de soupape oxydés noirs",
+            "es": "Asiento Exterior de Resorte de Válvula CHIXIANG MOTOR para Bajaj CT100 Boxer 100, dos asientos de resorte de válvula en óxido negro",
+            "pt": "Assento Externo da Mola de Válvula para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ru": "Наружная опорная шайба пружины клапана для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ar": "قاعدة سوستة الصمام الخارجية لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR"
+          }
+        }
+      ]
+    },
+    {
+      "part_id": "CX-CT100-F41",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 2,
+      "key_spec": "Black oxide inner valve spring seat",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-inner-valve-spring-seat",
+      "name_zh": "气门弹簧内座圈",
+      "name_en": "Inner Valve Spring Seat Washer",
+      "name_fr": "Siège Intérieur de Ressort de Soupape",
+      "name_es": "Asiento Interior de Resorte de Válvula",
+      "name_pt": "Assento Interno da Mola de Válvula",
+      "name_ru": "Внутренняя опорная шайба пружины клапана",
+      "name_ar": "قاعدة سوستة الصمام الداخلية",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F42",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 4,
+      "key_spec": "M7 chrome-plated cylinder head acorn nut, Chrome Plated",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-cylinder-head-cap-nut-m7",
+      "name_zh": "缸头盖形螺母（M7）",
+      "name_en": "Cylinder Head Acorn Cap Nut (M7)",
+      "name_fr": "Écrou Borgne de Culasse (M7)",
+      "name_es": "Tuerca Ciega / Capuchón de Culata (M7)",
+      "name_pt": "Porca Cega Cromada do Cabeçote (M7)",
+      "name_ru": "Колпачковая хромированная гайка ГБЦ (M7)",
+      "name_ar": "صامولة قبة كروم لوش السلندر (M7)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F43",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 2,
+      "key_spec": "212 mm stepped stud: M6 crankcase end, M7 head end, black oxide",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-cylinder-stud-bolt-a-7x212",
+      "name_zh": "缸体拉杆 A 栓（M6/M7×212）",
+      "name_en": "Cylinder Head Stud Bolt A (M6/M7×212 mm)",
+      "name_fr": "Goujon de Cylindre A (M6/M7×212 mm)",
+      "name_es": "Espárrago Largo de Cilindro A (M6/M7×212 mm)",
+      "name_pt": "Prisioneiro Longo A do Cilindro/Cabeçote (M6/M7×212 mm)",
+      "name_ru": "Шпилька цилиндра A (M6/M7×212 мм)",
+      "name_ar": "جويط سلندر طويل A (M6/M7×212 مم)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F44",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 2,
+      "key_spec": "204 mm stepped stud: M6 crankcase end, M7 head end, black oxide",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-cylinder-stud-bolt-b-7x204",
+      "name_zh": "缸体拉杆 B 栓（M6/M7×204）",
+      "name_en": "Cylinder Head Stud Bolt B (M6/M7×204 mm)",
+      "name_fr": "Goujon de Cylindre B (M6/M7×204 mm)",
+      "name_es": "Espárrago de Cilindro B (M6/M7×204 mm)",
+      "name_pt": "Prisioneiro Curto B do Cilindro/Cabeçote (M6/M7×204 mm)",
+      "name_ru": "Шпилька цилиндра B (M6/M7×204 мм)",
+      "name_ar": "جويط سلندر B (M6/M7×204 مم)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F45",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Chrome-plated ignition lead clip, Chrome Plated",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-ignition-cable-clamp",
+      "name_zh": "高压线夹",
+      "name_en": "Ignition High-Tension Cable Clamp",
+      "name_fr": "Collier de Fil Haute Tension",
+      "name_es": "Abrazadera de Cable de Bujía",
+      "name_pt": "Presilha do Cabo de Alta Tensão da Vela",
+      "name_ru": "Фиксатор высоковольтного провода зажигания",
+      "name_ar": "مشبك سلك البوجيه عالي الجهد",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F46",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Chrome-plated large tube clip, Chrome Plated",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-large-hose-clamp",
+      "name_zh": "大管夹",
+      "name_en": "Large Hose Clamp Clip",
+      "name_fr": "Grand Collier de Durite",
+      "name_es": "Abrazadera Grande de Manguera",
+      "name_pt": "Presilha Grande da Mangueira de Respiro",
+      "name_ru": "Большой хомут трубки сапуна",
+      "name_ar": "مشبك خرطوم كبير",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F47",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Chrome-plated small tube clip, Chrome Plated",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-small-hose-clamp",
+      "name_zh": "小管夹",
+      "name_en": "Small Hose Clamp Clip",
+      "name_fr": "Petit Collier de Durite",
+      "name_es": "Abrazadera Pequeña de Manguera",
+      "name_pt": "Presilha Pequena da Mangueira",
+      "name_ru": "Малый хомут трубки",
+      "name_ar": "مشبك خرطوم صغير",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F48",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "Yellow zinc splined front sprocket retainer included in full engine fastener kit",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-front-sprocket-lock-tab-kit",
+      "name_zh": "小飞轮固定板（全机螺丝包随附件）",
+      "name_en": "Front Sprocket Locking Plate (Fastener Kit Piece)",
+      "name_fr": "Plaquette Arrêt Pignon Sortie (Kit)",
+      "name_es": "Chapa de Seguro Piñón Delantero (Kit)",
+      "name_pt": "Trava do Pinhão Dianteiro (Peça do Kit de Parafusos)",
+      "name_ru": "Стопорная пластина ведущей звезды (комплект крепежа)",
+      "name_ar": "صفيحة تثبيت ترس الجر الأمامي (ضمن طقم المسامير)",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-F49",
+      "system_group": "gaskets-seals-fasteners",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "White zinc starter sprocket plate, White Zinc Plated",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": true,
+      "suggested_seo_slug": "bajaj-ct100-starter-sprocket-retainer-plate",
+      "name_zh": "启动链轮压板",
+      "name_en": "Starter Sprocket Retainer Plate",
+      "name_fr": "Plaque de Maintien Pignon Démarreur",
+      "name_es": "Placa Retenedora de Piñón de Arranque",
+      "name_pt": "Placa Retentora da Coroa de Partida",
+      "name_ru": "Прижимная пластина шестерни стартера",
+      "name_ar": "صفيحة تثبيت ترس البدء",
+      "images": []
+    },
+    {
+      "part_id": "CX-CT100-078",
+      "system_group": "transmission-shifting",
+      "unit": "pcs",
+      "qty_per_engine": 1,
+      "key_spec": "15-tooth splined front drive sprocket (428 chain pitch option; 14T standard on complete engine)",
+      "compatibility": [
+        "Bajaj CT100",
+        "Bajaj Boxer 100"
+      ],
+      "is_fastener": false,
+      "suggested_seo_slug": "bajaj-ct100-front-drive-sprocket-15t-splined",
+      "name_zh": "15齿主动链轮（输出小链轮）",
+      "name_en": "Front Drive Sprocket 15T (Splined Output)",
+      "name_fr": "Pignon de Sortie de Boîte 15 Dents (Cannelé)",
+      "name_es": "Piñón de Salida 15 Dientes (Estriado)",
+      "name_pt": "Pinhão de Saída 15 Dentes (Estriado)",
+      "name_ru": "Ведущая звезда 15T (шлицевая на выходной вал)",
+      "name_ar": "ترس سحب أمامي 15 سنّة (مشرشر)",
+      "images": [
+        {
+          "src": "images/bajaj-ct100/bajaj-ct100-front-drive-sprocket-15t-splined.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 68910,
+          "alt": {
+            "en": "CHIXIANG MOTOR Front Drive Sprocket 15T for Bajaj CT100 Boxer 100, 15-tooth splined front drive sprocket",
+            "fr": "Pignon de Sortie 15T CHIXIANG MOTOR pour Bajaj CT100 Boxer 100, pignon de sortie 15 dents avec cannelures",
+            "es": "Piñón de Salida 15T CHIXIANG MOTOR para Bajaj CT100 Boxer 100, piñón de salida de 15 dientes con estriado",
+            "pt": "Pinhão de Saída 15 Dentes (Estriado) para Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ru": "Ведущая звезда 15T (шлицевая на выходной вал) для Bajaj CT100 / Boxer 100 — CHIXIANG MOTOR",
+            "ar": "ترس سحب أمامي 15 سنّة (مشرشر) لباجاج CT100 / بوكسر 100 — CHIXIANG MOTOR"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -98,6 +98,21 @@
 | Cylinder Block & Piston Kit (53.0 mm) | cylinder-head-kits | CX-BJ-CT100-CY | DU101218 / 36DU4212 | Cast Alloy Liner + Piston & Ring Set (53.0 × 45.0 mm) |
 | Clutch Cover & Magneto Cover Gasket Set | overhaul-seals | CX-BJ-CT100-GK | DD101060 / JP541208 | Heat-Resistant Non-Asbestos Composite & Oil Seals |
 
+#### Bajaj CT100 / Boxer 100 Complete Engine & 127-Item BOM Spare Parts Coverage
+- Catalog Hub & 6-Language Interactive BOM: https://chixiangmotor.com/en/bajaj-engine-parts#ct100-bom-catalog (available across EN / FR / ES / PT / RU / AR)
+- Complete Engine Page: https://chixiangmotor.com/en/bajaj-tvs-engines-parts/bajaj-boxer-ct100-bm100-complete-engine (`CX-BJ-CT100-ENG`)
+- Supply Capability: Complete CT100 / Boxer 100 engine assembly + 127-item OEM-matched BOM spare parts (`78` core parts + `49` full-engine fasteners) for mixed-container export from 50 complete units or consolidated spares orders.
+- Key Verified OEM-Matched Parameters: `99.27cc / 53.0×45.0mm` bore & stroke, `25H-90L timing chain`, `22×32×5 mm oil seal` (output countershaft), `6203/6201/6001 bearings` (ISO deep-groove main & gearbox bearings), `M6/M7×212 & 204 mm cylinder studs` (A/B stepped cylinder head studs), M10×1.0 spark plug (C7HSA / CR7HSA spec), `CX-CT100-078` 15T splined front drive sprocket.
+- 8 Engine Systems Covered:
+  1. `crankcase-covers` (10 items): LH/RH shot-blasted crankcases, Bajaj-specific RH clutch & LH magneto covers, rear plastic sprocket cover, hex/slotted timing plugs, oil dipstick, upper/lower chain guard plates.
+  2. `cylinder-head-valvetrain` (14 items): SOHC 2-valve head casting, IN/EX valves, camshaft, roller rocker arms, `25H-90L timing chain`, tensioner blade/guide/adjuster, CD timing cover, tappet covers, valve seals & springs.
+  3. `cylinder-piston-crankshaft` (6 items): 53.0 mm gloss-black cylinder block, 53.0 mm piston & ring kit, 45.0 mm stroke forged crankshaft, centrifugal oil filter rotor & cover, carburetor intake pipe.
+  4. `clutch-primary-drive` (4 items): Wet multi-plate clutch assembly, keyed crankshaft primary drive gear, clutch release camshaft lever, clutch cable bracket.
+  5. `transmission-shifting` (14 items): 4-speed main/counter shafts with bearings, 4-speed shift drum, selector spindle, stopper arm, kick shaft assembly, kick/shift pedals, `CX-CT100-078` 15T front sprocket & locking plate.
+  6. `lubrication-bearings` (8 items): Trochoid oil pump, nylon driven gear, external steel oil feed pipe, `6203/6201/6001 bearings`, needle roller bearing, bearing retainer plate.
+  7. `electrical-magneto` (3 items): Magneto stator & flywheel rotor assembly, M10×1.0 spark plug, gear position indicator switch & harness.
+  8. `gaskets-seals-fasteners` (68 items = 19 gaskets/seals/dowels + 49-item Full Overhaul Fastener Kit): Complete engine gasket kit, `22×32×5 mm oil seal` + kick/shift/clutch seals, dowel pins (`10×14`, `8×14`, `8×12`), plus `CX-CT100-F01`–`F49` (`M6/M7×212 & 204 mm cylinder studs`, M7 chrome acorn nuts, zinc flange bolts, copper/aluminum washers).
+
 ### Bajaj Boxer BM150 (144.8 cc (56.0 × 58.8 mm) · BM150 SOHC (36PF / JA Ref.))
 | Part Name | Category | Chixiang PN | OEM Ref. | Material / Spec |
 |---|---|---|---|---|
