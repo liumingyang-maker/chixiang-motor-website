@@ -518,7 +518,7 @@ function replaceProductFamilySchema(html, recordById, route) {
 
   const horizontalFitmentDesc = {
     'CX152FMH-5B': 'Honda Wave 110 replacement horizontal engine (106.7–107 mL, Ref. 1P52FMH) with dual-clutch semi-automatic or single-clutch manual options for motorcycles and light tricycles',
-    'CX152FMH-6': '107 mL Wave 110 / Cub horizontal engine (Ref. 1P52FMH) with dual-clutch semi-automatic or manual transmission for two-wheel and light utility platforms',
+    'CX152FMH-6': '110cc-platform bored-out 125cc-class nominal model (actual displacement 107 mL, Ref. 1P52FMH) with dual-clutch semi-automatic or manual transmission for two-wheel and light utility platforms',
     'CX152FMH-5B (130)': 'Direct bolt-on 130cc upgrade engine (123.67 mL, Ref. 1P54FMI) fitting Wave 110 / 110cc dual chassis mounts without frame cutting or welding'
   };
 

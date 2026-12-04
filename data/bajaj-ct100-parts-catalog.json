@@ -3611,7 +3611,7 @@
       "system_group": "transmission-shifting",
       "unit": "pcs",
       "qty_per_engine": 1,
-      "key_spec": "15-tooth splined front drive sprocket (428 chain pitch option; 14T standard on complete engine)",
+      "key_spec": "15-tooth splined front drive sprocket (428-15T standalone aftermarket spare & optional engine order spec; 428-14T standard on complete engine CX-BJ-CT100-ENG)",
       "compatibility": [
         "Bajaj CT100",
         "Bajaj Boxer 100"

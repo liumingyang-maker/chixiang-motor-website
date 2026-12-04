@@ -6,7 +6,7 @@
 - Brand: CHIXIANG MOTOR
 - Legal Entity: Chongqing Chixiang Motorcycle Manufacturing Co., Ltd. (重庆驰翔摩托车制造有限公司)
 - Factory Address: No. 1-2, Building 7, No. 1000 Gaoteng Avenue (Tsingyan Science & Tech Park Phase I), Hangu Town, Jiulongpo District, Chongqing, China (expanded and relocated from earlier Baishiyi Town plant)
-- Public Technical Patents: CN221406869U & CN221435312U (2024 Chinese utility model patents registered to 重庆驰翔摩托车制造有限公司)
+- Public Technical Patents: CN221406869U (High-Efficiency Heat-Dissipating Engine Cable Structure, granted 2024-07-23) & CN221435312U (Surface Rust Removal Device for Engine Components, granted 2024-07-30) registered to Chongqing Chixiang Motorcycle Manufacturing Co., Ltd. (重庆驰翔摩托车制造有限公司). Scope boundary: CN221435312U proves ownership of surface rust-removal tooling/fixture and protective structure only, not complete-engine performance, transmission efficiency, or lubrication certification.
 - Industry Experience: Since 2003 (Company registered in 2007)
 - Site & Capacity: 15,000 m² manufacturing facility · 10,000+ engines/month capacity
 - Quality Control: 100% pre-shipment hot and cold bench testing · Two testing laboratories with eddy-current dynamometers & exhaust gas analyzers · Incoming metallurgical/hardness checks
@@ -71,14 +71,14 @@
 | Model | Nominal | Actual | Bore × Stroke | Max Power | Max Torque | Compression | Net Weight | Dimensions | Clutch |
 |---|---|---|---|---|---|---|---|---|---|
 | CX152FMH-5B | 110 cc | 106.7 ml | 52.4 × 49.5 mm | 4.7 kW @ 8,000 rpm | 6.7 N·m @ 6,000 rpm | 9.7 : 1 | 19 kg | 477 × 395 × 280 mm | Automatic wet multi-plate |
-| CX152FMH-6 | 125 cc | 107 ml | 52.4 × 49.5 mm | 4.9 kW @ 8,000 rpm | 6.9 N·m @ 6,000 rpm | 9.7 : 1 | 19 kg | 477 × 395 × 280 mm | Automatic wet multi-plate |
+| CX152FMH-6 | 125 cc (110cc-platform bored-out 125cc-class nominal) | 107 ml | 52.4 × 49.5 mm | 4.9 kW @ 8,000 rpm | 6.9 N·m @ 6,000 rpm | 9.7 : 1 | 19 kg | 477 × 395 × 280 mm | Automatic wet multi-plate |
 | CX152FMH-5B (130) | 130 cc | 123.67 ml | 54 × 54 mm | 6.3 kW @ 7,500 rpm | 8.8 N·m @ 5,500 rpm | 9.0 : 1 | 23 kg | 450 × 280 × 277 mm | Automatic wet multi-plate |
 | CX1P56FMJ | 140 cc | 140 ml | 56 × 57 mm | 8.2 kW @ 8,000 rpm | 10.2 N·m @ 7,500 rpm | 9.8 : 1 | 21 kg | 460 × 300 × 260 mm | Manual or semi-automatic |
 | CX1P60FMJ | 150 cc | 149.8 ml | 60 × 53 mm | 10.2 kW @ 9,500 rpm | 11.2 N·m @ 8,000 rpm | 9.9 : 1 | 22 kg | 435 × 285 × 235 mm | Manual or semi-automatic (internal oil circuit, no external oil radiator) |
 
 #### Horizontal Engine Core Configuration & Market Fitment Matrix (110–150 cc)
-- **Honda Wave 110 Dual-Clutch / Semi-Automatic** (`CX152FMH-5B` / `CX152FMH-6`, `106.7–107 mL`, Ref. `1P52FMH`): Dual-clutch / semi-automatic centrifugal clutch, 4-speed constant mesh, upper or lower electric starter options for Honda Wave 110, Thai Honda 110, C110, and Cub commuters.
-- **Direct Bolt-On 130cc Upgrade** (`CX152FMH-5B (130)`, `123.67 mL`, `54 × 54 mm`, Ref. `1P54FMI`): Dual-clutch semi-auto or single-clutch manual, 4-speed; exact shared 2D chassis mounts with Wave 110 / 110cc (`60.5 mm rear / 81 mm up`, `170.5 mm rear / 26 mm up`) for zero-modification bolt-on upgrades.
+- **Honda Wave 110 Dual-Clutch / Semi-Automatic** (`CX152FMH-5B` / `CX152FMH-6`, `106.7–107 mL`, Ref. `1P52FMH`, where `CX152FMH-6` is the 110cc-platform bored-out 125cc-class nominal model at `107 mL` actual): Dual-clutch / semi-automatic centrifugal clutch, 4-speed constant mesh, upper or lower electric starter options for Honda Wave 110, Thai Honda 110, C110, and Cub commuters.
+- **Direct Bolt-On 130cc Upgrade** (`CX152FMH-5B (130)`, `123.67 mL`, `54 × 54 mm`, Ref. `1P54FMI`): Dual-clutch semi-auto or single-clutch manual, 4-speed; exact shared 2D chassis mounts with Wave 110 / 110cc (`60.5 mm rear / 81 mm up`, `170.5 mm rear / 26 mm down`) for zero-modification bolt-on upgrades.
 - **Single-Clutch Motorcycle & Light Tricycle (110–150 cc)** (`CX152FMH-5B` / `CX1P56FMJ 140cc` / `CX1P60FMJ 150cc`): Manual single-clutch wet multi-plate, 4-speed with optional built-in reverse / `1+1` gearbox covering two-wheel manual motorcycles/pit bikes AND light cargo tricycles.
 - **B2B Horizontal FAQ Highlights**: (1) 130cc (`1P54FMI`) mounts drop-in onto Wave 110 / `1P52FMH` frames without welding; (2) Dual-clutch semi-auto targets Wave 110 commuters whereas Single-clutch 110–150cc covers manual motorcycles & light tricycles (built-in reverse optional); (3) MOQ 50 units supports mixed displacement loading (`110 / 125 / 130 / 140 / 150 cc` + spare parts) with specified upper/lower electric starter.
 
@@ -88,10 +88,10 @@
 ## 4. Bajaj Replacement Engines & Bajaj / TVS Aftermarket Spare Parts (OEM Cross-Reference)
 - Supply boundary: Complete replacement engine assemblies AND full-line spare parts are supplied for **Bajaj Boxer CT100/BM100, Boxer BM150, and Bajaj RE 4S 200**. **TVS (HLX 125, HLX 150, and TVS King 200)** is supported strictly with **aftermarket spare parts ONLY (no complete TVS engines supplied)**. Technical tables clearly distinguish OEM Reference Benchmark values vs. Chixiang Delivery Spec.
 
-### Bajaj Boxer CT100 / Boxer BM100 (99.27 cc (53.0 × 45.0 mm) / 102 cc (47.0 × 58.8 mm) opt. · CT100 / BM100 OHC (DU10 / DD10 / PF Ref.))
+### Bajaj Boxer CT100 / Boxer BM100 (99.27 cc (53.0 × 45.0 mm) OEM platform ref. / 102 cc (47.0 × 58.8 mm) opt. · CT100 / BM100 OHC (DU10 / DD10 / PF Ref.))
 | Part Name | Category | Chixiang PN | OEM Ref. | Material / Spec |
 |---|---|---|---|---|
-| Complete Replacement Engine Assembly (Kick Start, 4-Speed) | complete-engines | CX-BJ-CT100-ENG | DU10 Platform | 99.27 cc OHC · 1.0 L oil · 428-14T sprocket · Export ready |
+| Complete Replacement Engine Assembly (Kick Start, 4-Speed) | complete-engines | CX-BJ-CT100-ENG | DU10 Platform | 99.27 cc OEM ref. OHC · 1.0 L oil · 428-14T std sprocket (428-15T optional / CX-CT100-078 15T standalone spare) · Export ready |
 | Left & Right Crankcase Halves | crankcases | CX-BJ-CT100-CC | DU10 / DD70013N Ref. | ADC12 Die-Cast Aluminum · CNC Bearing Bores |
 | Clutch Cover Assembly (Right Engine Cover) | engine-covers | CX-BJ-CT100-RC | 36DU4079 / 52PF0761 | Die-Cast Aluminum · Mating Face Machined |
 | Magneto Cover Assembly (Left Stator Cover - Kick Start) | engine-covers | CX-BJ-CT100-LC | 52PF2129 / 52PF2124 | ADC12 Aluminum · Protective Stator & Sprocket Housing |

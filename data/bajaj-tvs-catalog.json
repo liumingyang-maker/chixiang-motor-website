@@ -115,8 +115,8 @@
       "model_name_zh": "Bajaj Boxer CT100 / Boxer BM100（整机总成 + 全系配件双供应）",
       "displacement_cc": "99.27 cc (53.0 × 45.0 mm) OEM ref. / 102 cc (47.0 × 58.8 mm) opt.",
       "engine_code": "CT100 / BM100 OHC (DU10 / DD10 / PF Ref.)",
-      "summary_en": "Dual-supply complete engine assemblies (CX-BJ-CT100-ENG) plus full-line aftermarket spare parts for wholesale container export (MOQ 50 units mixed loading). OEM Reference Benchmark: 99.27 cc classic SOHC 4-stroke air-cooled spec (53.0 × 45.0 mm, 6.03 kW / 8.2 PS @ 7,500 rpm, 8.05 N·m @ 4,500 rpm, 9.5:1, 4-speed constant mesh, 1.0 L oil capacity, 428-14T sprocket). Chixiang Delivery Spec: complete engines undergo 100% hot/cold bench testing, with mounting points, starter/harness configuration, and core spare parts verified per order BOM / PI.",
-      "summary_zh": "支持整机总成（CX-BJ-CT100-ENG）与配套全系售后配件双供应批量出口（50 台起支持跨平台混柜）。原厂参考参数（OEM Reference Benchmark）：99.27 cc 经典四冲程风冷 SOHC（53.0×45.0 mm，6.03 kW / 8.2 PS @ 7,500 rpm，8.05 N·m @ 4,500 rpm，9.5:1，国际 4 挡，1.0 L 机油，428-14T 链轮；102 cc 长行程 47.0×58.8 mm 可按单核对）。驰翔交付规格（Chixiang Delivery Spec）：出厂 100% 冷热台架全检，安装孔位、线束及随附配件清单按订单 BOM / PI 逐项确认。",
+      "summary_en": "Dual-supply complete engine assemblies (CX-BJ-CT100-ENG) plus full-line aftermarket spare parts for wholesale container export (MOQ 50 units mixed loading). OEM Reference Benchmark: 99.27 cc classic SOHC 4-stroke air-cooled spec (53.0 × 45.0 mm, 6.03 kW / 8.2 PS @ 7,500 rpm, 8.05 N·m @ 4,500 rpm, 9.5:1, 4-speed constant mesh, 1.0 L oil capacity, 428-14T factory standard sprocket / 428-15T optional per order). Chixiang Delivery Spec: complete engines undergo 100% hot/cold bench testing, with mounting points, 428-14T standard or 428-15T optional output sprocket (CX-CT100-078 also supplied as standalone 15T spare), starter/harness configuration, and core spare parts verified per order BOM / PI.",
+      "summary_zh": "支持整机总成（CX-BJ-CT100-ENG）与配套全系售后配件双供应批量出口（50 台起支持跨平台混柜）。原厂参考参数（OEM Reference Benchmark）：99.27 cc 经典四冲程风冷 SOHC（53.0×45.0 mm，6.03 kW / 8.2 PS @ 7,500 rpm，8.05 N·m @ 4,500 rpm，9.5:1，国际 4 挡，1.0 L 机油，428-14T 出厂标配 / 可按单选配 428-15T 链轮；102 cc 长行程 47.0×58.8 mm 可按单核对）。驰翔交付规格（Chixiang Delivery Spec）：出厂 100% 冷热台架全检，安装孔位、428-14T 标配或 428-15T 选配输出链轮（15T 亦可按 CX-CT100-078 独立售后备件供货）、线束及随附配件清单按订单 BOM / PI 逐项确认。",
       "core_parts": [
         {
           "part_name_en": "Complete Replacement Engine Assembly (Kick Start, 4-Speed)",
@@ -124,7 +124,7 @@
           "category": "complete-engines",
           "chixiang_pn": "CX-BJ-CT100-ENG",
           "oem_ref": "DU10 Platform",
-          "material_spec": "99.27 cc OHC · 1.0 L oil · 428-14T sprocket · Export ready",
+          "material_spec": "99.27 cc OEM ref. SOHC · 1.0 L oil · 428-14T std (428-15T opt.) · Export ready",
           "notes_en": "Matched to CT100 / Boxer BM100 mounting points & wiring harness.",
           "notes_zh": "对标原厂悬挂安装孔位、外置上油管及线束插头。"
         },
@@ -599,12 +599,12 @@
         "displacement": {
           "label_en": "OEM Reference Displacement",
           "label_zh": "对标原厂排量",
-          "value": "99.27 cc (102 cc / 47.0 × 58.8 mm generation available per order)"
+          "value": "99.27 cc OEM platform reference (102 cc / 47.0 × 58.8 mm generation available per order)"
         },
         "bore_stroke": {
           "label_en": "Bore × Stroke",
           "label_zh": "缸径 × 行程",
-          "value": "53.0 × 45.0 mm (classic 99.27 cc OEM spec)"
+          "value": "53.0 × 45.0 mm (OEM platform reference spec)"
         },
         "compression_ratio": {
           "label_en": "Compression Ratio",
@@ -614,12 +614,12 @@
         "max_power": {
           "label_en": "Max Net Power (OEM Spec)",
           "label_zh": "最大净功率（原厂标准）",
-          "value": "6.03 kW (8.2 PS) @ 7,500 rpm"
+          "value": "6.03 kW (8.2 PS) @ 7,500 rpm (OEM reference benchmark)"
         },
         "max_torque": {
           "label_en": "Max Net Torque (OEM Spec)",
           "label_zh": "最大净扭矩（原厂标准）",
-          "value": "8.05 N·m @ 4,500 rpm"
+          "value": "8.05 N·m @ 4,500 rpm (OEM reference benchmark)"
         },
         "transmission": {
           "label_en": "Transmission",
@@ -639,7 +639,7 @@
         "output_interface": {
           "label_en": "Output Sprocket & Harness",
           "label_zh": "输出链轮与线束",
-          "value": "428-14T drive sprocket · Standard multi-pin plug & breather hoses"
+          "value": "428-14T factory standard drive sprocket (428-15T optional per order / standalone spare CX-CT100-078) · Standard multi-pin plug & breather hoses"
         },
         "packaging": {
           "label_en": "Container & Packaging",
@@ -654,8 +654,8 @@
       },
       "included_accessories": [
         {
-          "name_en": "428-14T output drive sprocket",
-          "name_zh": "428-14T 主动输出链轮"
+          "name_en": "428-14T factory standard output drive sprocket (428-15T optional at PI order)",
+          "name_zh": "428-14T 出厂标配主动输出链轮（下单可按 PI 选配 428-15T）"
         },
         {
           "name_en": "Pre-wired stator harness plug & crankcase breather hoses",

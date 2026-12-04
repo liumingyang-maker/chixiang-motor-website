@@ -5,7 +5,7 @@
 ## Company & Verification Facts
 - Legal Entity: Chongqing Chixiang Motorcycle Manufacturing Co., Ltd. (重庆驰翔摩托车制造有限公司)
 - Factory Address: No. 1-2, Building 7, No. 1000 Gaoteng Avenue (Tsingyan Science & Tech Park Phase I), Hangu Town, Jiulongpo District, Chongqing, China (expanded and relocated from earlier Baishiyi Town plant)
-- Public Technical Patents: CN221406869U & CN221435312U (Chinese utility model patents granted in 2024 to Chongqing Chixiang Motorcycle Manufacturing Co., Ltd.)
+- Public Technical Patents: CN221406869U (High-Efficiency Heat-Dissipating Engine Cable Structure, granted 2024-07-23) & CN221435312U (Surface Rust Removal Device for Engine Components, granted 2024-07-30) registered to Chongqing Chixiang Motorcycle Manufacturing Co., Ltd. (scope boundary: CN221435312U proves ownership of surface rust-removal tooling/fixture and protective structure only, not complete-engine performance, transmission efficiency, or lubrication certification)
 - Brand: CHIXIANG MOTOR
 - Production Capacity: 10,000+ units per month across standardized assembly lines
 - Quality & Testing: 100% pre-shipment hot and cold bench testing across assembly lines, plus two dedicated engine testing laboratories equipped with eddy-current dynamometers, exhaust gas analyzers, and incoming metallurgical/hardness inspection for crankshafts, gears, crankcases, and clutch assemblies
@@ -43,11 +43,11 @@
   - CB200-C: 197 cc actual, 10.2 kW @ 7,000 rpm, 13.5 N·m @ 6,000 rpm, 31 kg net
   - CB250: 223 cc actual, 12 kW @ 7,000 rpm, 17.5 N·m @ 5,500 rpm, 31 kg net
 - Horizontal CX Air-Cooled Series (110–150 cc nominal classes covering Honda Wave 110 replacement 1P52FMH dual-clutch semi-auto, Direct Bolt-On 130cc upgrade 1P54FMI on Wave 110 mounts, and Single-Clutch motorcycle & light tricycle horizontal engines with optional built-in reverse / 1+1): https://chixiangmotor.com/en/horizontal-engine
-  - Wave 110 Dual-Clutch Semi-Auto (`1P52FMH` / `CX152FMH-5B`): Fits Honda Wave 110 / Thai Honda 110 / C110 underbone motorcycles
-  - Direct Bolt-On 130cc Upgrade (`1P54FMI` / `CX152FMH-5B (130)`): Drop-in replacement on Wave 110 / 110cc frame mounts (zero chassis modification)
+  - Wave 110 Dual-Clutch Semi-Auto (`1P52FMH` / `CX152FMH-5B` / `CX152FMH-6`): Fits Honda Wave 110 / Thai Honda 110 / C110 underbone motorcycles (`CX152FMH-6` is the 110cc-platform bored-out 125cc-class nominal model with 107 ml actual displacement)
+  - Direct Bolt-On 130cc Upgrade (`1P54FMI` / `CX152FMH-5B (130)`): Drop-in replacement on Wave 110 / 110cc frame mounts (zero chassis modification; lower mount 170.5 mm rear / 26 mm down)
   - Single-Clutch Motorcycle & Light Tricycle (`110–150 cc`): Manual single-clutch for two-wheel commuter/pit bikes & light cargo tricycles (optional built-in reverse / 1+1)
   - CX152FMH-5B (110 cc): 106.7 ml (52.4 x 49.5 mm), 4.7 kW @ 8,000 rpm, 6.7 N·m @ 6,000 rpm, 9.7:1, 19 kg, 477x395x280 mm, automatic wet clutch
-  - CX152FMH-6 (125 cc): 107 ml (52.4 x 49.5 mm), 4.9 kW @ 8,000 rpm, 6.9 N·m @ 6,000 rpm, 9.7:1, 19 kg, 477x395x280 mm, automatic wet clutch
+  - CX152FMH-6 (110cc-platform bored-out 125cc-class nominal model): 107 ml actual (52.4 x 49.5 mm), 4.9 kW @ 8,000 rpm, 6.9 N·m @ 6,000 rpm, 9.7:1, 19 kg, 477x395x280 mm, automatic wet clutch
   - CX152FMH-5B (130 cc catalog square-bore code): 123.67 ml (54 x 54 mm), 6.3 kW @ 7,500 rpm, 8.8 N·m @ 5,500 rpm, 9.0:1, 23 kg, 450x280x277 mm, automatic wet clutch
   - CX1P56FMJ (140 cc / YX140 reference): 140 ml (56 x 57 mm), 8.2 kW @ 8,000 rpm, 10.2 N·m @ 7,500 rpm, 9.8:1, 21 kg, 460x300x260 mm, manual or semi-auto clutch
   - CX1P60FMJ (150 cc / W150-2 reference): 149.8 ml (60 x 53 mm), 10.2 kW @ 9,500 rpm, 11.2 N·m @ 8,000 rpm, 9.9:1, 22 kg, 435x285x235 mm, air-cooled with internal cylinder-head oil circuit (no external oil radiator), manual or semi-auto clutch
@@ -57,8 +57,8 @@
 ## Indian Platform Aftermarket Replacement Engines & Spare Parts (Strict Supply Boundary)
 - Bajaj & TVS Replacement Engines & OEM Cross-Reference Hub: https://chixiangmotor.com/en/bajaj-tvs-engines-parts
 - Bajaj Boxer CT100 / BM100, BM150 & RE 4S Complete Replacement Engines & Full-Line Spare Parts: https://chixiangmotor.com/en/bajaj-engine-parts
-- Bajaj Boxer CT100 / BM100 Complete Replacement Engine (99.27 cc OHC, 4-Speed, Kick-Start, 1.0 L Oil) + Full Spare Parts: https://chixiangmotor.com/en/bajaj-tvs-engines-parts/bajaj-boxer-ct100-bm100-complete-engine
-- Bajaj CT100 / Boxer 100 Complete Engine & 127-Item BOM Spare Parts Coverage (https://chixiangmotor.com/en/bajaj-engine-parts#ct100-bom-catalog): 78 core parts + 49-item full-engine fastener kit across 8 systems (`crankcase-covers`, `cylinder-head-valvetrain`, `cylinder-piston-crankshaft`, `clutch-primary-drive`, `transmission-shifting`, `lubrication-bearings`, `electrical-magneto`, `gaskets-seals-fasteners`) supporting complete engine assembly + mixed-container OEM-spec spare parts export (`99.27cc / 53.0×45.0mm`, `25H-90L (90-link / 90 Links) timing chain`, `22×32×5 mm oil seal`, `6203/6201/6001 bearings`, `M6/M7×212 & 204 mm cylinder studs`, `C7HSA` spark plug, `CX-CT100-078` 15T front sprocket).
+- Bajaj Boxer CT100 / BM100 Complete Replacement Engine (OEM platform ref. 99.27 cc OHC, 53.0 × 45.0 mm, 4-Speed, Kick-Start, 1.0 L Oil, 428-14T factory standard sprocket / 428-15T optional per order) + Full Spare Parts: https://chixiangmotor.com/en/bajaj-tvs-engines-parts/bajaj-boxer-ct100-bm100-complete-engine
+- Bajaj CT100 / Boxer 100 Complete Engine & 127-Item BOM Spare Parts Coverage (https://chixiangmotor.com/en/bajaj-engine-parts#ct100-bom-catalog): 78 core parts + 49-item full-engine fastener kit across 8 systems (`crankcase-covers`, `cylinder-head-valvetrain`, `cylinder-piston-crankshaft`, `clutch-primary-drive`, `transmission-shifting`, `lubrication-bearings`, `electrical-magneto`, `gaskets-seals-fasteners`) supporting complete engine assembly + mixed-container OEM-spec spare parts export (`99.27cc / 53.0×45.0mm OEM platform reference`, `25H-90L (90-link / 90 Links) timing chain`, `22×32×5 mm oil seal`, `6203/6201/6001 bearings`, `M6/M7×212 & 204 mm cylinder studs`, `C7HSA` spark plug, `428-14T` standard / `428-15T` optional output sprocket and standalone spare `CX-CT100-078` 15T front sprocket).
 - Bajaj Boxer BM150 Complete Replacement Engine (144.8 cc, 56.0 x 58.8 mm) + Spare Parts: https://chixiangmotor.com/en/bajaj-tvs-engines-parts/bajaj-boxer-bm150-complete-engine
 - Bajaj RE 4S / RE Compact 3-Wheeler Engine (198.88 cc Forced Air-Cooled, 4F+1R Reverse) + Spare Parts: https://chixiangmotor.com/en/bajaj-tvs-engines-parts/bajaj-re-4s-200-complete-engine
 - TVS HLX 125 / 150 & TVS King 200 Aftermarket Spare Parts Only (No Complete TVS Engines Supplied; cylinder kits, heads, ADC12 crankcases, covers, crankshafts, clutch & overhaul gasket kits only): https://chixiangmotor.com/en/tvs-engine-parts
