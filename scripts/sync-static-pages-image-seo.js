@@ -79,7 +79,7 @@ function transformHtml(file, rawHtml) {
   }
 
   // 1b. Clean up any malformed inline-style residue left after prior background-image stripping
-  html = html.replace(/(class=["'][^"']*\b(?:product-img|card-img)\b[^"']*["'])(?:\.\.\/|\/)?images\/[^>"]+">/gi, '$1>');
+  html = html.replace(/(class=["'][^"']*\b(?:product-img|card-img|about-hero-img)\b[^"']*["'])(?:\.\.\/|\/)?images\/[^>"]+">/gi, '$1>');
 
   // 2. Convert background-image product-img / card-img / about-hero-img elements into native <img>
   const relPrefixForAttr = (bgUrl) => {

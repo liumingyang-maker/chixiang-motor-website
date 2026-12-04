@@ -5,6 +5,7 @@
   const cards = [...root.querySelectorAll('[data-part-card]')];
   const modelBtns = [...root.querySelectorAll('[data-model-filter]')];
   const sysBtns = [...root.querySelectorAll('[data-sys-filter]')];
+  const bundleBtns = [...document.querySelectorAll('[data-bundle-skus]')];
   const searchInput = root.querySelector('[data-parts-search]');
   const countEl = root.querySelector('[data-parts-count]');
   const basket = document.querySelector('[data-parts-basket]');
@@ -16,6 +17,8 @@
 
   const contactBase = root.dataset.contactHref || '/en/contact';
   const waBase = root.dataset.waBase || 'https://wa.me/8619008225410?text=';
+  const waPrefix = root.dataset.waPrefix || 'CHIXIANG MOTOR B2B Quote ';
+  const waSuffix = root.dataset.waSuffix || '';
   const countTpl = root.dataset.countTpl || 'Showing {visible} / {total} SKUs';
   const catalogTag = root.dataset.catalogTag || 'engine-parts';
 
@@ -23,6 +26,11 @@
   let activeSys = 'all';
   let query = '';
   const selected = new Map();
+  const checkboxById = new Map();
+
+  root.querySelectorAll('[data-part-pick]').forEach((cb) => {
+    checkboxById.set(cb.dataset.partPick, cb);
+  });
 
   function applyFilter() {
     const q = query.trim().toLowerCase();
@@ -59,7 +67,7 @@
       formBtn.href = `${contactBase}${sep}interest=${encodeURIComponent(catalogTag)}&models=${encodeURIComponent(summary.slice(0, 900))}`;
     }
     if (waBtn) {
-      const msg = `CHIXIANG MOTOR B2B Parts RFQ (${catalogTag}): ${summary.slice(0, 700)}`;
+      const msg = `${waPrefix}(${catalogTag}): ${summary.slice(0, 700)}${waSuffix}`;
       waBtn.href = `${waBase}${encodeURIComponent(msg)}`;
     }
   }
@@ -95,9 +103,8 @@
     });
   }
 
-  root.querySelectorAll('[data-part-pick]').forEach((cb) => {
+  checkboxById.forEach((cb, id) => {
     cb.addEventListener('change', () => {
-      const id = cb.dataset.partPick;
       const label = cb.dataset.partLabel || id;
       if (cb.checked) selected.set(id, { id, label });
       else selected.delete(id);
@@ -107,10 +114,25 @@
     });
   });
 
+  bundleBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const skus = (btn.dataset.bundleSkus || '').split(',').map((s) => s.trim()).filter(Boolean);
+      for (const id of skus) {
+        const cb = checkboxById.get(id);
+        if (!cb) continue;
+        cb.checked = true;
+        selected.set(id, { id, label: cb.dataset.partLabel || id });
+        const card = cb.closest('[data-part-card]');
+        if (card) card.classList.add('is-picked');
+      }
+      updateBasket();
+    });
+  });
+
   if (basketClear) {
     basketClear.addEventListener('click', () => {
       selected.clear();
-      root.querySelectorAll('[data-part-pick]').forEach((cb) => {
+      checkboxById.forEach((cb) => {
         cb.checked = false;
         const card = cb.closest('[data-part-card]');
         if (card) card.classList.remove('is-picked');

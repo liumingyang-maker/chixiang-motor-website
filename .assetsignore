@@ -37,6 +37,8 @@ package.json
 package-lock.json
 docs/
 docs/**
+data/
+data/**
 research/
 research/**
 scripts/

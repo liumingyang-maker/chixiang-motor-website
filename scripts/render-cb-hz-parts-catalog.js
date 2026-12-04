@@ -22,7 +22,6 @@ const {
   escapeAttr,
   rolePath,
   hreflangTagsHtml,
-  waHref,
   renderMobileNav,
   renderNavbar,
   renderFooter
@@ -36,109 +35,152 @@ const cbData = JSON.parse(fs.readFileSync(path.join(root, 'data', 'cb-enduro-par
 const hzData = JSON.parse(fs.readFileSync(path.join(root, 'data', 'horizontal-parts-catalog.json'), 'utf8'));
 const locData = JSON.parse(fs.readFileSync(path.join(root, 'data', 'i18n', 'cb-hz-parts-locales.json'), 'utf8'));
 
-function localizedPartAlt(part, lang) {
-  const sysLabel = (locData.systems[part.system_group] && locData.systems[part.system_group][lang]) || part.system_group;
-  const models = (part.engine_models || []).slice(0, 3).join(' / ');
-  if (lang === 'ru') {
-    return `${part.russian_name || part.english_name}${models ? ` (${models})` : ''} — ${sysLabel} — CHIXIANG MOTOR`;
-  }
-  if (lang === 'zh-cn') {
-    return `${part.chinese_name || part.english_name}${models ? ` (${models})` : ''} — ${sysLabel} — 重庆驰翔 CHIXIANG MOTOR`;
-  }
-  if (lang === 'en') {
-    return `${part.english_name}${models ? ` (${models})` : ''} — ${sysLabel} — CHIXIANG MOTOR`;
-  }
-  const prefixes = {
-    fr: 'Pièce moteur',
-    es: 'Repuesto motor',
-    pt: 'Peça motor',
-    ar: 'قطعة غيار محرك'
-  };
-  return `${prefixes[lang] || 'Part'} ${part.part_id} (${models || sysLabel}) — ${sysLabel} — CHIXIANG MOTOR`;
-}
+const WHOLESALE_ALT_TERM = {
+  en: 'wholesale spare part',
+  fr: 'pièce détachée en gros',
+  es: 'repuesto al por mayor',
+  pt: 'peça no atacado',
+  ru: 'запчасти оптом',
+  ar: 'قطعة غيار بالجملة',
+  'zh-cn': '发动机配件批发'
+};
 
 function localizedPartTitle(part, lang) {
-  if (lang === 'ru' && part.russian_name) return part.russian_name;
-  if (lang === 'zh-cn' && part.chinese_name) return `${part.chinese_name} / ${part.english_name}`;
-  return part.english_name;
+  if (lang === 'zh-cn') {
+    const enTitle = (part.names && part.names.en) || part.english_name;
+    return part.chinese_name ? `${part.chinese_name} / ${enTitle}` : enTitle;
+  }
+  return (part.names && part.names[lang]) || (lang === 'ru' && part.russian_name ? part.russian_name : part.english_name);
+}
+
+function localizedPartAlt(part, lang) {
+  const models = (part.engine_models || []).slice(0, 3).join(' / ');
+  const wholesale = WHOLESALE_ALT_TERM[lang] || WHOLESALE_ALT_TERM.en;
+  const baseName = lang === 'zh-cn'
+    ? (part.chinese_name || (part.names && part.names.en) || part.english_name)
+    : ((part.names && part.names[lang]) || part.english_name);
+  return `${baseName}${models ? ` (${models})` : ''} — ${wholesale} — CHIXIANG MOTOR`;
+}
+
+function localizedMatrixName(row, lang) {
+  if (lang === 'zh-cn') {
+    return (row.names && row.names.en) || row.english_name;
+  }
+  return (row.names && row.names[lang]) || (lang === 'ru' && row.russian_name ? row.russian_name : row.english_name);
 }
 
 function buildSchema(kind, lang, canonical, copy, catalog, ogImage) {
   const isZh = lang === 'zh-cn';
+  const schemaLang = isZh ? 'zh-CN' : lang;
   const homeUrl = isZh ? `${ORIGIN}/zh-cn/` : `${ORIGIN}${rolePath('home', lang)}`;
   const partsHubUrl = isZh ? `${ORIGIN}/zh-cn/engine-parts` : `${ORIGIN}${rolePath('parts', lang)}`;
-  const topProducts = catalog.parts.slice(0, 30).map((p, idx) => ({
-    '@type': 'ListItem',
-    position: idx + 1,
-    item: {
-      '@type': 'Product',
-      sku: p.part_id,
-      name: `${p.part_id} — ${p.english_name}`,
-      category: p.system_group,
-      brand: { '@type': 'Brand', name: 'CHIXIANG MOTOR' },
-      manufacturer: { '@id': ORG_ID },
-      ...(p.has_photo && p.image ? { image: `${ORIGIN}/${p.image}` } : {}),
-      additionalProperty: [
-        { '@type': 'PropertyValue', name: 'Compatible Engine Models', value: (p.engine_models || []).join(', ') || 'General' },
-        { '@type': 'PropertyValue', name: 'Supply Scope', value: p.supply_scope },
-        ...(p.measured_specs && p.measured_specs.length
-          ? [{ '@type': 'PropertyValue', name: 'Measured Specs', value: p.measured_specs.join(' · ') }]
-          : [])
-      ]
-    }
-  }));
 
-  return {
-    '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'Organization',
-        '@id': ORG_ID,
-        name: 'CHIXIANG MOTOR',
-        legalName: 'Chongqing Chixiang Motorcycle Manufacturing Co., Ltd.',
-        url: `${ORIGIN}/`,
-        logo: `${ORIGIN}/images/logo.webp`,
-        sameAs: officialSameAs
-      },
-      {
-        '@type': 'WebSite',
-        '@id': WEBSITE_ID,
-        url: `${ORIGIN}/`,
-        name: 'CHIXIANG MOTOR',
-        publisher: { '@id': ORG_ID }
-      },
-      {
-        '@type': 'CollectionPage',
-        '@id': `${canonical}#webpage`,
-        url: canonical,
-        name: copy.h1,
-        description: copy.description,
-        primaryImageOfPage: ogImage,
-        isPartOf: { '@id': WEBSITE_ID },
-        about: { '@id': ORG_ID }
-      },
-      {
-        '@type': 'BreadcrumbList',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: isZh ? '首页' : (LOCALE_CHROME[lang]?.nav.home || 'Home'), item: homeUrl },
-          { '@type': 'ListItem', position: 2, name: isZh ? '发动机配件' : (LOCALE_CHROME[lang]?.nav.parts || 'Engine Parts'), item: partsHubUrl },
-          { '@type': 'ListItem', position: 3, name: copy.h1, item: canonical }
+  const productItems = catalog.parts.map((p, idx) => {
+    const locTitle = localizedPartTitle(p, lang);
+    const scopeText = p.supply_scope === 'engines-and-parts'
+      ? 'Complete engine + wholesale spare part'
+      : 'Wholesale aftermarket spare part';
+    return {
+      '@type': 'ListItem',
+      position: idx + 1,
+      item: {
+        '@type': 'Product',
+        sku: p.part_id,
+        name: `${p.part_id} — ${locTitle}`,
+        url: `${canonical}#${p.part_id.toLowerCase()}`,
+        category: p.system_group,
+        brand: { '@type': 'Brand', name: 'CHIXIANG MOTOR' },
+        manufacturer: { '@id': ORG_ID },
+        ...(p.has_photo && p.image ? { image: `${ORIGIN}/${p.image}` } : {}),
+        additionalProperty: [
+          { '@type': 'PropertyValue', name: 'Compatible Engine Models', value: (p.engine_models || []).join(', ') || 'General' },
+          { '@type': 'PropertyValue', name: 'Supply Scope', value: scopeText },
+          ...(p.measured_specs && p.measured_specs.length
+            ? [{ '@type': 'PropertyValue', name: 'Measured Specs', value: p.measured_specs.join(' · ') }]
+            : [])
         ]
-      },
-      {
-        '@type': 'ItemList',
-        name: copy.h1,
-        numberOfItems: catalog.parts.length,
-        itemListElement: topProducts
       }
-    ]
-  };
+    };
+  });
+
+  const graph = [
+    {
+      '@type': 'Organization',
+      '@id': ORG_ID,
+      name: 'CHIXIANG MOTOR',
+      legalName: 'Chongqing Chixiang Motorcycle Manufacturing Co., Ltd.',
+      url: `${ORIGIN}/`,
+      logo: `${ORIGIN}/images/logo.webp`,
+      sameAs: officialSameAs
+    },
+    {
+      '@type': 'WebSite',
+      '@id': WEBSITE_ID,
+      url: `${ORIGIN}/`,
+      name: 'CHIXIANG MOTOR',
+      publisher: { '@id': ORG_ID }
+    },
+    {
+      '@type': 'CollectionPage',
+      '@id': `${canonical}#webpage`,
+      url: canonical,
+      name: copy.h1,
+      description: copy.description,
+      inLanguage: schemaLang,
+      primaryImageOfPage: ogImage,
+      isPartOf: { '@id': WEBSITE_ID },
+      about: { '@id': ORG_ID }
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: isZh ? '首页' : (LOCALE_CHROME[lang]?.nav.home || 'Home'), item: homeUrl },
+        { '@type': 'ListItem', position: 2, name: isZh ? '发动机配件' : (LOCALE_CHROME[lang]?.nav.parts || 'Engine Parts'), item: partsHubUrl },
+        { '@type': 'ListItem', position: 3, name: copy.h1, item: canonical }
+      ]
+    },
+    {
+      '@type': 'ItemList',
+      name: copy.h1,
+      inLanguage: schemaLang,
+      numberOfItems: productItems.length,
+      itemListElement: productItems
+    }
+  ];
+
+  if (Array.isArray(copy.faqs) && copy.faqs.length) {
+    graph.push({
+      '@type': 'FAQPage',
+      '@id': `${canonical}#faq`,
+      inLanguage: schemaLang,
+      mainEntity: copy.faqs.map(([q, a]) => ({
+        '@type': 'Question',
+        name: q,
+        acceptedAnswer: { '@type': 'Answer', text: a }
+      }))
+    });
+  }
+
+  return { '@context': 'https://schema.org', '@graph': graph };
 }
 
 function renderCatalogCss() {
   return `<style>
     .pm-boundary{background:#fef2f2;border:1px solid #fecaca;border-left:4px solid #dc2626;border-radius:10px;padding:1.1rem 1.35rem;margin-top:1.25rem;color:#7f1d1d;line-height:1.7}
     .pm-boundary strong{display:block;font-size:1rem;margin-bottom:.25rem;color:#991b1b}
+    .pm-consolidation{background:#f8fafc;border:1px solid var(--border-color);border-left:4px solid var(--accent-color);border-radius:12px;padding:1.25rem 1.35rem;margin-bottom:1.25rem}
+    .pm-consolidation h2{font-size:1.15rem;margin:0 0 .75rem;color:var(--text-primary)}
+    .pm-consolidation-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.85rem}
+    .pm-consolidation-item{background:#fff;border:1px solid var(--border-color);border-radius:8px;padding:.75rem .9rem}
+    .pm-consolidation-item strong{display:block;font-size:.9rem;color:var(--text-primary);margin-bottom:.25rem}
+    .pm-consolidation-item p{margin:0;font-size:.84rem;color:var(--text-secondary);line-height:1.5}
+    .pm-bundles{margin-bottom:1.25rem;padding:1rem 1.15rem;background:#fff;border:1px solid var(--border-color);border-radius:12px}
+    .pm-bundles h2{font-size:1.05rem;margin:0 0 .75rem;color:var(--text-primary)}
+    .pm-bundle-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:.85rem}
+    .pm-bundle-card{background:var(--bg-secondary);border:1px solid var(--border-color);border-radius:10px;padding:.85rem .95rem;display:flex;flex-direction:column;gap:.45rem}
+    .pm-bundle-card strong{font-size:.92rem;color:var(--text-primary);line-height:1.35}
+    .pm-bundle-card p{margin:0;font-size:.82rem;color:var(--text-secondary);line-height:1.45;flex:1}
+    .pm-multi-badge{display:inline-block;margin-left:.4rem;font-size:.7rem;font-weight:700;padding:.1rem .4rem;border-radius:4px;background:#dbeafe;color:#1e40af;vertical-align:middle}
     .pm-controls{display:flex;flex-direction:column;gap:.85rem;margin-bottom:1.5rem;padding:1.15rem;background:var(--bg-secondary);border:1px solid var(--border-color);border-radius:12px}
     .pm-search-row{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}
     .pm-search{flex:1;min-width:240px;padding:.65rem .95rem;border:1px solid var(--border-color);border-radius:8px;font-size:.95rem;background:#fff}
@@ -159,7 +201,7 @@ function renderCatalogCss() {
     .pm-model{font-size:.74rem;font-weight:600;background:#dbeafe;color:#1e40af;padding:.15rem .45rem;border-radius:4px}
     .pm-scope{font-size:.72rem;font-weight:700;padding:.15rem .45rem;border-radius:4px}
     .pm-scope--both{background:#dcfce7;color:#166534}
-    .pm-scope--parts{background:#fef3c7;color:#92400e}
+    .pm-scope--parts{background:#e0f2fe;color:#0369a1}
     .pm-spec{font-size:.74rem;background:#ecfdf5;color:#065f46;padding:.15rem .45rem;border-radius:4px}
     .pm-title{font-size:.96rem;font-weight:700;color:var(--text-primary);margin:.15rem 0 0;line-height:1.4}
     .pm-sub{font-size:.82rem;color:var(--text-secondary);margin:0;line-height:1.45}
@@ -212,7 +254,9 @@ function renderPage(kind, lang) {
   const evHref = isZh ? '/zh-cn/evidence' : rolePath('evidence', lang);
   const partsHubHref = isZh ? '/zh-cn/engine-parts' : rolePath('parts', lang);
   const homeHref = isZh ? '/zh-cn/' : rolePath('home', lang);
-  const waUrl = isZh ? 'https://wa.me/8619008225410' : waHref(lang, isCb ? 'CB / PR / CBS300 / NC450 Parts' : '1P60FMJ WD150 / Wave 110 Parts');
+  const waTag = isCb ? 'CB / PR / CBS300 / NC450' : '1P60FMJ / 1P52FMH / 1P39FMB';
+  const waUrl = `https://wa.me/8619008225410?text=${encodeURIComponent(`${ui.waPrefix}(${waTag})${ui.waSuffix}`)}`;
+  const searchPlaceholder = isCb ? ui.cbSearchPlaceholder : ui.hzSearchPlaceholder;
 
   // Collect distinct model filter chips & system filter tabs
   const modelCounts = new Map();
@@ -226,25 +270,37 @@ function renderPage(kind, lang) {
   const topModels = [...modelCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 18);
   const sysList = [...sysCounts.entries()].sort((a, b) => b[1] - a[1]);
 
-  // Sort cards: pictured first, then order_frequency desc
+  // Deterministic order: pictured first, complete-engine-platform items first, then SKU ascending
   const orderedParts = [...catalog.parts].sort((a, b) => {
     if (a.has_photo !== b.has_photo) return a.has_photo ? -1 : 1;
-    return (b.order_frequency || 0) - (a.order_frequency || 0);
+    if (a.supply_scope !== b.supply_scope) return a.supply_scope === 'engines-and-parts' ? -1 : 1;
+    return a.part_id.localeCompare(b.part_id);
   });
 
   const cardsHtml = orderedParts.map((p) => {
     const title = localizedPartTitle(p, lang);
     const sysLabel = (locData.systems[p.system_group] && locData.systems[p.system_group][lang]) || p.system_group;
     const alt = localizedPartAlt(p, lang);
-    const searchStr = [p.part_id, p.english_name, p.russian_name, p.chinese_name, ...(p.engine_models || []), ...(p.measured_specs || []), sysLabel].filter(Boolean).join(' ').toLowerCase();
+    // Keep card attributes strictly clean of foreign-language leaks per locale
+    const searchTokens = [
+      p.part_id,
+      title,
+      !isZh && lang !== 'en' ? p.english_name : '',
+      ...(isZh && p.chinese_name ? [p.chinese_name] : []),
+      ...(p.engine_models || []),
+      ...(p.measured_specs || []),
+      sysLabel
+    ].filter(Boolean);
+    const searchStr = searchTokens.join(' ').toLowerCase();
+
     const mediaHtml = p.has_photo && p.image
       ? `<div class="pm-media"><img src="/${escapeAttr(p.image)}" alt="${escapeAttr(alt)}" width="800" height="800" loading="lazy" decoding="async"></div>`
       : `<div class="pm-spec-card"><small>${escapeHtml(ui.specFallback)}</small><strong>${escapeHtml(p.part_id)}</strong><span>${escapeHtml(sysLabel)}</span><small style="text-transform:none;font-weight:400;">${escapeHtml(ui.specPending)}</small></div>`;
     const scopeCls = p.supply_scope === 'engines-and-parts' ? 'pm-scope--both' : 'pm-scope--parts';
     const scopeTxt = p.supply_scope === 'engines-and-parts' ? ui.completeBadge : ui.partsOnlyBadge;
-    const subLine = lang === 'ru'
-      ? (p.english_name && p.english_name !== title ? `<p class="pm-sub">${escapeHtml(p.english_name)}</p>` : '')
-      : (p.russian_name ? `<p class="pm-sub">${escapeHtml(p.russian_name)}</p>` : '');
+    // Render .pm-sub ONLY on archived zh-cn page; never output russian_name or foreign subtitle on en/fr/es/pt/ru/ar
+    const subLine = isZh && p.english_name ? `<p class="pm-sub">${escapeHtml(p.english_name)}</p>` : '';
+
     return `        <article class="pm-card" id="${escapeAttr(p.part_id.toLowerCase())}" data-part-card data-models="${escapeAttr((p.engine_models || []).join('|'))}" data-sys="${escapeAttr(p.system_group)}" data-search="${escapeAttr(searchStr)}">
           ${mediaHtml}
           <div class="pm-body" style="text-align:${align};">
@@ -256,7 +312,7 @@ function renderPage(kind, lang) {
             <h3 class="pm-title">${escapeHtml(title)}</h3>
             ${subLine}
             ${(p.measured_specs && p.measured_specs.length) ? `<div class="pm-badges">${p.measured_specs.slice(0, 4).map((s) => `<span class="pm-spec">${escapeHtml(s)}</span>`).join('')}</div>` : ''}
-            <label class="pm-pick"><input type="checkbox" data-part-pick="${escapeAttr(p.part_id)}" data-part-label="${escapeAttr(p.english_name)}"> ${escapeHtml(ui.pickLabel)}</label>
+            <label class="pm-pick"><input type="checkbox" data-part-pick="${escapeAttr(p.part_id)}" data-part-label="${escapeAttr(title)}"> ${escapeHtml(ui.pickLabel)}</label>
           </div>
         </article>`;
   }).join('\n');
@@ -266,10 +322,11 @@ function renderPage(kind, lang) {
     const disRows = copy.disambigRows.map((row) =>
       `<tr><th scope="row">${escapeHtml(row[0])}</th><td>${escapeHtml(row[1])}</td><td>${escapeHtml(row[2])}</td><td><strong>${escapeHtml(row[3])}</strong></td></tr>`
     ).join('\n            ');
-    const crossTop = (cbData.cross_platform_matrix || []).slice(0, 20);
-    const crossRows = crossTop.map((c) =>
-      `<tr><th scope="row"><code>${escapeHtml(c.part_id)}</code></th><td>${escapeHtml(lang === 'ru' && c.russian_name ? c.russian_name : c.english_name)}</td><td>${escapeHtml((c.compatible_models || []).join(' · '))}</td><td>${escapeHtml((c.measured_specs || []).join(', ') || '—')}</td></tr>`
-    ).join('\n            ');
+    const crossTop = (cbData.cross_platform_matrix || []).slice(0, 28);
+    const crossRows = crossTop.map((c) => {
+      const mBadge = c.is_multi_stamp ? `<span class="pm-multi-badge">${escapeHtml(ui.multiStampBadge)}</span>` : '';
+      return `<tr><th scope="row"><code>${escapeHtml(c.part_id)}</code></th><td>${escapeHtml(localizedMatrixName(c, lang))}${mBadge}</td><td>${escapeHtml((c.compatible_models || []).join(' · '))}</td><td>${escapeHtml((c.measured_specs || []).join(', ') || '—')}</td></tr>`;
+    }).join('\n            ');
     geoSectionHtml = `    <section class="section" id="platform-disambiguation" style="background:var(--bg-secondary);">
       <div class="container">
         <h2 class="section-title">${escapeHtml(copy.disambigTitle)}</h2>
@@ -307,6 +364,29 @@ function renderPage(kind, lang) {
       </div>
     </section>`;
   }
+
+  const consolidationHtml = copy.consolidation ? `        <div class="pm-consolidation" style="text-align:${align};">
+          <h2>${escapeHtml(copy.consolidation.title)}</h2>
+          <div class="pm-consolidation-grid">
+            ${copy.consolidation.items.map(([k, v]) => `<div class="pm-consolidation-item"><strong>${escapeHtml(k)}</strong><p>${escapeHtml(v)}</p></div>`).join('\n            ')}
+          </div>
+        </div>` : '';
+
+  const bundlesHtml = Array.isArray(copy.bundles) && copy.bundles.length ? `        <div class="pm-bundles" style="text-align:${align};">
+          <h2>${escapeHtml(ui.bundlesHeading)}</h2>
+          <div class="pm-bundle-grid">
+            ${copy.bundles.map((b) => `<div class="pm-bundle-card"><strong>${escapeHtml(b.title)}</strong><p>${escapeHtml(b.desc)}</p><button type="button" class="btn btn-outline btn-sm" data-bundle-skus="${escapeAttr(b.skus.join(','))}">${escapeHtml(ui.bundlesBtnLabel)}</button></div>`).join('\n            ')}
+          </div>
+        </div>` : '';
+
+  const faqHtml = Array.isArray(copy.faqs) && copy.faqs.length ? `    <section class="section" id="faq" style="background:var(--bg-secondary);">
+      <div class="container">
+        <h2 class="section-title">${escapeHtml(copy.faqTitle)}</h2>
+        <div class="features-grid" style="margin-top:1.75rem;">
+          ${copy.faqs.map(([q, a]) => `<div class="feature-item" style="text-align:${align};"><h3>${escapeHtml(q)}</h3><p>${escapeHtml(a)}</p></div>`).join('\n          ')}
+        </div>
+      </div>
+    </section>` : '';
 
   const schemaJson = JSON.stringify(buildSchema(kind, lang, canonical, copy, catalog, ogImage), null, 2);
   const hreflangs = isZh ? '' : `\n${hreflangTagsHtml(role)}`;
@@ -357,17 +437,19 @@ ${navHtml}
     </section>
 ${geoSectionHtml}
     <section class="section" id="verified-parts-catalog">
-      <div class="container" data-parts-catalog data-contact-href="${escapeAttr(contactHref)}" data-catalog-tag="${escapeAttr(slug)}" data-count-tpl="${escapeAttr(ui.countTpl)}">
+      <div class="container" data-parts-catalog data-contact-href="${escapeAttr(contactHref)}" data-wa-prefix="${escapeAttr(ui.waPrefix)}" data-wa-suffix="${escapeAttr(ui.waSuffix)}" data-catalog-tag="${escapeAttr(slug)}" data-count-tpl="${escapeAttr(ui.countTpl)}">
+${consolidationHtml}
+${bundlesHtml}
         <div class="pm-controls">
           <div class="pm-search-row">
-            <input type="search" class="pm-search" data-parts-search placeholder="${escapeAttr(ui.searchPlaceholder)}" aria-label="${escapeAttr(ui.searchPlaceholder)}">
+            <input type="search" class="pm-search" data-parts-search placeholder="${escapeAttr(searchPlaceholder)}" aria-label="${escapeAttr(searchPlaceholder)}">
             <span data-parts-count style="font-size:.9rem;font-weight:600;color:var(--text-secondary);"></span>
           </div>
           <div class="pm-chips" role="group" aria-label="${escapeAttr(ui.modelsLabel)}">
             <button type="button" class="pm-chip is-active" data-model-filter="all" aria-pressed="true">${escapeHtml(ui.allModels)} (${catalog.parts.length})</button>
             ${topModels.map(([m, cnt]) => `<button type="button" class="pm-chip" data-model-filter="${escapeAttr(m)}" aria-pressed="false">${escapeHtml(m)} (${cnt})</button>`).join('\n            ')}
           </div>
-          <div class="pm-chips" role="group" aria-label="Systems">
+          <div class="pm-chips" role="group" aria-label="${escapeAttr(ui.systemsLabel)}">
             <button type="button" class="pm-chip is-active" data-sys-filter="all" aria-pressed="true">${escapeHtml(ui.allSys)}</button>
             ${sysList.map(([s, cnt]) => `<button type="button" class="pm-chip" data-sys-filter="${escapeAttr(s)}" aria-pressed="false">${escapeHtml((locData.systems[s] && locData.systems[s][lang]) || s)} (${cnt})</button>`).join('\n            ')}
           </div>
@@ -377,6 +459,7 @@ ${cardsHtml}
         </div>
       </div>
     </section>
+${faqHtml}
   </main>
   <aside class="pm-basket" data-parts-basket hidden aria-live="polite">
     <div>

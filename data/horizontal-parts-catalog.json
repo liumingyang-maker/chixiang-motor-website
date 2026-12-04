@@ -22,9 +22,8 @@
       "part_id": "CX-HZ-001",
       "system_group": "cylinder-head-valvetrain",
       "supply_scope": "engines-and-parts",
-      "order_frequency": 3,
-      "english_name": "Timing Chain Calmer 1P60FMJ (WD150) Kit",
-      "russian_name": "Успокоитель цепи ГРМ 1P60FMJ (WD150) комплект",
+      "english_name": "Timing chain guide & damper kit 1P60FMJ (WD150) (Type A)",
+      "russian_name": "Успокоитель цепи ГРМ 1P60FMJ (WD150), комплект (тип A)",
       "chinese_name": "",
       "engine_models": [
         "1P60FMJ",
@@ -35,15 +34,22 @@
       "image": "images/horizontal-parts/cx-hz-001.webp",
       "image_bytes": 7310,
       "image_width": 800,
-      "image_height": 800
+      "image_height": 800,
+      "names": {
+        "en": "Timing chain guide & damper kit 1P60FMJ (WD150) (Type A)",
+        "ru": "Успокоитель цепи ГРМ 1P60FMJ (WD150), комплект (тип A)",
+        "es": "Kit guía y patín de cadenilla de distribución 1P60FMJ (WD150) (tipo A)",
+        "pt": "Kit guia e sabonete da corrente de comando 1P60FMJ (WD150) (tipo A)",
+        "fr": "Kit patins de chaîne de distribution 1P60FMJ (WD150) (type A)",
+        "ar": "طقم دليل ومهدئ جنزير الكاتينة 1P60FMJ ‏(WD150) (طراز A)"
+      }
     },
     {
       "part_id": "CX-HZ-002",
       "system_group": "crankcase-covers",
       "supply_scope": "engines-and-parts",
-      "order_frequency": 2,
-      "english_name": "Crankcase cover left 1P60FMJ (WD150) BLACK",
-      "russian_name": "",
+      "english_name": "Left crankcase cover 1P60FMJ (WD150), Black (Type A)",
+      "russian_name": "Крышка картера левая 1P60FMJ (WD150), чёрная (тип A)",
       "chinese_name": "",
       "engine_models": [
         "1P60FMJ",
@@ -54,59 +60,82 @@
       "image": "images/horizontal-parts/cx-hz-002.webp",
       "image_bytes": 39634,
       "image_width": 800,
-      "image_height": 800
+      "image_height": 800,
+      "names": {
+        "en": "Left crankcase cover 1P60FMJ (WD150), Black (Type A)",
+        "ru": "Крышка картера левая 1P60FMJ (WD150), чёрная (тип A)",
+        "es": "Tapa izquierda de cárter 1P60FMJ (WD150), negra (tipo A)",
+        "pt": "Tampa esquerda do motor 1P60FMJ (WD150), preta (tipo A)",
+        "fr": "Carter d'allumage gauche 1P60FMJ (WD150), noir (type A)",
+        "ar": "غطاء كرنك أيسر أسود 1P60FMJ ‏(WD150) (طراز A)"
+      }
     },
     {
       "part_id": "CX-HZ-003",
       "system_group": "complete-engine",
       "supply_scope": "parts-only",
-      "order_frequency": 1,
-      "english_name": "Engine 125 cc 1P52FMH electric starter, 4mcp 1 down+3 up, Delta, Alfa, (BLACK). the marking needs 49 cc 1P39FMB.",
-      "russian_name": "Двигатель 125 cm3 1P52FMH эл.стар, 4MKПП 1 вниз+3 вверх, Delta, Alfa, маркировка 49cm3(ЧЕРНЫЙ)",
+      "english_name": "Horizontal 125-class configuration 1P52FMH electric-start 4-speed (1N234), Black (1P39FMB Delta/Alpha parts ref.)",
+      "russian_name": "Горизонтальная конфигурация 125 см³ 1P52FMH, электростартер, 4МКПП (1 вниз + 3 вверх), чёрный (совм. по деталям Delta/Alpha 1P39FMB)",
       "chinese_name": "",
       "engine_models": [
         "1P52FMH",
         "1P39FMB"
       ],
       "measured_specs": [
-        "125 cc",
-        "49 cc"
+        "125cc class",
+        "4-speed 1N234",
+        "1P39FMB ref."
       ],
       "has_photo": true,
       "image": "images/horizontal-parts/cx-hz-003.webp",
       "image_bytes": 32082,
       "image_width": 800,
-      "image_height": 800
+      "image_height": 800,
+      "names": {
+        "en": "Horizontal 125-class configuration 1P52FMH electric-start 4-speed (1N234), Black (1P39FMB Delta/Alpha parts ref.)",
+        "ru": "Горизонтальная конфигурация 125 см³ 1P52FMH, электростартер, 4МКПП (1 вниз + 3 вверх), чёрный (совм. по деталям Delta/Alpha 1P39FMB)",
+        "es": "Configuración horizontal clase 125 cc 1P52FMH arranque eléctrico 4 vel. (1 abajo + 3 arriba), negro (ref. repuestos Delta/Alpha 1P39FMB)",
+        "pt": "Configuração horizontal classe 125 cc 1P52FMH partida elétrica 4 marchas (1-N-2-3-4), preto (ref. peças Delta/Alpha 1P39FMB)",
+        "fr": "Configuration horizontale classe 125 cm³ 1P52FMH démarreur électrique 4 vitesses (1N234), noir (réf. pièces Delta/Alpha 1P39FMB)",
+        "ar": "مواصفة محرك أفقي فئة 125 سم³ 1P52FMH مارش كهربائي 4 سرعات (1N234) أسود (مرجع قطع 1P39FMB)"
+      }
     },
     {
       "part_id": "CX-HZ-004",
       "system_group": "complete-engine",
       "supply_scope": "parts-only",
-      "order_frequency": 1,
-      "english_name": "Engine 125 cm3 1P52FMH electric starter, 4MKPPP all round, Delta, Alfa (BLACK). the marking needs 49 cc 1P39FMB.",
-      "russian_name": "Двигатель 125 cm3 1P52FMH эл.стар, 4MKПП по кругу, Delta, Alfa, маркировка 49cm3(ЧЕРНЫЙ)",
+      "english_name": "Horizontal 125-class configuration 1P52FMH electric-start 4-speed rotary, Black (1P39FMB Delta/Alpha parts ref.)",
+      "russian_name": "Горизонтальная конфигурация 125 см³ 1P52FMH, электростартер, 4МКПП по кругу, чёрный (совм. по деталям Delta/Alpha 1P39FMB)",
       "chinese_name": "",
       "engine_models": [
         "1P52FMH",
         "1P39FMB"
       ],
       "measured_specs": [
-        "125 cm3",
-        "49 cc"
+        "125cc class",
+        "4-speed rotary",
+        "1P39FMB ref."
       ],
       "has_photo": true,
       "image": "images/horizontal-parts/cx-hz-004.webp",
       "image_bytes": 24956,
       "image_width": 800,
-      "image_height": 800
+      "image_height": 800,
+      "names": {
+        "en": "Horizontal 125-class configuration 1P52FMH electric-start 4-speed rotary, Black (1P39FMB Delta/Alpha parts ref.)",
+        "ru": "Горизонтальная конфигурация 125 см³ 1P52FMH, электростартер, 4МКПП по кругу, чёрный (совм. по деталям Delta/Alpha 1P39FMB)",
+        "es": "Configuración horizontal clase 125 cc 1P52FMH arranque eléctrico 4 vel. rotativa, negro (ref. repuestos Delta/Alpha 1P39FMB)",
+        "pt": "Configuração horizontal classe 125 cc 1P52FMH partida elétrica 4 marchas rotativo, preto (ref. peças Delta/Alpha 1P39FMB)",
+        "fr": "Configuration horizontale classe 125 cm³ 1P52FMH démarreur électrique 4 vitesses rotative, noir (réf. pièces 1P39FMB)",
+        "ar": "مواصفة محرك أفقي فئة 125 سم³ 1P52FMH مارش كهربائي 4 سرعات دائرية أسود (مرجع قطع 1P39FMB)"
+      }
     },
     {
       "part_id": "CX-HZ-005",
       "system_group": "transmission-shifting",
       "supply_scope": "engines-and-parts",
-      "order_frequency": 1,
       "english_name": "Gear shift shaft 1P60FMJ (WD150)",
-      "russian_name": "",
+      "russian_name": "Вал переключения передач 1P60FMJ (WD150)",
       "chinese_name": "1P60FMJ（WD150）换挡轴",
       "engine_models": [
         "1P60FMJ",
@@ -117,15 +146,22 @@
       "image": "images/horizontal-parts/cx-hz-005.webp",
       "image_bytes": 12434,
       "image_width": 800,
-      "image_height": 800
+      "image_height": 800,
+      "names": {
+        "en": "Gear shift shaft 1P60FMJ (WD150)",
+        "ru": "Вал переключения передач 1P60FMJ (WD150)",
+        "es": "Eje selector de cambios 1P60FMJ (WD150)",
+        "pt": "Eixo seletor de marchas 1P60FMJ (WD150)",
+        "fr": "Axe sélecteur de vitesses 1P60FMJ (WD150)",
+        "ar": "عمود تبديل السرعات 1P60FMJ ‏(WD150)"
+      }
     },
     {
       "part_id": "CX-HZ-006",
       "system_group": "cylinder-head-valvetrain",
       "supply_scope": "engines-and-parts",
-      "order_frequency": 1,
       "english_name": "Camshaft 1P60FMJ (WD150)",
-      "russian_name": "",
+      "russian_name": "Распредвал 1P60FMJ (WD150)",
       "chinese_name": "1P60FMJ（WD150）凸轮轴",
       "engine_models": [
         "1P60FMJ",
@@ -136,15 +172,22 @@
       "image": "images/horizontal-parts/cx-hz-006.webp",
       "image_bytes": 25572,
       "image_width": 800,
-      "image_height": 800
+      "image_height": 800,
+      "names": {
+        "en": "Camshaft 1P60FMJ (WD150)",
+        "ru": "Распредвал 1P60FMJ (WD150)",
+        "es": "Árbol de levas 1P60FMJ (WD150)",
+        "pt": "Comando de válvulas 1P60FMJ (WD150)",
+        "fr": "Arbre à cames 1P60FMJ (WD150)",
+        "ar": "عمود كامات 1P60FMJ ‏(WD150)"
+      }
     },
     {
       "part_id": "CX-HZ-007",
       "system_group": "gaskets-seals-fasteners",
       "supply_scope": "engines-and-parts",
-      "order_frequency": 1,
-      "english_name": "Clutch assembly 1P60FMJ (WD150) (4 bolts, 5 discs, 67T)",
-      "russian_name": "",
+      "english_name": "Complete clutch assembly 1P60FMJ (WD150) — 4-bolt, 5-disc, 67T",
+      "russian_name": "Корзина сцепления в сборе 1P60FMJ (WD150) — 4 болта, 5 дисков, 67T",
       "chinese_name": "1P60FMJ（WD150）离合器总成（4 个螺栓，5 个盘片，67T）",
       "engine_models": [
         "1P60FMJ",
@@ -159,15 +202,22 @@
       "image": "images/horizontal-parts/cx-hz-007.webp",
       "image_bytes": 66466,
       "image_width": 800,
-      "image_height": 800
+      "image_height": 800,
+      "names": {
+        "en": "Complete clutch assembly 1P60FMJ (WD150) — 4-bolt, 5-disc, 67T",
+        "ru": "Корзина сцепления в сборе 1P60FMJ (WD150) — 4 болта, 5 дисков, 67T",
+        "es": "Conjunto de embrague completo 1P60FMJ (WD150) — 4 pernos, 5 discos, 67T",
+        "pt": "Embreagem completa 1P60FMJ (WD150) — 4 parafusos, 5 discos, 67T",
+        "fr": "Embrayage complet 1P60FMJ (WD150) — 4 boulons, 5 disques, 67 dents",
+        "ar": "مجموعة دبرياج كاملة 1P60FMJ ‏(WD150) — 4 مسامير، 5 أقراص، 67 سنة"
+      }
     },
     {
       "part_id": "CX-HZ-008",
       "system_group": "crankcase-covers",
       "supply_scope": "engines-and-parts",
-      "order_frequency": 1,
-      "english_name": "Crankcase cover left 1P60FMJ (WD150) BLACK",
-      "russian_name": "",
+      "english_name": "Left crankcase cover 1P60FMJ (WD150), Black (Type B)",
+      "russian_name": "Крышка картера левая 1P60FMJ (WD150), чёрная (тип B)",
       "chinese_name": "1P60FMJ（WD150）左曲轴箱盖 黑色",
       "engine_models": [
         "1P60FMJ",
@@ -178,15 +228,22 @@
       "image": "images/horizontal-parts/cx-hz-008.webp",
       "image_bytes": 39634,
       "image_width": 800,
-      "image_height": 800
+      "image_height": 800,
+      "names": {
+        "en": "Left crankcase cover 1P60FMJ (WD150), Black (Type B)",
+        "ru": "Крышка картера левая 1P60FMJ (WD150), чёрная (тип B)",
+        "es": "Tapa izquierda de cárter 1P60FMJ (WD150), negra (tipo B)",
+        "pt": "Tampa esquerda do motor 1P60FMJ (WD150), preta (tipo B)",
+        "fr": "Carter d'allumage gauche 1P60FMJ (WD150), noir (type B)",
+        "ar": "غطاء كرنك أيسر أسود 1P60FMJ ‏(WD150) (طراز B)"
+      }
     },
     {
       "part_id": "CX-HZ-009",
       "system_group": "cylinder-head-valvetrain",
       "supply_scope": "engines-and-parts",
-      "order_frequency": 1,
       "english_name": "Cylinder head 1P60FMJ (WD150)",
-      "russian_name": "",
+      "russian_name": "Головка блока цилиндров (ГБЦ) 1P60FMJ (WD150)",
       "chinese_name": "1P60FMJ（WD150）气缸盖",
       "engine_models": [
         "1P60FMJ",
@@ -197,15 +254,22 @@
       "image": "images/horizontal-parts/cx-hz-009.webp",
       "image_bytes": 25280,
       "image_width": 800,
-      "image_height": 800
+      "image_height": 800,
+      "names": {
+        "en": "Cylinder head 1P60FMJ (WD150)",
+        "ru": "Головка блока цилиндров (ГБЦ) 1P60FMJ (WD150)",
+        "es": "Culata de cilindro 1P60FMJ (WD150)",
+        "pt": "Cabeçote do motor 1P60FMJ (WD150)",
+        "fr": "Culasse 1P60FMJ (WD150)",
+        "ar": "رأس سلندر 1P60FMJ ‏(WD150)"
+      }
     },
     {
       "part_id": "CX-HZ-010",
       "system_group": "crankcase-covers",
       "supply_scope": "engines-and-parts",
-      "order_frequency": 1,
-      "english_name": "Cylinder head cover 160FMJ 150cc",
-      "russian_name": "",
+      "english_name": "Cylinder head cover 1P60FMJ (WD150) 150cc",
+      "russian_name": "Крышка головки цилиндра 1P60FMJ (WD150) 150 см³",
       "chinese_name": "",
       "engine_models": [
         "1P60FMJ"
@@ -217,15 +281,22 @@
       "image": "images/horizontal-parts/cx-hz-010.webp",
       "image_bytes": 86164,
       "image_width": 800,
-      "image_height": 800
+      "image_height": 800,
+      "names": {
+        "en": "Cylinder head cover 1P60FMJ (WD150) 150cc",
+        "ru": "Крышка головки цилиндра 1P60FMJ (WD150) 150 см³",
+        "es": "Tapa de culata 1P60FMJ (WD150) 150 cc",
+        "pt": "Tampa do cabeçote 1P60FMJ (WD150) 150 cc",
+        "fr": "Couvre-culasse 1P60FMJ (WD150) 150 cm³",
+        "ar": "غطاء رأس السلندر 1P60FMJ ‏(WD150) 150 سم³"
+      }
     },
     {
       "part_id": "CX-HZ-011",
       "system_group": "cylinder-piston-crankshaft",
       "supply_scope": "engines-and-parts",
-      "order_frequency": 1,
-      "english_name": "Cylinder-piston group assembly 1P60FMJ (WD150) D60",
-      "russian_name": "",
+      "english_name": "Cylinder & piston kit D60 (Ø60 mm) 1P60FMJ (WD150)",
+      "russian_name": "ЦПГ (цилиндро-поршневая группа) в сборе D60 (Ø60 мм) 1P60FMJ (WD150)",
       "chinese_name": "1P60FMJ（WD150）气缸活塞组总成 D60",
       "engine_models": [
         "1P60FMJ",
@@ -238,105 +309,140 @@
       "image": "images/horizontal-parts/cx-hz-011.webp",
       "image_bytes": 19104,
       "image_width": 800,
-      "image_height": 800
+      "image_height": 800,
+      "names": {
+        "en": "Cylinder & piston kit D60 (Ø60 mm) 1P60FMJ (WD150)",
+        "ru": "ЦПГ (цилиндро-поршневая группа) в сборе D60 (Ø60 мм) 1P60FMJ (WD150)",
+        "es": "Kit de cilindro y pistón D60 (Ø60 mm) 1P60FMJ (WD150)",
+        "pt": "Kit cilindro e pistão D60 (Ø60 mm) 1P60FMJ (WD150)",
+        "fr": "Kit cylindre-piston D60 (Ø60 mm) 1P60FMJ (WD150)",
+        "ar": "طقم سلندر وبستم D60 ‏(Ø60 مم) 1P60FMJ ‏(WD150)"
+      }
     },
     {
       "part_id": "CX-HZ-012",
       "system_group": "complete-engine",
       "supply_scope": "parts-only",
-      "order_frequency": 1,
-      "english_name": "Engine 110 cm3 1P52FMH electric starter, 4MKPP 1 down+3 up, Delta, Alfa, (BLACK). the marking needs 49 cc 1P39FMB.",
-      "russian_name": "Двигатель 110 cm3 1P52FMH эл.стар, 4MKПП 1 вниз+3 вверх, Delta, Alfa, маркировка 49cm3 (ЧЕРНЫЙ)",
+      "english_name": "Horizontal 110cc configuration 1P52FMH electric-start 4-speed (1N234), Black (1P39FMB Delta/Alpha parts ref.)",
+      "russian_name": "Горизонтальная конфигурация 110 см³ 1P52FMH, электростартер, 4МКПП (1 вниз + 3 вверх), чёрный (совм. по деталям Delta/Alpha 1P39FMB)",
       "chinese_name": "",
       "engine_models": [
         "1P52FMH",
         "1P39FMB"
       ],
       "measured_specs": [
-        "110 cm3",
-        "49 cc"
+        "110cc",
+        "4-speed 1N234",
+        "1P39FMB ref."
       ],
       "has_photo": true,
       "image": "images/horizontal-parts/cx-hz-012.webp",
       "image_bytes": 32082,
       "image_width": 800,
-      "image_height": 800
+      "image_height": 800,
+      "names": {
+        "en": "Horizontal 110cc configuration 1P52FMH electric-start 4-speed (1N234), Black (1P39FMB Delta/Alpha parts ref.)",
+        "ru": "Горизонтальная конфигурация 110 см³ 1P52FMH, электростартер, 4МКПП (1 вниз + 3 вверх), чёрный (совм. по деталям Delta/Alpha 1P39FMB)",
+        "es": "Configuración horizontal 110 cc 1P52FMH arranque eléctrico 4 vel. (1 abajo + 3 arriba), negro (ref. repuestos Delta/Alpha 1P39FMB)",
+        "pt": "Configuração horizontal 110 cc 1P52FMH partida elétrica 4 marchas (1-N-2-3-4), preto (ref. peças Delta/Alpha 1P39FMB)",
+        "fr": "Configuration horizontale 110 cm³ 1P52FMH démarreur électrique 4 vitesses (1N234), noir (réf. pièces Delta/Alpha 1P39FMB)",
+        "ar": "مواصفة محرك أفقي 110 سم³ 1P52FMH مارش كهربائي 4 سرعات (1N234) أسود (مرجع قطع 1P39FMB)"
+      }
     },
     {
       "part_id": "CX-HZ-013",
       "system_group": "complete-engine",
       "supply_scope": "engines-and-parts",
-      "order_frequency": 1,
-      "english_name": "Engine 110 cm3 1P52FMH electric starter, 4MKPP 1 down+3 up, Delta, Alfa, (SILVER). need a 107 cc 1P52FMH marking.",
-      "russian_name": "Двигатель 110 cm3 1P52FMH эл.стар, 4MKПП 1 вниз+3 вверх, Delta, Alfa (СЕРЕБРИСТЫЙ)",
+      "english_name": "Complete horizontal engine 107 cc (110cc class) 1P52FMH electric-start 4-speed (1N234), Silver",
+      "russian_name": "Двигатель в сборе 110 см³ (107 см³) 1P52FMH, электростартер, 4МКПП (1 вниз + 3 вверх), серебристый",
       "chinese_name": "",
       "engine_models": [
         "1P52FMH"
       ],
       "measured_specs": [
-        "110 cm3",
-        "107 cc"
+        "107 cc",
+        "110cc class",
+        "4-speed 1N234"
       ],
       "has_photo": true,
       "image": "images/horizontal-parts/cx-hz-013.webp",
       "image_bytes": 7774,
       "image_width": 800,
-      "image_height": 800
+      "image_height": 800,
+      "names": {
+        "en": "Complete horizontal engine 107 cc (110cc class) 1P52FMH electric-start 4-speed (1N234), Silver",
+        "ru": "Двигатель в сборе 110 см³ (107 см³) 1P52FMH, электростартер, 4МКПП (1 вниз + 3 вверх), серебристый",
+        "es": "Motor horizontal completo 110 cc (107 cc) 1P52FMH arranque eléctrico 4 vel. (1 abajo + 3 arriba), plata",
+        "pt": "Motor horizontal completo 110 cc (107 cc) 1P52FMH partida elétrica 4 marchas (1-N-2-3-4), prata",
+        "fr": "Moteur horizontal complet 110 cm³ (107 cm³) 1P52FMH démarreur électrique 4 vitesses (1N234), argent",
+        "ar": "محرك أفقي كامل 110 سم³ (107 سم³) 1P52FMH مارش كهربائي 4 سرعات (1N234) فضي"
+      }
     },
     {
       "part_id": "CX-HZ-014",
       "system_group": "complete-engine",
       "supply_scope": "parts-only",
-      "order_frequency": 1,
-      "english_name": "Engine 110 cm3 1P52FMH electric starter, 4MKPP all round, Delta,Alfa. SILVER. need a 49 cc 1P39FMB marking.",
-      "russian_name": "Двигатель 110 cm3 1P52FMH эл.стар, 4MKПП по кругу, Delta,Alfa, маркировка 49cm3 (СЕРЕБРИСТЫЙ)",
+      "english_name": "Horizontal 110cc configuration 1P52FMH electric-start 4-speed rotary, Silver (1P39FMB Delta/Alpha parts ref.)",
+      "russian_name": "Горизонтальная конфигурация 110 см³ 1P52FMH, электростартер, 4МКПП по кругу, серебристый (совм. по деталям Delta/Alpha 1P39FMB)",
       "chinese_name": "",
       "engine_models": [
         "1P52FMH",
         "1P39FMB"
       ],
       "measured_specs": [
-        "110 cm3",
-        "49 cc"
+        "110cc",
+        "4-speed rotary",
+        "1P39FMB ref."
       ],
       "has_photo": true,
       "image": "images/horizontal-parts/cx-hz-014.webp",
       "image_bytes": 24956,
       "image_width": 800,
-      "image_height": 800
+      "image_height": 800,
+      "names": {
+        "en": "Horizontal 110cc configuration 1P52FMH electric-start 4-speed rotary, Silver (1P39FMB Delta/Alpha parts ref.)",
+        "ru": "Горизонтальная конфигурация 110 см³ 1P52FMH, электростартер, 4МКПП по кругу, серебристый (совм. по деталям Delta/Alpha 1P39FMB)",
+        "es": "Configuración horizontal 110 cc 1P52FMH arranque eléctrico 4 vel. rotativa, plata (ref. repuestos Delta/Alpha 1P39FMB)",
+        "pt": "Configuração horizontal 110 cc 1P52FMH partida elétrica 4 marchas rotativo, prata (ref. peças Delta/Alpha 1P39FMB)",
+        "fr": "Configuration horizontale 110 cm³ 1P52FMH démarreur électrique 4 vitesses rotative, argent (réf. pièces 1P39FMB)",
+        "ar": "مواصفة محرك أفقي 110 سم³ 1P52FMH مارش كهربائي 4 سرعات دائرية فضي (مرجع قطع 1P39FMB)"
+      }
     },
     {
       "part_id": "CX-HZ-015",
       "system_group": "complete-engine",
       "supply_scope": "engines-and-parts",
-      "order_frequency": 1,
-      "english_name": "Engine 150 cm3 1P60FMJ 4MKPP electric starter",
-      "russian_name": "",
+      "english_name": "Complete horizontal pitbike engine 150cc (149.8 cc) 1P60FMJ (WD150), 4-speed manual, electric start",
+      "russian_name": "Двигатель питбайка в сборе 150 см³ (149,8 см³) 1P60FMJ (WD150), 4МКПП, электростартер",
       "chinese_name": "150 立方厘米发动机 1P60FMJ 4 档手动带电动启动器",
       "engine_models": [
         "1P60FMJ"
       ],
       "measured_specs": [
-        "150 cm3",
-        "60 x 53 mm",
-        "53 mm",
-        "149.8 cm3",
-        "9.9:1",
-        "60×53"
+        "149.8 cc",
+        "60×53 mm",
+        "9.9:1"
       ],
       "has_photo": true,
       "image": "images/horizontal-parts/cx-hz-015.webp",
       "image_bytes": 25986,
       "image_width": 800,
-      "image_height": 800
+      "image_height": 800,
+      "names": {
+        "en": "Complete horizontal pitbike engine 150cc (149.8 cc) 1P60FMJ (WD150), 4-speed manual, electric start",
+        "ru": "Двигатель питбайка в сборе 150 см³ (149,8 см³) 1P60FMJ (WD150), 4МКПП, электростартер",
+        "es": "Motor completo pitbike horizontal 150 cc (149,8 cc) 1P60FMJ (WD150), 4 vel., arranque eléctrico",
+        "pt": "Motor horizontal completo pitbike 150 cc (149,8 cc) 1P60FMJ (WD150), 4 marchas, partida elétrica",
+        "fr": "Moteur complet pitbike horizontal 150 cm³ (149,8 cm³) 1P60FMJ (WD150), 4 vitesses, démarreur électrique",
+        "ar": "محرك بيت بايك أفقي كامل 150 سم³ (149.8 سم³) 1P60FMJ ‏(WD150)، 4 سرعات، مارش كهربائي"
+      }
     },
     {
       "part_id": "CX-HZ-016",
       "system_group": "gaskets-seals-fasteners",
       "supply_scope": "engines-and-parts",
-      "order_frequency": 1,
-      "english_name": "Engine Gasket 套 1P60FMJ (WD150)",
-      "russian_name": "",
+      "english_name": "Full engine gasket kit 1P60FMJ (WD150)",
+      "russian_name": "Комплект прокладок двигателя 1P60FMJ (WD150)",
       "chinese_name": "1P60FMJ（WD150）发动机垫片套件",
       "engine_models": [
         "1P60FMJ",
@@ -347,15 +453,22 @@
       "image": "images/horizontal-parts/cx-hz-016.webp",
       "image_bytes": 24576,
       "image_width": 800,
-      "image_height": 800
+      "image_height": 800,
+      "names": {
+        "en": "Full engine gasket kit 1P60FMJ (WD150)",
+        "ru": "Комплект прокладок двигателя 1P60FMJ (WD150)",
+        "es": "Juego completo de empaques 1P60FMJ (WD150)",
+        "pt": "Jogo de juntas completo 1P60FMJ (WD150)",
+        "fr": "Pochette de joints moteur complète 1P60FMJ (WD150)",
+        "ar": "طقم جوانات محرك كامل 1P60FMJ ‏(WD150)"
+      }
     },
     {
       "part_id": "CX-HZ-017",
       "system_group": "electrical-ignition",
       "supply_scope": "engines-and-parts",
-      "order_frequency": 1,
-      "english_name": "Ignition assembly with flywheel 1P60FMJ (WD150)",
-      "russian_name": "",
+      "english_name": "Magneto ignition assembly with flywheel 1P60FMJ (WD150)",
+      "russian_name": "Зажигание (статор с маховиком) в сборе 1P60FMJ (WD150)",
       "chinese_name": "1P60FMJ（WD150）带飞轮点火总成",
       "engine_models": [
         "1P60FMJ",
@@ -366,15 +479,22 @@
       "image": "images/horizontal-parts/cx-hz-017.webp",
       "image_bytes": 55106,
       "image_width": 800,
-      "image_height": 800
+      "image_height": 800,
+      "names": {
+        "en": "Magneto ignition assembly with flywheel 1P60FMJ (WD150)",
+        "ru": "Зажигание (статор с маховиком) в сборе 1P60FMJ (WD150)",
+        "es": "Encendido magnético con volante 1P60FMJ (WD150)",
+        "pt": "Conjunto de ignição com volante magnético 1P60FMJ (WD150)",
+        "fr": "Allumage complet avec volant magnétique 1P60FMJ (WD150)",
+        "ar": "مجموعة إشعال مغناطيس مع الفلام 1P60FMJ ‏(WD150)"
+      }
     },
     {
       "part_id": "CX-HZ-018",
       "system_group": "transmission-shifting",
       "supply_scope": "engines-and-parts",
-      "order_frequency": 1,
       "english_name": "Kickstarter shaft assembly 1P60FMJ (WD150)",
-      "russian_name": "",
+      "russian_name": "Вал кикстартера в сборе 1P60FMJ (WD150)",
       "chinese_name": "1P60FMJ（WD150）脚启动轴总成",
       "engine_models": [
         "1P60FMJ",
@@ -385,15 +505,22 @@
       "image": "images/horizontal-parts/cx-hz-018.webp",
       "image_bytes": 22148,
       "image_width": 800,
-      "image_height": 800
+      "image_height": 800,
+      "names": {
+        "en": "Kickstarter shaft assembly 1P60FMJ (WD150)",
+        "ru": "Вал кикстартера в сборе 1P60FMJ (WD150)",
+        "es": "Eje de arranque (patada) completo 1P60FMJ (WD150)",
+        "pt": "Eixo de partida (pedal) completo 1P60FMJ (WD150)",
+        "fr": "Arbre de kick complet 1P60FMJ (WD150)",
+        "ar": "عمود مانافيلا كامل 1P60FMJ ‏(WD150)"
+      }
     },
     {
       "part_id": "CX-HZ-019",
       "system_group": "crankcase-covers",
       "supply_scope": "engines-and-parts",
-      "order_frequency": 1,
-      "english_name": "Right crankcase cover 1P60FMJ (WD150) BLACK",
-      "russian_name": "",
+      "english_name": "Right crankcase cover 1P60FMJ (WD150), Black",
+      "russian_name": "Крышка картера правая 1P60FMJ (WD150), чёрная",
       "chinese_name": "1P60FMJ（WD150）右曲轴箱盖 黑色",
       "engine_models": [
         "1P60FMJ",
@@ -404,17 +531,26 @@
       "image": "images/horizontal-parts/cx-hz-019.webp",
       "image_bytes": 30964,
       "image_width": 800,
-      "image_height": 800
+      "image_height": 800,
+      "names": {
+        "en": "Right crankcase cover 1P60FMJ (WD150), Black",
+        "ru": "Крышка картера правая 1P60FMJ (WD150), чёрная",
+        "es": "Tapa derecha de cárter 1P60FMJ (WD150), negra",
+        "pt": "Tampa direita do motor 1P60FMJ (WD150), preta",
+        "fr": "Carter d'embrayage droit 1P60FMJ (WD150), noir",
+        "ar": "غطاء كرنك أيمن أسود 1P60FMJ ‏(WD150)"
+      }
     },
     {
       "part_id": "CX-HZ-020",
       "system_group": "crankcase-covers",
       "supply_scope": "parts-only",
-      "order_frequency": 1,
-      "english_name": "Right crankcase cover with central position of oil dipstick for Delta, Alpha 70cc BLACK",
-      "russian_name": "",
+      "english_name": "Right crankcase cover (central oil-dipstick mount) 1P39FMB Delta / Alpha 70cc, Black",
+      "russian_name": "Крышка картера правая (центральный щуп) для мопедов Delta / Alpha 70cc (1P39FMB), чёрная",
       "chinese_name": "",
-      "engine_models": [],
+      "engine_models": [
+        "1P39FMB"
+      ],
       "measured_specs": [
         "70cc"
       ],
@@ -422,15 +558,22 @@
       "image": "images/horizontal-parts/cx-hz-020.webp",
       "image_bytes": 50552,
       "image_width": 800,
-      "image_height": 800
+      "image_height": 800,
+      "names": {
+        "en": "Right crankcase cover (central oil-dipstick mount) 1P39FMB Delta / Alpha 70cc, Black",
+        "ru": "Крышка картера правая (центральный щуп) для мопедов Delta / Alpha 70cc (1P39FMB), чёрная",
+        "es": "Tapa derecha de cárter (bayoneta central) Delta / Alpha 70 cc (1P39FMB), negra",
+        "pt": "Tampa direita do motor (vareta de óleo central) Delta / Alpha 70 cc (1P39FMB), preta",
+        "fr": "Carter droit (jauge d'huile centrale) Delta / Alpha 70 cm³ (1P39FMB), noir",
+        "ar": "غطاء كرنك أيمن بفتحة مقاس زيت وسطية 1P39FMB ‏(Delta/Alpha 70cc)، أسود"
+      }
     },
     {
       "part_id": "CX-HZ-021",
       "system_group": "cylinder-head-valvetrain",
       "supply_scope": "engines-and-parts",
-      "order_frequency": 1,
-      "english_name": "Timing Chain Calmer 1P60FMJ (WD150) Kit",
-      "russian_name": "",
+      "english_name": "Timing chain guide & damper kit 1P60FMJ (WD150) (Type B)",
+      "russian_name": "Успокоитель цепи ГРМ 1P60FMJ (WD150), комплект (тип B)",
       "chinese_name": "1P60FMJ（WD150）正时链条消音器套件。",
       "engine_models": [
         "1P60FMJ",
@@ -441,15 +584,22 @@
       "image": "images/horizontal-parts/cx-hz-021.webp",
       "image_bytes": 7310,
       "image_width": 800,
-      "image_height": 800
+      "image_height": 800,
+      "names": {
+        "en": "Timing chain guide & damper kit 1P60FMJ (WD150) (Type B)",
+        "ru": "Успокоитель цепи ГРМ 1P60FMJ (WD150), комплект (тип B)",
+        "es": "Kit guía y patín de cadenilla de distribución 1P60FMJ (WD150) (tipo B)",
+        "pt": "Kit guia e sabonete da corrente de comando 1P60FMJ (WD150) (tipo B)",
+        "fr": "Kit patins de chaîne de distribution 1P60FMJ (WD150) (type B)",
+        "ar": "طقم دليل ومهدئ جنزير الكاتينة 1P60FMJ ‏(WD150) (طراز B)"
+      }
     },
     {
       "part_id": "CX-HZ-022",
       "system_group": "cylinder-head-valvetrain",
       "supply_scope": "engines-and-parts",
-      "order_frequency": 1,
-      "english_name": "Timing Chain Tensioner 1P60FMJ (WD150)",
-      "russian_name": "",
+      "english_name": "Timing chain tensioner 1P60FMJ (WD150)",
+      "russian_name": "Натяжитель цепи ГРМ 1P60FMJ (WD150)",
       "chinese_name": "1P60FMJ（WD150）正时链条张紧器",
       "engine_models": [
         "1P60FMJ",
@@ -460,38 +610,50 @@
       "image": "images/horizontal-parts/cx-hz-022.webp",
       "image_bytes": 19950,
       "image_width": 800,
-      "image_height": 800
+      "image_height": 800,
+      "names": {
+        "en": "Timing chain tensioner 1P60FMJ (WD150)",
+        "ru": "Натяжитель цепи ГРМ 1P60FMJ (WD150)",
+        "es": "Tensor de cadenilla de distribución 1P60FMJ (WD150)",
+        "pt": "Tensor da corrente de comando 1P60FMJ (WD150)",
+        "fr": "Tendeur de chaîne de distribution 1P60FMJ (WD150)",
+        "ar": "شداد جنزير الكاتينة 1P60FMJ ‏(WD150)"
+      }
     },
     {
       "part_id": "CX-HZ-023",
       "system_group": "cylinder-head-valvetrain",
       "supply_scope": "engines-and-parts",
-      "order_frequency": 1,
-      "english_name": "Timing shaft sprocket 1P60FMJ (WD150) D-62, d-12",
-      "russian_name": "",
+      "english_name": "Timing camshaft sprocket 1P60FMJ (WD150), Ø62 / Ø12 mm",
+      "russian_name": "Звезда распредвала ГРМ 1P60FMJ (WD150), D=62 мм / d=12 мм",
       "chinese_name": "1P60FMJ（WD150）正时轴链轮 D-62，d-12",
       "engine_models": [
         "1P60FMJ",
         "WD150"
       ],
       "measured_specs": [
-        "D-62, d-12",
-        "D-62",
-        "d-12"
+        "Ø62 / Ø12 mm"
       ],
       "has_photo": true,
       "image": "images/horizontal-parts/cx-hz-023.webp",
       "image_bytes": 75182,
       "image_width": 800,
-      "image_height": 800
+      "image_height": 800,
+      "names": {
+        "en": "Timing camshaft sprocket 1P60FMJ (WD150), Ø62 / Ø12 mm",
+        "ru": "Звезда распредвала ГРМ 1P60FMJ (WD150), D=62 мм / d=12 мм",
+        "es": "Piñón / estrella de árbol de levas 1P60FMJ (WD150), Ø62 / Ø12 mm",
+        "pt": "Coroa do comando de válvulas 1P60FMJ (WD150), Ø62 / Ø12 mm",
+        "fr": "Pignon d'arbre à cames 1P60FMJ (WD150), Ø62 / Ø12 mm",
+        "ar": "ترس عمود الكاتينة 1P60FMJ ‏(WD150)، قطر 62 / 12 مم"
+      }
     },
     {
       "part_id": "CX-HZ-024",
       "system_group": "transmission-shifting",
       "supply_scope": "engines-and-parts",
-      "order_frequency": 1,
-      "english_name": "Transmission 1P60FMJ (WD150)",
-      "russian_name": "",
+      "english_name": "4-speed transmission shaft & gear set 1P60FMJ (WD150)",
+      "russian_name": "Коробка передач (КПП) в сборе 1P60FMJ (WD150)",
       "chinese_name": "1P60FMJ（WD150）变速器",
       "engine_models": [
         "1P60FMJ",
@@ -502,15 +664,22 @@
       "image": "images/horizontal-parts/cx-hz-024.webp",
       "image_bytes": 31194,
       "image_width": 800,
-      "image_height": 800
+      "image_height": 800,
+      "names": {
+        "en": "4-speed transmission shaft & gear set 1P60FMJ (WD150)",
+        "ru": "Коробка передач (КПП) в сборе 1P60FMJ (WD150)",
+        "es": "Caja de cambios completa (4 vel.) 1P60FMJ (WD150)",
+        "pt": "Câmbio completo (4 marchas) 1P60FMJ (WD150)",
+        "fr": "Boîte de vitesses complète 4 rapports 1P60FMJ (WD150)",
+        "ar": "مجموعة تروس الجير 4 سرعات 1P60FMJ ‏(WD150)"
+      }
     },
     {
       "part_id": "CX-HZ-025",
       "system_group": "cylinder-head-valvetrain",
       "supply_scope": "engines-and-parts",
-      "order_frequency": 1,
-      "english_name": "Valves (inlet/outlet) 1P60FMJ (WD150)",
-      "russian_name": "",
+      "english_name": "Intake & exhaust valve set 1P60FMJ (WD150)",
+      "russian_name": "Клапаны впускной и выпускной (компл.) 1P60FMJ (WD150)",
       "chinese_name": "1P60FMJ（WD150）气门（进气/排气）",
       "engine_models": [
         "1P60FMJ",
@@ -521,28 +690,44 @@
       "image": "images/horizontal-parts/cx-hz-025.webp",
       "image_bytes": 10266,
       "image_width": 800,
-      "image_height": 800
+      "image_height": 800,
+      "names": {
+        "en": "Intake & exhaust valve set 1P60FMJ (WD150)",
+        "ru": "Клапаны впускной и выпускной (компл.) 1P60FMJ (WD150)",
+        "es": "Válvulas de admisión y escape (juego) 1P60FMJ (WD150)",
+        "pt": "Válvulas de admissão e escape (jogo) 1P60FMJ (WD150)",
+        "fr": "Jeu de soupapes admission et échappement 1P60FMJ (WD150)",
+        "ar": "طقم صباب سحب وعادم 1P60FMJ ‏(WD150)"
+      }
     },
     {
       "part_id": "CX-HZ-026",
       "system_group": "gaskets-seals-fasteners",
       "supply_scope": "engines-and-parts",
-      "order_frequency": 1,
-      "english_name": "套 of CPG (Cylinder-piston group) gaskets (2 个s) 1P60FMJ (WD150) D60",
-      "russian_name": "",
+      "english_name": "Cylinder-piston gasket set (2 pcs) 1P60FMJ (WD150), Ø60 mm",
+      "russian_name": "Комплект прокладок ЦПГ (2 шт.) 1P60FMJ (WD150), Ø60 мм",
       "chinese_name": "1P60FMJ（WD150）D60 气缸活塞组垫片套件（2 件）",
       "engine_models": [
         "1P60FMJ",
         "WD150"
       ],
       "measured_specs": [
-        "D60"
+        "Ø60 mm",
+        "2 pcs"
       ],
       "has_photo": true,
       "image": "images/horizontal-parts/cx-hz-026.webp",
       "image_bytes": 18580,
       "image_width": 800,
-      "image_height": 800
+      "image_height": 800,
+      "names": {
+        "en": "Cylinder-piston gasket set (2 pcs) 1P60FMJ (WD150), Ø60 mm",
+        "ru": "Комплект прокладок ЦПГ (2 шт.) 1P60FMJ (WD150), Ø60 мм",
+        "es": "Juego de empaques de cilindro (2 pzas) 1P60FMJ (WD150), Ø60 mm",
+        "pt": "Jogo de juntas do cilindro (2 pçs) 1P60FMJ (WD150), Ø60 mm",
+        "fr": "Jeu de joints cylindre (2 pcs) 1P60FMJ (WD150), Ø60 mm",
+        "ar": "طقم جوانات سلندر (قطعتان) 1P60FMJ ‏(WD150)، Ø60 مم"
+      }
     }
   ]
 }

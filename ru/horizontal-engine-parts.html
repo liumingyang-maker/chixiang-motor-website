@@ -23,6 +23,19 @@
   <style>
     .pm-boundary{background:#fef2f2;border:1px solid #fecaca;border-left:4px solid #dc2626;border-radius:10px;padding:1.1rem 1.35rem;margin-top:1.25rem;color:#7f1d1d;line-height:1.7}
     .pm-boundary strong{display:block;font-size:1rem;margin-bottom:.25rem;color:#991b1b}
+    .pm-consolidation{background:#f8fafc;border:1px solid var(--border-color);border-left:4px solid var(--accent-color);border-radius:12px;padding:1.25rem 1.35rem;margin-bottom:1.25rem}
+    .pm-consolidation h2{font-size:1.15rem;margin:0 0 .75rem;color:var(--text-primary)}
+    .pm-consolidation-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.85rem}
+    .pm-consolidation-item{background:#fff;border:1px solid var(--border-color);border-radius:8px;padding:.75rem .9rem}
+    .pm-consolidation-item strong{display:block;font-size:.9rem;color:var(--text-primary);margin-bottom:.25rem}
+    .pm-consolidation-item p{margin:0;font-size:.84rem;color:var(--text-secondary);line-height:1.5}
+    .pm-bundles{margin-bottom:1.25rem;padding:1rem 1.15rem;background:#fff;border:1px solid var(--border-color);border-radius:12px}
+    .pm-bundles h2{font-size:1.05rem;margin:0 0 .75rem;color:var(--text-primary)}
+    .pm-bundle-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:.85rem}
+    .pm-bundle-card{background:var(--bg-secondary);border:1px solid var(--border-color);border-radius:10px;padding:.85rem .95rem;display:flex;flex-direction:column;gap:.45rem}
+    .pm-bundle-card strong{font-size:.92rem;color:var(--text-primary);line-height:1.35}
+    .pm-bundle-card p{margin:0;font-size:.82rem;color:var(--text-secondary);line-height:1.45;flex:1}
+    .pm-multi-badge{display:inline-block;margin-left:.4rem;font-size:.7rem;font-weight:700;padding:.1rem .4rem;border-radius:4px;background:#dbeafe;color:#1e40af;vertical-align:middle}
     .pm-controls{display:flex;flex-direction:column;gap:.85rem;margin-bottom:1.5rem;padding:1.15rem;background:var(--bg-secondary);border:1px solid var(--border-color);border-radius:12px}
     .pm-search-row{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}
     .pm-search{flex:1;min-width:240px;padding:.65rem .95rem;border:1px solid var(--border-color);border-radius:8px;font-size:.95rem;background:#fff}
@@ -43,7 +56,7 @@
     .pm-model{font-size:.74rem;font-weight:600;background:#dbeafe;color:#1e40af;padding:.15rem .45rem;border-radius:4px}
     .pm-scope{font-size:.72rem;font-weight:700;padding:.15rem .45rem;border-radius:4px}
     .pm-scope--both{background:#dcfce7;color:#166534}
-    .pm-scope--parts{background:#fef3c7;color:#92400e}
+    .pm-scope--parts{background:#e0f2fe;color:#0369a1}
     .pm-spec{font-size:.74rem;background:#ecfdf5;color:#065f46;padding:.15rem .45rem;border-radius:4px}
     .pm-title{font-size:.96rem;font-weight:700;color:var(--text-primary);margin:.15rem 0 0;line-height:1.4}
     .pm-sub{font-size:.82rem;color:var(--text-secondary);margin:0;line-height:1.45}
@@ -73,6 +86,7 @@
     {
       "@type": "ItemList",
       "name": "Запчасти 1P60FMJ (WD150) питбайк, 1P52FMH и 1P39FMB Альфа Дельта оптом",
+      "inLanguage": "ru",
       "numberOfItems": 26,
       "itemListElement": [
         {
@@ -81,7 +95,8 @@
           "item": {
             "@type": "Product",
             "sku": "CX-HZ-001",
-            "name": "CX-HZ-001 — Timing Chain Calmer 1P60FMJ (WD150) Kit",
+            "name": "CX-HZ-001 — Успокоитель цепи ГРМ 1P60FMJ (WD150), комплект (тип A)",
+            "url": "https://chixiangmotor.com/ru/horizontal-engine-parts#cx-hz-001",
             "category": "cylinder-head-valvetrain",
             "brand": {
               "@type": "Brand",
@@ -100,7 +115,7 @@
               {
                 "@type": "PropertyValue",
                 "name": "Supply Scope",
-                "value": "engines-and-parts"
+                "value": "Complete engine + wholesale spare part"
               }
             ]
           }
@@ -111,7 +126,8 @@
           "item": {
             "@type": "Product",
             "sku": "CX-HZ-002",
-            "name": "CX-HZ-002 — Crankcase cover left 1P60FMJ (WD150) BLACK",
+            "name": "CX-HZ-002 — Крышка картера левая 1P60FMJ (WD150), чёрная (тип A)",
+            "url": "https://chixiangmotor.com/ru/horizontal-engine-parts#cx-hz-002",
             "category": "crankcase-covers",
             "brand": {
               "@type": "Brand",
@@ -130,7 +146,7 @@
               {
                 "@type": "PropertyValue",
                 "name": "Supply Scope",
-                "value": "engines-and-parts"
+                "value": "Complete engine + wholesale spare part"
               }
             ]
           }
@@ -141,7 +157,8 @@
           "item": {
             "@type": "Product",
             "sku": "CX-HZ-003",
-            "name": "CX-HZ-003 — Engine 125 cc 1P52FMH electric starter, 4mcp 1 down+3 up, Delta, Alfa, (BLACK). the marking needs 49 cc 1P39FMB.",
+            "name": "CX-HZ-003 — Горизонтальная конфигурация 125 см³ 1P52FMH, электростартер, 4МКПП (1 вниз + 3 вверх), чёрный (совм. по деталям Delta/Alpha 1P39FMB)",
+            "url": "https://chixiangmotor.com/ru/horizontal-engine-parts#cx-hz-003",
             "category": "complete-engine",
             "brand": {
               "@type": "Brand",
@@ -160,12 +177,12 @@
               {
                 "@type": "PropertyValue",
                 "name": "Supply Scope",
-                "value": "parts-only"
+                "value": "Wholesale aftermarket spare part"
               },
               {
                 "@type": "PropertyValue",
                 "name": "Measured Specs",
-                "value": "125 cc · 49 cc"
+                "value": "125cc class · 4-speed 1N234 · 1P39FMB ref."
               }
             ]
           }
@@ -176,7 +193,8 @@
           "item": {
             "@type": "Product",
             "sku": "CX-HZ-004",
-            "name": "CX-HZ-004 — Engine 125 cm3 1P52FMH electric starter, 4MKPPP all round, Delta, Alfa (BLACK). the marking needs 49 cc 1P39FMB.",
+            "name": "CX-HZ-004 — Горизонтальная конфигурация 125 см³ 1P52FMH, электростартер, 4МКПП по кругу, чёрный (совм. по деталям Delta/Alpha 1P39FMB)",
+            "url": "https://chixiangmotor.com/ru/horizontal-engine-parts#cx-hz-004",
             "category": "complete-engine",
             "brand": {
               "@type": "Brand",
@@ -195,12 +213,12 @@
               {
                 "@type": "PropertyValue",
                 "name": "Supply Scope",
-                "value": "parts-only"
+                "value": "Wholesale aftermarket spare part"
               },
               {
                 "@type": "PropertyValue",
                 "name": "Measured Specs",
-                "value": "125 cm3 · 49 cc"
+                "value": "125cc class · 4-speed rotary · 1P39FMB ref."
               }
             ]
           }
@@ -211,7 +229,8 @@
           "item": {
             "@type": "Product",
             "sku": "CX-HZ-005",
-            "name": "CX-HZ-005 — Gear shift shaft 1P60FMJ (WD150)",
+            "name": "CX-HZ-005 — Вал переключения передач 1P60FMJ (WD150)",
+            "url": "https://chixiangmotor.com/ru/horizontal-engine-parts#cx-hz-005",
             "category": "transmission-shifting",
             "brand": {
               "@type": "Brand",
@@ -230,7 +249,7 @@
               {
                 "@type": "PropertyValue",
                 "name": "Supply Scope",
-                "value": "engines-and-parts"
+                "value": "Complete engine + wholesale spare part"
               }
             ]
           }
@@ -241,7 +260,8 @@
           "item": {
             "@type": "Product",
             "sku": "CX-HZ-006",
-            "name": "CX-HZ-006 — Camshaft 1P60FMJ (WD150)",
+            "name": "CX-HZ-006 — Распредвал 1P60FMJ (WD150)",
+            "url": "https://chixiangmotor.com/ru/horizontal-engine-parts#cx-hz-006",
             "category": "cylinder-head-valvetrain",
             "brand": {
               "@type": "Brand",
@@ -260,7 +280,7 @@
               {
                 "@type": "PropertyValue",
                 "name": "Supply Scope",
-                "value": "engines-and-parts"
+                "value": "Complete engine + wholesale spare part"
               }
             ]
           }
@@ -271,7 +291,8 @@
           "item": {
             "@type": "Product",
             "sku": "CX-HZ-007",
-            "name": "CX-HZ-007 — Clutch assembly 1P60FMJ (WD150) (4 bolts, 5 discs, 67T)",
+            "name": "CX-HZ-007 — Корзина сцепления в сборе 1P60FMJ (WD150) — 4 болта, 5 дисков, 67T",
+            "url": "https://chixiangmotor.com/ru/horizontal-engine-parts#cx-hz-007",
             "category": "gaskets-seals-fasteners",
             "brand": {
               "@type": "Brand",
@@ -290,7 +311,7 @@
               {
                 "@type": "PropertyValue",
                 "name": "Supply Scope",
-                "value": "engines-and-parts"
+                "value": "Complete engine + wholesale spare part"
               },
               {
                 "@type": "PropertyValue",
@@ -306,7 +327,8 @@
           "item": {
             "@type": "Product",
             "sku": "CX-HZ-008",
-            "name": "CX-HZ-008 — Crankcase cover left 1P60FMJ (WD150) BLACK",
+            "name": "CX-HZ-008 — Крышка картера левая 1P60FMJ (WD150), чёрная (тип B)",
+            "url": "https://chixiangmotor.com/ru/horizontal-engine-parts#cx-hz-008",
             "category": "crankcase-covers",
             "brand": {
               "@type": "Brand",
@@ -325,7 +347,7 @@
               {
                 "@type": "PropertyValue",
                 "name": "Supply Scope",
-                "value": "engines-and-parts"
+                "value": "Complete engine + wholesale spare part"
               }
             ]
           }
@@ -336,7 +358,8 @@
           "item": {
             "@type": "Product",
             "sku": "CX-HZ-009",
-            "name": "CX-HZ-009 — Cylinder head 1P60FMJ (WD150)",
+            "name": "CX-HZ-009 — Головка блока цилиндров (ГБЦ) 1P60FMJ (WD150)",
+            "url": "https://chixiangmotor.com/ru/horizontal-engine-parts#cx-hz-009",
             "category": "cylinder-head-valvetrain",
             "brand": {
               "@type": "Brand",
@@ -355,7 +378,7 @@
               {
                 "@type": "PropertyValue",
                 "name": "Supply Scope",
-                "value": "engines-and-parts"
+                "value": "Complete engine + wholesale spare part"
               }
             ]
           }
@@ -366,7 +389,8 @@
           "item": {
             "@type": "Product",
             "sku": "CX-HZ-010",
-            "name": "CX-HZ-010 — Cylinder head cover 160FMJ 150cc",
+            "name": "CX-HZ-010 — Крышка головки цилиндра 1P60FMJ (WD150) 150 см³",
+            "url": "https://chixiangmotor.com/ru/horizontal-engine-parts#cx-hz-010",
             "category": "crankcase-covers",
             "brand": {
               "@type": "Brand",
@@ -385,7 +409,7 @@
               {
                 "@type": "PropertyValue",
                 "name": "Supply Scope",
-                "value": "engines-and-parts"
+                "value": "Complete engine + wholesale spare part"
               },
               {
                 "@type": "PropertyValue",
@@ -401,7 +425,8 @@
           "item": {
             "@type": "Product",
             "sku": "CX-HZ-011",
-            "name": "CX-HZ-011 — Cylinder-piston group assembly 1P60FMJ (WD150) D60",
+            "name": "CX-HZ-011 — ЦПГ (цилиндро-поршневая группа) в сборе D60 (Ø60 мм) 1P60FMJ (WD150)",
+            "url": "https://chixiangmotor.com/ru/horizontal-engine-parts#cx-hz-011",
             "category": "cylinder-piston-crankshaft",
             "brand": {
               "@type": "Brand",
@@ -420,7 +445,7 @@
               {
                 "@type": "PropertyValue",
                 "name": "Supply Scope",
-                "value": "engines-and-parts"
+                "value": "Complete engine + wholesale spare part"
               },
               {
                 "@type": "PropertyValue",
@@ -436,7 +461,8 @@
           "item": {
             "@type": "Product",
             "sku": "CX-HZ-012",
-            "name": "CX-HZ-012 — Engine 110 cm3 1P52FMH electric starter, 4MKPP 1 down+3 up, Delta, Alfa, (BLACK). the marking needs 49 cc 1P39FMB.",
+            "name": "CX-HZ-012 — Горизонтальная конфигурация 110 см³ 1P52FMH, электростартер, 4МКПП (1 вниз + 3 вверх), чёрный (совм. по деталям Delta/Alpha 1P39FMB)",
+            "url": "https://chixiangmotor.com/ru/horizontal-engine-parts#cx-hz-012",
             "category": "complete-engine",
             "brand": {
               "@type": "Brand",
@@ -455,12 +481,12 @@
               {
                 "@type": "PropertyValue",
                 "name": "Supply Scope",
-                "value": "parts-only"
+                "value": "Wholesale aftermarket spare part"
               },
               {
                 "@type": "PropertyValue",
                 "name": "Measured Specs",
-                "value": "110 cm3 · 49 cc"
+                "value": "110cc · 4-speed 1N234 · 1P39FMB ref."
               }
             ]
           }
@@ -471,7 +497,8 @@
           "item": {
             "@type": "Product",
             "sku": "CX-HZ-013",
-            "name": "CX-HZ-013 — Engine 110 cm3 1P52FMH electric starter, 4MKPP 1 down+3 up, Delta, Alfa, (SILVER). need a 107 cc 1P52FMH marking.",
+            "name": "CX-HZ-013 — Двигатель в сборе 110 см³ (107 см³) 1P52FMH, электростартер, 4МКПП (1 вниз + 3 вверх), серебристый",
+            "url": "https://chixiangmotor.com/ru/horizontal-engine-parts#cx-hz-013",
             "category": "complete-engine",
             "brand": {
               "@type": "Brand",
@@ -490,12 +517,12 @@
               {
                 "@type": "PropertyValue",
                 "name": "Supply Scope",
-                "value": "engines-and-parts"
+                "value": "Complete engine + wholesale spare part"
               },
               {
                 "@type": "PropertyValue",
                 "name": "Measured Specs",
-                "value": "110 cm3 · 107 cc"
+                "value": "107 cc · 110cc class · 4-speed 1N234"
               }
             ]
           }
@@ -506,7 +533,8 @@
           "item": {
             "@type": "Product",
             "sku": "CX-HZ-014",
-            "name": "CX-HZ-014 — Engine 110 cm3 1P52FMH electric starter, 4MKPP all round, Delta,Alfa. SILVER. need a 49 cc 1P39FMB marking.",
+            "name": "CX-HZ-014 — Горизонтальная конфигурация 110 см³ 1P52FMH, электростартер, 4МКПП по кругу, серебристый (совм. по деталям Delta/Alpha 1P39FMB)",
+            "url": "https://chixiangmotor.com/ru/horizontal-engine-parts#cx-hz-014",
             "category": "complete-engine",
             "brand": {
               "@type": "Brand",
@@ -525,12 +553,12 @@
               {
                 "@type": "PropertyValue",
                 "name": "Supply Scope",
-                "value": "parts-only"
+                "value": "Wholesale aftermarket spare part"
               },
               {
                 "@type": "PropertyValue",
                 "name": "Measured Specs",
-                "value": "110 cm3 · 49 cc"
+                "value": "110cc · 4-speed rotary · 1P39FMB ref."
               }
             ]
           }
@@ -541,7 +569,8 @@
           "item": {
             "@type": "Product",
             "sku": "CX-HZ-015",
-            "name": "CX-HZ-015 — Engine 150 cm3 1P60FMJ 4MKPP electric starter",
+            "name": "CX-HZ-015 — Двигатель питбайка в сборе 150 см³ (149,8 см³) 1P60FMJ (WD150), 4МКПП, электростартер",
+            "url": "https://chixiangmotor.com/ru/horizontal-engine-parts#cx-hz-015",
             "category": "complete-engine",
             "brand": {
               "@type": "Brand",
@@ -560,12 +589,12 @@
               {
                 "@type": "PropertyValue",
                 "name": "Supply Scope",
-                "value": "engines-and-parts"
+                "value": "Complete engine + wholesale spare part"
               },
               {
                 "@type": "PropertyValue",
                 "name": "Measured Specs",
-                "value": "150 cm3 · 60 x 53 mm · 53 mm · 149.8 cm3 · 9.9:1 · 60×53"
+                "value": "149.8 cc · 60×53 mm · 9.9:1"
               }
             ]
           }
@@ -576,7 +605,8 @@
           "item": {
             "@type": "Product",
             "sku": "CX-HZ-016",
-            "name": "CX-HZ-016 — Engine Gasket 套 1P60FMJ (WD150)",
+            "name": "CX-HZ-016 — Комплект прокладок двигателя 1P60FMJ (WD150)",
+            "url": "https://chixiangmotor.com/ru/horizontal-engine-parts#cx-hz-016",
             "category": "gaskets-seals-fasteners",
             "brand": {
               "@type": "Brand",
@@ -595,7 +625,7 @@
               {
                 "@type": "PropertyValue",
                 "name": "Supply Scope",
-                "value": "engines-and-parts"
+                "value": "Complete engine + wholesale spare part"
               }
             ]
           }
@@ -606,7 +636,8 @@
           "item": {
             "@type": "Product",
             "sku": "CX-HZ-017",
-            "name": "CX-HZ-017 — Ignition assembly with flywheel 1P60FMJ (WD150)",
+            "name": "CX-HZ-017 — Зажигание (статор с маховиком) в сборе 1P60FMJ (WD150)",
+            "url": "https://chixiangmotor.com/ru/horizontal-engine-parts#cx-hz-017",
             "category": "electrical-ignition",
             "brand": {
               "@type": "Brand",
@@ -625,7 +656,7 @@
               {
                 "@type": "PropertyValue",
                 "name": "Supply Scope",
-                "value": "engines-and-parts"
+                "value": "Complete engine + wholesale spare part"
               }
             ]
           }
@@ -636,7 +667,8 @@
           "item": {
             "@type": "Product",
             "sku": "CX-HZ-018",
-            "name": "CX-HZ-018 — Kickstarter shaft assembly 1P60FMJ (WD150)",
+            "name": "CX-HZ-018 — Вал кикстартера в сборе 1P60FMJ (WD150)",
+            "url": "https://chixiangmotor.com/ru/horizontal-engine-parts#cx-hz-018",
             "category": "transmission-shifting",
             "brand": {
               "@type": "Brand",
@@ -655,7 +687,7 @@
               {
                 "@type": "PropertyValue",
                 "name": "Supply Scope",
-                "value": "engines-and-parts"
+                "value": "Complete engine + wholesale spare part"
               }
             ]
           }
@@ -666,7 +698,8 @@
           "item": {
             "@type": "Product",
             "sku": "CX-HZ-019",
-            "name": "CX-HZ-019 — Right crankcase cover 1P60FMJ (WD150) BLACK",
+            "name": "CX-HZ-019 — Крышка картера правая 1P60FMJ (WD150), чёрная",
+            "url": "https://chixiangmotor.com/ru/horizontal-engine-parts#cx-hz-019",
             "category": "crankcase-covers",
             "brand": {
               "@type": "Brand",
@@ -685,7 +718,7 @@
               {
                 "@type": "PropertyValue",
                 "name": "Supply Scope",
-                "value": "engines-and-parts"
+                "value": "Complete engine + wholesale spare part"
               }
             ]
           }
@@ -696,7 +729,8 @@
           "item": {
             "@type": "Product",
             "sku": "CX-HZ-020",
-            "name": "CX-HZ-020 — Right crankcase cover with central position of oil dipstick for Delta, Alpha 70cc BLACK",
+            "name": "CX-HZ-020 — Крышка картера правая (центральный щуп) для мопедов Delta / Alpha 70cc (1P39FMB), чёрная",
+            "url": "https://chixiangmotor.com/ru/horizontal-engine-parts#cx-hz-020",
             "category": "crankcase-covers",
             "brand": {
               "@type": "Brand",
@@ -710,12 +744,12 @@
               {
                 "@type": "PropertyValue",
                 "name": "Compatible Engine Models",
-                "value": "General"
+                "value": "1P39FMB"
               },
               {
                 "@type": "PropertyValue",
                 "name": "Supply Scope",
-                "value": "parts-only"
+                "value": "Wholesale aftermarket spare part"
               },
               {
                 "@type": "PropertyValue",
@@ -731,7 +765,8 @@
           "item": {
             "@type": "Product",
             "sku": "CX-HZ-021",
-            "name": "CX-HZ-021 — Timing Chain Calmer 1P60FMJ (WD150) Kit",
+            "name": "CX-HZ-021 — Успокоитель цепи ГРМ 1P60FMJ (WD150), комплект (тип B)",
+            "url": "https://chixiangmotor.com/ru/horizontal-engine-parts#cx-hz-021",
             "category": "cylinder-head-valvetrain",
             "brand": {
               "@type": "Brand",
@@ -750,7 +785,7 @@
               {
                 "@type": "PropertyValue",
                 "name": "Supply Scope",
-                "value": "engines-and-parts"
+                "value": "Complete engine + wholesale spare part"
               }
             ]
           }
@@ -761,7 +796,8 @@
           "item": {
             "@type": "Product",
             "sku": "CX-HZ-022",
-            "name": "CX-HZ-022 — Timing Chain Tensioner 1P60FMJ (WD150)",
+            "name": "CX-HZ-022 — Натяжитель цепи ГРМ 1P60FMJ (WD150)",
+            "url": "https://chixiangmotor.com/ru/horizontal-engine-parts#cx-hz-022",
             "category": "cylinder-head-valvetrain",
             "brand": {
               "@type": "Brand",
@@ -780,7 +816,7 @@
               {
                 "@type": "PropertyValue",
                 "name": "Supply Scope",
-                "value": "engines-and-parts"
+                "value": "Complete engine + wholesale spare part"
               }
             ]
           }
@@ -791,7 +827,8 @@
           "item": {
             "@type": "Product",
             "sku": "CX-HZ-023",
-            "name": "CX-HZ-023 — Timing shaft sprocket 1P60FMJ (WD150) D-62, d-12",
+            "name": "CX-HZ-023 — Звезда распредвала ГРМ 1P60FMJ (WD150), D=62 мм / d=12 мм",
+            "url": "https://chixiangmotor.com/ru/horizontal-engine-parts#cx-hz-023",
             "category": "cylinder-head-valvetrain",
             "brand": {
               "@type": "Brand",
@@ -810,12 +847,12 @@
               {
                 "@type": "PropertyValue",
                 "name": "Supply Scope",
-                "value": "engines-and-parts"
+                "value": "Complete engine + wholesale spare part"
               },
               {
                 "@type": "PropertyValue",
                 "name": "Measured Specs",
-                "value": "D-62, d-12 · D-62 · d-12"
+                "value": "Ø62 / Ø12 mm"
               }
             ]
           }
@@ -826,7 +863,8 @@
           "item": {
             "@type": "Product",
             "sku": "CX-HZ-024",
-            "name": "CX-HZ-024 — Transmission 1P60FMJ (WD150)",
+            "name": "CX-HZ-024 — Коробка передач (КПП) в сборе 1P60FMJ (WD150)",
+            "url": "https://chixiangmotor.com/ru/horizontal-engine-parts#cx-hz-024",
             "category": "transmission-shifting",
             "brand": {
               "@type": "Brand",
@@ -845,7 +883,7 @@
               {
                 "@type": "PropertyValue",
                 "name": "Supply Scope",
-                "value": "engines-and-parts"
+                "value": "Complete engine + wholesale spare part"
               }
             ]
           }
@@ -856,7 +894,8 @@
           "item": {
             "@type": "Product",
             "sku": "CX-HZ-025",
-            "name": "CX-HZ-025 — Valves (inlet/outlet) 1P60FMJ (WD150)",
+            "name": "CX-HZ-025 — Клапаны впускной и выпускной (компл.) 1P60FMJ (WD150)",
+            "url": "https://chixiangmotor.com/ru/horizontal-engine-parts#cx-hz-025",
             "category": "cylinder-head-valvetrain",
             "brand": {
               "@type": "Brand",
@@ -875,7 +914,7 @@
               {
                 "@type": "PropertyValue",
                 "name": "Supply Scope",
-                "value": "engines-and-parts"
+                "value": "Complete engine + wholesale spare part"
               }
             ]
           }
@@ -886,7 +925,8 @@
           "item": {
             "@type": "Product",
             "sku": "CX-HZ-026",
-            "name": "CX-HZ-026 — 套 of CPG (Cylinder-piston group) gaskets (2 个s) 1P60FMJ (WD150) D60",
+            "name": "CX-HZ-026 — Комплект прокладок ЦПГ (2 шт.) 1P60FMJ (WD150), Ø60 мм",
+            "url": "https://chixiangmotor.com/ru/horizontal-engine-parts#cx-hz-026",
             "category": "gaskets-seals-fasteners",
             "brand": {
               "@type": "Brand",
@@ -905,14 +945,61 @@
               {
                 "@type": "PropertyValue",
                 "name": "Supply Scope",
-                "value": "engines-and-parts"
+                "value": "Complete engine + wholesale spare part"
               },
               {
                 "@type": "PropertyValue",
                 "name": "Measured Specs",
-                "value": "D60"
+                "value": "Ø60 mm · 2 pcs"
               }
             ]
+          }
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://chixiangmotor.com/ru/horizontal-engine-parts#faq",
+      "inLanguage": "ru",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Поставляете ли вы двигатели 1P39FMB (Альфа / Дельта 50–70 см³) в сборе?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Для 1P39FMB поставляются строго только запчасти; комплектные моторы + запчасти доступны для 1P52FMH (110cc), прямой замены 130cc (1P54FMI), CX152FMH-6 и питбайка 1P60FMJ (WD150, 149,8 см³)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Нужен ли внешний масляный радиатор для мотора 1P60FMJ (WD150)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. В двигателе 1P60FMJ (60 × 53 мм, 149,8 см³, сжатие 9,9:1) реализован внутренний масляный канал в ГБЦ без внешнего радиатора."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Какие точные параметры у сцепления и звезды ГРМ 1P60FMJ (WD150)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Корзина сцепления имеет 4 болта, 5 дисков и шестерню 67T; звезда распредвала ГРМ — наружный Ø62 мм / посадочный Ø12 мм."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Совпадают ли крепления картера на горизонтальных моторах 110–150 см³?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Проушины картера имеют единые координаты (60,5 мм назад / 81 мм вверх и 170,5 мм назад / 26 мм вниз) с вылетом ведущей звезды 116,5 мм."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли объединить запчасти 1P60FMJ с моторами CB или CG в одном контейнере?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Все 26 SKU догружаются в смешанный контейнер от 50 двигателей или поставляются отдельным оптовым заказом (~10 рабочих дней, FOB Гуанчжоу)."
           }
         }
       ]
@@ -1068,20 +1155,36 @@
       </div>
     </section>
     <section class="section" id="verified-parts-catalog">
-      <div class="container" data-parts-catalog data-contact-href="/ru/kontakty" data-catalog-tag="horizontal-engine-parts" data-count-tpl="Показано {visible} / {total} проверенных позиций">
+      <div class="container" data-parts-catalog data-contact-href="/ru/kontakty" data-wa-prefix="Здравствуйте! Прошу оптовый расчёт FOB Гуанчжоу на запчасти CHIXIANG MOTOR " data-wa-suffix=" | Направление: [Ташкент / Алматы / Бишкек / Москва]." data-catalog-tag="horizontal-engine-parts" data-count-tpl="Показано {visible} / {total} проверенных позиций">
+        <div class="pm-consolidation" style="text-align:left;">
+          <h2>Условия оптовых отгрузок горизонтальных моторов и запчастей</h2>
+          <div class="pm-consolidation-grid">
+            <div class="pm-consolidation-item"><strong>MOQ моторов — 50 шт.</strong><p>Смешанная погрузка 1P52FMH (Wave 110), 130cc (1P54FMI), CX152FMH-6 и 1P60FMJ (WD150 питбайк 150 см³).</p></div>
+            <div class="pm-consolidation-item"><strong>Запчасти в догруз или отдельно</strong><p>Все 26 SKU доступны в сборный контейнер с моторами по PI/BOM либо отдельным оптовым заказом (для 1P39FMB Альфа/Дельта — только запчасти).</p></div>
+            <div class="pm-consolidation-item"><strong>FOB Гуанчжоу и доставка в СНГ</strong><p>Готовность ~10 рабочих дней, FOB Гуанчжоу, ж/д и автоконсолидация до Алматы, Ташкента, Бишкека, Москвы.</p></div>
+            <div class="pm-consolidation-item"><strong>Гарантия по контракту / PI</strong><p>По серийному номеру и фото/видео: замена в следующем заказе, Credit Note или экспресс-доставка.</p></div>
+          </div>
+        </div>
+        <div class="pm-bundles" style="text-align:left;">
+          <h2>Готовые подборки ходовых запчастей для сервиса и опта (выбор в 1 клик)</h2>
+          <div class="pm-bundle-grid">
+            <div class="pm-bundle-card"><strong>1P60FMJ (WD150) ремкомплект питбайк 150 см³ (8 SKU)</strong><p>ЦПГ D60, сцепление 4 болта 5 дисков 67T, звезда ГРМ Ø62/Ø12 мм, натяжитель, успокоитель, клапаны, ГБЦ и полный комплект прокладок.</p><button type="button" class="btn btn-outline btn-sm" data-bundle-skus="CX-HZ-001,CX-HZ-007,CX-HZ-009,CX-HZ-011,CX-HZ-016,CX-HZ-022,CX-HZ-023,CX-HZ-025">Выбрать комплект в запрос</button></div>
+            <div class="pm-bundle-card"><strong>1P52FMH / Wave 110 и 1P39FMB Альфа-Дельта подборка (5 SKU)</strong><p>Проверенные конфигурации 110/125 см³ 1P52FMH и правая крышка картера для Альфа/Дельта 70cc (1P39FMB).</p><button type="button" class="btn btn-outline btn-sm" data-bundle-skus="CX-HZ-003,CX-HZ-012,CX-HZ-013,CX-HZ-014,CX-HZ-020">Выбрать комплект в запрос</button></div>
+          </div>
+        </div>
         <div class="pm-controls">
           <div class="pm-search-row">
-            <input type="search" class="pm-search" data-parts-search placeholder="Поиск артикула, детали, мотора (172FMM, 174MN-3, PR300, 1P60FMJ), размера..." aria-label="Поиск артикула, детали, мотора (172FMM, 174MN-3, PR300, 1P60FMJ), размера...">
+            <input type="search" class="pm-search" data-parts-search placeholder="Поиск артикула, детали, мотора (1P60FMJ, WD150, 1P52FMH, 1P39FMB), размера (D60, 67T)..." aria-label="Поиск артикула, детали, мотора (1P60FMJ, WD150, 1P52FMH, 1P39FMB), размера (D60, 67T)...">
             <span data-parts-count style="font-size:.9rem;font-weight:600;color:var(--text-secondary);"></span>
           </div>
           <div class="pm-chips" role="group" aria-label="Совместимые моторы">
             <button type="button" class="pm-chip is-active" data-model-filter="all" aria-pressed="true">Все платформы (26)</button>
             <button type="button" class="pm-chip" data-model-filter="1P60FMJ" aria-pressed="false">1P60FMJ (20)</button>
             <button type="button" class="pm-chip" data-model-filter="WD150" aria-pressed="false">WD150 (18)</button>
+            <button type="button" class="pm-chip" data-model-filter="1P39FMB" aria-pressed="false">1P39FMB (5)</button>
             <button type="button" class="pm-chip" data-model-filter="1P52FMH" aria-pressed="false">1P52FMH (5)</button>
-            <button type="button" class="pm-chip" data-model-filter="1P39FMB" aria-pressed="false">1P39FMB (4)</button>
           </div>
-          <div class="pm-chips" role="group" aria-label="Systems">
+          <div class="pm-chips" role="group" aria-label="Узлы двигателя">
             <button type="button" class="pm-chip is-active" data-sys-filter="all" aria-pressed="true">Все узлы</button>
             <button type="button" class="pm-chip" data-sys-filter="cylinder-head-valvetrain" aria-pressed="false">ГБЦ и ГРМ (7)</button>
             <button type="button" class="pm-chip" data-sys-filter="complete-engine" aria-pressed="false">Двигатель в сборе (6)</button>
@@ -1093,370 +1196,382 @@
           </div>
         </div>
         <div class="pm-grid">
-        <article class="pm-card" id="cx-hz-001" data-part-card data-models="1P60FMJ|WD150" data-sys="cylinder-head-valvetrain" data-search="cx-hz-001 timing chain calmer 1p60fmj (wd150) kit успокоитель цепи грм 1p60fmj (wd150) комплект 1p60fmj wd150 гбц и грм">
-          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-001.webp" alt="Успокоитель цепи ГРМ 1P60FMJ (WD150) комплект (1P60FMJ / WD150) — ГБЦ и ГРМ — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
+        <article class="pm-card" id="cx-hz-001" data-part-card data-models="1P60FMJ|WD150" data-sys="cylinder-head-valvetrain" data-search="cx-hz-001 успокоитель цепи грм 1p60fmj (wd150), комплект (тип a) timing chain guide &amp; damper kit 1p60fmj (wd150) (type a) 1p60fmj wd150 гбц и грм">
+          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-001.webp" alt="Успокоитель цепи ГРМ 1P60FMJ (WD150), комплект (тип A) (1P60FMJ / WD150) — запчасти оптом — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
           <div class="pm-body" style="text-align:left;">
             <div class="pm-badges">
               <span class="pm-sku">CX-HZ-001</span>
-              <span class="pm-scope pm-scope--both">Двигатель в сборе + Запчасти</span>
+              <span class="pm-scope pm-scope--both">Двигатель + Запчасти</span>
               <span class="pm-model">1P60FMJ</span><span class="pm-model">WD150</span>
             </div>
-            <h3 class="pm-title">Успокоитель цепи ГРМ 1P60FMJ (WD150) комплект</h3>
-            <p class="pm-sub">Timing Chain Calmer 1P60FMJ (WD150) Kit</p>
+            <h3 class="pm-title">Успокоитель цепи ГРМ 1P60FMJ (WD150), комплект (тип A)</h3>
             
-            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-001" data-part-label="Timing Chain Calmer 1P60FMJ (WD150) Kit"> В запрос цены</label>
+            
+            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-001" data-part-label="Успокоитель цепи ГРМ 1P60FMJ (WD150), комплект (тип A)"> В запрос цены</label>
           </div>
         </article>
-        <article class="pm-card" id="cx-hz-002" data-part-card data-models="1P60FMJ|WD150" data-sys="crankcase-covers" data-search="cx-hz-002 crankcase cover left 1p60fmj (wd150) black 1p60fmj wd150 картер и крышки">
-          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-002.webp" alt="Crankcase cover left 1P60FMJ (WD150) BLACK (1P60FMJ / WD150) — Картер и крышки — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
+        <article class="pm-card" id="cx-hz-002" data-part-card data-models="1P60FMJ|WD150" data-sys="crankcase-covers" data-search="cx-hz-002 крышка картера левая 1p60fmj (wd150), чёрная (тип a) left crankcase cover 1p60fmj (wd150), black (type a) 1p60fmj wd150 картер и крышки">
+          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-002.webp" alt="Крышка картера левая 1P60FMJ (WD150), чёрная (тип A) (1P60FMJ / WD150) — запчасти оптом — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
           <div class="pm-body" style="text-align:left;">
             <div class="pm-badges">
               <span class="pm-sku">CX-HZ-002</span>
-              <span class="pm-scope pm-scope--both">Двигатель в сборе + Запчасти</span>
+              <span class="pm-scope pm-scope--both">Двигатель + Запчасти</span>
               <span class="pm-model">1P60FMJ</span><span class="pm-model">WD150</span>
             </div>
-            <h3 class="pm-title">Crankcase cover left 1P60FMJ (WD150) BLACK</h3>
+            <h3 class="pm-title">Крышка картера левая 1P60FMJ (WD150), чёрная (тип A)</h3>
             
             
-            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-002" data-part-label="Crankcase cover left 1P60FMJ (WD150) BLACK"> В запрос цены</label>
+            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-002" data-part-label="Крышка картера левая 1P60FMJ (WD150), чёрная (тип A)"> В запрос цены</label>
           </div>
         </article>
-        <article class="pm-card" id="cx-hz-003" data-part-card data-models="1P52FMH|1P39FMB" data-sys="complete-engine" data-search="cx-hz-003 engine 125 cc 1p52fmh electric starter, 4mcp 1 down+3 up, delta, alfa, (black). the marking needs 49 cc 1p39fmb. двигатель 125 cm3 1p52fmh эл.стар, 4mkпп 1 вниз+3 вверх, delta, alfa, маркировка 49cm3(черный) 1p52fmh 1p39fmb 125 cc 49 cc двигатель в сборе">
-          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-003.webp" alt="Двигатель 125 cm3 1P52FMH эл.стар, 4MKПП 1 вниз+3 вверх, Delta, Alfa, маркировка 49cm3(ЧЕРНЫЙ) (1P52FMH / 1P39FMB) — Двигатель в сборе — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
-          <div class="pm-body" style="text-align:left;">
-            <div class="pm-badges">
-              <span class="pm-sku">CX-HZ-003</span>
-              <span class="pm-scope pm-scope--parts">Только запчасти</span>
-              <span class="pm-model">1P52FMH</span><span class="pm-model">1P39FMB</span>
-            </div>
-            <h3 class="pm-title">Двигатель 125 cm3 1P52FMH эл.стар, 4MKПП 1 вниз+3 вверх, Delta, Alfa, маркировка 49cm3(ЧЕРНЫЙ)</h3>
-            <p class="pm-sub">Engine 125 cc 1P52FMH electric starter, 4mcp 1 down+3 up, Delta, Alfa, (BLACK). the marking needs 49 cc 1P39FMB.</p>
-            <div class="pm-badges"><span class="pm-spec">125 cc</span><span class="pm-spec">49 cc</span></div>
-            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-003" data-part-label="Engine 125 cc 1P52FMH electric starter, 4mcp 1 down+3 up, Delta, Alfa, (BLACK). the marking needs 49 cc 1P39FMB."> В запрос цены</label>
-          </div>
-        </article>
-        <article class="pm-card" id="cx-hz-004" data-part-card data-models="1P52FMH|1P39FMB" data-sys="complete-engine" data-search="cx-hz-004 engine 125 cm3 1p52fmh electric starter, 4mkppp all round, delta, alfa (black). the marking needs 49 cc 1p39fmb. двигатель 125 cm3 1p52fmh эл.стар, 4mkпп по кругу, delta, alfa, маркировка 49cm3(черный) 1p52fmh 1p39fmb 125 cm3 49 cc двигатель в сборе">
-          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-004.webp" alt="Двигатель 125 cm3 1P52FMH эл.стар, 4MKПП по кругу, Delta, Alfa, маркировка 49cm3(ЧЕРНЫЙ) (1P52FMH / 1P39FMB) — Двигатель в сборе — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
-          <div class="pm-body" style="text-align:left;">
-            <div class="pm-badges">
-              <span class="pm-sku">CX-HZ-004</span>
-              <span class="pm-scope pm-scope--parts">Только запчасти</span>
-              <span class="pm-model">1P52FMH</span><span class="pm-model">1P39FMB</span>
-            </div>
-            <h3 class="pm-title">Двигатель 125 cm3 1P52FMH эл.стар, 4MKПП по кругу, Delta, Alfa, маркировка 49cm3(ЧЕРНЫЙ)</h3>
-            <p class="pm-sub">Engine 125 cm3 1P52FMH electric starter, 4MKPPP all round, Delta, Alfa (BLACK). the marking needs 49 cc 1P39FMB.</p>
-            <div class="pm-badges"><span class="pm-spec">125 cm3</span><span class="pm-spec">49 cc</span></div>
-            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-004" data-part-label="Engine 125 cm3 1P52FMH electric starter, 4MKPPP all round, Delta, Alfa (BLACK). the marking needs 49 cc 1P39FMB."> В запрос цены</label>
-          </div>
-        </article>
-        <article class="pm-card" id="cx-hz-005" data-part-card data-models="1P60FMJ|WD150" data-sys="transmission-shifting" data-search="cx-hz-005 gear shift shaft 1p60fmj (wd150) 1p60fmj（wd150）换挡轴 1p60fmj wd150 кпп, валы и кикстартер">
-          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-005.webp" alt="Gear shift shaft 1P60FMJ (WD150) (1P60FMJ / WD150) — КПП, валы и кикстартер — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
+        <article class="pm-card" id="cx-hz-005" data-part-card data-models="1P60FMJ|WD150" data-sys="transmission-shifting" data-search="cx-hz-005 вал переключения передач 1p60fmj (wd150) gear shift shaft 1p60fmj (wd150) 1p60fmj wd150 кпп, валы и кикстартер">
+          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-005.webp" alt="Вал переключения передач 1P60FMJ (WD150) (1P60FMJ / WD150) — запчасти оптом — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
           <div class="pm-body" style="text-align:left;">
             <div class="pm-badges">
               <span class="pm-sku">CX-HZ-005</span>
-              <span class="pm-scope pm-scope--both">Двигатель в сборе + Запчасти</span>
+              <span class="pm-scope pm-scope--both">Двигатель + Запчасти</span>
               <span class="pm-model">1P60FMJ</span><span class="pm-model">WD150</span>
             </div>
-            <h3 class="pm-title">Gear shift shaft 1P60FMJ (WD150)</h3>
+            <h3 class="pm-title">Вал переключения передач 1P60FMJ (WD150)</h3>
             
             
-            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-005" data-part-label="Gear shift shaft 1P60FMJ (WD150)"> В запрос цены</label>
+            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-005" data-part-label="Вал переключения передач 1P60FMJ (WD150)"> В запрос цены</label>
           </div>
         </article>
-        <article class="pm-card" id="cx-hz-006" data-part-card data-models="1P60FMJ|WD150" data-sys="cylinder-head-valvetrain" data-search="cx-hz-006 camshaft 1p60fmj (wd150) 1p60fmj（wd150）凸轮轴 1p60fmj wd150 гбц и грм">
-          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-006.webp" alt="Camshaft 1P60FMJ (WD150) (1P60FMJ / WD150) — ГБЦ и ГРМ — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
+        <article class="pm-card" id="cx-hz-006" data-part-card data-models="1P60FMJ|WD150" data-sys="cylinder-head-valvetrain" data-search="cx-hz-006 распредвал 1p60fmj (wd150) camshaft 1p60fmj (wd150) 1p60fmj wd150 гбц и грм">
+          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-006.webp" alt="Распредвал 1P60FMJ (WD150) (1P60FMJ / WD150) — запчасти оптом — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
           <div class="pm-body" style="text-align:left;">
             <div class="pm-badges">
               <span class="pm-sku">CX-HZ-006</span>
-              <span class="pm-scope pm-scope--both">Двигатель в сборе + Запчасти</span>
+              <span class="pm-scope pm-scope--both">Двигатель + Запчасти</span>
               <span class="pm-model">1P60FMJ</span><span class="pm-model">WD150</span>
             </div>
-            <h3 class="pm-title">Camshaft 1P60FMJ (WD150)</h3>
+            <h3 class="pm-title">Распредвал 1P60FMJ (WD150)</h3>
             
             
-            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-006" data-part-label="Camshaft 1P60FMJ (WD150)"> В запрос цены</label>
+            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-006" data-part-label="Распредвал 1P60FMJ (WD150)"> В запрос цены</label>
           </div>
         </article>
-        <article class="pm-card" id="cx-hz-007" data-part-card data-models="1P60FMJ|WD150" data-sys="gaskets-seals-fasteners" data-search="cx-hz-007 clutch assembly 1p60fmj (wd150) (4 bolts, 5 discs, 67t) 1p60fmj（wd150）离合器总成（4 个螺栓，5 个盘片，67t） 1p60fmj wd150 67t 4 bolts 5 discs прокладки, сальники и шпильки">
-          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-007.webp" alt="Clutch assembly 1P60FMJ (WD150) (4 bolts, 5 discs, 67T) (1P60FMJ / WD150) — Прокладки, сальники и шпильки — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
+        <article class="pm-card" id="cx-hz-007" data-part-card data-models="1P60FMJ|WD150" data-sys="gaskets-seals-fasteners" data-search="cx-hz-007 корзина сцепления в сборе 1p60fmj (wd150) — 4 болта, 5 дисков, 67t complete clutch assembly 1p60fmj (wd150) — 4-bolt, 5-disc, 67t 1p60fmj wd150 67t 4 bolts 5 discs прокладки, сальники и шпильки">
+          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-007.webp" alt="Корзина сцепления в сборе 1P60FMJ (WD150) — 4 болта, 5 дисков, 67T (1P60FMJ / WD150) — запчасти оптом — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
           <div class="pm-body" style="text-align:left;">
             <div class="pm-badges">
               <span class="pm-sku">CX-HZ-007</span>
-              <span class="pm-scope pm-scope--both">Двигатель в сборе + Запчасти</span>
+              <span class="pm-scope pm-scope--both">Двигатель + Запчасти</span>
               <span class="pm-model">1P60FMJ</span><span class="pm-model">WD150</span>
             </div>
-            <h3 class="pm-title">Clutch assembly 1P60FMJ (WD150) (4 bolts, 5 discs, 67T)</h3>
+            <h3 class="pm-title">Корзина сцепления в сборе 1P60FMJ (WD150) — 4 болта, 5 дисков, 67T</h3>
             
             <div class="pm-badges"><span class="pm-spec">67T</span><span class="pm-spec">4 bolts</span><span class="pm-spec">5 discs</span></div>
-            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-007" data-part-label="Clutch assembly 1P60FMJ (WD150) (4 bolts, 5 discs, 67T)"> В запрос цены</label>
+            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-007" data-part-label="Корзина сцепления в сборе 1P60FMJ (WD150) — 4 болта, 5 дисков, 67T"> В запрос цены</label>
           </div>
         </article>
-        <article class="pm-card" id="cx-hz-008" data-part-card data-models="1P60FMJ|WD150" data-sys="crankcase-covers" data-search="cx-hz-008 crankcase cover left 1p60fmj (wd150) black 1p60fmj（wd150）左曲轴箱盖 黑色 1p60fmj wd150 картер и крышки">
-          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-008.webp" alt="Crankcase cover left 1P60FMJ (WD150) BLACK (1P60FMJ / WD150) — Картер и крышки — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
+        <article class="pm-card" id="cx-hz-008" data-part-card data-models="1P60FMJ|WD150" data-sys="crankcase-covers" data-search="cx-hz-008 крышка картера левая 1p60fmj (wd150), чёрная (тип b) left crankcase cover 1p60fmj (wd150), black (type b) 1p60fmj wd150 картер и крышки">
+          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-008.webp" alt="Крышка картера левая 1P60FMJ (WD150), чёрная (тип B) (1P60FMJ / WD150) — запчасти оптом — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
           <div class="pm-body" style="text-align:left;">
             <div class="pm-badges">
               <span class="pm-sku">CX-HZ-008</span>
-              <span class="pm-scope pm-scope--both">Двигатель в сборе + Запчасти</span>
+              <span class="pm-scope pm-scope--both">Двигатель + Запчасти</span>
               <span class="pm-model">1P60FMJ</span><span class="pm-model">WD150</span>
             </div>
-            <h3 class="pm-title">Crankcase cover left 1P60FMJ (WD150) BLACK</h3>
+            <h3 class="pm-title">Крышка картера левая 1P60FMJ (WD150), чёрная (тип B)</h3>
             
             
-            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-008" data-part-label="Crankcase cover left 1P60FMJ (WD150) BLACK"> В запрос цены</label>
+            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-008" data-part-label="Крышка картера левая 1P60FMJ (WD150), чёрная (тип B)"> В запрос цены</label>
           </div>
         </article>
-        <article class="pm-card" id="cx-hz-009" data-part-card data-models="1P60FMJ|WD150" data-sys="cylinder-head-valvetrain" data-search="cx-hz-009 cylinder head 1p60fmj (wd150) 1p60fmj（wd150）气缸盖 1p60fmj wd150 гбц и грм">
-          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-009.webp" alt="Cylinder head 1P60FMJ (WD150) (1P60FMJ / WD150) — ГБЦ и ГРМ — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
+        <article class="pm-card" id="cx-hz-009" data-part-card data-models="1P60FMJ|WD150" data-sys="cylinder-head-valvetrain" data-search="cx-hz-009 головка блока цилиндров (гбц) 1p60fmj (wd150) cylinder head 1p60fmj (wd150) 1p60fmj wd150 гбц и грм">
+          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-009.webp" alt="Головка блока цилиндров (ГБЦ) 1P60FMJ (WD150) (1P60FMJ / WD150) — запчасти оптом — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
           <div class="pm-body" style="text-align:left;">
             <div class="pm-badges">
               <span class="pm-sku">CX-HZ-009</span>
-              <span class="pm-scope pm-scope--both">Двигатель в сборе + Запчасти</span>
+              <span class="pm-scope pm-scope--both">Двигатель + Запчасти</span>
               <span class="pm-model">1P60FMJ</span><span class="pm-model">WD150</span>
             </div>
-            <h3 class="pm-title">Cylinder head 1P60FMJ (WD150)</h3>
+            <h3 class="pm-title">Головка блока цилиндров (ГБЦ) 1P60FMJ (WD150)</h3>
             
             
-            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-009" data-part-label="Cylinder head 1P60FMJ (WD150)"> В запрос цены</label>
+            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-009" data-part-label="Головка блока цилиндров (ГБЦ) 1P60FMJ (WD150)"> В запрос цены</label>
           </div>
         </article>
-        <article class="pm-card" id="cx-hz-010" data-part-card data-models="1P60FMJ" data-sys="crankcase-covers" data-search="cx-hz-010 cylinder head cover 160fmj 150cc 1p60fmj 150cc картер и крышки">
-          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-010.webp" alt="Cylinder head cover 160FMJ 150cc (1P60FMJ) — Картер и крышки — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
+        <article class="pm-card" id="cx-hz-010" data-part-card data-models="1P60FMJ" data-sys="crankcase-covers" data-search="cx-hz-010 крышка головки цилиндра 1p60fmj (wd150) 150 см³ cylinder head cover 1p60fmj (wd150) 150cc 1p60fmj 150cc картер и крышки">
+          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-010.webp" alt="Крышка головки цилиндра 1P60FMJ (WD150) 150 см³ (1P60FMJ) — запчасти оптом — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
           <div class="pm-body" style="text-align:left;">
             <div class="pm-badges">
               <span class="pm-sku">CX-HZ-010</span>
-              <span class="pm-scope pm-scope--both">Двигатель в сборе + Запчасти</span>
+              <span class="pm-scope pm-scope--both">Двигатель + Запчасти</span>
               <span class="pm-model">1P60FMJ</span>
             </div>
-            <h3 class="pm-title">Cylinder head cover 160FMJ 150cc</h3>
+            <h3 class="pm-title">Крышка головки цилиндра 1P60FMJ (WD150) 150 см³</h3>
             
             <div class="pm-badges"><span class="pm-spec">150cc</span></div>
-            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-010" data-part-label="Cylinder head cover 160FMJ 150cc"> В запрос цены</label>
+            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-010" data-part-label="Крышка головки цилиндра 1P60FMJ (WD150) 150 см³"> В запрос цены</label>
           </div>
         </article>
-        <article class="pm-card" id="cx-hz-011" data-part-card data-models="1P60FMJ|WD150" data-sys="cylinder-piston-crankshaft" data-search="cx-hz-011 cylinder-piston group assembly 1p60fmj (wd150) d60 1p60fmj（wd150）气缸活塞组总成 d60 1p60fmj wd150 d60 цпг и коленвал">
-          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-011.webp" alt="Cylinder-piston group assembly 1P60FMJ (WD150) D60 (1P60FMJ / WD150) — ЦПГ и Коленвал — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
+        <article class="pm-card" id="cx-hz-011" data-part-card data-models="1P60FMJ|WD150" data-sys="cylinder-piston-crankshaft" data-search="cx-hz-011 цпг (цилиндро-поршневая группа) в сборе d60 (ø60 мм) 1p60fmj (wd150) cylinder &amp; piston kit d60 (ø60 mm) 1p60fmj (wd150) 1p60fmj wd150 d60 цпг и коленвал">
+          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-011.webp" alt="ЦПГ (цилиндро-поршневая группа) в сборе D60 (Ø60 мм) 1P60FMJ (WD150) (1P60FMJ / WD150) — запчасти оптом — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
           <div class="pm-body" style="text-align:left;">
             <div class="pm-badges">
               <span class="pm-sku">CX-HZ-011</span>
-              <span class="pm-scope pm-scope--both">Двигатель в сборе + Запчасти</span>
+              <span class="pm-scope pm-scope--both">Двигатель + Запчасти</span>
               <span class="pm-model">1P60FMJ</span><span class="pm-model">WD150</span>
             </div>
-            <h3 class="pm-title">Cylinder-piston group assembly 1P60FMJ (WD150) D60</h3>
+            <h3 class="pm-title">ЦПГ (цилиндро-поршневая группа) в сборе D60 (Ø60 мм) 1P60FMJ (WD150)</h3>
             
             <div class="pm-badges"><span class="pm-spec">D60</span></div>
-            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-011" data-part-label="Cylinder-piston group assembly 1P60FMJ (WD150) D60"> В запрос цены</label>
+            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-011" data-part-label="ЦПГ (цилиндро-поршневая группа) в сборе D60 (Ø60 мм) 1P60FMJ (WD150)"> В запрос цены</label>
           </div>
         </article>
-        <article class="pm-card" id="cx-hz-012" data-part-card data-models="1P52FMH|1P39FMB" data-sys="complete-engine" data-search="cx-hz-012 engine 110 cm3 1p52fmh electric starter, 4mkpp 1 down+3 up, delta, alfa, (black). the marking needs 49 cc 1p39fmb. двигатель 110 cm3 1p52fmh эл.стар, 4mkпп 1 вниз+3 вверх, delta, alfa, маркировка 49cm3 (черный) 1p52fmh 1p39fmb 110 cm3 49 cc двигатель в сборе">
-          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-012.webp" alt="Двигатель 110 cm3 1P52FMH эл.стар, 4MKПП 1 вниз+3 вверх, Delta, Alfa, маркировка 49cm3 (ЧЕРНЫЙ) (1P52FMH / 1P39FMB) — Двигатель в сборе — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
-          <div class="pm-body" style="text-align:left;">
-            <div class="pm-badges">
-              <span class="pm-sku">CX-HZ-012</span>
-              <span class="pm-scope pm-scope--parts">Только запчасти</span>
-              <span class="pm-model">1P52FMH</span><span class="pm-model">1P39FMB</span>
-            </div>
-            <h3 class="pm-title">Двигатель 110 cm3 1P52FMH эл.стар, 4MKПП 1 вниз+3 вверх, Delta, Alfa, маркировка 49cm3 (ЧЕРНЫЙ)</h3>
-            <p class="pm-sub">Engine 110 cm3 1P52FMH electric starter, 4MKPP 1 down+3 up, Delta, Alfa, (BLACK). the marking needs 49 cc 1P39FMB.</p>
-            <div class="pm-badges"><span class="pm-spec">110 cm3</span><span class="pm-spec">49 cc</span></div>
-            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-012" data-part-label="Engine 110 cm3 1P52FMH electric starter, 4MKPP 1 down+3 up, Delta, Alfa, (BLACK). the marking needs 49 cc 1P39FMB."> В запрос цены</label>
-          </div>
-        </article>
-        <article class="pm-card" id="cx-hz-013" data-part-card data-models="1P52FMH" data-sys="complete-engine" data-search="cx-hz-013 engine 110 cm3 1p52fmh electric starter, 4mkpp 1 down+3 up, delta, alfa, (silver). need a 107 cc 1p52fmh marking. двигатель 110 cm3 1p52fmh эл.стар, 4mkпп 1 вниз+3 вверх, delta, alfa (серебристый) 1p52fmh 110 cm3 107 cc двигатель в сборе">
-          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-013.webp" alt="Двигатель 110 cm3 1P52FMH эл.стар, 4MKПП 1 вниз+3 вверх, Delta, Alfa (СЕРЕБРИСТЫЙ) (1P52FMH) — Двигатель в сборе — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
+        <article class="pm-card" id="cx-hz-013" data-part-card data-models="1P52FMH" data-sys="complete-engine" data-search="cx-hz-013 двигатель в сборе 110 см³ (107 см³) 1p52fmh, электростартер, 4мкпп (1 вниз + 3 вверх), серебристый complete horizontal engine 107 cc (110cc class) 1p52fmh electric-start 4-speed (1n234), silver 1p52fmh 107 cc 110cc class 4-speed 1n234 двигатель в сборе">
+          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-013.webp" alt="Двигатель в сборе 110 см³ (107 см³) 1P52FMH, электростартер, 4МКПП (1 вниз + 3 вверх), серебристый (1P52FMH) — запчасти оптом — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
           <div class="pm-body" style="text-align:left;">
             <div class="pm-badges">
               <span class="pm-sku">CX-HZ-013</span>
-              <span class="pm-scope pm-scope--both">Двигатель в сборе + Запчасти</span>
+              <span class="pm-scope pm-scope--both">Двигатель + Запчасти</span>
               <span class="pm-model">1P52FMH</span>
             </div>
-            <h3 class="pm-title">Двигатель 110 cm3 1P52FMH эл.стар, 4MKПП 1 вниз+3 вверх, Delta, Alfa (СЕРЕБРИСТЫЙ)</h3>
-            <p class="pm-sub">Engine 110 cm3 1P52FMH electric starter, 4MKPP 1 down+3 up, Delta, Alfa, (SILVER). need a 107 cc 1P52FMH marking.</p>
-            <div class="pm-badges"><span class="pm-spec">110 cm3</span><span class="pm-spec">107 cc</span></div>
-            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-013" data-part-label="Engine 110 cm3 1P52FMH electric starter, 4MKPP 1 down+3 up, Delta, Alfa, (SILVER). need a 107 cc 1P52FMH marking."> В запрос цены</label>
+            <h3 class="pm-title">Двигатель в сборе 110 см³ (107 см³) 1P52FMH, электростартер, 4МКПП (1 вниз + 3 вверх), серебристый</h3>
+            
+            <div class="pm-badges"><span class="pm-spec">107 cc</span><span class="pm-spec">110cc class</span><span class="pm-spec">4-speed 1N234</span></div>
+            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-013" data-part-label="Двигатель в сборе 110 см³ (107 см³) 1P52FMH, электростартер, 4МКПП (1 вниз + 3 вверх), серебристый"> В запрос цены</label>
           </div>
         </article>
-        <article class="pm-card" id="cx-hz-014" data-part-card data-models="1P52FMH|1P39FMB" data-sys="complete-engine" data-search="cx-hz-014 engine 110 cm3 1p52fmh electric starter, 4mkpp all round, delta,alfa. silver. need a 49 cc 1p39fmb marking. двигатель 110 cm3 1p52fmh эл.стар, 4mkпп по кругу, delta,alfa, маркировка 49cm3 (серебристый) 1p52fmh 1p39fmb 110 cm3 49 cc двигатель в сборе">
-          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-014.webp" alt="Двигатель 110 cm3 1P52FMH эл.стар, 4MKПП по кругу, Delta,Alfa, маркировка 49cm3 (СЕРЕБРИСТЫЙ) (1P52FMH / 1P39FMB) — Двигатель в сборе — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
-          <div class="pm-body" style="text-align:left;">
-            <div class="pm-badges">
-              <span class="pm-sku">CX-HZ-014</span>
-              <span class="pm-scope pm-scope--parts">Только запчасти</span>
-              <span class="pm-model">1P52FMH</span><span class="pm-model">1P39FMB</span>
-            </div>
-            <h3 class="pm-title">Двигатель 110 cm3 1P52FMH эл.стар, 4MKПП по кругу, Delta,Alfa, маркировка 49cm3 (СЕРЕБРИСТЫЙ)</h3>
-            <p class="pm-sub">Engine 110 cm3 1P52FMH electric starter, 4MKPP all round, Delta,Alfa. SILVER. need a 49 cc 1P39FMB marking.</p>
-            <div class="pm-badges"><span class="pm-spec">110 cm3</span><span class="pm-spec">49 cc</span></div>
-            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-014" data-part-label="Engine 110 cm3 1P52FMH electric starter, 4MKPP all round, Delta,Alfa. SILVER. need a 49 cc 1P39FMB marking."> В запрос цены</label>
-          </div>
-        </article>
-        <article class="pm-card" id="cx-hz-015" data-part-card data-models="1P60FMJ" data-sys="complete-engine" data-search="cx-hz-015 engine 150 cm3 1p60fmj 4mkpp electric starter 150 立方厘米发动机 1p60fmj 4 档手动带电动启动器 1p60fmj 150 cm3 60 x 53 mm 53 mm 149.8 cm3 9.9:1 60×53 двигатель в сборе">
-          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-015.webp" alt="Engine 150 cm3 1P60FMJ 4MKPP electric starter (1P60FMJ) — Двигатель в сборе — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
+        <article class="pm-card" id="cx-hz-015" data-part-card data-models="1P60FMJ" data-sys="complete-engine" data-search="cx-hz-015 двигатель питбайка в сборе 150 см³ (149,8 см³) 1p60fmj (wd150), 4мкпп, электростартер complete horizontal pitbike engine 150cc (149.8 cc) 1p60fmj (wd150), 4-speed manual, electric start 1p60fmj 149.8 cc 60×53 mm 9.9:1 двигатель в сборе">
+          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-015.webp" alt="Двигатель питбайка в сборе 150 см³ (149,8 см³) 1P60FMJ (WD150), 4МКПП, электростартер (1P60FMJ) — запчасти оптом — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
           <div class="pm-body" style="text-align:left;">
             <div class="pm-badges">
               <span class="pm-sku">CX-HZ-015</span>
-              <span class="pm-scope pm-scope--both">Двигатель в сборе + Запчасти</span>
+              <span class="pm-scope pm-scope--both">Двигатель + Запчасти</span>
               <span class="pm-model">1P60FMJ</span>
             </div>
-            <h3 class="pm-title">Engine 150 cm3 1P60FMJ 4MKPP electric starter</h3>
+            <h3 class="pm-title">Двигатель питбайка в сборе 150 см³ (149,8 см³) 1P60FMJ (WD150), 4МКПП, электростартер</h3>
             
-            <div class="pm-badges"><span class="pm-spec">150 cm3</span><span class="pm-spec">60 x 53 mm</span><span class="pm-spec">53 mm</span><span class="pm-spec">149.8 cm3</span></div>
-            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-015" data-part-label="Engine 150 cm3 1P60FMJ 4MKPP electric starter"> В запрос цены</label>
+            <div class="pm-badges"><span class="pm-spec">149.8 cc</span><span class="pm-spec">60×53 mm</span><span class="pm-spec">9.9:1</span></div>
+            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-015" data-part-label="Двигатель питбайка в сборе 150 см³ (149,8 см³) 1P60FMJ (WD150), 4МКПП, электростартер"> В запрос цены</label>
           </div>
         </article>
-        <article class="pm-card" id="cx-hz-016" data-part-card data-models="1P60FMJ|WD150" data-sys="gaskets-seals-fasteners" data-search="cx-hz-016 engine gasket 套 1p60fmj (wd150) 1p60fmj（wd150）发动机垫片套件 1p60fmj wd150 прокладки, сальники и шпильки">
-          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-016.webp" alt="Engine Gasket 套 1P60FMJ (WD150) (1P60FMJ / WD150) — Прокладки, сальники и шпильки — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
+        <article class="pm-card" id="cx-hz-016" data-part-card data-models="1P60FMJ|WD150" data-sys="gaskets-seals-fasteners" data-search="cx-hz-016 комплект прокладок двигателя 1p60fmj (wd150) full engine gasket kit 1p60fmj (wd150) 1p60fmj wd150 прокладки, сальники и шпильки">
+          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-016.webp" alt="Комплект прокладок двигателя 1P60FMJ (WD150) (1P60FMJ / WD150) — запчасти оптом — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
           <div class="pm-body" style="text-align:left;">
             <div class="pm-badges">
               <span class="pm-sku">CX-HZ-016</span>
-              <span class="pm-scope pm-scope--both">Двигатель в сборе + Запчасти</span>
+              <span class="pm-scope pm-scope--both">Двигатель + Запчасти</span>
               <span class="pm-model">1P60FMJ</span><span class="pm-model">WD150</span>
             </div>
-            <h3 class="pm-title">Engine Gasket 套 1P60FMJ (WD150)</h3>
+            <h3 class="pm-title">Комплект прокладок двигателя 1P60FMJ (WD150)</h3>
             
             
-            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-016" data-part-label="Engine Gasket 套 1P60FMJ (WD150)"> В запрос цены</label>
+            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-016" data-part-label="Комплект прокладок двигателя 1P60FMJ (WD150)"> В запрос цены</label>
           </div>
         </article>
-        <article class="pm-card" id="cx-hz-017" data-part-card data-models="1P60FMJ|WD150" data-sys="electrical-ignition" data-search="cx-hz-017 ignition assembly with flywheel 1p60fmj (wd150) 1p60fmj（wd150）带飞轮点火总成 1p60fmj wd150 электрика, статор и коммутатор">
-          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-017.webp" alt="Ignition assembly with flywheel 1P60FMJ (WD150) (1P60FMJ / WD150) — Электрика, статор и коммутатор — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
+        <article class="pm-card" id="cx-hz-017" data-part-card data-models="1P60FMJ|WD150" data-sys="electrical-ignition" data-search="cx-hz-017 зажигание (статор с маховиком) в сборе 1p60fmj (wd150) magneto ignition assembly with flywheel 1p60fmj (wd150) 1p60fmj wd150 электрика, статор и коммутатор">
+          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-017.webp" alt="Зажигание (статор с маховиком) в сборе 1P60FMJ (WD150) (1P60FMJ / WD150) — запчасти оптом — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
           <div class="pm-body" style="text-align:left;">
             <div class="pm-badges">
               <span class="pm-sku">CX-HZ-017</span>
-              <span class="pm-scope pm-scope--both">Двигатель в сборе + Запчасти</span>
+              <span class="pm-scope pm-scope--both">Двигатель + Запчасти</span>
               <span class="pm-model">1P60FMJ</span><span class="pm-model">WD150</span>
             </div>
-            <h3 class="pm-title">Ignition assembly with flywheel 1P60FMJ (WD150)</h3>
+            <h3 class="pm-title">Зажигание (статор с маховиком) в сборе 1P60FMJ (WD150)</h3>
             
             
-            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-017" data-part-label="Ignition assembly with flywheel 1P60FMJ (WD150)"> В запрос цены</label>
+            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-017" data-part-label="Зажигание (статор с маховиком) в сборе 1P60FMJ (WD150)"> В запрос цены</label>
           </div>
         </article>
-        <article class="pm-card" id="cx-hz-018" data-part-card data-models="1P60FMJ|WD150" data-sys="transmission-shifting" data-search="cx-hz-018 kickstarter shaft assembly 1p60fmj (wd150) 1p60fmj（wd150）脚启动轴总成 1p60fmj wd150 кпп, валы и кикстартер">
-          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-018.webp" alt="Kickstarter shaft assembly 1P60FMJ (WD150) (1P60FMJ / WD150) — КПП, валы и кикстартер — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
+        <article class="pm-card" id="cx-hz-018" data-part-card data-models="1P60FMJ|WD150" data-sys="transmission-shifting" data-search="cx-hz-018 вал кикстартера в сборе 1p60fmj (wd150) kickstarter shaft assembly 1p60fmj (wd150) 1p60fmj wd150 кпп, валы и кикстартер">
+          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-018.webp" alt="Вал кикстартера в сборе 1P60FMJ (WD150) (1P60FMJ / WD150) — запчасти оптом — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
           <div class="pm-body" style="text-align:left;">
             <div class="pm-badges">
               <span class="pm-sku">CX-HZ-018</span>
-              <span class="pm-scope pm-scope--both">Двигатель в сборе + Запчасти</span>
+              <span class="pm-scope pm-scope--both">Двигатель + Запчасти</span>
               <span class="pm-model">1P60FMJ</span><span class="pm-model">WD150</span>
             </div>
-            <h3 class="pm-title">Kickstarter shaft assembly 1P60FMJ (WD150)</h3>
+            <h3 class="pm-title">Вал кикстартера в сборе 1P60FMJ (WD150)</h3>
             
             
-            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-018" data-part-label="Kickstarter shaft assembly 1P60FMJ (WD150)"> В запрос цены</label>
+            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-018" data-part-label="Вал кикстартера в сборе 1P60FMJ (WD150)"> В запрос цены</label>
           </div>
         </article>
-        <article class="pm-card" id="cx-hz-019" data-part-card data-models="1P60FMJ|WD150" data-sys="crankcase-covers" data-search="cx-hz-019 right crankcase cover 1p60fmj (wd150) black 1p60fmj（wd150）右曲轴箱盖 黑色 1p60fmj wd150 картер и крышки">
-          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-019.webp" alt="Right crankcase cover 1P60FMJ (WD150) BLACK (1P60FMJ / WD150) — Картер и крышки — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
+        <article class="pm-card" id="cx-hz-019" data-part-card data-models="1P60FMJ|WD150" data-sys="crankcase-covers" data-search="cx-hz-019 крышка картера правая 1p60fmj (wd150), чёрная right crankcase cover 1p60fmj (wd150), black 1p60fmj wd150 картер и крышки">
+          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-019.webp" alt="Крышка картера правая 1P60FMJ (WD150), чёрная (1P60FMJ / WD150) — запчасти оптом — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
           <div class="pm-body" style="text-align:left;">
             <div class="pm-badges">
               <span class="pm-sku">CX-HZ-019</span>
-              <span class="pm-scope pm-scope--both">Двигатель в сборе + Запчасти</span>
+              <span class="pm-scope pm-scope--both">Двигатель + Запчасти</span>
               <span class="pm-model">1P60FMJ</span><span class="pm-model">WD150</span>
             </div>
-            <h3 class="pm-title">Right crankcase cover 1P60FMJ (WD150) BLACK</h3>
+            <h3 class="pm-title">Крышка картера правая 1P60FMJ (WD150), чёрная</h3>
             
             
-            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-019" data-part-label="Right crankcase cover 1P60FMJ (WD150) BLACK"> В запрос цены</label>
+            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-019" data-part-label="Крышка картера правая 1P60FMJ (WD150), чёрная"> В запрос цены</label>
           </div>
         </article>
-        <article class="pm-card" id="cx-hz-020" data-part-card data-models="" data-sys="crankcase-covers" data-search="cx-hz-020 right crankcase cover with central position of oil dipstick for delta, alpha 70cc black 70cc картер и крышки">
-          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-020.webp" alt="Right crankcase cover with central position of oil dipstick for Delta, Alpha 70cc BLACK — Картер и крышки — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
-          <div class="pm-body" style="text-align:left;">
-            <div class="pm-badges">
-              <span class="pm-sku">CX-HZ-020</span>
-              <span class="pm-scope pm-scope--parts">Только запчасти</span>
-              
-            </div>
-            <h3 class="pm-title">Right crankcase cover with central position of oil dipstick for Delta, Alpha 70cc BLACK</h3>
-            
-            <div class="pm-badges"><span class="pm-spec">70cc</span></div>
-            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-020" data-part-label="Right crankcase cover with central position of oil dipstick for Delta, Alpha 70cc BLACK"> В запрос цены</label>
-          </div>
-        </article>
-        <article class="pm-card" id="cx-hz-021" data-part-card data-models="1P60FMJ|WD150" data-sys="cylinder-head-valvetrain" data-search="cx-hz-021 timing chain calmer 1p60fmj (wd150) kit 1p60fmj（wd150）正时链条消音器套件。 1p60fmj wd150 гбц и грм">
-          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-021.webp" alt="Timing Chain Calmer 1P60FMJ (WD150) Kit (1P60FMJ / WD150) — ГБЦ и ГРМ — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
+        <article class="pm-card" id="cx-hz-021" data-part-card data-models="1P60FMJ|WD150" data-sys="cylinder-head-valvetrain" data-search="cx-hz-021 успокоитель цепи грм 1p60fmj (wd150), комплект (тип b) timing chain guide &amp; damper kit 1p60fmj (wd150) (type b) 1p60fmj wd150 гбц и грм">
+          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-021.webp" alt="Успокоитель цепи ГРМ 1P60FMJ (WD150), комплект (тип B) (1P60FMJ / WD150) — запчасти оптом — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
           <div class="pm-body" style="text-align:left;">
             <div class="pm-badges">
               <span class="pm-sku">CX-HZ-021</span>
-              <span class="pm-scope pm-scope--both">Двигатель в сборе + Запчасти</span>
+              <span class="pm-scope pm-scope--both">Двигатель + Запчасти</span>
               <span class="pm-model">1P60FMJ</span><span class="pm-model">WD150</span>
             </div>
-            <h3 class="pm-title">Timing Chain Calmer 1P60FMJ (WD150) Kit</h3>
+            <h3 class="pm-title">Успокоитель цепи ГРМ 1P60FMJ (WD150), комплект (тип B)</h3>
             
             
-            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-021" data-part-label="Timing Chain Calmer 1P60FMJ (WD150) Kit"> В запрос цены</label>
+            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-021" data-part-label="Успокоитель цепи ГРМ 1P60FMJ (WD150), комплект (тип B)"> В запрос цены</label>
           </div>
         </article>
-        <article class="pm-card" id="cx-hz-022" data-part-card data-models="1P60FMJ|WD150" data-sys="cylinder-head-valvetrain" data-search="cx-hz-022 timing chain tensioner 1p60fmj (wd150) 1p60fmj（wd150）正时链条张紧器 1p60fmj wd150 гбц и грм">
-          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-022.webp" alt="Timing Chain Tensioner 1P60FMJ (WD150) (1P60FMJ / WD150) — ГБЦ и ГРМ — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
+        <article class="pm-card" id="cx-hz-022" data-part-card data-models="1P60FMJ|WD150" data-sys="cylinder-head-valvetrain" data-search="cx-hz-022 натяжитель цепи грм 1p60fmj (wd150) timing chain tensioner 1p60fmj (wd150) 1p60fmj wd150 гбц и грм">
+          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-022.webp" alt="Натяжитель цепи ГРМ 1P60FMJ (WD150) (1P60FMJ / WD150) — запчасти оптом — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
           <div class="pm-body" style="text-align:left;">
             <div class="pm-badges">
               <span class="pm-sku">CX-HZ-022</span>
-              <span class="pm-scope pm-scope--both">Двигатель в сборе + Запчасти</span>
+              <span class="pm-scope pm-scope--both">Двигатель + Запчасти</span>
               <span class="pm-model">1P60FMJ</span><span class="pm-model">WD150</span>
             </div>
-            <h3 class="pm-title">Timing Chain Tensioner 1P60FMJ (WD150)</h3>
+            <h3 class="pm-title">Натяжитель цепи ГРМ 1P60FMJ (WD150)</h3>
             
             
-            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-022" data-part-label="Timing Chain Tensioner 1P60FMJ (WD150)"> В запрос цены</label>
+            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-022" data-part-label="Натяжитель цепи ГРМ 1P60FMJ (WD150)"> В запрос цены</label>
           </div>
         </article>
-        <article class="pm-card" id="cx-hz-023" data-part-card data-models="1P60FMJ|WD150" data-sys="cylinder-head-valvetrain" data-search="cx-hz-023 timing shaft sprocket 1p60fmj (wd150) d-62, d-12 1p60fmj（wd150）正时轴链轮 d-62，d-12 1p60fmj wd150 d-62, d-12 d-62 d-12 гбц и грм">
-          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-023.webp" alt="Timing shaft sprocket 1P60FMJ (WD150) D-62, d-12 (1P60FMJ / WD150) — ГБЦ и ГРМ — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
+        <article class="pm-card" id="cx-hz-023" data-part-card data-models="1P60FMJ|WD150" data-sys="cylinder-head-valvetrain" data-search="cx-hz-023 звезда распредвала грм 1p60fmj (wd150), d=62 мм / d=12 мм timing camshaft sprocket 1p60fmj (wd150), ø62 / ø12 mm 1p60fmj wd150 ø62 / ø12 mm гбц и грм">
+          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-023.webp" alt="Звезда распредвала ГРМ 1P60FMJ (WD150), D=62 мм / d=12 мм (1P60FMJ / WD150) — запчасти оптом — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
           <div class="pm-body" style="text-align:left;">
             <div class="pm-badges">
               <span class="pm-sku">CX-HZ-023</span>
-              <span class="pm-scope pm-scope--both">Двигатель в сборе + Запчасти</span>
+              <span class="pm-scope pm-scope--both">Двигатель + Запчасти</span>
               <span class="pm-model">1P60FMJ</span><span class="pm-model">WD150</span>
             </div>
-            <h3 class="pm-title">Timing shaft sprocket 1P60FMJ (WD150) D-62, d-12</h3>
+            <h3 class="pm-title">Звезда распредвала ГРМ 1P60FMJ (WD150), D=62 мм / d=12 мм</h3>
             
-            <div class="pm-badges"><span class="pm-spec">D-62, d-12</span><span class="pm-spec">D-62</span><span class="pm-spec">d-12</span></div>
-            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-023" data-part-label="Timing shaft sprocket 1P60FMJ (WD150) D-62, d-12"> В запрос цены</label>
+            <div class="pm-badges"><span class="pm-spec">Ø62 / Ø12 mm</span></div>
+            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-023" data-part-label="Звезда распредвала ГРМ 1P60FMJ (WD150), D=62 мм / d=12 мм"> В запрос цены</label>
           </div>
         </article>
-        <article class="pm-card" id="cx-hz-024" data-part-card data-models="1P60FMJ|WD150" data-sys="transmission-shifting" data-search="cx-hz-024 transmission 1p60fmj (wd150) 1p60fmj（wd150）变速器 1p60fmj wd150 кпп, валы и кикстартер">
-          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-024.webp" alt="Transmission 1P60FMJ (WD150) (1P60FMJ / WD150) — КПП, валы и кикстартер — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
+        <article class="pm-card" id="cx-hz-024" data-part-card data-models="1P60FMJ|WD150" data-sys="transmission-shifting" data-search="cx-hz-024 коробка передач (кпп) в сборе 1p60fmj (wd150) 4-speed transmission shaft &amp; gear set 1p60fmj (wd150) 1p60fmj wd150 кпп, валы и кикстартер">
+          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-024.webp" alt="Коробка передач (КПП) в сборе 1P60FMJ (WD150) (1P60FMJ / WD150) — запчасти оптом — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
           <div class="pm-body" style="text-align:left;">
             <div class="pm-badges">
               <span class="pm-sku">CX-HZ-024</span>
-              <span class="pm-scope pm-scope--both">Двигатель в сборе + Запчасти</span>
+              <span class="pm-scope pm-scope--both">Двигатель + Запчасти</span>
               <span class="pm-model">1P60FMJ</span><span class="pm-model">WD150</span>
             </div>
-            <h3 class="pm-title">Transmission 1P60FMJ (WD150)</h3>
+            <h3 class="pm-title">Коробка передач (КПП) в сборе 1P60FMJ (WD150)</h3>
             
             
-            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-024" data-part-label="Transmission 1P60FMJ (WD150)"> В запрос цены</label>
+            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-024" data-part-label="Коробка передач (КПП) в сборе 1P60FMJ (WD150)"> В запрос цены</label>
           </div>
         </article>
-        <article class="pm-card" id="cx-hz-025" data-part-card data-models="1P60FMJ|WD150" data-sys="cylinder-head-valvetrain" data-search="cx-hz-025 valves (inlet/outlet) 1p60fmj (wd150) 1p60fmj（wd150）气门（进气/排气） 1p60fmj wd150 гбц и грм">
-          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-025.webp" alt="Valves (inlet/outlet) 1P60FMJ (WD150) (1P60FMJ / WD150) — ГБЦ и ГРМ — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
+        <article class="pm-card" id="cx-hz-025" data-part-card data-models="1P60FMJ|WD150" data-sys="cylinder-head-valvetrain" data-search="cx-hz-025 клапаны впускной и выпускной (компл.) 1p60fmj (wd150) intake &amp; exhaust valve set 1p60fmj (wd150) 1p60fmj wd150 гбц и грм">
+          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-025.webp" alt="Клапаны впускной и выпускной (компл.) 1P60FMJ (WD150) (1P60FMJ / WD150) — запчасти оптом — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
           <div class="pm-body" style="text-align:left;">
             <div class="pm-badges">
               <span class="pm-sku">CX-HZ-025</span>
-              <span class="pm-scope pm-scope--both">Двигатель в сборе + Запчасти</span>
+              <span class="pm-scope pm-scope--both">Двигатель + Запчасти</span>
               <span class="pm-model">1P60FMJ</span><span class="pm-model">WD150</span>
             </div>
-            <h3 class="pm-title">Valves (inlet/outlet) 1P60FMJ (WD150)</h3>
+            <h3 class="pm-title">Клапаны впускной и выпускной (компл.) 1P60FMJ (WD150)</h3>
             
             
-            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-025" data-part-label="Valves (inlet/outlet) 1P60FMJ (WD150)"> В запрос цены</label>
+            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-025" data-part-label="Клапаны впускной и выпускной (компл.) 1P60FMJ (WD150)"> В запрос цены</label>
           </div>
         </article>
-        <article class="pm-card" id="cx-hz-026" data-part-card data-models="1P60FMJ|WD150" data-sys="gaskets-seals-fasteners" data-search="cx-hz-026 套 of cpg (cylinder-piston group) gaskets (2 个s) 1p60fmj (wd150) d60 1p60fmj（wd150）d60 气缸活塞组垫片套件（2 件） 1p60fmj wd150 d60 прокладки, сальники и шпильки">
-          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-026.webp" alt="套 of CPG (Cylinder-piston group) gaskets (2 个s) 1P60FMJ (WD150) D60 (1P60FMJ / WD150) — Прокладки, сальники и шпильки — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
+        <article class="pm-card" id="cx-hz-026" data-part-card data-models="1P60FMJ|WD150" data-sys="gaskets-seals-fasteners" data-search="cx-hz-026 комплект прокладок цпг (2 шт.) 1p60fmj (wd150), ø60 мм cylinder-piston gasket set (2 pcs) 1p60fmj (wd150), ø60 mm 1p60fmj wd150 ø60 mm 2 pcs прокладки, сальники и шпильки">
+          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-026.webp" alt="Комплект прокладок ЦПГ (2 шт.) 1P60FMJ (WD150), Ø60 мм (1P60FMJ / WD150) — запчасти оптом — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
           <div class="pm-body" style="text-align:left;">
             <div class="pm-badges">
               <span class="pm-sku">CX-HZ-026</span>
-              <span class="pm-scope pm-scope--both">Двигатель в сборе + Запчасти</span>
+              <span class="pm-scope pm-scope--both">Двигатель + Запчасти</span>
               <span class="pm-model">1P60FMJ</span><span class="pm-model">WD150</span>
             </div>
-            <h3 class="pm-title">套 of CPG (Cylinder-piston group) gaskets (2 个s) 1P60FMJ (WD150) D60</h3>
+            <h3 class="pm-title">Комплект прокладок ЦПГ (2 шт.) 1P60FMJ (WD150), Ø60 мм</h3>
             
-            <div class="pm-badges"><span class="pm-spec">D60</span></div>
-            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-026" data-part-label="套 of CPG (Cylinder-piston group) gaskets (2 个s) 1P60FMJ (WD150) D60"> В запрос цены</label>
+            <div class="pm-badges"><span class="pm-spec">Ø60 mm</span><span class="pm-spec">2 pcs</span></div>
+            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-026" data-part-label="Комплект прокладок ЦПГ (2 шт.) 1P60FMJ (WD150), Ø60 мм"> В запрос цены</label>
           </div>
         </article>
+        <article class="pm-card" id="cx-hz-003" data-part-card data-models="1P52FMH|1P39FMB" data-sys="complete-engine" data-search="cx-hz-003 горизонтальная конфигурация 125 см³ 1p52fmh, электростартер, 4мкпп (1 вниз + 3 вверх), чёрный (совм. по деталям delta/alpha 1p39fmb) horizontal 125-class configuration 1p52fmh electric-start 4-speed (1n234), black (1p39fmb delta/alpha parts ref.) 1p52fmh 1p39fmb 125cc class 4-speed 1n234 1p39fmb ref. двигатель в сборе">
+          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-003.webp" alt="Горизонтальная конфигурация 125 см³ 1P52FMH, электростартер, 4МКПП (1 вниз + 3 вверх), чёрный (совм. по деталям Delta/Alpha 1P39FMB) (1P52FMH / 1P39FMB) — запчасти оптом — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
+          <div class="pm-body" style="text-align:left;">
+            <div class="pm-badges">
+              <span class="pm-sku">CX-HZ-003</span>
+              <span class="pm-scope pm-scope--parts">Запчасти ОПТ</span>
+              <span class="pm-model">1P52FMH</span><span class="pm-model">1P39FMB</span>
+            </div>
+            <h3 class="pm-title">Горизонтальная конфигурация 125 см³ 1P52FMH, электростартер, 4МКПП (1 вниз + 3 вверх), чёрный (совм. по деталям Delta/Alpha 1P39FMB)</h3>
+            
+            <div class="pm-badges"><span class="pm-spec">125cc class</span><span class="pm-spec">4-speed 1N234</span><span class="pm-spec">1P39FMB ref.</span></div>
+            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-003" data-part-label="Горизонтальная конфигурация 125 см³ 1P52FMH, электростартер, 4МКПП (1 вниз + 3 вверх), чёрный (совм. по деталям Delta/Alpha 1P39FMB)"> В запрос цены</label>
+          </div>
+        </article>
+        <article class="pm-card" id="cx-hz-004" data-part-card data-models="1P52FMH|1P39FMB" data-sys="complete-engine" data-search="cx-hz-004 горизонтальная конфигурация 125 см³ 1p52fmh, электростартер, 4мкпп по кругу, чёрный (совм. по деталям delta/alpha 1p39fmb) horizontal 125-class configuration 1p52fmh electric-start 4-speed rotary, black (1p39fmb delta/alpha parts ref.) 1p52fmh 1p39fmb 125cc class 4-speed rotary 1p39fmb ref. двигатель в сборе">
+          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-004.webp" alt="Горизонтальная конфигурация 125 см³ 1P52FMH, электростартер, 4МКПП по кругу, чёрный (совм. по деталям Delta/Alpha 1P39FMB) (1P52FMH / 1P39FMB) — запчасти оптом — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
+          <div class="pm-body" style="text-align:left;">
+            <div class="pm-badges">
+              <span class="pm-sku">CX-HZ-004</span>
+              <span class="pm-scope pm-scope--parts">Запчасти ОПТ</span>
+              <span class="pm-model">1P52FMH</span><span class="pm-model">1P39FMB</span>
+            </div>
+            <h3 class="pm-title">Горизонтальная конфигурация 125 см³ 1P52FMH, электростартер, 4МКПП по кругу, чёрный (совм. по деталям Delta/Alpha 1P39FMB)</h3>
+            
+            <div class="pm-badges"><span class="pm-spec">125cc class</span><span class="pm-spec">4-speed rotary</span><span class="pm-spec">1P39FMB ref.</span></div>
+            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-004" data-part-label="Горизонтальная конфигурация 125 см³ 1P52FMH, электростартер, 4МКПП по кругу, чёрный (совм. по деталям Delta/Alpha 1P39FMB)"> В запрос цены</label>
+          </div>
+        </article>
+        <article class="pm-card" id="cx-hz-012" data-part-card data-models="1P52FMH|1P39FMB" data-sys="complete-engine" data-search="cx-hz-012 горизонтальная конфигурация 110 см³ 1p52fmh, электростартер, 4мкпп (1 вниз + 3 вверх), чёрный (совм. по деталям delta/alpha 1p39fmb) horizontal 110cc configuration 1p52fmh electric-start 4-speed (1n234), black (1p39fmb delta/alpha parts ref.) 1p52fmh 1p39fmb 110cc 4-speed 1n234 1p39fmb ref. двигатель в сборе">
+          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-012.webp" alt="Горизонтальная конфигурация 110 см³ 1P52FMH, электростартер, 4МКПП (1 вниз + 3 вверх), чёрный (совм. по деталям Delta/Alpha 1P39FMB) (1P52FMH / 1P39FMB) — запчасти оптом — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
+          <div class="pm-body" style="text-align:left;">
+            <div class="pm-badges">
+              <span class="pm-sku">CX-HZ-012</span>
+              <span class="pm-scope pm-scope--parts">Запчасти ОПТ</span>
+              <span class="pm-model">1P52FMH</span><span class="pm-model">1P39FMB</span>
+            </div>
+            <h3 class="pm-title">Горизонтальная конфигурация 110 см³ 1P52FMH, электростартер, 4МКПП (1 вниз + 3 вверх), чёрный (совм. по деталям Delta/Alpha 1P39FMB)</h3>
+            
+            <div class="pm-badges"><span class="pm-spec">110cc</span><span class="pm-spec">4-speed 1N234</span><span class="pm-spec">1P39FMB ref.</span></div>
+            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-012" data-part-label="Горизонтальная конфигурация 110 см³ 1P52FMH, электростартер, 4МКПП (1 вниз + 3 вверх), чёрный (совм. по деталям Delta/Alpha 1P39FMB)"> В запрос цены</label>
+          </div>
+        </article>
+        <article class="pm-card" id="cx-hz-014" data-part-card data-models="1P52FMH|1P39FMB" data-sys="complete-engine" data-search="cx-hz-014 горизонтальная конфигурация 110 см³ 1p52fmh, электростартер, 4мкпп по кругу, серебристый (совм. по деталям delta/alpha 1p39fmb) horizontal 110cc configuration 1p52fmh electric-start 4-speed rotary, silver (1p39fmb delta/alpha parts ref.) 1p52fmh 1p39fmb 110cc 4-speed rotary 1p39fmb ref. двигатель в сборе">
+          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-014.webp" alt="Горизонтальная конфигурация 110 см³ 1P52FMH, электростартер, 4МКПП по кругу, серебристый (совм. по деталям Delta/Alpha 1P39FMB) (1P52FMH / 1P39FMB) — запчасти оптом — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
+          <div class="pm-body" style="text-align:left;">
+            <div class="pm-badges">
+              <span class="pm-sku">CX-HZ-014</span>
+              <span class="pm-scope pm-scope--parts">Запчасти ОПТ</span>
+              <span class="pm-model">1P52FMH</span><span class="pm-model">1P39FMB</span>
+            </div>
+            <h3 class="pm-title">Горизонтальная конфигурация 110 см³ 1P52FMH, электростартер, 4МКПП по кругу, серебристый (совм. по деталям Delta/Alpha 1P39FMB)</h3>
+            
+            <div class="pm-badges"><span class="pm-spec">110cc</span><span class="pm-spec">4-speed rotary</span><span class="pm-spec">1P39FMB ref.</span></div>
+            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-014" data-part-label="Горизонтальная конфигурация 110 см³ 1P52FMH, электростартер, 4МКПП по кругу, серебристый (совм. по деталям Delta/Alpha 1P39FMB)"> В запрос цены</label>
+          </div>
+        </article>
+        <article class="pm-card" id="cx-hz-020" data-part-card data-models="1P39FMB" data-sys="crankcase-covers" data-search="cx-hz-020 крышка картера правая (центральный щуп) для мопедов delta / alpha 70cc (1p39fmb), чёрная right crankcase cover (central oil-dipstick mount) 1p39fmb delta / alpha 70cc, black 1p39fmb 70cc картер и крышки">
+          <div class="pm-media"><img src="/images/horizontal-parts/cx-hz-020.webp" alt="Крышка картера правая (центральный щуп) для мопедов Delta / Alpha 70cc (1P39FMB), чёрная (1P39FMB) — запчасти оптом — CHIXIANG MOTOR" width="800" height="800" loading="lazy" decoding="async"></div>
+          <div class="pm-body" style="text-align:left;">
+            <div class="pm-badges">
+              <span class="pm-sku">CX-HZ-020</span>
+              <span class="pm-scope pm-scope--parts">Запчасти ОПТ</span>
+              <span class="pm-model">1P39FMB</span>
+            </div>
+            <h3 class="pm-title">Крышка картера правая (центральный щуп) для мопедов Delta / Alpha 70cc (1P39FMB), чёрная</h3>
+            
+            <div class="pm-badges"><span class="pm-spec">70cc</span></div>
+            <label class="pm-pick"><input type="checkbox" data-part-pick="CX-HZ-020" data-part-label="Крышка картера правая (центральный щуп) для мопедов Delta / Alpha 70cc (1P39FMB), чёрная"> В запрос цены</label>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="faq" style="background:var(--bg-secondary);">
+      <div class="container">
+        <h2 class="section-title">Частые вопросы по опту запчастей 1P60FMJ (WD150), 1P52FMH и 1P39FMB</h2>
+        <div class="features-grid" style="margin-top:1.75rem;">
+          <div class="feature-item" style="text-align:left;"><h3>Поставляете ли вы двигатели 1P39FMB (Альфа / Дельта 50–70 см³) в сборе?</h3><p>Нет. Для 1P39FMB поставляются строго только запчасти; комплектные моторы + запчасти доступны для 1P52FMH (110cc), прямой замены 130cc (1P54FMI), CX152FMH-6 и питбайка 1P60FMJ (WD150, 149,8 см³).</p></div>
+          <div class="feature-item" style="text-align:left;"><h3>Нужен ли внешний масляный радиатор для мотора 1P60FMJ (WD150)?</h3><p>Нет. В двигателе 1P60FMJ (60 × 53 мм, 149,8 см³, сжатие 9,9:1) реализован внутренний масляный канал в ГБЦ без внешнего радиатора.</p></div>
+          <div class="feature-item" style="text-align:left;"><h3>Какие точные параметры у сцепления и звезды ГРМ 1P60FMJ (WD150)?</h3><p>Корзина сцепления имеет 4 болта, 5 дисков и шестерню 67T; звезда распредвала ГРМ — наружный Ø62 мм / посадочный Ø12 мм.</p></div>
+          <div class="feature-item" style="text-align:left;"><h3>Совпадают ли крепления картера на горизонтальных моторах 110–150 см³?</h3><p>Да. Проушины картера имеют единые координаты (60,5 мм назад / 81 мм вверх и 170,5 мм назад / 26 мм вниз) с вылетом ведущей звезды 116,5 мм.</p></div>
+          <div class="feature-item" style="text-align:left;"><h3>Можно ли объединить запчасти 1P60FMJ с моторами CB или CG в одном контейнере?</h3><p>Да. Все 26 SKU догружаются в смешанный контейнер от 50 двигателей или поставляются отдельным оптовым заказом (~10 рабочих дней, FOB Гуанчжоу).</p></div>
         </div>
       </div>
     </section>
@@ -1469,7 +1584,7 @@
     <div class="pm-basket-actions">
       <button type="button" class="btn btn-outline btn-sm" data-basket-clear style="color:#fff;border-color:#64748b;">Очистить</button>
       <a href="/ru/kontakty" class="btn btn-accent btn-sm" data-basket-form>Отправить в форму запроса →</a>
-      <a href="https://wa.me/8619008225410?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%AF%20%D0%B8%D0%BC%D0%BF%D0%BE%D1%80%D1%82%D1%91%D1%80%20%2F%20%D0%BE%D0%BF%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D0%BE%D0%BA%D1%83%D0%BF%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%20%D0%B2%20%5B%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B0%5D.%20%D0%9F%D1%80%D0%BE%D1%88%D1%83%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%20FOB%20%D0%93%D1%83%D0%B0%D0%BD%D1%87%D0%B6%D0%BE%D1%83%3A%20%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%3A%201P60FMJ%20WD150%20%2F%20Wave%20110%20Parts%20%7C%20%D0%9A%D0%BE%D0%BB%D0%B8%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE%3A%20%5B%D1%88%D1%82.%5D%20%7C%20%D0%97%D0%B0%D0%BF%D1%87%D0%B0%D1%81%D1%82%D0%B8%3A%20%5B%D0%B4%D0%B0%2F%D0%BD%D0%B5%D1%82%5D%20%7C%20%D0%9D%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%3A%20%5B%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82%20%2F%20%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B%20%2F%20%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA%20%2F%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%5D." target="_blank" rel="noopener noreferrer" class="btn btn-sm" data-basket-wa style="background:#16a34a;color:#fff;">Отправить в WhatsApp (+86 19008225410)</a>
+      <a href="https://wa.me/8619008225410?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D1%80%D0%BE%D1%88%D1%83%20%D0%BE%D0%BF%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%20FOB%20%D0%93%D1%83%D0%B0%D0%BD%D1%87%D0%B6%D0%BE%D1%83%20%D0%BD%D0%B0%20%D0%B7%D0%B0%D0%BF%D1%87%D0%B0%D1%81%D1%82%D0%B8%20CHIXIANG%20MOTOR%20(1P60FMJ%20%2F%201P52FMH%20%2F%201P39FMB)%20%7C%20%D0%9D%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%3A%20%5B%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82%20%2F%20%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B%20%2F%20%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA%20%2F%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%5D." target="_blank" rel="noopener noreferrer" class="btn btn-sm" data-basket-wa style="background:#16a34a;color:#fff;">Отправить в WhatsApp (+86 19008225410)</a>
     </div>
   </aside>
   <footer class="footer">
@@ -1514,11 +1629,11 @@
       </div>
     </div>
   </footer>
-  <a href="https://wa.me/8619008225410?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%AF%20%D0%B8%D0%BC%D0%BF%D0%BE%D1%80%D1%82%D1%91%D1%80%20%2F%20%D0%BE%D0%BF%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D0%BE%D0%BA%D1%83%D0%BF%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%20%D0%B2%20%5B%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B0%5D.%20%D0%9F%D1%80%D0%BE%D1%88%D1%83%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%20FOB%20%D0%93%D1%83%D0%B0%D0%BD%D1%87%D0%B6%D0%BE%D1%83%3A%20%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%3A%201P60FMJ%20WD150%20%2F%20Wave%20110%20Parts%20%7C%20%D0%9A%D0%BE%D0%BB%D0%B8%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE%3A%20%5B%D1%88%D1%82.%5D%20%7C%20%D0%97%D0%B0%D0%BF%D1%87%D0%B0%D1%81%D1%82%D0%B8%3A%20%5B%D0%B4%D0%B0%2F%D0%BD%D0%B5%D1%82%5D%20%7C%20%D0%9D%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%3A%20%5B%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82%20%2F%20%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B%20%2F%20%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA%20%2F%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%5D." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Написать в WhatsApp">
+  <a href="https://wa.me/8619008225410?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D1%80%D0%BE%D1%88%D1%83%20%D0%BE%D0%BF%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%20FOB%20%D0%93%D1%83%D0%B0%D0%BD%D1%87%D0%B6%D0%BE%D1%83%20%D0%BD%D0%B0%20%D0%B7%D0%B0%D0%BF%D1%87%D0%B0%D1%81%D1%82%D0%B8%20CHIXIANG%20MOTOR%20(1P60FMJ%20%2F%201P52FMH%20%2F%201P39FMB)%20%7C%20%D0%9D%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%3A%20%5B%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82%20%2F%20%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B%20%2F%20%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA%20%2F%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%5D." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Написать в WhatsApp">
     <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
   </a>
   <div class="mobile-cta-bar">
-    <a href="https://wa.me/8619008225410?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%AF%20%D0%B8%D0%BC%D0%BF%D0%BE%D1%80%D1%82%D1%91%D1%80%20%2F%20%D0%BE%D0%BF%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D0%BE%D0%BA%D1%83%D0%BF%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%20%D0%B2%20%5B%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B0%5D.%20%D0%9F%D1%80%D0%BE%D1%88%D1%83%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%20FOB%20%D0%93%D1%83%D0%B0%D0%BD%D1%87%D0%B6%D0%BE%D1%83%3A%20%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%3A%201P60FMJ%20WD150%20%2F%20Wave%20110%20Parts%20%7C%20%D0%9A%D0%BE%D0%BB%D0%B8%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE%3A%20%5B%D1%88%D1%82.%5D%20%7C%20%D0%97%D0%B0%D0%BF%D1%87%D0%B0%D1%81%D1%82%D0%B8%3A%20%5B%D0%B4%D0%B0%2F%D0%BD%D0%B5%D1%82%5D%20%7C%20%D0%9D%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%3A%20%5B%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82%20%2F%20%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B%20%2F%20%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA%20%2F%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%5D." class="btn btn-wa" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="https://wa.me/8619008225410?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D1%80%D0%BE%D1%88%D1%83%20%D0%BE%D0%BF%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%20FOB%20%D0%93%D1%83%D0%B0%D0%BD%D1%87%D0%B6%D0%BE%D1%83%20%D0%BD%D0%B0%20%D0%B7%D0%B0%D0%BF%D1%87%D0%B0%D1%81%D1%82%D0%B8%20CHIXIANG%20MOTOR%20(1P60FMJ%20%2F%201P52FMH%20%2F%201P39FMB)%20%7C%20%D0%9D%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%3A%20%5B%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82%20%2F%20%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B%20%2F%20%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA%20%2F%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%5D." class="btn btn-wa" target="_blank" rel="noopener">WhatsApp</a>
     <a href="/ru/kontakty" class="btn btn-quote">Запросить цену</a>
   </div>
   <script src="/js/main.js" defer></script>

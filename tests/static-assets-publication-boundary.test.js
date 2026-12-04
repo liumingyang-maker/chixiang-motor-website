@@ -54,7 +54,7 @@ function listFiles(dir) {
   return out;
 }
 
-const INTERNAL_DIRS = ['docs', 'research', 'scripts', 'tests', 'workers'];
+const INTERNAL_DIRS = ['data', 'docs', 'research', 'scripts', 'tests', 'workers'];
 const PUBLIC_DIRS = ['ar', 'css', 'en', 'es', 'fr', 'images', 'js', 'pdf', 'pt', 'ru'];
 /* Exact-file carve-outs that are deliberately withheld from the upload even though
  * they live under an otherwise public directory. Broad directory rules are forbidden. */
@@ -70,7 +70,7 @@ const EXPECTED_RULES = [
   'FOUNDATION_AUDIT_REPORT.md', 'FOUNDATION_FIX_REPORT.md', 'serve.json',
   'wrangler.toml', 'package.json', 'package-lock.json',
   'pdf/extracted.txt',
-  'docs/', 'docs/**', 'research/', 'research/**', 'scripts/', 'scripts/**',
+  'data/', 'data/**', 'docs/', 'docs/**', 'research/', 'research/**', 'scripts/', 'scripts/**',
   'tests/', 'tests/**', 'workers/', 'workers/**', 'zh-cn/', 'zh-cn/**'
 ];
 
