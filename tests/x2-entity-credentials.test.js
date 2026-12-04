@@ -35,14 +35,18 @@ test('about exposes four X2 anchors with unified CHIXIANG MOTOR entity and evide
   assert.doesNotMatch(html, /reference translation pending legal-name verification/);
   assert.ok(!/wholly-owned/i.test(html));
   assert.ok(!/renamed Dexie/i.test(html));
+  assert.match(html, /5T38/);
+  assert.match(html, /6T69/);
   assert.match(html, /2T85/);
   assert.match(html, /CN221406869U/);
+  assert.match(html, /shifair\.com/);
+  assert.match(html, /yz-show\.com/);
   assert.match(html, /mopei8\.com/);
 });
 
-test('X2 does not invent future exhibitions or blanket certification', () => {
+test('X2 preserves verified exhibition records and avoids blanket certification', () => {
   const html = read('en/about.html');
-  assert.ok(!html.includes('92nd') || !/history|participated/i.test(html.split('92nd')[1] || ''));
+  assert.match(html, /92nd/);
   assert.ok(!/all models CCC/i.test(html));
   assert.ok(!/Euro 5 certified/i.test(html));
   assert.match(html, /applicable engine models/i);

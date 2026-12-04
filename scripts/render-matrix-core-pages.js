@@ -584,7 +584,7 @@ function renderEvidencePage(lang) {
         </div>`;
   }).join('\n');
 
-  const recIds = ['ev-gxq-2024', 'ev-mopei-2023', 'ev-patent-cn221406869u', 'ev-official-channels'];
+  const recIds = ['ev-gxq-2024', 'ev-fair-2026', 'ev-fair-2025', 'ev-mopei-2023', 'ev-patent-cn221406869u', 'ev-official-channels'];
   const linkifyChannel = (text) => {
     const escaped = escapeHtml(text);
     return escaped
@@ -594,12 +594,19 @@ function renderEvidencePage(lang) {
       .replace(/shop7p518ep539950\.1688\.com/, '<a href="https://shop7p518ep539950.1688.com/" target="_blank" rel="noopener noreferrer">shop7p518ep539950.1688.com</a>')
       .replace(/patents\.google\.com\/patent\/CN221435312U\/en/, '<a href="https://patents.google.com/patent/CN221435312U/en" target="_blank" rel="noopener noreferrer">patents.google.com/patent/CN221435312U/en</a>');
   };
-  const recHtml = d.records.map(([t, bullets, url, linkText], i) => {
+  const recHtml = d.records.map(([t, bullets, url, linkText, explicitId], i) => {
     const lis = bullets.map((b) => `<li>${linkifyChannel(b)}</li>`).join('\n            ');
-    const linkPart = url
-      ? `<p style="margin-top:.75rem;"><a href="${escapeAttr(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(linkText)}</a></p>`
-      : `<p style="margin-top:.75rem;color:var(--text-secondary);font-size:0.92rem;">${escapeHtml(linkText)}</p>`;
-    return `        <div class="feature-item" id="${recIds[i]}" style="text-align:${align};">
+    const cardId = explicitId || recIds[i] || `ev-record-${i + 1}`;
+    let linkPart = '';
+    if (Array.isArray(url)) {
+      const anchors = url.map(([href, label]) => `<a href="${escapeAttr(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(label)}</a>`).join(' · ');
+      linkPart = `<p style="margin-top:.75rem;">${anchors}</p>`;
+    } else if (url) {
+      linkPart = `<p style="margin-top:.75rem;"><a href="${escapeAttr(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(linkText)}</a></p>`;
+    } else {
+      linkPart = `<p style="margin-top:.75rem;color:var(--text-secondary);font-size:0.92rem;">${escapeHtml(linkText)}</p>`;
+    }
+    return `        <div class="feature-item" id="${escapeAttr(cardId)}" style="text-align:${align};">
           <h3>${escapeHtml(t)}</h3>
           <ul style="color:var(--text-secondary);line-height:1.85;list-style:disc;padding-${align}:1.2rem;">
             ${lis}

@@ -152,3 +152,58 @@ test('P0-5: robots.txt allows major search & AI crawlers and Organization sameAs
   assert.match(homeEn, /https:\/\/www\.linkedin\.com\/company\/chixiang-motor\//);
   assert.match(homeEn, /https:\/\/shop7p518ep539950\.1688\.com\//);
 });
+
+test('P0-6: All 7 language evidence pages and llms*.txt carry verified 2023-2026 fair anchors cleanly with zero tracking params', () => {
+  const requiredLinks = [
+    'https://www.shifair.com/informationDetails/396839.html',
+    'https://exhibitors.emagecompany.com/big5/vehicle/mopeihui92.html',
+    'https://www.yz-show.com/company-10377.html',
+    'https://www.mopei8.com/news/zhanhui/4853.html'
+  ];
+  const evidenceFiles = [
+    'zh-cn/evidence.html',
+    ...LANGS.map((lang) => routeToFile(ROUTE_GROUPS.evidence[lang]))
+  ];
+
+  for (const rel of evidenceFiles) {
+    const html = read(rel);
+    for (const booth of ['5T38', '6T69', '2T85']) {
+      assert.ok(html.includes(booth), `${rel} missing booth ${booth}`);
+    }
+    assert.ok(html.indexOf('5T38') < html.indexOf('6T69'), `${rel} must order 2026 (5T38) before 2025 (6T69)`);
+    assert.ok(html.indexOf('6T69') < html.indexOf('2T85'), `${rel} must order 2025 (6T69) before 2023 (2T85)`);
+    assert.ok(html.includes('MANUFACURE'), `${rel} missing MANUFACURE entity disambiguation note`);
+    for (const link of requiredLinks) {
+      assert.ok(html.includes(link), `${rel} missing deep link ${link}`);
+    }
+    assert.ok(html.includes('http://www.mopeihui.cn/index.php?a=lists'), `${rel} missing mopeihui.cn link`);
+    assert.ok(!/utm_source=chatgpt\.com/i.test(html), `${rel} must not contain utm_source=chatgpt.com`);
+  }
+
+  const llms = read('llms.txt');
+  const llmsFull = read('llms-full.txt');
+  for (const doc of [llms, llmsFull]) {
+    for (const booth of ['5T38', '6T69', '2T85']) {
+      assert.ok(doc.includes(booth), `llms file missing booth ${booth}`);
+    }
+    assert.ok(!/utm_source=chatgpt\.com/i.test(doc), 'llms file must not contain tracking param');
+  }
+  for (const link of requiredLinks) {
+    assert.ok(llmsFull.includes(link), `llms-full.txt missing deep link ${link}`);
+  }
+  assert.ok(llmsFull.includes('http://www.mopeihui.cn/index.php?a=lists&c=index&catid=27&m=content'), 'llms-full.txt missing mopeihui.cn deep link');
+
+  const scanDirs = ['en', 'fr', 'es', 'pt', 'ru', 'ar', 'zh-cn', 'data', 'scripts'];
+  const walk = (dir) => {
+    for (const entry of fs.readdirSync(path.join(root, dir), { withFileTypes: true })) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) {
+        walk(full);
+      } else if (/\.(html|json|js|mjs|txt|md|csv)$/i.test(entry.name)) {
+        const text = read(full);
+        assert.ok(!/utm_source=chatgpt\.com/i.test(text), `${full} contains forbidden tracking param utm_source=chatgpt.com`);
+      }
+    }
+  };
+  for (const d of scanDirs) walk(d);
+});

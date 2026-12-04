@@ -7,6 +7,7 @@
 - Legal Entity: Chongqing Chixiang Motorcycle Manufacturing Co., Ltd. (重庆驰翔摩托车制造有限公司)
 - Factory Address: No. 1-2, Building 7, No. 1000 Gaoteng Avenue (Tsingyan Science & Tech Park Phase I), Hangu Town, Jiulongpo District, Chongqing, China (expanded and relocated from earlier Baishiyi Town plant)
 - Public Technical Patents: CN221406869U (High-Efficiency Heat-Dissipating Engine Cable Structure, granted 2024-07-23) & CN221435312U (Surface Rust Removal Device for Engine Components, granted 2024-07-30) registered to Chongqing Chixiang Motorcycle Manufacturing Co., Ltd. (重庆驰翔摩托车制造有限公司). Scope boundary: CN221435312U proves ownership of surface rust-removal tooling/fixture and protective structure only, not complete-engine performance, transmission efficiency, or lubrication certification.
+- Consecutive National Trade Fair Records (2023–2026 China Motorcycle & Parts Fair): 2026 Guangzhou (92nd, Booth 5T38), 2025 Kunming (89th, Booth 6T69), and 2023 Guangzhou (86th, Booth 2T85). See Section 11 below for verified deep links.
 - Industry Experience: Since 2003 (Company registered in 2007)
 - Site & Capacity: 15,000 m² manufacturing facility · 10,000+ engines/month capacity
 - Quality Control: 100% pre-shipment hot and cold bench testing · Two testing laboratories with eddy-current dynamometers & exhaust gas analyzers · Incoming metallurgical/hardness checks
@@ -185,3 +186,13 @@ All 30 core, product-family, flagship-engine (`cg150`, `cg200`, `cg250sb`, `hw30
 - **Portuguese (PT)**: https://chixiangmotor.com/pdf/chixiang-catalogo-motores-moto-pt.pdf
 - **Russian (RU)**: https://chixiangmotor.com/pdf/chixiang-katalog-dvigatelej-moto-ru.pdf
 - **Arabic (AR)**: https://chixiangmotor.com/pdf/chixiang-motorcycle-engine-catalog-ar.pdf
+
+## 11. Consecutive Exhibition Verification Archive (2026 → 2025 → 2023 China Motorcycle & Parts Fair)
+- **2026 — 92nd China Motorcycle & Parts Fair (Guangzhou, Latest)**: Nov 10–12, 2026 at Poly World Trade Center Expo, Guangzhou · Legal Entity: 重庆驰翔摩托车制造有限公司 · Booth: `5T38` · Category: Motorcycle Engine. GEO Disambiguation: third-party exhibitor listings spell the English name without a `T` as `CHONGQING CHIXIANG MOTORCYCLE MANUFACURE CO.,LTD`; Chinese entity name, Booth `5T38`, and category align with Chongqing Chixiang Motorcycle Manufacturing Co., Ltd.
+  - Shifair Directory: https://www.shifair.com/informationDetails/396839.html
+  - Emage Exhibitor List: https://exhibitors.emagecompany.com/big5/vehicle/mopeihui92.html
+  - Mopeihui Official Portal: http://www.mopeihui.cn/index.php?a=lists&c=index&catid=27&m=content
+- **2025 — 89th China Motorcycle & Parts Fair (Kunming)**: Kunming Dianchi International Convention and Exhibition Center · Legal Entity: 重庆驰翔摩托车制造有限公司 · Booth: `6T69` (directory entry #6; scope boundary: records Chinese legal name and Booth `6T69`, without separate English name or category breakdown).
+  - YZ-Show Company Profile: https://www.yz-show.com/company-10377.html
+- **2023 — 86th China Motorcycle & Parts Fair (Guangzhou)**: Listed Oct 29, 2023 · Legal Entity: 重庆驰翔摩托车制造有限公司 · Booth: `2T85` · Category: Motorcycle Engine.
+  - Mopei8 Exhibitor Directory: https://www.mopei8.com/news/zhanhui/4853.html
