@@ -1,0 +1,541 @@
+{
+  "systems": {
+    "complete-engine": { "en": "Complete Engine", "fr": "Moteur complet", "es": "Motor completo", "pt": "Motor completo", "ru": "Двигатель в сборе", "ar": "محرك كامل", "zh-cn": "整机总成" },
+    "crankcase-covers": { "en": "Crankcase & Covers", "fr": "Carter & Couvercles", "es": "Cárter y Tapas", "pt": "Carcaça e Tampas", "ru": "Картер и крышки", "ar": "الكرنك والأغطية", "zh-cn": "箱体与边盖" },
+    "cylinder-head-valvetrain": { "en": "Cylinder Head & Valvetrain", "fr": "Culasse & Distribution", "es": "Culata y Distribución", "pt": "Cabeçote e Comando", "ru": "ГБЦ и ГРМ", "ar": "رأس السلندر والتوزيع", "zh-cn": "缸头与配气" },
+    "cylinder-piston-crankshaft": { "en": "Cylinder, Piston & Crankshaft", "fr": "Cylindre, Piston & Vilebrequin", "es": "Cilindro, Pistón y Cigüeñal", "pt": "Cilindro, Pistão e Virabrequim", "ru": "ЦПГ и Коленвал", "ar": "السلندر والبستم والكرنك", "zh-cn": "缸体活塞与曲轴" },
+    "clutch-primary-drive": { "en": "Clutch & Primary Drive", "fr": "Embrayage & Transmission", "es": "Embrague y Primaria", "pt": "Embreagem e Primária", "ru": "Сцепление и обгонная муфта", "ar": "الدبرياج وفلام المارش", "zh-cn": "离合与超越离合" },
+    "transmission-shifting": { "en": "Transmission & Kickstart", "fr": "Boîte & Kick", "es": "Caja de Cambios y Arranque", "pt": "Câmbio e Partida", "ru": "КПП, валы и кикстартер", "ar": "ناقل الحركة والمانافيلا", "zh-cn": "变速与起动机构" },
+    "lubrication-cooling": { "en": "Lubrication & Intake", "fr": "Lubrification & Admission", "es": "Lubricación y Admisión", "pt": "Lubrificação e Admissão", "ru": "Смазка, насос и впуск", "ar": "التزييت والسحب", "zh-cn": "润滑与进气" },
+    "electrical-ignition": { "en": "Electrical, Magneto & CDI", "fr": "Électrique, Magnéto & CDI", "es": "Eléctrico, Magneto y CDI", "pt": "Elétrica, Magneto e CDI", "ru": "Электрика, статор и коммутатор", "ar": "الكهرباء والمغناطيس وCDI", "zh-cn": "电装、磁电机与点火" },
+    "gaskets-seals-fasteners": { "en": "Gaskets, Seals & Fasteners", "fr": "Joints, Spi & Goujons", "es": "Empaques, Retenes y Pernos", "pt": "Juntas, Retentores e Prisioneiros", "ru": "Прокладки, сальники и шпильки", "ar": "الجوانات والأويل سيل والجوايط", "zh-cn": "垫片、油封与紧固件" }
+  },
+  "ui": {
+    "en": {
+      "allModels": "All Platforms", "allSys": "All Systems", "searchPlaceholder": "Search SKU, part name, model (172FMM, 174MN-3, 1P60FMJ), size...",
+      "countTpl": "Showing {visible} / {total} verified SKUs", "pickLabel": "Add to Batch RFQ",
+      "specFallback": "Verified Engineering Spec Card", "specPending": "Clean studio photo pending — supplied to verified order spec",
+      "basketLabel": "Selected Parts", "clear": "Clear", "sendForm": "Send to Quote Form (sales@chixiangmotor.com) →",
+      "sendWa": "Send via WhatsApp (+86 19008225410)", "freqBadge": "Repeat Orders", "modelsLabel": "Compatible Models",
+      "specsLabel": "Measured Specs", "completeBadge": "Complete Engine + Parts", "partsOnlyBadge": "Aftermarket Spare Parts Only"
+    },
+    "fr": {
+      "allModels": "Toutes plateformes", "allSys": "Tous les systèmes", "searchPlaceholder": "Rechercher réf., pièce, modèle (172FMM, 174MN-3, 1P60FMJ), cote...",
+      "countTpl": "Affichage de {visible} / {total} références vérifiées", "pickLabel": "Sélectionner pour devis",
+      "specFallback": "Fiche technique vérifiée", "specPending": "Photo studio en cours — fourni aux cotes vérifiées",
+      "basketLabel": "Pièces sélectionnées", "clear": "Vider", "sendForm": "Envoyer au formulaire devis →",
+      "sendWa": "Envoyer via WhatsApp (+86 19008225410)", "freqBadge": "Commandes répétées", "modelsLabel": "Modèles compatibles",
+      "specsLabel": "Cotes mesurées", "completeBadge": "Moteur complet + Pièces", "partsOnlyBadge": "Pièces de rechange uniquement"
+    },
+    "es": {
+      "allModels": "Todas las plataformas", "allSys": "Todos los sistemas", "searchPlaceholder": "Buscar SKU, repuesto/refacción, modelo (172FMM, 174MN-3, 1P60FMJ), medida...",
+      "countTpl": "Mostrando {visible} / {total} referencias verificadas", "pickLabel": "Agregar a cotización",
+      "specFallback": "Ficha técnica verificada", "specPending": "Foto limpia en preparación — suministro según medida verificada",
+      "basketLabel": "Repuestos seleccionados", "clear": "Limpiar", "sendForm": "Enviar al formulario de cotización →",
+      "sendWa": "Enviar por WhatsApp (+86 19008225410)", "freqBadge": "Reórdenes", "modelsLabel": "Modelos compatibles",
+      "specsLabel": "Medidas verificadas", "completeBadge": "Motor completo + Repuestos", "partsOnlyBadge": "Solo repuestos / refacciones"
+    },
+    "pt": {
+      "allModels": "Todas as plataformas", "allSys": "Todos os sistemas", "searchPlaceholder": "Buscar SKU, peça, modelo (172FMM, 174MN-3, 1P60FMJ), medida...",
+      "countTpl": "Exibindo {visible} / {total} SKUs verificados", "pickLabel": "Selecionar para cotação",
+      "specFallback": "Ficha técnica verificada", "specPending": "Foto de estúdio pendente — fornecido conforme especificação",
+      "basketLabel": "Peças selecionadas", "clear": "Limpar", "sendForm": "Enviar ao formulário de cotação →",
+      "sendWa": "Enviar via WhatsApp (+86 19008225410)", "freqBadge": "Reposições", "modelsLabel": "Modelos compatíveis",
+      "specsLabel": "Medidas reais", "completeBadge": "Motor completo + Peças", "partsOnlyBadge": "Apenas peças de reposição"
+    },
+    "ru": {
+      "allModels": "Все платформы", "allSys": "Все узлы", "searchPlaceholder": "Поиск артикула, детали, мотора (172FMM, 174MN-3, PR300, 1P60FMJ), размера...",
+      "countTpl": "Показано {visible} / {total} проверенных позиций", "pickLabel": "В запрос цены",
+      "specFallback": "Проверенная спецификация", "specPending": "Студийное фото готовится — поставка по проверенным размерам",
+      "basketLabel": "Выбрано позиций", "clear": "Очистить", "sendForm": "Отправить в форму запроса →",
+      "sendWa": "Отправить в WhatsApp (+86 19008225410)", "freqBadge": "Повторных заказов", "modelsLabel": "Совместимые моторы",
+      "specsLabel": "Проверенные размеры", "completeBadge": "Двигатель в сборе + Запчасти", "partsOnlyBadge": "Только запчасти"
+    },
+    "ar": {
+      "allModels": "جميع المنصات", "allSys": "جميع الأنظمة", "searchPlaceholder": "ابحث بالكود أو اسم القطعة أو الموديل (172FMM، 174MN-3، 1P60FMJ)...",
+      "countTpl": "عرض {visible} / {total} قطعة موثقة", "pickLabel": "إضافة لطلب السعر",
+      "specFallback": "بطاقة مواصفات هندسية موثقة", "specPending": "صورة الاستوديو قيد التجهيز — التوريد حسب المقاسات الموثقة",
+      "basketLabel": "القطع المحددة", "clear": "مسح", "sendForm": "إرسال إلى نموذج التسعير ←",
+      "sendWa": "إرسال عبر واتساب (+86 19008225410)", "freqBadge": "تكرار الطلبات", "modelsLabel": "الموديلات المتوافقة",
+      "specsLabel": "المقاسات المقاسة", "completeBadge": "محرك كامل + قطع غيار", "partsOnlyBadge": "قطع غيار فقط"
+    },
+    "zh-cn": {
+      "allModels": "全部平台", "allSys": "全部系统", "searchPlaceholder": "搜索 SKU、零件名、型号（172FMM / 174MN-3 / 1P60FMJ）、尺寸...",
+      "countTpl": "当前显示 {visible} / {total} 项实单核验配件", "pickLabel": "勾选加入询盘",
+      "specFallback": "已验证工程规格卡", "specPending": "干净棚拍图待补充 — 按实单核验规格供货",
+      "basketLabel": "已选配件", "clear": "清空", "sendForm": "带入询盘表单 →",
+      "sendWa": "通过 WhatsApp 发送 (+86 19008225410)", "freqBadge": "历史返单", "modelsLabel": "适配型号",
+      "specsLabel": "实测规格", "completeBadge": "整机 + 配件", "partsOnlyBadge": "仅售后配件"
+    }
+  },
+  "cb_parts": {
+    "en": {
+      "title": "CB, PR250/PR300, CBS300 (174MN-3) & NC450 Enduro Engine Spare Parts Wholesale | CHIXIANG MOTOR",
+      "description": "Wholesale OHC & enduro engine spare parts from Chongqing factory: complete CB150/200/250/CB250-F/CB300-F engines + parts, and aftermarket spare parts only for CBS300 (174MN-3), PR250/PR300, CBB250, NT250, NC250 & NC450 (194MQ).",
+      "eyebrow": "Vertical OHC & Enduro Spare Parts Library · Order-Verified Catalog",
+      "h1": "CB / PR / CBS300 (174MN-3) & NC450 Enduro Engine Spare Parts Catalog",
+      "lead": "Order-verified wholesale spare parts catalog built from 3 years of export shipments. Complete engines + parts supplied for CB150 / CB200 / CB250 (223cc) / CB250-F (172FMM-3A) / CB300-F (175FMM-3A); strictly aftermarket spare parts only for CBS300, PR250/PR300, CB250RL, CBB250/300, NT250, NC250, NC450 & selected NB300.",
+      "boundaryTitle": "Strict Supply Boundary Notice",
+      "boundaryBody": "Complete replacement engines AND full spare parts: CB150, CB200, CB250 (223cc), CB250-F (172FMM-3A, 249.9cc), CB300-F (175FMM-3A). Aftermarket spare parts ONLY (complete engines NOT supplied): CBS300 (174MN-3), PR250 (172FMM-5), PR300 (175FMM-5 / ZS175FMN), CB250RL (172FMM-7), CBB250/CBB300 (170MM/170FMM), NT250, NC250 (177MM), NC450 (194MQ), and selected NB300.",
+      "disambigTitle": "Platform & Engine Stamp Disambiguation (CB250 vs CB250-F vs PR250 vs PR300 vs CBS300 vs NC450)",
+      "disambigCols": ["Platform / Code", "Stamp & Bore × Stroke", "Actual Displacement & Architecture", "Chixiang Supply Scope"],
+      "disambigRows": [
+        ["CB250 (Classic)", "169FMM / 165FMM · 65.5 × 66.2 mm", "223 cc air-cooled OHC 2-valve, 5-speed", "Complete Engine + Spare Parts"],
+        ["CB250-F", "172FMM-3A · 72.0 × 61.4 mm", "249.9 cc air-cooled OHC 2-valve, 5-speed (no balance shaft)", "Complete Engine + Spare Parts"],
+        ["CB300-F", "175FMM-3A · 75.0 × 61.4 mm", "~271 cc commercial 300-class air-cooled OHC, 5-speed", "Complete Engine + Spare Parts"],
+        ["PR250", "172FMM-5 · 72.0 × 61.4 mm", "249.9 cc air-cooled OHC with balance shaft", "Aftermarket Spare Parts Only"],
+        ["PR300", "175FMM-5 / ZS175FMN · 75.0 × 61.4 mm", "271.3 cc actual, balance shaft, 5-speed or 6-speed gearbox", "Aftermarket Spare Parts Only"],
+        ["CBS300", "174MN-3 · 74.0 mm bore", "Water-cooled 300-class enduro platform", "Aftermarket Spare Parts Only"],
+        ["NC450 / NC250", "194MQ (NC450) / 177MM (NC250)", "Liquid-cooled 4-valve competition enduro platforms", "Aftermarket Spare Parts Only"]
+      ],
+      "crossTitle": "Order-Verified Cross-Platform Interchangeability Matrix",
+      "crossLead": "Verified multi-platform fitment pairs consolidated from repeat export orders (confirm sample dimensions on PI before shipment):",
+      "crossCols": ["Part ID", "Part Name", "Verified Compatible Models", "Measured Specs"],
+      "backHubText": "View CB Complete Engine Series →",
+      "evidenceLinkText": "Verify Factory Evidence & Patents →"
+    },
+    "fr": {
+      "title": "Pièces détachées moteurs CB, PR250/PR300, CBS300 (174MN-3) & NC450 en gros | CHIXIANG",
+      "description": "Catalogue B2B de pièces détachées OHC et enduro : moteurs complets + pièces CB150/200/250/CB250-F/CB300-F ; pièces détachées uniquement pour CBS300 (174MN-3), PR250/PR300, CBB250, NT250, NC250 & NC450 (194MQ).",
+      "eyebrow": "Catalogue pièces OHC & Enduro · Vérifié sur commandes export",
+      "h1": "Catalogue de pièces détachées moteurs CB / PR / CBS300 (174MN-3) & NC450",
+      "lead": "Pièces d'usure et de révision vérifiées pour l'importation en gros : moteurs complets + pièces pour CB150 / CB200 / CB250 (223 cc) / CB250-F (172FMM-3A) / CB300-F (175FMM-3A) ; pièces de rechange uniquement pour CBS300, PR250/PR300, CBB250/300, NT250, NC250, NC450 et sélection NB300.",
+      "boundaryTitle": "Périmètre strict de fourniture",
+      "boundaryBody": "Moteurs complets + pièces détachées : CB150, CB200, CB250 (223 cc), CB250-F (172FMM-3A), CB300-F (175FMM-3A). Pièces de rechange UNIQUEMENT (pas de moteur complet) : CBS300 (174MN-3), PR250 (172FMM-5), PR300 (175FMM-5), CB250RL (172FMM-7), CBB250/300, NT250, NC250 (177MM), NC450 (194MQ) et NB300 (sélection).",
+      "disambigTitle": "Distinction technique des plateformes (CB250 vs CB250-F vs PR250 vs PR300 vs CBS300 vs NC450)",
+      "disambigCols": ["Plateforme", "Code gravé & Alésage × Course", "Cylindrée réelle & Architecture", "Périmètre CHIXIANG"],
+      "disambigRows": [
+        ["CB250 (Classique)", "169FMM / 165FMM · 65,5 × 66,2 mm", "223 cm³ air OHC 2 soupapes, 5 vitesses", "Moteur complet + Pièces"],
+        ["CB250-F", "172FMM-3A · 72,0 × 61,4 mm", "249,9 cm³ air OHC 2 soupapes, 5 vitesses", "Moteur complet + Pièces"],
+        ["CB300-F", "175FMM-3A · 75,0 × 61,4 mm", "~271 cm³ classe 300 air OHC, 5 vitesses", "Moteur complet + Pièces"],
+        ["PR250", "172FMM-5 · 72,0 × 61,4 mm", "249,9 cm³ air OHC avec arbre d'équilibrage", "Pièces uniquement"],
+        ["PR300", "175FMM-5 / ZS175FMN · 75,0 × 61,4 mm", "271,3 cm³ réels, arbre d'équilibrage, boîte 5 ou 6 vitesses", "Pièces uniquement"],
+        ["CBS300", "174MN-3 · alésage 74,0 mm", "Enduro refroidi par eau classe 300", "Pièces uniquement"],
+        ["NC450 / NC250", "194MQ (NC450) / 177MM (NC250)", "Plateformes enduro liquide 4 soupapes", "Pièces uniquement"]
+      ],
+      "crossTitle": "Matrice de pièces interchangeables vérifiée sur commandes",
+      "crossLead": "Compatibilités multi-modèles issues de nos expéditions répétées (cotes confirmées sur PI avant départ) :",
+      "crossCols": ["Réf.", "Désignation", "Modèles compatibles", "Cotes mesurées"],
+      "backHubText": "Voir les moteurs complets CB →",
+      "evidenceLinkText": "Consulter nos preuves usine →"
+    },
+    "es": {
+      "title": "Repuestos y Refacciones Motor CB, PR250/PR300, CBS300 (174MN-3) y NC450 al por mayor | CHIXIANG",
+      "description": "Repuestos / refacciones al por mayor (mayoreo) para motor cadenillero OHC y enduro: motores completos + repuestos CB150/200/250/CB250-F/CB300-F; solo repuestos para CBS300 (174MN-3), PR250/PR300, CBB250, NT250, NC250 y NC450.",
+      "eyebrow": "Catálogo de Repuestos y Refacciones Cadenillero / Enduro · Verificado en pedidos",
+      "h1": "Repuestos y Refacciones para Motores CB / PR / CBS300 (174MN-3) y NC450",
+      "lead": "Catálogo mayorista de repuestos (Andes) y refacciones (México) para motor cadenillero OHC y motos enduro: cadena/cadenilla de distribución, culatas, cigüeñales, CDI y embragues. Suministro de motor completo + repuestos para CB150–CB300-F; solo repuestos para CBS300, PR250/PR300, CBB250, NT250, NC250, NC450 y NB300.",
+      "boundaryTitle": "Límite estricto de suministro",
+      "boundaryBody": "Motores completos + repuestos: CB150, CB200, CB250 (223 cc), CB250-F (172FMM-3A), CB300-F (175FMM-3A). SOLO repuestos / refacciones (no suministramos motor completo): CBS300 (174MN-3), PR250 (172FMM-5), PR300 (175FMM-5), CB250RL (172FMM-7), CBB250/300, NT250, NC250 (177MM), NC450 (194MQ) y selección NB300.",
+      "disambigTitle": "Diferenciación de plataformas (CB250 vs CB250-F vs PR250 vs PR300 vs CBS300 vs NC450)",
+      "disambigCols": ["Plataforma", "Código y Diámetro × Carrera", "Cilindrada real y Arquitectura", "Alcance CHIXIANG"],
+      "disambigRows": [
+        ["CB250 (Clásico)", "169FMM / 165FMM · 65.5 × 66.2 mm", "223 cc cadenillero aire OHC, 5 velocidades", "Motor completo + Repuestos"],
+        ["CB250-F", "172FMM-3A · 72.0 × 61.4 mm", "249.9 cc cadenillero aire OHC, 5 vel.", "Motor completo + Repuestos"],
+        ["CB300-F", "175FMM-3A · 75.0 × 61.4 mm", "~271 cc clase 300 aire OHC, 5 vel.", "Motor completo + Repuestos"],
+        ["PR250", "172FMM-5 · 72.0 × 61.4 mm", "249.9 cc aire OHC con eje balanceador", "Solo repuestos / refacciones"],
+        ["PR300", "175FMM-5 / ZS175FMN · 75.0 × 61.4 mm", "271.3 cc reales, eje balanceador, 5 o 6 velocidades", "Solo repuestos / refacciones"],
+        ["CBS300", "174MN-3 · pistón 74.0 mm", "Enduro refrigerado por agua clase 300", "Solo repuestos / refacciones"],
+        ["NC450 / NC250", "194MQ (NC450) / 177MM (NC250)", "Enduro competición refrigerado por agua 4 válvulas", "Solo repuestos / refacciones"]
+      ],
+      "crossTitle": "Matriz de compatibilidad cruzada verificada en pedidos",
+      "crossLead": "Piezas con intercambiabilidad probada en despachos recurrentes (confirmar medidas en PI antes del embarque):",
+      "crossCols": ["Código", "Repuesto / Refacción", "Modelos compatibles", "Medidas verificadas"],
+      "backHubText": "Ver motores completos serie CB →",
+      "evidenceLinkText": "Ver centro de evidencia fabril →"
+    },
+    "pt": {
+      "title": "Peças para Motores CB, PR250/PR300, CBS300 (174MN-3) e NC450 no Atacado | CHIXIANG",
+      "description": "Peças no atacado para motor com corrente de comando, eixo balanceador e moto de trilha: motores completos + peças CB150–CB300-F; somente peças para CBS300 (174MN-3), PR250/PR300, CBB250, NT250, NC250 e NC450.",
+      "eyebrow": "Catálogo de Peças OHC & Trilha / Enduro · Atacado Direto da Fábrica",
+      "h1": "Peças de Reposição para Motores CB / PR / CBS300 (174MN-3) e NC450",
+      "lead": "Catálogo técnico para distribuidores de motos urbanas e moto de trilha (corrente de comando, eixo balanceador, cabeçote, embreagem e CDI). Fornecemos motor completo + peças para CB150–CB300-F e apenas peças de reposição para CBS300, PR250/PR300, CBB250/300, NT250, NC250, NC450 e NB300.",
+      "boundaryTitle": "Escopo estrito de fornecimento",
+      "boundaryBody": "Motores completos + peças: CB150, CB200, CB250 (223 cc), CB250-F (172FMM-3A), CB300-F (175FMM-3A). APENAS peças de reposição (não fornecemos motor completo): CBS300 (174MN-3), PR250 (172FMM-5), PR300 (175FMM-5), CB250RL (172FMM-7), CBB250/300, NT250, NC250 (177MM), NC450 (194MQ) e seleção NB300.",
+      "disambigTitle": "Comparativo de versões (CB250 vs CB250-F vs PR250 vs PR300 vs CBS300 vs NC450)",
+      "disambigCols": ["Plataforma", "Código & Diâmetro × Curso", "Cilindrada real & Arquitetura", "Escopo CHIXIANG"],
+      "disambigRows": [
+        ["CB250 (Clássico)", "169FMM / 165FMM · 65,5 × 66,2 mm", "223 cc ar OHC corrente de comando, 5 marchas", "Motor completo + Peças"],
+        ["CB250-F", "172FMM-3A · 72,0 × 61,4 mm", "249,9 cc ar OHC, 5 marchas", "Motor completo + Peças"],
+        ["CB300-F", "175FMM-3A · 75,0 × 61,4 mm", "~271 cc classe 300 ar OHC, 5 marchas", "Motor completo + Peças"],
+        ["PR250", "172FMM-5 · 72,0 × 61,4 mm", "249,9 cc ar OHC com eixo balanceador", "Apenas peças"],
+        ["PR300", "175FMM-5 / ZS175FMN · 75,0 × 61,4 mm", "271,3 cc reais, eixo balanceador, 5 ou 6 marchas", "Apenas peças"],
+        ["CBS300", "174MN-3 · pistão 74,0 mm", "Moto de trilha refrigerada a água classe 300", "Apenas peças"],
+        ["NC450 / NC250", "194MQ (NC450) / 177MM (NC250)", "Trilha / enduro líquido 4 válvulas", "Apenas peças"]
+      ],
+      "crossTitle": "Matriz de intercambiabilidade comprovada em pedidos",
+      "crossLead": "Peças compatíveis entre múltiplas plataformas com base em embarques reais de atacado:",
+      "crossCols": ["Código", "Peça", "Modelos compatíveis", "Medidas reais"],
+      "backHubText": "Ver motores completos série CB →",
+      "evidenceLinkText": "Verificar evidências da fábrica →"
+    },
+    "ru": {
+      "title": "Запчасти PR300 / 175FMM / 172FMM-5 / 174MN-3 (CBS300) / NC450 и CB оптом | CHIXIANG",
+      "description": "Оптовые запчасти для эндуро (KAYO, Avantis, Regulmoto, BSE, GR, KEWS): ЦПГ, цепь ГРМ, коммутатор, муфта обгонная, моторы с балансирным валом. Двигатели CB150–CB300-F в сборе + запчасти; для CBS300, PR250/PR300, CBB250, NT250, NC250, NC450 — только запчасти.",
+      "eyebrow": "Каталог запчастей для эндуро и цепных моторов OHC · Проверено реальными поставками",
+      "h1": "Запчасти PR300 / 175FMM / 172FMM-5 / 174MN-3 (CBS300) / NC450 и CB оптом",
+      "lead": "Оптовый каталог проверенных запчастей для эндуро (KAYO, Avantis, Regulmoto, BSE, GR, KEWS): ЦПГ, цепь ГРМ, коленвалы под моторы с балансирным валом, коммутатор, муфта обгонная, роторы и КПП. Двигатели в сборе + запчасти поставляются для CB150 / CB200 / CB250 / CB250-F / CB300-F; для CBS300 (174MN-3), PR250/PR300, CB250RL, CBB250/300, NT250, NC250, NC450 (194MQ) и NB300 — строго только запчасти.",
+      "boundaryTitle": "Строгие границы поставок (двигатели vs только запчасти)",
+      "boundaryBody": "Двигатели в сборе + полный спектр запчастей: CB150, CB200, CB250 (223 см³), CB250-F (172FMM-3A), CB300-F (175FMM-3A). ТОЛЬКО запчасти (двигатели в сборе НЕ поставляются): CBS300 (174MN-3), PR250 (172FMM-5), PR300 (175FMM-5 / ZS175FMN), CB250RL (172FMM-7), CBB250/300 (170MM/170FMM), NT250, NC250 (177MM), NC450 (194MQ) и выборочные позиции NB300.",
+      "disambigTitle": "Расшифровка платформ и маркировок (CB250 vs CB250-F vs PR250 vs PR300 vs CBS300 vs NC450)",
+      "disambigCols": ["Платформа", "Маркировка и ЦПГ", "Реальный объём и особенности", "Поставка CHIXIANG"],
+      "disambigRows": [
+        ["CB250 (классика)", "169FMM / 165FMM · 65,5 × 66,2 мм", "223 см³ воздушный OHC, цепь ГРМ, 5-ступ. КПП", "Двигатель + Запчасти"],
+        ["CB250-F", "172FMM-3A · 72,0 × 61,4 мм", "249,9 см³ воздушный OHC, 5-ступ. КПП", "Двигатель + Запчасти"],
+        ["CB300-F", "175FMM-3A · 75,0 × 61,4 мм", "~271 см³ (коммерч. класс 300), воздушный OHC", "Двигатель + Запчасти"],
+        ["PR250", "172FMM-5 · 72,0 × 61,4 мм", "249,9 см³ воздушный OHC с балансирным валом", "Только запчасти"],
+        ["PR300", "175FMM-5 / ZS175FMN · 75,0 × 61,4 мм", "271,3 см³ факт., с балансирным валом, 5 или 6 передач", "Только запчасти"],
+        ["CBS300", "174MN-3 · поршень 74,0 мм", "Водяное охлаждение, эндуро класса 300", "Только запчасти"],
+        ["NC450 / NC250", "194MQ (NC450) / 177MM (NC250)", "Жидкостное охлаждение, 4 клапана (эндуро)", "Только запчасти"]
+      ],
+      "crossTitle": "Проверенная матрица взаимозаменяемости запчастей между платформами",
+      "crossLead": "Подтверждённые по реальным отгрузкам кросс-позиции (маслонасосы, коммутаторы 66×38×22 мм, натяжители цепи ГРМ, роторы и шестерни):",
+      "crossCols": ["Артикул", "Наименование", "Совместимые маркировки", "Размеры"],
+      "backHubText": "Перейти к двигателям CB в сборе →",
+      "evidenceLinkText": "Проверить завод и патенты →"
+    },
+    "ar": {
+      "title": "قطع غيار محركات كاتينة CB و PR250/PR300 و CBS300 (174MN-3) و NC450 بالجملة | CHIXIANG",
+      "description": "دليل قطع غيار محركات الكاتينة OHC والإندورو بالجملة: محركات كاملة + قطع لـ CB150–CB300-F، وقطع غيار فقط لـ CBS300 (174MN-3) و PR250/PR300 و CBB250 و NT250 و NC250 و NC450.",
+      "eyebrow": "مكتبة قطع غيار محركات الكاتينة والإندورو · موثقة من طلبات التصدير",
+      "h1": "دليل قطع غيار محركات CB / PR / CBS300 (174MN-3) و NC450",
+      "lead": "توريد محركات كاملة + قطع غيار لطرازات CB150 و CB200 و CB250 و CB250-F (172FMM-3A) و CB300-F (175FMM-3A)، وتوريد قطع غيار فقط (دون محركات كاملة) لطرازات CBS300 و PR250/PR300 و CBB250/300 و NT250 و NC250 و NC450 و NB300.",
+      "boundaryTitle": "حدود التوريد الدقيقة",
+      "boundaryBody": "محركات كاملة + قطع غيار: CB150، CB200، CB250 (223 سم³)، CB250-F (172FMM-3A)، CB300-F (175FMM-3A). قطع غيار فقط (لا نوفر محركات كاملة لهذه الفئات): CBS300 (174MN-3)، PR250 (172FMM-5)، PR300 (175FMM-5)، CB250RL (172FMM-7)، CBB250/300، NT250، NC250 (177MM)، NC450 (194MQ) و NB300.",
+      "disambigTitle": "جدول تمييز المنصات والأكواد (CB250 مقابل CB250-F و PR250 و PR300 و CBS300 و NC450)",
+      "disambigCols": ["المنصة", "الكود والقطر × الشوط", "السعة الفعلية والهندسة", "نطاق توريد CHIXIANG"],
+      "disambigRows": [
+        ["CB250 (كلاسيكي)", "169FMM / 165FMM · 65.5 × 66.2 مم", "223 سم³ تبريد هواء كاتينة OHC، 5 سرعات", "محرك كامل + قطع غيار"],
+        ["CB250-F", "172FMM-3A · 72.0 × 61.4 مم", "249.9 سم³ تبريد هواء OHC، 5 سرعات", "محرك كامل + قطع غيار"],
+        ["CB300-F", "175FMM-3A · 75.0 × 61.4 مم", "~271 سم³ فئة 300 تبريد هواء OHC", "محرك كامل + قطع غيار"],
+        ["PR250", "172FMM-5 · 72.0 × 61.4 مم", "249.9 سم³ تبريد هواء OHC بعمود موازنة", "قطع غيار فقط"],
+        ["PR300", "175FMM-5 / ZS175FMN · 75.0 × 61.4 مم", "271.3 سم³ فعلية، عمود موازنة، 5 أو 6 سرعات", "قطع غيار فقط"],
+        ["CBS300", "174MN-3 · قطر 74.0 مم", "محرك إندورو تبريد مياه فئة 300", "قطع غيار فقط"],
+        ["NC450 / NC250", "194MQ (NC450) / 177MM (NC250)", "تبريد مياه 4 صمامات للسباق والإندورو", "قطع غيار فقط"]
+      ],
+      "crossTitle": "مصفوفة القطع المشتركة بين المنصات (موثقة من الشحنات)",
+      "crossLead": "علاقات توافق مثبتة في الطلبات المتكررة (يُؤكد المقاس في الفاتورة المبدئية قبل الشحن):",
+      "crossCols": ["الكود", "القطعة", "الموديلات المتوافقة", "المقاسات المقاسة"],
+      "backHubText": "عرض محركات CB الكاملة ←",
+      "evidenceLinkText": "مراجعة مركز الأدلة والوثائق ←"
+    },
+    "zh-cn": {
+      "title": "CB / PR250 / PR300 / CBS300 (174MN-3) 与 NC450 立式越野发动机配件批发库 | CHIXIANG MOTOR",
+      "description": "基于出口实单核验的立式链条机与越野配件目录：CB150/200/250/CB250-F/CB300-F 整机+全套配件；CBS300 (174MN-3)、PR250/PR300、CBB250、NT250、NC250、NC450 (194MQ) 仅供应售后配件。",
+      "eyebrow": "立式链条机与越野发动机配件库 · 出口实单核验目录",
+      "h1": "CB / PR / CBS300 (174MN-3) 与 NC450 越野发动机配件总库",
+      "lead": "严格区分整机与售后配件供货边界：CB150 / CB200 / CB250 (223cc) / CB250-F (172FMM-3A) / CB300-F (175FMM-3A) 供应整机+配件；CBS300、PR250/PR300、CB250RL、CBB250/300、NT250、NC250、NC450 仅供应售后配件；NB300 供应精选配件。",
+      "boundaryTitle": "供货边界红线声明",
+      "boundaryBody": "整机 + 全套配件：CB150、CB200、CB250 (223cc)、CB250-F (172FMM-3A, 249.9cc)、CB300-F (175FMM-3A)。仅售后配件（不供应整机）：CBS300 (174MN-3)、PR250 (172FMM-5)、PR300 (175FMM-5 / ZS175FMN)、CB250RL (172FMM-7)、CBB250/CBB300 (170MM/170FMM)、NT250、NC250 (177MM)、NC450 (194MQ)；NB300 精选配件。",
+      "disambigTitle": "平台版本消歧表（CB250 vs CB250-F vs PR250 vs PR300 vs CBS300 vs NC450）",
+      "disambigCols": ["平台/代号", "钢印与缸径×行程", "实际排量与结构特征", "驰翔供货范围"],
+      "disambigRows": [
+        ["CB250（经典款）", "169FMM / 165FMM · 65.5 × 66.2 mm", "223 cc 风冷链条 OHC，5 挡", "整机 + 全套配件"],
+        ["CB250-F", "172FMM-3A · 72.0 × 61.4 mm", "249.9 cc 风冷链条 OHC，5 挡", "整机 + 全套配件"],
+        ["CB300-F", "175FMM-3A · 75.0 × 61.4 mm", "~271 cc 商业标称 300 级风冷 OHC，5 挡", "整机 + 全套配件"],
+        ["PR250", "172FMM-5 · 72.0 × 61.4 mm", "249.9 cc 风冷 OHC，带平衡轴", "仅售后配件"],
+        ["PR300", "175FMM-5 / ZS175FMN · 75.0 × 61.4 mm", "271.3 cc 实际排量，带平衡轴，5/6 挡区分", "仅售后配件"],
+        ["CBS300", "174MN-3 · 缸径 74.0 mm", "水冷 300 级越野平台", "仅售后配件"],
+        ["NC450 / NC250", "194MQ (NC450) / 177MM (NC250)", "水冷 4 气门竞赛越野平台", "仅售后配件"]
+      ],
+      "crossTitle": "实单核验跨平台通用件矩阵",
+      "crossLead": "基于真实外贸返单沉淀的多型号通用件对照（出货前按 PI 复核实测尺寸）：",
+      "crossCols": ["编号", "零件名称", "已验证通用型号", "实测尺寸"],
+      "backHubText": "返回 CB 系列整机页 →",
+      "evidenceLinkText": "查看工厂公开证据 →"
+    }
+  },
+  "hz_parts": {
+    "en": {
+      "title": "1P60FMJ (WD150) Pitbike, Wave 110 (1P52FMH) & Alpha/Delta 1P39FMB Horizontal Engine Parts | CHIXIANG",
+      "description": "Wholesale horizontal motorcycle & pitbike engine spare parts: 1P60FMJ (WD150) D60 cylinder kit, 4-bolt 5-disc 67T clutch, D-62/d-12 timing sprocket, 1P52FMH Wave 110, and 1P39FMB Alpha/Delta parts-only catalog.",
+      "eyebrow": "Horizontal Engine Spare Parts Library · Pitbike 150cc & Wave 110 / Cub",
+      "h1": "1P60FMJ (WD150), Wave 110 (1P52FMH) & 1P39FMB Horizontal Engine Spare Parts",
+      "lead": "Order-verified spare parts for horizontal underbone and pitbike engines: complete engines + spare parts for Wave 110 (CX152FMH-5B / 1P52FMH), 130cc bolt-on upgrade (1P54FMI), CX152FMH-6 (110cc-platform bored-out 125cc-class nominal, 107 mL), tricycle horizontal, and 1P60FMJ (WD150) 150cc 4-speed pitbike; aftermarket spare parts only for 1P39FMB (Alpha / Delta 50–70cc).",
+      "boundaryTitle": "Horizontal Engine & Parts Supply Boundary",
+      "boundaryBody": "Complete engines AND spare parts: Wave 110 (CX152FMH-5B / 1P52FMH), 130cc direct bolt-on upgrade (CX152FMH-5B (130)), CX152FMH-6 (110cc-platform bored-out 125cc-class nominal model, 107 mL actual), single-clutch light-tricycle horizontal, and 1P60FMJ (WD150, 150cc 4-speed electric-start pitbike). Aftermarket spare parts ONLY (no complete engines): 1P39FMB (Alpha / Delta 50–70cc).",
+      "wd150Title": "1P60FMJ (WD150) Pitbike 150cc Verified Component Highlights",
+      "wd150Bullets": [
+        "D60 Cylinder-Piston Group (60 × 53 mm, 149.8 cc, 9.9:1 compression, internal cylinder-head oil circuit)",
+        "Heavy-Duty Clutch Assembly (4 bolts, 5 friction discs, 67T primary drive gear)",
+        "Timing Shaft Sprocket (D-62 / d-12 mm) & Timing Chain Tensioner / Calmer Kit",
+        "Black Die-Cast Left Crankcase Cover, Kickstarter Shaft & 4-Speed Shift Fork Drum"
+      ],
+      "backHubText": "View Horizontal Complete Engine Line (110–150 cc) →",
+      "evidenceLinkText": "Verify Factory Evidence & Patents →"
+    },
+    "fr": {
+      "title": "Pièces moteurs horizontaux 1P60FMJ (WD150), Wave 110 (1P52FMH) & 1P39FMB | CHIXIANG",
+      "description": "Pièces détachées de gros pour moteurs horizontaux : 1P60FMJ (WD150) kit D60, embrayage 4 boulons 5 disques 67T, pignon D-62/d-12, Wave 110 (1P52FMH) et pièces uniquement pour 1P39FMB (Alpha/Delta).",
+      "eyebrow": "Bibliothèque pièces moteurs horizontaux · Cub / Wave 110 & Pitbike 150cc",
+      "h1": "Pièces détachées moteurs horizontaux 1P60FMJ (WD150), Wave 110 & 1P39FMB",
+      "lead": "Pièces d'usure et carters vérifiés pour moteurs horizontaux 4 temps : moteurs complets + pièces pour Wave 110 (1P52FMH), 130 cc montage direct, CX152FMH-6 (base 110 réalésée classe 125, 107 ml réels) et 1P60FMJ (WD150 150 cc) ; pièces de rechange uniquement pour 1P39FMB (Alpha / Delta 50–70 cc).",
+      "boundaryTitle": "Périmètre moteurs complets vs pièces uniquement",
+      "boundaryBody": "Moteurs complets + pièces : Wave 110 (CX152FMH-5B / 1P52FMH), 130 cc montage direct, CX152FMH-6 (base 110 réalésée classe 125, 107 ml réels), tricyle horizontal simple embrayage et 1P60FMJ (WD150 150 cc 4 vitesses). Pièces de rechange UNIQUEMENT (pas de moteur complet) : 1P39FMB (Alpha / Delta 50–70 cc).",
+      "wd150Title": "Points clés des composants 1P60FMJ (WD150) 150 cc",
+      "wd150Bullets": [
+        "Kit cylindre-piston D60 (60 × 53 mm, 149,8 cm³, compression 9,9:1, circuit d'huile interne en culasse)",
+        "Embrayage complet renforcé (4 boulons, 5 disques, couronne 67T)",
+        "Pignon d'arbre à cames (D-62 / d-12 mm) & kit patins de chaîne de distribution",
+        "Carter gauche noir, arbre de kick et tambour sélecteur 4 vitesses"
+      ],
+      "backHubText": "Voir la gamme moteurs horizontaux complets (110–150 cm³) →",
+      "evidenceLinkText": "Consulter nos preuves usine →"
+    },
+    "es": {
+      "title": "Repuestos Motores Horizontales 1P60FMJ (WD150) Pitbike, Wave 110 (1P52FMH) y 1P39FMB | CHIXIANG",
+      "description": "Repuestos y refacciones al por mayor para motores horizontales Wave 110, Cub y Pitbike 150cc 1P60FMJ (WD150): kit cilindro D60, embrague 4 pernos 5 discos 67T, piñón D-62/d-12 y solo repuestos 1P39FMB.",
+      "eyebrow": "Catálogo de Repuestos Horizontales · Wave 110 / Cub y Pitbike 150cc",
+      "h1": "Repuestos para Motores Horizontales 1P60FMJ (WD150), Wave 110 y 1P39FMB",
+      "lead": "Repuestos / refacciones verificados para plataformas horizontales: motores completos + repuestos para Wave 110 (1P52FMH), 130cc reemplazo directo, CX152FMH-6 (base 110 clase 125 de 107 ml reales), motocarro horizontal y 1P60FMJ (WD150 150cc 4 vel.); solo repuestos para 1P39FMB (Alpha / Delta 50–70cc).",
+      "boundaryTitle": "Límite de suministro motores horizontales y repuestos",
+      "boundaryBody": "Motores completos + repuestos: Wave 110 (CX152FMH-5B / 1P52FMH), 130cc reemplazo directo, CX152FMH-6 (clase 125 sobre plataforma 110, 107 ml reales), triciclo horizontal y 1P60FMJ (WD150 150cc 4 vel. arranque eléctrico). SOLO repuestos (sin motor completo): 1P39FMB (Alpha / Delta 50–70cc).",
+      "wd150Title": "Especificaciones clave de piezas 1P60FMJ (WD150) Pitbike 150cc",
+      "wd150Bullets": [
+        "Kit cilindro-pistón D60 (60 × 53 mm, 149.8 cc, compresión 9.9:1, circuito interno de aceite en culata)",
+        "Embrague completo (4 pernos, 5 discos de fricción, corona 67T)",
+        "Piñón de distribución (D-62 / d-12 mm) y kit guías/tensor de cadenilla",
+        "Tapa de cárter izquierda negra, eje de patada y tambor selector de 4 velocidades"
+      ],
+      "backHubText": "Ver motores horizontales completos (110–150 cc) →",
+      "evidenceLinkText": "Ver centro de evidencia fabril →"
+    },
+    "pt": {
+      "title": "Peças Motores Horizontais 1P60FMJ (WD150) Pitbike, Wave 110 (1P52FMH) e 1P39FMB | CHIXIANG",
+      "description": "Peças no atacado para motores horizontais 1P60FMJ (WD150) D60, embreagem 4 parafusos 5 discos 67T, engrenagem D-62/d-12, Wave 110 (1P52FMH) e somente peças para 1P39FMB (Alpha / Delta).",
+      "eyebrow": "Catálogo de Peças Horizontais · Wave 110 / Biz & Pitbike 150cc",
+      "h1": "Peças para Motores Horizontais 1P60FMJ (WD150), Wave 110 e 1P39FMB",
+      "lead": "Peças verificadas em pedidos de exportação: motores completos + peças para Wave 110 (1P52FMH), 130cc encaixe direto, CX152FMH-6 (base 110 classe 125, 107 ml reais) e 1P60FMJ (WD150 150cc 4 marchas); apenas peças de reposição para 1P39FMB (Alpha / Delta 50–70cc).",
+      "boundaryTitle": "Escopo de fornecimento horizontal",
+      "boundaryBody": "Motores completos + peças: Wave 110 (CX152FMH-5B / 1P52FMH), upgrade 130cc, CX152FMH-6 (modelo nominal classe 125 sobre plataforma 110, 107 ml reais), triciclo horizontal e 1P60FMJ (WD150 150cc). APENAS peças (sem motor completo): 1P39FMB (Alpha / Delta 50–70cc).",
+      "wd150Title": "Destaques técnicos 1P60FMJ (WD150) 150cc",
+      "wd150Bullets": [
+        "Kit cilindro e pistão D60 (60 × 53 mm, 149,8 cc, compressão 9,9:1, circuito interno de óleo no cabeçote)",
+        "Embreagem completa (4 parafusos, 5 discos, engrenagem 67T)",
+        "Coroa de comando (D-62 / d-12 mm) e kit guias da corrente de comando",
+        "Tampa esquerda preta, eixo de partida e tambor seletor de 4 marchas"
+      ],
+      "backHubText": "Ver motores horizontais completos (110–150 cc) →",
+      "evidenceLinkText": "Verificar evidências da fábrica →"
+    },
+    "ru": {
+      "title": "Запчасти 1P60FMJ WD150 питбайк, 1P52FMH и 1P39FMB Альфа Дельта оптом | CHIXIANG",
+      "description": "Оптовые запчасти для горизонтальных моторов: 1P60FMJ (WD150) ЦПГ D60, сцепление 4 болта 5 дисков 67T, звезда ГРМ D-62/d-12, 1P52FMH (Wave 110) и запчасти 1P39FMB Альфа Дельта оптом (только запчасти).",
+      "eyebrow": "Каталог горизонтальных запчастей · Питбайк WD150 и мопеды Альфа / Дельта",
+      "h1": "Запчасти 1P60FMJ (WD150) питбайк, 1P52FMH и 1P39FMB Альфа Дельта оптом",
+      "lead": "Прямые поставки с завода Чунцин: двигатели в сборе + запчасти для Wave 110 (CX152FMH-5B / 1P52FMH), прямой замены 130cc (1P54FMI), CX152FMH-6 (база 110cc класс 125, факт. 107 мл) и питбайка 1P60FMJ (WD150, 150 см³ 4МКПП); для 1P39FMB (Альфа / Дельта 50–70cc) — строго только запчасти.",
+      "boundaryTitle": "Границы поставок по горизонтальной линейке",
+      "boundaryBody": "Двигатели в сборе + запчасти: Wave 110 (CX152FMH-5B / 1P52FMH), прямая замена 130cc, CX152FMH-6 (номинал 125 на базе 110cc, 107 мл), трицикл с одинарным сцеплением и 1P60FMJ (WD150, 150 см³ 4-ступ. электростартер). ТОЛЬКО запчасти (двигатели в сборе НЕ поставляются): 1P39FMB (Альфа / Дельта 50–70cc).",
+      "wd150Title": "Ключевые проверенные узлы 1P60FMJ (WD150) питбайк 150 см³",
+      "wd150Bullets": [
+        "ЦПГ в сборе D60 (60 × 53 мм, 149,8 см³, степень сжатия 9,9:1, внутренний маслоканал ГБЦ)",
+        "Корзина сцепления в сборе (4 болта, 5 дисков, шестерня 67T)",
+        "Звезда распредвала ГРМ (D-62 / d-12 мм) и комплект успокоителей цепи ГРМ",
+        "Чёрная левая крышка картера, вал кикстартера и копирный вал 4МКПП"
+      ],
+      "backHubText": "Перейти к горизонтальным моторам в сборе (110–150 см³) →",
+      "evidenceLinkText": "Проверить завод и патенты →"
+    },
+    "ar": {
+      "title": "قطع غيار المحركات الأفقية 1P60FMJ (WD150) و Wave 110 (1P52FMH) و 1P39FMB | CHIXIANG",
+      "description": "قطع غيار بالجملة للمحركات الأفقية: طقم سلندر D60 ودبرياج 4 مسامير 5 أقراص 67T وترس D-62/d-12 لمحرك 1P60FMJ (WD150) و Wave 110، وقطع غيار فقط لـ 1P39FMB.",
+      "eyebrow": "مكتبة قطع غيار المحركات الأفقية · Wave 110 و Pitbike 150cc",
+      "h1": "قطع غيار المحركات الأفقية 1P60FMJ (WD150) و Wave 110 و 1P39FMB",
+      "lead": "محركات كاملة + قطع غيار لطرازات Wave 110 (1P52FMH) وترقية 130 سي سي و CX152FMH-6 (منصة 110 فئة 125 بسعة فعلية 107 مل) و 1P60FMJ (WD150 150 سي سي)؛ وقطع غيار فقط لطراز 1P39FMB (ألفا / دلتا 50–70 سي سي).",
+      "boundaryTitle": "حدود التوريد للمحركات الأفقية",
+      "boundaryBody": "محركات كاملة + قطع غيار: Wave 110 (CX152FMH-5B / 1P52FMH)، ترقية 130 سي سي، CX152FMH-6 (طراز 125 على منصة 110 بسعة 107 مل)، التروسيكل الأفقي، و 1P60FMJ (WD150 150 سي سي 4 سرعات). قطع غيار فقط (لا نوفر محركاً كاملاً): 1P39FMB (ألفا / دلتا 50–70 سي سي).",
+      "wd150Title": "أبرز المكونات الموثقة لمحرك 1P60FMJ (WD150) 150 سي سي",
+      "wd150Bullets": [
+        "طقم سلندر وبستم D60 (60 × 53 مم، 149.8 سم³، نسبة انضغاط 9.9:1، دائرة زيت داخلية)",
+        "مجموعة دبرياج كاملة (4 مسامير، 5 أقراص احتكاك، ترس 67T)",
+        "ترس توقيت الكاتينة (D-62 / d-12 مم) وطقم شدادات الجنزير",
+        "غطاء كرنك أيسر أسود، عمود مانافيلا، وطبلة تبديل 4 سرعات"
+      ],
+      "backHubText": "عرض المحركات الأفقية الكاملة (110–150 سم³) ←",
+      "evidenceLinkText": "مراجعة مركز الأدلة والوثائق ←"
+    },
+    "zh-cn": {
+      "title": "1P60FMJ (WD150) 越野卧机、Wave 110 (1P52FMH) 与 1P39FMB 卧式发动机配件库 | CHIXIANG MOTOR",
+      "description": "卧式机实单核验配件库：1P60FMJ (WD150) D60 缸体活塞、4螺栓5片67T 离合器、D-62/d-12 正时链轮、1P52FMH (Wave 110) 配件，以及 1P39FMB (Alpha/Delta 50–70cc) 仅售后配件。",
+      "eyebrow": "卧式发动机配件总库 · Pitbike 150cc 与 Wave 110 / Alpha",
+      "h1": "1P60FMJ (WD150)、Wave 110 (1P52FMH) 与 1P39FMB 卧式发动机配件库",
+      "lead": "严格区分整机与售后配件供货边界：Wave 110 (CX152FMH-5B / 1P52FMH)、130cc 无损升级款、CX152FMH-6（110 平台扩缸 125 标称款，实际 107 mL）、三轮单离合卧机与 1P60FMJ (WD150) 150cc 4 挡越野卧机供应整机+配件；1P39FMB (Alpha / Delta 50–70cc) 仅供应售后配件。",
+      "boundaryTitle": "卧式机供货边界声明",
+      "boundaryBody": "整机 + 配件：Wave 110 (CX152FMH-5B / 1P52FMH)、130cc 升级款 (CX152FMH-5B (130))、CX152FMH-6（110 平台扩缸 125 标称款，107 mL）、三轮单离合卧机及 1P60FMJ (WD150, 150cc 4 挡电启动越野卧机)。仅售后配件（不供应整机）：1P39FMB (Alpha / Delta 50–70cc)。",
+      "wd150Title": "1P60FMJ (WD150) 150cc 越野卧机核心实测配件",
+      "wd150Bullets": [
+        "D60 气缸活塞组总成（60 × 53 mm，149.8 cc，压缩比 9.9:1，缸头内置油道）",
+        "强化离合器总成（4 螺栓、5 片摩擦片、67T 主动齿）",
+        "正时链轮（D-62 / d-12 mm）及正时链条稳链/张紧套件",
+        "黑色左箱盖、脚启动轴总成及 4 挡变挡鼓/拨叉组件"
+      ],
+      "backHubText": "返回卧式发动机整机页（110–150 cc） →",
+      "evidenceLinkText": "查看工厂公开证据 →"
+    }
+  },
+  "cb_hub_upgrade": {
+    "en": {
+      "extendedHeading": "Self-Assembled Extended OHC Enduro Engines (CB250-F & CB300-F)",
+      "extendedCols": ["Model", "Factory Stamp", "Bore × Stroke", "Actual / Class", "Architecture & Supply Scope"],
+      "extendedRows": [
+        ["CB250-F", "172FMM-3A", "72.0 × 61.4 mm", "249.9 cc (250cc)", "Air-cooled OHC 2-valve, 5-speed · Complete Engine + Full Spare Parts"],
+        ["CB300-F", "175FMM-3A", "75.0 × 61.4 mm", "~271 cc (300-class nominal)", "Air-cooled OHC 2-valve, 5-speed · Complete Engine + Full Spare Parts"]
+      ],
+      "compareHeading": "CG Pushrod (OHV) vs CB Chain-Driven (OHC) Wholesale Selection Table",
+      "compareCols": ["Engineering Factor", "CG Pushrod (OHV / Varillero)", "CB Chain-Driven (OHC / Cadenillero)"],
+      "compareRows": [
+        ["Valvetrain", "Cam-in-block + pushrods + rocker arms", "Overhead camshaft + silent timing chain"],
+        ["RPM & Maintenance", "Low-end utility pull; simplest field rebuild", "Higher peak RPM powerband for street & enduro builds"],
+        ["Core Applications", "Work bikes, moto-taxis & heavy cargo tricycles", "Street bikes, off-road enduro & dirt bikes (150–300cc)"],
+        ["CHIXIANG Supply", "CG125–CG250 Air + CG150SB–HW350 Water (Engines + Parts)", "CB150/200/250/CB250-F/CB300-F Engines + Parts; PR/CBS300/NC450 Parts Only"]
+      ],
+      "ctaParts": "Browse CB / PR / CBS300 / NC450 Spare Parts Catalog →",
+      "ctaEvidence": "Verify Factory Evidence & Patents →"
+    },
+    "fr": {
+      "extendedHeading": "Moteurs OHC Enduro assemblés en usine (CB250-F & CB300-F)",
+      "extendedCols": ["Modèle", "Code gravé", "Alésage × Course", "Cylindrée / Classe", "Architecture & Périmètre"],
+      "extendedRows": [
+        ["CB250-F", "172FMM-3A", "72,0 × 61,4 mm", "249,9 cm³ (250 cc)", "Air OHC 2 soupapes, 5 vitesses · Moteur complet + Pièces"],
+        ["CB300-F", "175FMM-3A", "75,0 × 61,4 mm", "~271 cm³ (classe 300)", "Air OHC 2 soupapes, 5 vitesses · Moteur complet + Pièces"]
+      ],
+      "compareHeading": "Comparatif grossiste : CG à tiges de culbuteurs (OHV) vs CB à chaîne (OHC)",
+      "compareCols": ["Critère technique", "CG à tiges (OHV)", "CB distribution par chaîne (OHC)"],
+      "compareRows": [
+        ["Distribution", "Arbre à cames latéral + tiges de culbuteurs", "Arbre à cames en tête + chaîne silencieuse"],
+        ["Régime & Entretien", "Couple bas régime, révision terrain très simple", "Haut régime soutenu adapté aux motos routières et enduro"],
+        ["Usage principal", "Moto-taxis, utilitaires et tricycles cargo", "Motos routières, tout-terrain et enduro 150–300 cc"],
+        ["Fourniture CHIXIANG", "CG125–CG250 Air + CG150SB–HW350 Eau", "Moteurs complets CB150–CB300-F + Pièces ; PR/CBS300/NC450 Pièces uniquement"]
+      ],
+      "ctaParts": "Explorer le catalogue pièces CB / PR / CBS300 / NC450 →",
+      "ctaEvidence": "Consulter nos preuves usine →"
+    },
+    "es": {
+      "extendedHeading": "Motores Cadenilleros Enduro ensamblados en fábrica (CB250-F y CB300-F)",
+      "extendedCols": ["Modelo", "Código grabado", "Diámetro × Carrera", "Cilindrada / Clase", "Arquitectura y Alcance"],
+      "extendedRows": [
+        ["CB250-F", "172FMM-3A", "72.0 × 61.4 mm", "249.9 cc (250 cc)", "Cadenillero aire OHC 2 válvulas, 5 vel. · Motor completo + Repuestos"],
+        ["CB300-F", "175FMM-3A", "75.0 × 61.4 mm", "~271 cc (clase 300 nominal)", "Cadenillero aire OHC 2 válvulas, 5 vel. · Motor completo + Repuestos"]
+      ],
+      "compareHeading": "Comparativa mayorista: Motor Varillero (CG OHV) vs Motor Cadenillero (CB OHC)",
+      "compareCols": ["Criterio técnico", "CG Varillero (OHV)", "CB Cadenillero (OHC)"],
+      "compareRows": [
+        ["Distribución", "Leva inferior con varillas empujadoras", "Árbol de levas en culata + cadena/cadenilla"],
+        ["Respuesta y Mantenimiento", "Empuje en baja y mantenimiento sencillo en taller", "Mayor régimen de RPM para motos de calle y enduro"],
+        ["Aplicaciones clave", "Motos de trabajo y motocarros/cargueros", "Motos urbanas deportivas y enduro 150–300 cc"],
+        ["Suministro CHIXIANG", "CG125–CG250 Aire + CG150SB–HW350 Agua", "Motores CB150–CB300-F + Repuestos; PR/CBS300/NC450 Solo repuestos"]
+      ],
+      "ctaParts": "Explorar catálogo de repuestos CB / PR / CBS300 / NC450 →",
+      "ctaEvidence": "Ver centro de evidencia fabril →"
+    },
+    "pt": {
+      "extendedHeading": "Motores OHC de Trilha montados na fábrica (CB250-F e CB300-F)",
+      "extendedCols": ["Modelo", "Código", "Diâmetro × Curso", "Cilindrada / Classe", "Arquitetura e Escopo"],
+      "extendedRows": [
+        ["CB250-F", "172FMM-3A", "72,0 × 61,4 mm", "249,9 cc (250 cc)", "Ar OHC corrente de comando, 5 marchas · Motor completo + Peças"],
+        ["CB300-F", "175FMM-3A", "75,0 × 61,4 mm", "~271 cc (classe 300)", "Ar OHC corrente de comando, 5 marchas · Motor completo + Peças"]
+      ],
+      "compareHeading": "Comparativo atacado: Motor de Vareta (CG OHV) vs Corrente de Comando (CB OHC)",
+      "compareCols": ["Critério técnico", "CG Vareta (OHV)", "CB Corrente de Comando (OHC)"],
+      "compareRows": [
+        ["Comando", "Varetas laterais + balancins", "Comando no cabeçote + corrente silenciosa"],
+        ["Desempenho", "Força em baixa e manutenção simples no campo", "Mais giro em alta rotação para motos de rua e trilha"],
+        ["Aplicação", "Motos de trabalho, kupapata e triciclos", "Motos de rua e moto de trilha/enduro 150–300 cc"],
+        ["Fornecimento CHIXIANG", "CG125–CG250 Ar + CG150SB–HW350 Água", "Motores CB150–CB300-F + Peças; PR/CBS300/NC450 Apenas peças"]
+      ],
+      "ctaParts": "Abrir catálogo de peças CB / PR / CBS300 / NC450 →",
+      "ctaEvidence": "Verificar evidências da fábrica →"
+    },
+    "ru": {
+      "extendedHeading": "Заводские цепные эндуро-двигатели собственной сборки (CB250-F и CB300-F)",
+      "extendedCols": ["Модель", "Маркировка", "Диаметр × Ход", "Объём / Класс", "Конструкция и поставка"],
+      "extendedRows": [
+        ["CB250-F", "172FMM-3A", "72,0 × 61,4 мм", "249,9 см³ (250cc)", "Воздушный OHC, цепь ГРМ, 5МКПП · Двигатель в сборе + Запчасти"],
+        ["CB300-F", "175FMM-3A", "75,0 × 61,4 мм", "~271 см³ (коммерч. класс 300)", "Воздушный OHC, цепь ГРМ, 5МКПП · Двигатель в сборе + Запчасти"]
+      ],
+      "compareHeading": "Оптовый выбор: штанговый CG (OHV) против цепного CB (OHC)",
+      "compareCols": ["Инженерный критерий", "Штанговый CG (OHV)", "Цепной CB (OHC)"],
+      "compareRows": [
+        ["Привод ГРМ", "Нижний распредвал и толкатели (штанги)", "Верхний распредвал и цепь ГРМ"],
+        ["Обороты и обслуживание", "Тяга на низах, простейший ремонт в поле", "Высокооборотистая характеристика для трассы и эндуро"],
+        ["Применение", "Рабочие мотоциклы и грузовые трициклы", "Дорожные мотоциклы и эндуро 150–300 см³"],
+        ["Поставка CHIXIANG", "CG125–CG250 воздух + CG150SB–HW350 вода", "Моторы CB150–CB300-F + запчасти; PR/CBS300/NC450 только запчасти"]
+      ],
+      "ctaParts": "Открыть каталог запчастей CB / PR / CBS300 / NC450 →",
+      "ctaEvidence": "Проверить завод и патенты →"
+    },
+    "ar": {
+      "extendedHeading": "محركات الكاتينة والإندورو المجمّعة بالمصنع (CB250-F و CB300-F)",
+      "extendedCols": ["الطراز", "رمز المحرك", "القطر × الشوط", "السعة الفعلية / الفئة", "التصميم ونطاق التوريد"],
+      "extendedRows": [
+        ["CB250-F", "172FMM-3A", "72.0 × 61.4 مم", "249.9 سم³ (250 سي سي)", "تبريد هواء كاتينة OHC، 5 سرعات · محرك كامل + قطع غيار"],
+        ["CB300-F", "175FMM-3A", "75.0 × 61.4 مم", "~271 سم³ (فئة 300 الاسمية)", "تبريد هواء كاتينة OHC، 5 سرعات · محرك كامل + قطع غيار"]
+      ],
+      "compareHeading": "مقارنة الجملة: موتور أسياخ (CG OHV) مقابل موتور كاتينة (CB OHC)",
+      "compareCols": ["المعيار الهندسي", "موتور أسياخ CG (OHV)", "موتور كاتينة CB (OHC)"],
+      "compareRows": [
+        ["نظام الصمامات", "عمود حدبات سفلي وأسياخ دفع", "عمود حدبات علوي مع جنزير كاتينة"],
+        ["الأداء والصيانة", "سحب منخفض وصيانة ميدانية سهلة", "دورات محرك أعلى لموتوسيكلات الطرق والإندورو"],
+        ["الاستخدام الرئيسي", "موتوسيكلات العمل وتروسيكلات الشحن", "موتوسيكلات الطرق والسباق والإندورو 150–300 سي سي"],
+        ["توريد CHIXIANG", "CG125–CG250 هواء + CG150SB–HW350 مياه", "محركات CB150–CB300-F + قطع؛ PR/CBS300/NC450 قطع غيار فقط"]
+      ],
+      "ctaParts": "تصفح دليل قطع غيار CB / PR / CBS300 / NC450 ←",
+      "ctaEvidence": "مراجعة مركز الأدلة والوثائق ←"
+    },
+    "zh-cn": {
+      "extendedHeading": "自主组装延伸链条越野机型（CB250-F 与 CB300-F）",
+      "extendedCols": ["型号", "工厂钢印", "缸径 × 行程", "实际排量 / 级别", "结构与供货范围"],
+      "extendedRows": [
+        ["CB250-F", "172FMM-3A", "72.0 × 61.4 mm", "249.9 cc（250 级）", "风冷链条 OHC 两气门，5 挡 · 整机 + 全套配件"],
+        ["CB300-F", "175FMM-3A", "75.0 × 61.4 mm", "~271 cc（商业标称 300 级）", "风冷链条 OHC 两气门，5 挡 · 整机 + 全套配件"]
+      ],
+      "compareHeading": "CG 顶杆机（OHV）vs CB 链条机（OHC）批发选型对比表",
+      "compareCols": ["选型维度", "CG 顶杆机（OHV / Varillero）", "CB 链条机（OHC / Cadenillero）"],
+      "compareRows": [
+        ["配气机构", "下置凸轮 + 顶杆摇臂", "顶置凸轮轴 + 静音正时链条"],
+        ["转速与振动", "低扭充沛、维修门槛最低", "高转延展性强、中高速振动更低"],
+        ["核心场景", "商用载货两轮与重载三轮车", "街车、越野/林道车（150–300 cc）"],
+        ["驰翔供货范围", "CG125–CG250 风冷 + CG150SB–HW350 水冷", "CB150–CB300-F 整机+配件；PR/CBS300/NC450 仅售后配件"]
+      ],
+      "ctaParts": "进入 CB / PR / CBS300 / NC450 越野配件总库 →",
+      "ctaEvidence": "查看工厂公开证据 →"
+    }
+  },
+  "hz_hub_upgrade": {
+    "en": {
+      "wd150Heading": "1P60FMJ (WD150) — 150cc 4-Speed Electric-Start Pitbike Horizontal Engine",
+      "wd150Body": "149.8 cc (60 × 53 mm, 9.9:1 compression, 10.2 kW @ 9,500 rpm, 11.2 N·m @ 8,000 rpm) air-cooled 4-speed manual electric-start pitbike engine with internal cylinder-head oil circuit (no external oil radiator required). Supplied as complete engine AND full verified spare parts (D60 cylinder kit, 4-bolt 5-disc 67T clutch, D-62/d-12 timing sprocket, black left crankcase cover).",
+      "ctaParts": "Browse 1P60FMJ (WD150), Wave 110 & 1P39FMB Horizontal Parts Catalog →"
+    },
+    "fr": {
+      "wd150Heading": "1P60FMJ (WD150) — Moteur horizontal Pitbike 150 cm³ 4 vitesses démarrage électrique",
+      "wd150Body": "149,8 cm³ (60 × 53 mm, compression 9,9:1, 10,2 kW @ 9 500 tr/min, 11,2 N·m @ 8 000 tr/min) refroidi par air avec circuit d'huile interne en culasse (sans radiateur externe). Disponible en moteur complet ET pièces vérifiées (kit D60, embrayage 4 boulons 5 disques 67T, pignon D-62/d-12).",
+      "ctaParts": "Explorer le catalogue pièces horizontales 1P60FMJ (WD150), Wave 110 & 1P39FMB →"
+    },
+    "es": {
+      "wd150Heading": "1P60FMJ (WD150) — Motor horizontal Pitbike 150 cc 4 velocidades arranque eléctrico",
+      "wd150Body": "149.8 cc (60 × 53 mm, compresión 9.9:1, 10.2 kW @ 9,500 rpm, 11.2 N·m @ 8,000 rpm) enfriado por aire con circuito interno de aceite en culata (sin radiador externo). Disponible como motor completo y con repuestos verificados (kit D60, embrague 4 pernos 5 discos 67T, piñón D-62/d-12).",
+      "ctaParts": "Explorar catálogo de repuestos horizontales 1P60FMJ (WD150), Wave 110 y 1P39FMB →"
+    },
+    "pt": {
+      "wd150Heading": "1P60FMJ (WD150) — Motor horizontal Pitbike 150 cc 4 marchas partida elétrica",
+      "wd150Body": "149,8 cc (60 × 53 mm, compressão 9,9:1, 10,2 kW @ 9.500 rpm, 11,2 N·m @ 8.000 rpm) refrigerado a ar com circuito interno de óleo no cabeçote (sem radiador externo). Fornecido completo e com peças verificadas (kit D60, embreagem 4 parafusos 5 discos 67T, coroa D-62/d-12).",
+      "ctaParts": "Abrir catálogo de peças horizontais 1P60FMJ (WD150), Wave 110 e 1P39FMB →"
+    },
+    "ru": {
+      "wd150Heading": "1P60FMJ (WD150) — горизонтальный двигатель 150 см³ 4МКПП с электростартером для питбайка",
+      "wd150Body": "149,8 см³ (60 × 53 мм, степень сжатия 9,9:1, 10,2 кВт @ 9 500 об/мин, 11,2 Н·м @ 8 000 об/мин), воздушное охлаждение со встроенным масляным контуром в ГБЦ (без внешнего радиатора). Поставляется в сборе и с полным комплектом проверенных запчастей (ЦПГ D60, сцепление 4 болта 5 дисков 67T, звезда D-62/d-12).",
+      "ctaParts": "Открыть каталог запчастей 1P60FMJ (WD150), 1P52FMH и 1P39FMB →"
+    },
+    "ar": {
+      "wd150Heading": "1P60FMJ (WD150) — محرك أفقي Pitbike سعة 150 سم³ بـ 4 سرعات ومارش كهربائي",
+      "wd150Body": "سعة فعلية 149.8 سم³ (60 × 53 مم، انضغاط 9.9:1، 10.2 كيلوواط عند 9,500 د/د، 11.2 نيوتن.م) تبريد هواء بدائرة زيت داخلية في رأس السلندر (دون مبرد خارجي). يتوفر كمحرك كامل ومع كامل قطع الغيار الموثقة (طقم D60 ودبرياج 4 مسامير 5 أقراص 67T).",
+      "ctaParts": "تصفح دليل قطع غيار 1P60FMJ (WD150) و Wave 110 و 1P39FMB ←"
+    },
+    "zh-cn": {
+      "wd150Heading": "1P60FMJ (WD150) — 150cc 4 挡手动电启动 Pitbike 越野卧式机",
+      "wd150Body": "实际排量 149.8 cc（60 × 53 mm，压缩比 9.9:1，10.2 kW @ 9,500 rpm，11.2 N·m @ 8,000 rpm），风冷配缸头内置油道（无需外置机油散热器）。支持整机与核验配件双供（D60 缸体活塞、4 螺栓 5 片 67T 离合器、D-62/d-12 正时链轮、黑色左箱盖）。",
+      "ctaParts": "进入 1P60FMJ (WD150)、Wave 110 与 1P39FMB 卧机配件库 →"
+    }
+  }
+}

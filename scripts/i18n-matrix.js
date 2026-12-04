@@ -81,6 +81,12 @@ const ROUTE_GROUPS = {
   'hw-series': {
     en: '/en/engine-parts/hw-series', fr: '/fr/engine-parts/hw-series', es: '/es/engine-parts/hw-series', pt: '/pt/engine-parts/hw-series', ru: '/ru/engine-parts/hw-series', ar: '/ar/engine-parts/hw-series'
   },
+  'cb-enduro-parts': {
+    en: '/en/cb-enduro-engine-parts', fr: '/fr/cb-enduro-engine-parts', es: '/es/cb-enduro-engine-parts', pt: '/pt/cb-enduro-engine-parts', ru: '/ru/cb-enduro-engine-parts', ar: '/ar/cb-enduro-engine-parts'
+  },
+  'horizontal-parts': {
+    en: '/en/horizontal-engine-parts', fr: '/fr/horizontal-engine-parts', es: '/es/horizontal-engine-parts', pt: '/pt/horizontal-engine-parts', ru: '/ru/horizontal-engine-parts', ar: '/ar/horizontal-engine-parts'
+  },
   'cg150-air-cooled-engine': {
     en: '/en/cg-engine/cg150-air-cooled-engine', fr: '/fr/cg-engine/cg150-air-cooled-engine', es: '/es/cg-engine/cg150-air-cooled-engine', pt: '/pt/cg-engine/cg150-air-cooled-engine', ru: '/ru/cg-engine/cg150-air-cooled-engine', ar: '/ar/cg-engine/cg150-air-cooled-engine'
   },
@@ -125,12 +131,12 @@ const LOCALE_CHROME = {
     navAria: 'Main navigation',
     nav: {
       home: 'Home', products: 'Products', parts: 'Engine Parts', allParts: 'All Engine Parts',
-      hwParts: 'HW200–HW350 Kits & Parts', btv: 'Bajaj / TVS Engines & Parts',
+      hwParts: 'HW200–HW350 Kits & Parts', cbParts: 'CB / PR / CBS300 / NC450 Parts', hzParts: '1P60FMJ & Wave 110 Parts', btv: 'Bajaj / TVS Engines & Parts',
       evidence: 'Evidence', about: 'About Us', news: 'News', contact: 'Contact', quote: 'Get a Quote'
     },
     mobile: {
       cg: 'CG Engine Series', cb: 'CB Engine Series', hz: 'Horizontal Engine Series',
-      parts: 'Engine Parts Series', hw: 'HW200–HW350 Parts', btv: 'Bajaj / TVS Engines & Parts',
+      parts: 'Engine Parts Series', hw: 'HW200–HW350 Parts', cbParts: 'CB / PR / CBS300 Parts', hzParts: 'Horizontal 1P60FMJ / Wave Parts', btv: 'Bajaj / TVS Engines & Parts',
       evidence: 'Evidence Center', about: 'About Us', news: 'News', contact: 'Contact Us', quote: 'Get a Quote'
     },
     footer: {
@@ -155,12 +161,12 @@ const LOCALE_CHROME = {
     navAria: 'Navigation principale',
     nav: {
       home: 'Accueil', products: 'Produits', parts: 'Pièces moteur', allParts: 'Toutes les pièces',
-      hwParts: 'Kits & Pièces HW200–HW350', btv: 'Moteurs & Pièces Bajaj / TVS',
+      hwParts: 'Kits & Pièces HW200–HW350', cbParts: 'Pièces CB / PR / CBS300 / NC450', hzParts: 'Pièces Horizontaux 1P60FMJ', btv: 'Moteurs & Pièces Bajaj / TVS',
       evidence: 'Qualité', about: "L'usine", news: 'Guides', contact: 'Devis & Export', quote: 'Demander un devis'
     },
     mobile: {
       cg: 'Moteurs CG & Tricycle', cb: 'Moteurs CB (Chaîne)', hz: 'Moteurs Horizontaux 110–150',
-      parts: 'Toutes les pièces moteur', hw: 'Pièces HW200–HW350', btv: 'Moteurs & Pièces Bajaj / TVS',
+      parts: 'Toutes les pièces moteur', hw: 'Pièces HW200–HW350', cbParts: 'Pièces CB / PR / CBS300', hzParts: 'Pièces Horizontaux 1P60FMJ', btv: 'Moteurs & Pièces Bajaj / TVS',
       evidence: 'Qualité et certifications', about: 'À propos de l\'usine', news: 'Guides d\'importation', contact: 'Contact & Export', quote: 'Demander un devis'
     },
     footer: {
@@ -185,12 +191,12 @@ const LOCALE_CHROME = {
     navAria: 'Navegación principal',
     nav: {
       home: 'Inicio', products: 'Productos', parts: 'Repuestos', allParts: 'Todos los repuestos',
-      hwParts: 'Kits y Repuestos HW200–HW350', btv: 'Motores y Repuestos Bajaj / TVS',
+      hwParts: 'Kits y Repuestos HW200–HW350', cbParts: 'Repuestos CB / PR / CBS300 / NC450', hzParts: 'Repuestos Horizontales 1P60FMJ', btv: 'Motores y Repuestos Bajaj / TVS',
       evidence: 'Evidencia', about: 'Fábrica', news: 'Guías', contact: 'Contacto', quote: 'Solicitar Cotización'
     },
     mobile: {
       cg: 'Motores CG Varilleros y Agua', cb: 'Motores CB Cadenilleros', hz: 'Motor Horizontal tipo Cub',
-      parts: 'Repuestos de Motor', hw: 'Repuestos Carguero HW200–HW350', btv: 'Bajaj Boxer / RE 4S / TVS',
+      parts: 'Repuestos de Motor', hw: 'Repuestos Carguero HW200–HW350', cbParts: 'Repuestos CB / PR / CBS300', hzParts: 'Repuestos Horizontales 1P60FMJ', btv: 'Bajaj Boxer / RE 4S / TVS',
       evidence: 'Centro de Evidencia', about: 'Sobre la Fábrica', news: 'Guías Técnicas', contact: 'Contacto B2B', quote: 'Solicitar Cotización'
     },
     footer: {
@@ -215,12 +221,12 @@ const LOCALE_CHROME = {
     navAria: 'Navegação principal',
     nav: {
       home: 'Início', products: 'Produtos', parts: 'Peças', allParts: 'Todas as Peças',
-      hwParts: 'Kits e Peças HW200–HW350', btv: 'Motores e Peças Bajaj / TVS',
+      hwParts: 'Kits e Peças HW200–HW350', cbParts: 'Peças CB / PR / CBS300 / NC450', hzParts: 'Peças Horizontais 1P60FMJ', btv: 'Motores e Peças Bajaj / TVS',
       evidence: 'Evidências', about: 'Fábrica', news: 'Guias', contact: 'Contato', quote: 'Solicitar Cotação'
     },
     mobile: {
       cg: 'Motores CG Vareta e Água', cb: 'Motores CB Corrente de Comando', hz: 'Motor Horizontal tipo Cub',
-      parts: 'Peças de Motor', hw: 'Peças Triciclo HW200–HW350', btv: 'Bajaj Boxer / RE / TVS HLX e King',
+      parts: 'Peças de Motor', hw: 'Peças Triciclo HW200–HW350', cbParts: 'Peças CB / PR / CBS300', hzParts: 'Peças Horizontais 1P60FMJ', btv: 'Bajaj Boxer / RE / TVS HLX e King',
       evidence: 'Centro de Evidências', about: 'Sobre a Fábrica', news: 'Guias Técnicos', contact: 'Contato B2B', quote: 'Solicitar Cotação'
     },
     footer: {
@@ -245,12 +251,12 @@ const LOCALE_CHROME = {
     navAria: 'Основная навигация',
     nav: {
       home: 'Главная', products: 'Продукция', parts: 'Запчасти', allParts: 'Все запчасти',
-      hwParts: 'Комплекты HW200–HW350', btv: 'Двигатели и запчасти Bajaj / TVS',
+      hwParts: 'Комплекты HW200–HW350', cbParts: 'Запчасти CB / PR300 / CBS300 / NC450', hzParts: 'Запчасти 1P60FMJ / 1P52FMH / 1P39FMB', btv: 'Двигатели и запчасти Bajaj / TVS',
       evidence: 'Качество', about: 'О заводе', news: 'Статьи', contact: 'Контакты', quote: 'Запросить цену'
     },
     mobile: {
       cg: 'Двигатели CG (штанговые)', cb: 'Двигатели CB (цепные OHC)', hz: 'Горизонтальные (Альфа/Дельта/Питбайк)',
-      parts: 'Запчасти для двигателей', hw: 'Запчасти HW200–HW350', btv: 'Bajaj Boxer / RE / TVS HLX и King',
+      parts: 'Запчасти для двигателей', hw: 'Запчасти HW200–HW350', cbParts: 'Запчасти CB / PR300 / CBS300', hzParts: 'Запчасти 1P60FMJ / Альфа', btv: 'Bajaj Boxer / RE / TVS HLX и King',
       evidence: 'Качество и документы', about: 'О заводе', news: 'Руководства', contact: 'Контакты B2B', quote: 'Запросить цену'
     },
     footer: {
@@ -275,12 +281,12 @@ const LOCALE_CHROME = {
     navAria: 'التنقل الرئيسي',
     nav: {
       home: 'الرئيسية', products: 'المنتجات', parts: 'قطع الغيار', allParts: 'جميع قطع الغيار',
-      hwParts: 'أطقم وقطع HW200–HW350', btv: 'محركات وقطع Bajaj / TVS',
+      hwParts: 'أطقم وقطع HW200–HW350', cbParts: 'قطع CB / PR / CBS300 / NC450', hzParts: 'قطع الأفقي 1P60FMJ و Wave 110', btv: 'محركات وقطع Bajaj / TVS',
       evidence: 'مركز الأدلة', about: 'عن المصنع', news: 'الأدلة', contact: 'اتصل بنا', quote: 'اطلب عرض سعر'
     },
     mobile: {
       cg: 'محركات CG أسياخ والتبريد المائي', cb: 'محركات CB كاتينة (OHC)', hz: 'المحركات الأفقية 110–150 سي سي',
-      parts: 'قطع غيار المحركات', hw: 'قطع التروسيكلات HW200–HW350', btv: 'باجاج بوكسر وتوك توك / TVS',
+      parts: 'قطع غيار المحركات', hw: 'قطع التروسيكلات HW200–HW350', cbParts: 'قطع CB / PR / CBS300', hzParts: 'قطع المحركات الأفقية 1P60FMJ', btv: 'باجاج بوكسر وتوك توك / TVS',
       evidence: 'مركز الأدلة والوثائق', about: 'عن المصنع', news: 'أدلة الشراء', contact: 'التواصل والأسعار', quote: 'اطلب عرض سعر'
     },
     footer: {
@@ -357,6 +363,8 @@ function renderMobileNav(lang, activeRole, quoteHref) {
     ['horizontal', c.mobile.hz],
     ['parts', c.mobile.parts],
     ['hw-series', c.mobile.hw],
+    ['cb-enduro-parts', c.mobile.cbParts],
+    ['horizontal-parts', c.mobile.hzParts],
     ['btv-hub', c.mobile.btv],
     ['evidence', c.mobile.evidence],
     ['about', c.mobile.about],
@@ -405,6 +413,8 @@ function renderNavbar(lang, activeRole, activeKey, quoteHref) {
           <ul class="nav-dropdown">
             <li><a href="${rolePath('parts', lang)}"${activeRole === 'parts' ? ' aria-current="page"' : ''}>${escapeHtml(c.nav.allParts)}</a></li>
             <li><a href="${rolePath('hw-series', lang)}"${activeRole === 'hw-series' ? ' aria-current="page"' : ''}>${escapeHtml(c.nav.hwParts)}</a></li>
+            <li><a href="${rolePath('cb-enduro-parts', lang)}"${activeRole === 'cb-enduro-parts' ? ' aria-current="page"' : ''}>${escapeHtml(c.nav.cbParts)}</a></li>
+            <li><a href="${rolePath('horizontal-parts', lang)}"${activeRole === 'horizontal-parts' ? ' aria-current="page"' : ''}>${escapeHtml(c.nav.hzParts)}</a></li>
             <li><a href="${rolePath('btv-hub', lang)}"${activeRole === 'btv-hub' ? ' aria-current="page"' : ''}>${escapeHtml(c.nav.btv)}</a></li>
           </ul>
         </li>
@@ -460,6 +470,8 @@ function renderFooter(lang, waUrl, quoteHref, extraScripts = []) {
           <a href="${rolePath('horizontal', lang)}">${escapeHtml(f.hzLabel)}</a><br>
           <a href="${rolePath('ac320', lang)}">${escapeHtml(f.ac320Label)}</a><br>
           <a href="${rolePath('hw-series', lang)}">${escapeHtml(f.hwLabel)}</a><br>
+          <a href="${rolePath('cb-enduro-parts', lang)}">${escapeHtml(c.nav.cbParts)}</a><br>
+          <a href="${rolePath('horizontal-parts', lang)}">${escapeHtml(c.nav.hzParts)}</a><br>
           <a href="${rolePath('btv-hub', lang)}">${escapeHtml(f.btvLabel)}</a>
         </div>
         <div class="footer-col">

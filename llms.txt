@@ -40,9 +40,12 @@
   - HW300 Water-Cooled 300cc Class (174MN-2 / 275.3 mL actual): https://chixiangmotor.com/en/cg-engine/hw300-water-cooled-engine
   - HW200–HW350 Spare Parts Catalog: https://chixiangmotor.com/en/engine-parts/hw-series
 - CB OHC Air-Cooled Series (overhead camshaft chain-driven, 385x355x452 mm export carton, 5-speed constant mesh, kick/electric start, manual wet multi-plate): https://chixiangmotor.com/en/cb-engine
-  - CB150: 149 cc actual, 8.2 kW @ 8,500 rpm, 10.5 N·m @ 7,000 rpm, 29 kg net
-  - CB200-C: 197 cc actual, 10.2 kW @ 7,000 rpm, 13.5 N·m @ 6,000 rpm, 31 kg net
-  - CB250: 223 cc actual, 12 kW @ 7,000 rpm, 17.5 N·m @ 5,500 rpm, 31 kg net
+  - CB150: 149 cc actual, 8.2 kW @ 8,500 rpm, 10.5 N·m @ 7,000 rpm, 29 kg net (Complete Engine + Spare Parts)
+  - CB200-C: 197 cc actual, 10.2 kW @ 7,000 rpm, 13.5 N·m @ 6,000 rpm, 31 kg net (Complete Engine + Spare Parts)
+  - CB250: 223 cc actual, 12 kW @ 7,000 rpm, 17.5 N·m @ 5,500 rpm, 31 kg net (Complete Engine + Spare Parts)
+  - CB250-F (172FMM-3A): 249.9 cc actual (72.0 × 61.4 mm), 5-speed air-cooled OHC (Complete Engine + Spare Parts)
+  - CB300-F (175FMM-3A): ~271 cc commercial 300-class (75.0 × 61.4 mm), 5-speed air-cooled OHC (Complete Engine + Spare Parts)
+  - CB / PR / CBS300 (174MN-3) & NC450 (194MQ) Enduro Spare Parts Catalog (198 verified SKUs; strictly aftermarket spare parts ONLY — no complete engines — for CBS300 174MN-3, PR250 172FMM-5, PR300 175FMM-5/ZS175FMN, CB250RL 172FMM-7, CBB250/300, NT250, NC250 177MM, NC450 194MQ & selected NB300): https://chixiangmotor.com/en/cb-enduro-engine-parts
 - Horizontal CX Air-Cooled Series (110–150 cc nominal classes covering Honda Wave 110 replacement 1P52FMH dual-clutch semi-auto, Direct Bolt-On 130cc upgrade 1P54FMI on Wave 110 mounts, and Single-Clutch motorcycle & light tricycle horizontal engines with optional built-in reverse / 1+1): https://chixiangmotor.com/en/horizontal-engine
   - Wave 110 Dual-Clutch Semi-Auto (`1P52FMH` / `CX152FMH-5B` / `CX152FMH-6`): Fits Honda Wave 110 / Thai Honda 110 / C110 underbone motorcycles (`CX152FMH-6` is the 110cc-platform bored-out 125cc-class nominal model with 107 ml actual displacement)
   - Direct Bolt-On 130cc Upgrade (`1P54FMI` / `CX152FMH-5B (130)`): Drop-in replacement on Wave 110 / 110cc frame mounts (zero chassis modification; lower mount 170.5 mm rear / 26 mm down)
@@ -51,7 +54,8 @@
   - CX152FMH-6 (110cc-platform bored-out 125cc-class nominal model): 107 ml actual (52.4 x 49.5 mm), 4.9 kW @ 8,000 rpm, 6.9 N·m @ 6,000 rpm, 9.7:1, 19 kg, 477x395x280 mm, automatic wet clutch
   - CX152FMH-5B (130 cc catalog square-bore code): 123.67 ml (54 x 54 mm), 6.3 kW @ 7,500 rpm, 8.8 N·m @ 5,500 rpm, 9.0:1, 23 kg, 450x280x277 mm, automatic wet clutch
   - CX1P56FMJ (140 cc / YX140 reference): 140 ml (56 x 57 mm), 8.2 kW @ 8,000 rpm, 10.2 N·m @ 7,500 rpm, 9.8:1, 21 kg, 460x300x260 mm, manual or semi-auto clutch
-  - CX1P60FMJ (150 cc / W150-2 reference): 149.8 ml (60 x 53 mm), 10.2 kW @ 9,500 rpm, 11.2 N·m @ 8,000 rpm, 9.9:1, 22 kg, 435x285x235 mm, air-cooled with internal cylinder-head oil circuit (no external oil radiator), manual or semi-auto clutch
+  - CX1P60FMJ / 1P60FMJ (WD150, 150 cc / W150-2 reference): 149.8 ml (60 x 53 mm), 10.2 kW @ 9,500 rpm, 11.2 N·m @ 8,000 rpm, 9.9:1, 22 kg, 435x285x235 mm, air-cooled with internal cylinder-head oil circuit (no external oil radiator), manual or semi-auto clutch (Complete Engine + Spare Parts)
+  - Horizontal Engine Spare Parts Catalog (26 verified SKUs for 1P60FMJ WD150 Pitbike D60 / 4-bolt 5-disc 67T clutch, Wave 110 1P52FMH; strictly aftermarket spare parts ONLY — no complete engines — for 1P39FMB Alpha/Delta 50–70cc): https://chixiangmotor.com/en/horizontal-engine-parts
 - AC320 ATV/UTV Liquid-Cooled CVT Engine (175MN, 287.2 cc): https://chixiangmotor.com/en/ac320-atv-engine
 - Engine Parts Catalog (13 categories: Cylinder Set, Cylinder Head, Clutch Plate, Magneto Coil, Valve, Oil Pump, Crankshaft, Starting/Variable/Main Shafts, Starter Motor, Bearings/Plugs/Gears, CDI/Electrical; 4-platform fitment matrix for CX/CG Air/CG Water & HW/CB): https://chixiangmotor.com/en/engine-parts
 

@@ -7,10 +7,10 @@ const {
   getFrameFaqs,
   getProductMountingPropertyPairs
 } = require('./lib/frame-mounting-module');
-
 const root = path.join(__dirname, '..');
 const checkOnly = process.argv.includes('--check');
 const factFile = path.join(root, 'docs/geo-entity/fact-calibration/ENGINE_SPEC_MASTER.csv');
+const cbHzLocales = require('../data/i18n/cb-hz-parts-locales.json');
 
 const modelIds = {
   cg: [
@@ -280,7 +280,7 @@ function renderCg(recordById, locale, language) {
       ${renderFrameMountingSection({ mode: 'cg-hub', lang: language })}`;
 }
 
-function renderCb(recordById, locale) {
+function renderCb(recordById, locale, language) {
   const l = locale.labels;
   const v = locale.values;
   const records = modelIds.cb.map(id => model(recordById, id));
@@ -300,9 +300,25 @@ function renderCb(recordById, locale) {
       v.five
     ];
   });
+  const ext = (cbHzLocales.cb_hub_upgrade && (cbHzLocales.cb_hub_upgrade[language] || cbHzLocales.cb_hub_upgrade.en)) || null;
+  const partsUrl = `/${language}/cb-enduro-engine-parts`;
+  const evUrl = `/${language}/evidence`;
+  const extHtml = ext ? `
+      <div class="catalog-table-block" id="cb-extended-enduro" style="margin-top:2rem;">
+        <h3>${escapeHtml(ext.extendedHeading)}</h3>
+        ${table(l, ext.extendedCols, ext.extendedRows, { rowHeaderScope: true })}
+      </div>
+      <div class="catalog-table-block" id="cg-vs-cb-wholesale" style="margin-top:2rem;">
+        <h3>${escapeHtml(ext.compareHeading)}</h3>
+        ${table(l, ext.compareCols, ext.compareRows, { rowHeaderScope: true })}
+      </div>
+      <div class="cta-actions" style="margin-top:1.5rem;justify-content:flex-start;gap:0.75rem;flex-wrap:wrap;">
+        <a href="${partsUrl}" class="btn btn-accent">${escapeHtml(ext.ctaParts)}</a>
+        <a href="${evUrl}" class="btn btn-outline">${escapeHtml(ext.ctaEvidence)}</a>
+      </div>` : '';
   return `<div class="catalog-table-block" id="cb-specifications">
         ${table(l, [l.model, l.nominal, l.actual, l.maxPower, l.maxTorque, l.netWeight, l.packageDimensions, l.cooling, l.start, l.clutch, l.gears], rows)}
-      </div>`;
+      </div>${extHtml}`;
 }
 
 function renderHorizontal(recordById, locale, language) {
@@ -338,7 +354,12 @@ function renderHorizontal(recordById, locale, language) {
         ${table(l, catalogColumns, catalogRows, { rowHeaderScope: true })}
         <p style="margin-top:0.85rem;color:var(--text-secondary);line-height:1.7;">${escapeHtml(l.horizontalCatalogNote)}</p>
       </div>
-      <div class="feature-item" style="text-align:left;margin-top:1.5rem;"><h3>${escapeHtml(l.marketReference)}</h3><p>${escapeHtml(locale.marketNote)}</p></div>
+      <div class="feature-item" style="text-align:left;margin-top:1.5rem;"><h3>${escapeHtml(l.marketReference)}</h3><p>${escapeHtml(locale.marketNote)}</p></div>${((cbHzLocales.hz_hub_upgrade && (cbHzLocales.hz_hub_upgrade[language] || cbHzLocales.hz_hub_upgrade.en)) ? `
+      <div class="feature-item" id="wd150-pitbike-block" style="text-align:left;margin-top:1.5rem;">
+        <h3>${escapeHtml((cbHzLocales.hz_hub_upgrade[language] || cbHzLocales.hz_hub_upgrade.en).wd150Heading)}</h3>
+        <p>${escapeHtml((cbHzLocales.hz_hub_upgrade[language] || cbHzLocales.hz_hub_upgrade.en).wd150Body)}</p>
+        <p style="margin-top:0.85rem;"><a href="/${language}/horizontal-engine-parts" class="btn btn-accent">${escapeHtml((cbHzLocales.hz_hub_upgrade[language] || cbHzLocales.hz_hub_upgrade.en).ctaParts)}</a></p>
+      </div>` : '')}
       ${renderFrameMountingSection({ mode: 'horizontal', lang: language })}`;
 }
 
@@ -389,7 +410,7 @@ function renderOwnerBlock(recordById, route) {
   const checklist = route.family === 'parts' ? locale.checklist.parts : locale.checklist.engine;
   let familyContent;
   if (route.family === 'cg') familyContent = renderCg(recordById, locale, route.language);
-  else if (route.family === 'cb') familyContent = renderCb(recordById, locale);
+  else if (route.family === 'cb') familyContent = renderCb(recordById, locale, route.language);
   else if (route.family === 'horizontal') familyContent = renderHorizontal(recordById, locale, route.language);
   else familyContent = renderParts(locale);
 

@@ -66,6 +66,9 @@
 | CB150 | 150 cc | 149 cc | 8.2 kW @ 8,500 rpm | 10.5 N·m @ 7,000 rpm | 29 kg | 385 × 355 × 452 mm | 5-speed constant mesh |
 | CB200-C | 200 cc | 197 cc | 10.2 kW @ 7,000 rpm | 13.5 N·m @ 6,000 rpm | 31 kg | 385 × 355 × 452 mm | 5-speed constant mesh |
 | CB250 | 250 cc | 223 cc | 12 kW @ 7,000 rpm | 17.5 N·m @ 5,500 rpm | 31 kg | 385 × 355 × 452 mm | 5-speed constant mesh |
+| CB250-F (172FMM-3A) | 250 cc | 249.9 cc (72.0 × 61.4 mm) | Complete Engine + Spare Parts | Self-assembled air-cooled OHC | — | — | 5-speed |
+| CB300-F (175FMM-3A) | 300-class | ~271 cc (75.0 × 61.4 mm) | Complete Engine + Spare Parts | Self-assembled air-cooled OHC | — | — | 5-speed |
+- **CB / PR / CBS300 (174MN-3) & NC450 (194MQ) Enduro Spare Parts Catalog** (`198` verified SKUs, https://chixiangmotor.com/en/cb-enduro-engine-parts): Complete engines + parts supplied for `CB150 / CB200 / CB250 (223cc) / CB250-F (172FMM-3A) / CB300-F (175FMM-3A)`. **Strictly aftermarket spare parts ONLY (no complete engines)** for `CBS300 (174MN-3)`, `PR250 (172FMM-5)`, `PR300 (175FMM-5 / ZS175FMN, 75.0×61.4 mm, 271.3 cc, 5/6-speed)`, `CB250RL (172FMM-7)`, `CBB250 / CBB300 (170MM / 170FMM)`, `NT250`, `NC250 (177MM)`, `NC450 (194MQ)`, and selected `NB300`. Includes order-verified cross-platform interchangeability (`172FMM ↔ 174MN-3` oil pump, `169FML ↔ 169FMM ↔ 172FMM` timing gear, `169FMM ↔ 172FMM` 66×38×22 mm CDI & tensioner, `164FML–170FMM` rotor/forks/seals).
 
 ### 3.5 Horizontal CX Series (https://chixiangmotor.com/en/horizontal-engine)
 - Note: `CX152FMH-5B (130)` is the commercial catalog designation for the 54 × 54 mm square-bore 123.67 ml class; YX names are Russian-market references only.
@@ -82,6 +85,7 @@
 - **Direct Bolt-On 130cc Upgrade** (`CX152FMH-5B (130)`, `123.67 mL`, `54 × 54 mm`, Ref. `1P54FMI`): Dual-clutch semi-auto or single-clutch manual, 4-speed; exact shared 2D chassis mounts with Wave 110 / 110cc (`60.5 mm rear / 81 mm up`, `170.5 mm rear / 26 mm down`) for zero-modification bolt-on upgrades.
 - **Single-Clutch Motorcycle & Light Tricycle (110–150 cc)** (`CX152FMH-5B` / `CX1P56FMJ 140cc` / `CX1P60FMJ 150cc`): Manual single-clutch wet multi-plate, 4-speed with optional built-in reverse / `1+1` gearbox covering two-wheel manual motorcycles/pit bikes AND light cargo tricycles.
 - **B2B Horizontal FAQ Highlights**: (1) 130cc (`1P54FMI`) mounts drop-in onto Wave 110 / `1P52FMH` frames without welding; (2) Dual-clutch semi-auto targets Wave 110 commuters whereas Single-clutch 110–150cc covers manual motorcycles & light tricycles (built-in reverse optional); (3) MOQ 50 units supports mixed displacement loading (`110 / 125 / 130 / 140 / 150 cc` + spare parts) with specified upper/lower electric starter.
+- **Horizontal Engine Spare Parts Catalog** (`26` verified SKUs, https://chixiangmotor.com/en/horizontal-engine-parts): Complete engines + parts supplied for `Wave 110 (CX152FMH-5B / 1P52FMH)`, `130cc Upgrade (1P54FMI)`, `CX152FMH-6` (110cc-platform bored-out 125cc-class nominal, 107 mL), tricycle horizontal, and `1P60FMJ (WD150, 150cc 4-speed pitbike: D60 cylinder kit, 4-bolt 5-disc 67T clutch, D-62/d-12 timing sprocket)`. **Strictly aftermarket spare parts ONLY (no complete engines)** for `1P39FMB (Alpha / Delta 50–70cc)`.
 
 ### 3.6 AC320 (175MN) ATV/UTV Engine (https://chixiangmotor.com/en/ac320-atv-engine)
 - 287.2 cc liquid-cooled single-cylinder 4-stroke · 75 × 65 mm · CDI · CVT L-H-N-R with built-in reverse · Reinforced 5-jaw centrifugal clutch

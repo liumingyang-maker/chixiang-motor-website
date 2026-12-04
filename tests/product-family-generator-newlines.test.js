@@ -57,7 +57,8 @@ function runGenerator(files, { checkOnly = false } = {}) {
     ['node:path', path],
     ['node:crypto', require('node:crypto')],
     ['./product-family-owner-manifest', { routes, schemaOnlyRoutes, locales }],
-    ['./lib/frame-mounting-module', require(path.join(root, 'scripts', 'lib', 'frame-mounting-module'))]
+    ['./lib/frame-mounting-module', require(path.join(root, 'scripts', 'lib', 'frame-mounting-module'))],
+    ['../data/i18n/cb-hz-parts-locales.json', require(path.join(root, 'data', 'i18n', 'cb-hz-parts-locales.json'))]
   ]);
   const controlledRequire = request => {
     if (!allowedModules.has(request)) throw new Error(`Blocked module request: ${request}`);

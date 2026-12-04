@@ -1,0 +1,6279 @@
+{
+  "version": 1,
+  "updated": "2026-12-04",
+  "catalog_meta": {
+    "brand": "CHIXIANG MOTOR",
+    "catalog_id": "cb-enduro-engine-parts",
+    "total_parts": 198,
+    "pictured_parts": 188,
+    "cross_platform_parts": 196,
+    "complete_engine_and_parts_models": [
+      "CB150",
+      "CB200",
+      "CB250 (223cc)",
+      "CB250-F (172FMM-3A)",
+      "CB300-F (175FMM-3A)"
+    ],
+    "parts_only_models": [
+      "CBS300 (174MN-3)",
+      "PR250 (172FMM-5)",
+      "PR300 (175FMM-5 / ZS175FMN)",
+      "CB250RL (172FMM-7)",
+      "CBB250 / CBB300 (170MM / 170FMM)",
+      "NT250",
+      "NC250 (177MM)",
+      "NC450 (194MQ)"
+    ],
+    "selected_parts_models": [
+      "NB300"
+    ]
+  },
+  "cross_platform_matrix": [
+    {
+      "part_id": "CX-CB-001",
+      "english_name": "Ignition coil with spark plug cap 172FMM (CB250)",
+      "russian_name": "Катушка зажигания со свечным колпачком 172FMM (CB250)",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 4
+    },
+    {
+      "part_id": "CX-CB-002",
+      "english_name": "Overrunning clutch 174MN-3 (CBS300)",
+      "russian_name": "",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 4
+    },
+    {
+      "part_id": "CX-CB-003",
+      "english_name": "Switchboard 169FMM, 172FMM (CB250) 66x38x22 mm",
+      "russian_name": "Коммутатор 169FMM,172FMM (CB250)",
+      "compatible_models": [
+        "169FMM",
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "66x38x22 mm"
+      ],
+      "order_frequency": 4
+    },
+    {
+      "part_id": "CX-CB-004",
+      "english_name": "Centrifugal oil filter 174MN-3 (CBS300)",
+      "russian_name": "Фильтр масляный центробежный 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 3
+    },
+    {
+      "part_id": "CX-CB-005",
+      "english_name": "Cylinder studs (pins) 169MM (CB250) set 4pcs",
+      "russian_name": "Шпильки цилиндра 169MM (CB250) компл 4шt",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "169MM",
+        "4pcs",
+        "M8x236",
+        "M8x240"
+      ],
+      "order_frequency": 3
+    },
+    {
+      "part_id": "CX-CB-006",
+      "english_name": "electric starter gears set 169FMM (CB250)",
+      "russian_name": "Шестерни электростартера 169FMM (CB250)",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 3
+    },
+    {
+      "part_id": "CX-CB-007",
+      "english_name": "Generator rotor (magnet) 164FML,166FML,167FMM,170FMM (CBB/NT)",
+      "russian_name": "",
+      "compatible_models": [
+        "164FML",
+        "166FML",
+        "167FMM",
+        "170FMM"
+      ],
+      "measured_specs": [],
+      "order_frequency": 3
+    },
+    {
+      "part_id": "CX-CB-008",
+      "english_name": "Generator rotor (magnet) 169FMM (CB250)",
+      "russian_name": "Ротор генератора (магнит) 169FMM (CB250)",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 3
+    },
+    {
+      "part_id": "CX-CB-009",
+      "english_name": "Generator rotor (magnet) 174MN-3 (CBS300)+Generator stator 174MN-3 (CBS300)",
+      "russian_name": "",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300",
+        "CG125"
+      ],
+      "measured_specs": [],
+      "order_frequency": 3
+    },
+    {
+      "part_id": "CX-CB-010",
+      "english_name": "Generator stator 166FMM, 170FMM (NT250/CBB250)",
+      "russian_name": "Статор генератора 166FMM,170FMM (NT250/CBB250)",
+      "compatible_models": [
+        "166FMM",
+        "170FMM",
+        "NT250",
+        "CBB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 3
+    },
+    {
+      "part_id": "CX-CB-011",
+      "english_name": "Inlet pipe 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 3
+    },
+    {
+      "part_id": "CX-CB-012",
+      "english_name": "RECTIFIER 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 3
+    },
+    {
+      "part_id": "CX-CB-013",
+      "english_name": "Clutch discs (plates) 174MN-3 (CBS300)",
+      "russian_name": "Диски сцепления 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 2
+    },
+    {
+      "part_id": "CX-CB-014",
+      "english_name": "crankshaft 169FMM CB250 piston diameter 17mm",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "17mm"
+      ],
+      "order_frequency": 2
+    },
+    {
+      "part_id": "CX-CB-015",
+      "english_name": "Crankshaft gear (timing) 169FML (CB200) 169FMM (CB250) 172FMM (CB250-F)",
+      "russian_name": "Шестерня коленвала (ГРМ) 169FML (CB200) 169FMM (CB250) 172FMM (CB250-F)",
+      "compatible_models": [
+        "169FML",
+        "169FMM",
+        "172FMM",
+        "CB200",
+        "CB250",
+        "CB250-F"
+      ],
+      "measured_specs": [],
+      "order_frequency": 2
+    },
+    {
+      "part_id": "CX-CB-016",
+      "english_name": "Cylinder studs 170MM-2 (CB250) set = 4 pieces",
+      "russian_name": "",
+      "compatible_models": [
+        "170MM-2",
+        "CB250"
+      ],
+      "measured_specs": [
+        "170MM"
+      ],
+      "order_frequency": 2
+    },
+    {
+      "part_id": "CX-CB-017",
+      "english_name": "Gear Position Sensor 174MN-3 (CBS300)",
+      "russian_name": "",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 2
+    },
+    {
+      "part_id": "CX-CB-018",
+      "english_name": "Gear Shift Shaft 174MN-3 (CBS300)",
+      "russian_name": "",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 2
+    },
+    {
+      "part_id": "CX-CB-019",
+      "english_name": "Gearbox fork (right + left + central) 164FML, 166FML, 166FMM, 167FMM, 170FMM (CGN200/CBN/CBB/NT)",
+      "russian_name": "",
+      "compatible_models": [
+        "164FML",
+        "166FML",
+        "166FMM",
+        "167FMM",
+        "170FMM",
+        "CGN200"
+      ],
+      "measured_specs": [],
+      "order_frequency": 2
+    },
+    {
+      "part_id": "CX-CB-020",
+      "english_name": "Ignition assembled with flywheel ZS172FMM-5 (PR250), ZS172FMM-7 (CB250RL) 8 coils, 4 wires, DC",
+      "russian_name": "",
+      "compatible_models": [
+        "PR250",
+        "CB250RL",
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "4 wires",
+        "DC"
+      ],
+      "order_frequency": 2
+    },
+    {
+      "part_id": "CX-CB-021",
+      "english_name": "IGNITION COIL 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 2
+    },
+    {
+      "part_id": "CX-CB-022",
+      "english_name": "Ignition coil with spark plug cap 170MM-2 (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "170MM-2",
+        "CB250"
+      ],
+      "measured_specs": [
+        "170MM"
+      ],
+      "order_frequency": 2
+    },
+    {
+      "part_id": "CX-CB-023",
+      "english_name": "Ignition with flywheel 169FMM (CB250) AC (5 wires) 5线",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "5 wires",
+        "AC"
+      ],
+      "order_frequency": 2
+    },
+    {
+      "part_id": "CX-CB-024",
+      "english_name": "Inlet manifold (Intake pipe) 174MN-3 (CBS300)",
+      "russian_name": "Патрубок впускной 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 2
+    },
+    {
+      "part_id": "CX-CB-025",
+      "english_name": "Inner clutch rod 164FML, 167FMM, 170FMM (NT/CBB250/CBB300)",
+      "russian_name": "",
+      "compatible_models": [
+        "164FML",
+        "167FMM",
+        "170FMM",
+        "CBB250",
+        "CBB300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 2
+    },
+    {
+      "part_id": "CX-CB-026",
+      "english_name": "Kickstarter 174MN-3 (CBS300)",
+      "russian_name": "Кикстартер 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 2
+    },
+    {
+      "part_id": "CX-CB-027",
+      "english_name": "Oil dipstick 174MN-3 (CBS300)",
+      "russian_name": "Щуп масляный 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 2
+    },
+    {
+      "part_id": "CX-CB-028",
+      "english_name": "Oil filter, centrifugal assembly 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 2
+    },
+    {
+      "part_id": "CX-CB-029",
+      "english_name": "Oil pump 172FMM (CB250), 174MN-3 (CBS300)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "174MN-3",
+        "CB250",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 2
+    },
+    {
+      "part_id": "CX-CB-030",
+      "english_name": "Piston rings 72.0mm 172FMM (CB250) (SET)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "72.0mm"
+      ],
+      "order_frequency": 2
+    },
+    {
+      "part_id": "CX-CB-031",
+      "english_name": "Relay regulator 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 2
+    },
+    {
+      "part_id": "CX-CB-032",
+      "english_name": "Starter cover 174MN-3 (CBS300)",
+      "russian_name": "",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 2
+    },
+    {
+      "part_id": "CX-CB-033",
+      "english_name": "Starter gear driven 174MN-3 (CBS300)",
+      "russian_name": "",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 2
+    },
+    {
+      "part_id": "CX-CB-034",
+      "english_name": "Switchboard 170MM-2 (CB250)",
+      "russian_name": "Коммутатор 170MM-2 (CB250)",
+      "compatible_models": [
+        "170MM-2",
+        "CB250"
+      ],
+      "measured_specs": [
+        "170MM"
+      ],
+      "order_frequency": 2
+    },
+    {
+      "part_id": "CX-CB-035",
+      "english_name": "Timing chain tensioner 169FMM (CB250), 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 2
+    },
+    {
+      "part_id": "CX-CB-036",
+      "english_name": "Timing chain tensioner 174MN-3 (CBS300)",
+      "russian_name": "",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 2
+    },
+    {
+      "part_id": "CX-CB-037",
+      "english_name": "Timing gear 169FMM (CB250)",
+      "russian_name": "Шестерня ГРМ 169FMM (CB250)",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 2
+    },
+    {
+      "part_id": "CX-CB-038",
+      "english_name": "驱动链轮盖 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-039",
+      "english_name": "Balance Shaft 172FMM (CBB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CBB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-040",
+      "english_name": "Balance shaft 174MN-3 (CBS300)",
+      "russian_name": "Вал балансирный 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-041",
+      "english_name": "C.D.I 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-042",
+      "english_name": "camshaft 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-043",
+      "english_name": "Camshaft 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-044",
+      "english_name": "Carburetor 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-045",
+      "english_name": "Carburetor 174MN-3 (CBS300)",
+      "russian_name": "",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-046",
+      "english_name": "Carburetor 194MQ (NC450)",
+      "russian_name": "",
+      "compatible_models": [
+        "194MQ",
+        "NC450"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-047",
+      "english_name": "Carburetor Repair Kit 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-048",
+      "english_name": "Centrifugal oil filter 174MN-3 (CBS300)",
+      "russian_name": "Фильтр масляный центробежный 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-049",
+      "english_name": "Clutch assembly 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-050",
+      "english_name": "CLUTCH ASSY 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-051",
+      "english_name": "Clutch discs (plates) 174MN-3 (CBS300)",
+      "russian_name": "Диски сцепления 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-052",
+      "english_name": "Clutch drum assembly 169FMM (CB250)",
+      "russian_name": "Барабан сцепления в сборе 169FMM (CB250)",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-053",
+      "english_name": "Clutch Drum Assy 174MN-3 (CBS300)",
+      "russian_name": "Барабан сцепления в сборе 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-054",
+      "english_name": "Clutch flag (on engine) 174MN-3 (CBS300)",
+      "russian_name": "Флажок сцепления (на двигателе) 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-055",
+      "english_name": "Clutch flag (on engine) 174MN-3 (CBS300)",
+      "russian_name": "",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-056",
+      "english_name": "Copy (follower) shaft 174MN-3 (CBS300) complete with forks",
+      "russian_name": "Копирный вал 174MN-3 (CBS300) в сборе с вилками",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-057",
+      "english_name": "Copy (follower) shaft 174MN-3 (CBS300) complete with forks",
+      "russian_name": "",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-058",
+      "english_name": "Copy shaft (roller) lock (retainer) 162FMJ,164FML,166FML,166FMM,167FMM,170FMM (CGN/NT/CBN/CBB)",
+      "russian_name": "Фиксатор копирного вала 162FMJ,164FML,166FML,166FMM,167FMM,170FMM (CGN/NT/CBN/CBB)",
+      "compatible_models": [
+        "162FMJ",
+        "164FML",
+        "166FML",
+        "166FMM",
+        "167FMM",
+        "170FMM"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-059",
+      "english_name": "Crankcase 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-060",
+      "english_name": "crankcase 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-061",
+      "english_name": "crankcase 172FMM (CBB250) for balancer shaft",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CBB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-062",
+      "english_name": "Crankcase cover left 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-063",
+      "english_name": "crankshaft 165FMM,166FMM CBB250 Piston diameter 15mm",
+      "russian_name": "Коленвал МОТО 165FMM,166FMM (CBB250,D65,5) (250cc)",
+      "compatible_models": [
+        "165FMM",
+        "166FMM",
+        "CBB250"
+      ],
+      "measured_specs": [
+        "15mm",
+        "D65,5",
+        "250cc"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-064",
+      "english_name": "crankshaft 169FMM CB250 piston diameter 17mm",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "17mm"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-065",
+      "english_name": "Crankshaft 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-066",
+      "english_name": "Crankshaft 172FMM (CBB250) for balancer shaft",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CBB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-067",
+      "english_name": "Crankshaft 172FMM (CBB250) for balancer shaft",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CBB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-068",
+      "english_name": "Crankshaft 172FMM (CBB250) for balancer shaft",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CBB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-069",
+      "english_name": "Crankshaft 194MQ (NC450)",
+      "russian_name": "",
+      "compatible_models": [
+        "194MQ",
+        "NC450"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-070",
+      "english_name": "Crankshaft gear (timing) 174MN-3 (CBS300)",
+      "russian_name": "Шестерня коленвала (ГРМ) 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-071",
+      "english_name": "Crankshaft gear 170MM-2 (CB250)",
+      "russian_name": "Шестерня коленвала 170MM-2 (CB250)",
+      "compatible_models": [
+        "170MM-2",
+        "CB250"
+      ],
+      "measured_specs": [
+        "170MM"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-072",
+      "english_name": "Crankshaft gear 170MM-2 (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "170MM-2",
+        "CB250"
+      ],
+      "measured_specs": [
+        "170MM"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-073",
+      "english_name": "Cylinder assy 174MN-3 (CBS300)",
+      "russian_name": "",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-074",
+      "english_name": "Cylinder head assembly 172FMM (CB250) D72mm.(套 with camshaft)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "D72mm"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-075",
+      "english_name": "Cylinder Head Assembly 174MN-3 (CBS300)",
+      "russian_name": "",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-076",
+      "english_name": "Cylinder head assembly 194MQ (NC450)",
+      "russian_name": "",
+      "compatible_models": [
+        "194MQ",
+        "NC450"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-077",
+      "english_name": "Cylinder head valve covers 174MN-3 (CBS300) set 2 pcs",
+      "russian_name": "Крышки клапана ГБЦ 174MN-3 (CBS300) компл 2шt",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [
+        "2 pcs"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-078",
+      "english_name": "Cylinder studs (pins) 170MM-2 (CB250) set 4 pcs",
+      "russian_name": "Шпильки цилиндра 170MM-2 (CB250) компл 4шt",
+      "compatible_models": [
+        "170MM-2",
+        "CB250"
+      ],
+      "measured_specs": [
+        "170MM",
+        "4 pcs"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-079",
+      "english_name": "Cylinder studs 174MN (CBS300) set 4 pcs",
+      "russian_name": "Шпильки цилиндра 174MN (CBS300) компл 4шt",
+      "compatible_models": [
+        "174MN",
+        "CBS300"
+      ],
+      "measured_specs": [
+        "4 pcs"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-080",
+      "english_name": "Cylinder studs 174MN (CBS300) set 4 pcs",
+      "russian_name": "",
+      "compatible_models": [
+        "174MN",
+        "CBS300"
+      ],
+      "measured_specs": [
+        "4 pcs"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-081",
+      "english_name": "Cylinder-piston group assembly 172FMM D72.0 (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "D72.0"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-082",
+      "english_name": "Cylinder-piston group assembly 194MQ (NC450)",
+      "russian_name": "",
+      "compatible_models": [
+        "194MQ",
+        "NC450"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-083",
+      "english_name": "Drive Sprocket Cover 174MN-3 (CBS300)",
+      "russian_name": "Крышка звезды ведущей 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-085",
+      "english_name": "electric starter gears 套 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-086",
+      "english_name": "Electric starter relay 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-087",
+      "english_name": "Engine 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-088",
+      "english_name": "Engine 172FMM (CB250) without balance shaft",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-089",
+      "english_name": "Engine 172FMM (CBB250) with balancer shaft",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CBB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-090",
+      "english_name": "Engine Silent Block Kit 170MM (CBB250)",
+      "russian_name": "Набор сайленблоков двигателя 170MM (CBB250)",
+      "compatible_models": [
+        "170MM",
+        "CBB250"
+      ],
+      "measured_specs": [
+        "170MM"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-091",
+      "english_name": "Gasket 套 172FMM 72.0 (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-092",
+      "english_name": "Gasket 套 174MN-3 (CBS300)",
+      "russian_name": "",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-093",
+      "english_name": "Gasket 套 194MQ (NC450)",
+      "russian_name": "",
+      "compatible_models": [
+        "194MQ",
+        "NC450"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-094",
+      "english_name": "Gasket 套 CPG (3个s) 172FMM D72.0 (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "D72.0"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-095",
+      "english_name": "Gear Position Sensor 174MN-3 (CBS300)",
+      "russian_name": "Датчик положения передач 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-096",
+      "english_name": "Gear Shift Shaft 174MN-3 (CBS300)",
+      "russian_name": "Вал переключения передач 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-097",
+      "english_name": "Gearbox 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-098",
+      "english_name": "Gearbox 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-099",
+      "english_name": "Gearbox fork 1174MN-3 (CBS300)",
+      "russian_name": "Вилка КПП 1174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-100",
+      "english_name": "Gearbox fork 164FML,166FML,166FMM,167FMM,170FMM (CGN200/CBN/CBB/NT)",
+      "russian_name": "Вилка КПП 164FML,166FML,166FMM,167FMM,170FMM (CGN200/CBN/CBB/NT)",
+      "compatible_models": [
+        "164FML",
+        "166FML",
+        "166FMM",
+        "167FMM",
+        "170FMM",
+        "CGN200"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-101",
+      "english_name": "Generator rotor (magnet) 164FML,166FML,167FMM,170FMM (CBB/NT)",
+      "russian_name": "Ротор генератора (магнит) 164FML,166FML,167FMM,170FMM (CBB/NT)",
+      "compatible_models": [
+        "164FML",
+        "166FML",
+        "167FMM",
+        "170FMM"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-102",
+      "english_name": "Generator rotor (magnet) 174MN-3 (CBS300)",
+      "russian_name": "Ротор генератора (магнит) 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-103",
+      "english_name": "Generator stator 166FMM,170FMM (NT250/CBB250)",
+      "russian_name": "Статор генератора 166FMM,170FMM (NT250/CBB250)",
+      "compatible_models": [
+        "166FMM",
+        "170FMM",
+        "NT250",
+        "CBB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-104",
+      "english_name": "Generator stator 174MN-3 (CBS300)",
+      "russian_name": "Статор генератора 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-105",
+      "english_name": "Gland kit 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-106",
+      "english_name": "Gland kit 194MQ (NC450)",
+      "russian_name": "",
+      "compatible_models": [
+        "194MQ",
+        "NC450"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-107",
+      "english_name": "Head Cover 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-108",
+      "english_name": "Ignition assembled with flywheel 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-109",
+      "english_name": "Ignition assembled with flywheel 174MN-3 (CBS300) // 带飞轮的点火组件 174MN-3 （CBS300）",
+      "russian_name": "",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-110",
+      "english_name": "IGNITION COIL 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-111",
+      "english_name": "IGNITION COIL 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-112",
+      "english_name": "Ignition coil 170MM-2 (CB250)",
+      "russian_name": "Катушка зажигания 170MM-2 (CB250)",
+      "compatible_models": [
+        "170MM-2",
+        "CB250"
+      ],
+      "measured_specs": [
+        "170MM"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-113",
+      "english_name": "Ignition coil with plug cap 174MN-3 (CBS300)",
+      "russian_name": "",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-114",
+      "english_name": "Ignition coil with spark plug cap 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-115",
+      "english_name": "ignition with flywheel 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-116",
+      "english_name": "Inlet manifold (Intake pipe) 174MN-3 (CBS300)",
+      "russian_name": "Патрубок впускной 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-117",
+      "english_name": "INLET PIPE 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-118",
+      "english_name": "INLET PIPE 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-119",
+      "english_name": "Inlet pipe 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-120",
+      "english_name": "Internal clutch rod 164FML,167FMM,170FMM (NT/CBB250/CBB300)",
+      "russian_name": "Шток сцепления внутренний 164FML,167FMM,170FMM (NT/CBB250/CBB300)",
+      "compatible_models": [
+        "164FML",
+        "167FMM",
+        "170FMM",
+        "CBB250",
+        "CBB300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-121",
+      "english_name": "Kickstarter 174MN-3 (CBS300)",
+      "russian_name": "Кикстартер 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-122",
+      "english_name": "kickstarter shaft assembly 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-123",
+      "english_name": "kickstarter shaft assembly 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-124",
+      "english_name": "Kickstarter shaft assembly 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-125",
+      "english_name": "Kickstarter shaft assembly 172FMM (CB250) 29T L=171mm",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "171mm",
+        "29T",
+        "L=171mm"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-126",
+      "english_name": "Kickstarter shaft assembly 174MN-3 (CBS300)",
+      "russian_name": "Вал кикстартера в сборе 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-127",
+      "english_name": "Left crankcase (carter) 174MN-3 (CBS300)",
+      "russian_name": "Картер левый 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-128",
+      "english_name": "Left crankcase cover 174MN-3 (CBS300)",
+      "russian_name": "Крышка картера левая 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-129",
+      "english_name": "Oil dipstick 174MN-3 (CBS300)",
+      "russian_name": "Щуп масляный 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-130",
+      "english_name": "OIL FILTER 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-131",
+      "english_name": "Oil pump 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-132",
+      "english_name": "Oil pump 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-133",
+      "english_name": "Oil pump 174MN-3 (CBS300)",
+      "russian_name": "Насос масляный 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-134",
+      "english_name": "Oil pump gear 174MN-3 (CBS300)",
+      "russian_name": "Шестерня маслонасоса 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-135",
+      "english_name": "Oil seal 162FMJ,164FML,166FML,166FMM,167FMM,170FMM(CGN/NT/CBN/CBB)",
+      "russian_name": "Колпачок маслосъемный 162FMJ,164FML,166FML,166FMM,167FMM,170FMM(CGN/NT/CBN/CBB)",
+      "compatible_models": [
+        "162FMJ",
+        "164FML",
+        "166FML",
+        "166FMM",
+        "167FMM",
+        "170FMM"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-136",
+      "english_name": "Oil seal 162FMJ,164FML,166FML,166FMM,167FMM,170FMM(CGN/NT/CBN/CBB)",
+      "russian_name": "",
+      "compatible_models": [
+        "162FMJ",
+        "164FML",
+        "166FML",
+        "166FMM",
+        "167FMM",
+        "170FMM"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-137",
+      "english_name": "Oil seal 套 174MN-3 (CBS300)",
+      "russian_name": "",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-138",
+      "english_name": "overrunning clutch 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-139",
+      "english_name": "Overrunning clutch 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-140",
+      "english_name": "Overrunning clutch 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-141",
+      "english_name": "Overrunning clutch 174MN-3 (CBS300)",
+      "russian_name": "Муфта обгонная 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-142",
+      "english_name": "Piston 172FMM assembly 72.0mm (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "72.0mm"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-143",
+      "english_name": "Piston 174MN-3 assembly 74.0mm (CB300)",
+      "russian_name": "",
+      "compatible_models": [
+        "174MN-3",
+        "CB300"
+      ],
+      "measured_specs": [
+        "74.0mm"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-144",
+      "english_name": "Piston 194MQ (NC450) assy 94.0mm",
+      "russian_name": "",
+      "compatible_models": [
+        "194MQ",
+        "NC450"
+      ],
+      "measured_specs": [
+        "94.0mm"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-145",
+      "english_name": "Piston rings 72.0mm 172FMM (CB250) (SET)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "72.0mm"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-146",
+      "english_name": "Piston rings 72.0mm 172FMM (CB250) (套)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "72.0mm"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-147",
+      "english_name": "Piston rings 94.0mm 194MQ (NC450) (套)",
+      "russian_name": "",
+      "compatible_models": [
+        "194MQ",
+        "NC450"
+      ],
+      "measured_specs": [
+        "94.0mm"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-148",
+      "english_name": "RECTIFIER 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-149",
+      "english_name": "RELAY 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-150",
+      "english_name": "Relay regulator 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-151",
+      "english_name": "Repair kit for timing valves 174MN-3 (CBS300)",
+      "russian_name": "Рем. комплект клапанов ГРМ 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-152",
+      "english_name": "Right crankcase (carter) 174MN-3 (CBS300)",
+      "russian_name": "Картер правый 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-154",
+      "english_name": "Right crankcase cover 174MN-3 (CBS300)",
+      "russian_name": "Крышка картера правая 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-155",
+      "english_name": "ROCKER ARM ASSEMBLY, VALVE 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-156",
+      "english_name": "Rocker arm axle 174MN-3 (CBS300) set 2 pcs",
+      "russian_name": "Ось коромысла 174MN-3 (CBS300) компл 2шt",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [
+        "2 pcs"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-157",
+      "english_name": "Rocker arm axle 174MN-3 (CBS300) set 2 pcs",
+      "russian_name": "",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [
+        "2 pcs"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-158",
+      "english_name": "Rocker arm shafts (inlet + outlet) 170MM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "170MM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "170MM"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-159",
+      "english_name": "Rocker arms (2 个s.) 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-160",
+      "english_name": "rocker arms with axles(2 个s) 174MN-3 (CBS300)",
+      "russian_name": "",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-161",
+      "english_name": "Rocker shaft 169FML (CB200) 169FMM (CB250) set 2 pcs",
+      "russian_name": "Вал коромысла 169FML (CB200) 169FMM (CB250) компл 2шt",
+      "compatible_models": [
+        "169FML",
+        "169FMM",
+        "CB200",
+        "CB250"
+      ],
+      "measured_specs": [
+        "2 pcs"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-162",
+      "english_name": "Rocker shafts (inlet + outlet) 170MM (CB250)",
+      "russian_name": "Валы коромысел (впуск+выпуск) 170MM (CB250)",
+      "compatible_models": [
+        "170MM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "170MM"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-163",
+      "english_name": "Secondary shaft 174MN-3 (CB300) complete",
+      "russian_name": "Вал вторичный 174MN-3 (CB300) в сборе",
+      "compatible_models": [
+        "174MN-3",
+        "CB300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-164",
+      "english_name": "Set of CPG gaskets (2 pcs.) 170FMM (CBB250)",
+      "russian_name": "Набор прокладок ЦПГ (2шt.) 170FMM (CBB250)",
+      "compatible_models": [
+        "170FMM",
+        "CBB250"
+      ],
+      "measured_specs": [
+        "2 pcs"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-165",
+      "english_name": "Set of cylinder-piston group gaskets (2 pcs) 167MM (liquid cooling) (CG250, for )",
+      "russian_name": "",
+      "compatible_models": [
+        "167MM",
+        "CG250"
+      ],
+      "measured_specs": [
+        "167MM",
+        "2 pcs"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-166",
+      "english_name": "Set of gaskets for cylinder-piston group 170FMM (CBB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "170FMM",
+        "CBB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-167",
+      "english_name": "Set of silent blocks for engine 170MM (CBB250)",
+      "russian_name": "Набор сайленблоков двигателя 170MM (CBB250)",
+      "compatible_models": [
+        "170MM",
+        "CBB250"
+      ],
+      "measured_specs": [
+        "170MM"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-168",
+      "english_name": "Starter cover (cap) 166FMM,170FMM (NT250/CBB250)",
+      "russian_name": "Крышка стартера 166FMM,170FMM (NT250/CBB250)",
+      "compatible_models": [
+        "166FMM",
+        "170FMM",
+        "NT250",
+        "CBB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-169",
+      "english_name": "Starter cover 166FMM, 170FMM (NT250/CBB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "166FMM",
+        "170FMM",
+        "NT250",
+        "CBB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-170",
+      "english_name": "Starter cover 174MN-3 (CBS300)",
+      "russian_name": "Крышка стартера 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-171",
+      "english_name": "Starter gear driven 174MN-3 (CBS300)",
+      "russian_name": "Шестерня редуктора стартера ведомая 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-172",
+      "english_name": "Starter gear reducer double 174MN-3 (CBS300)",
+      "russian_name": "Шестерня редуктора стартера двойная 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-173",
+      "english_name": "Switch 170MM-2 (CB250)",
+      "russian_name": "Коммутатор 170MM-2 (CB250)",
+      "compatible_models": [
+        "170MM-2",
+        "CB250"
+      ],
+      "measured_specs": [
+        "170MM"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-174",
+      "english_name": "Switchboard 172FMM (CB250) 66x38x22 mm",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "66x38x22 mm",
+        "66x38x22"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-175",
+      "english_name": "timing chain 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-176",
+      "english_name": "timing chain 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-177",
+      "english_name": "Timing chain guides 169FMM (CB250) (套)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-178",
+      "english_name": "Timing Chain Guides 172FMM (CB250) (套)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-179",
+      "english_name": "Timing chain guides 174MN-3 (CBS300) (套)",
+      "russian_name": "",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-180",
+      "english_name": "timing chain tensioner 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-181",
+      "english_name": "timing chain tensioner 170MM (air cooling) DOHC CBB250",
+      "russian_name": "",
+      "compatible_models": [
+        "170MM",
+        "CBB250"
+      ],
+      "measured_specs": [
+        "170MM",
+        "DOHC"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-182",
+      "english_name": "Timing Chain Tensioner 170MM (liquid cooled) DOHC (CBB250) 正时链条张紧器",
+      "russian_name": "Натяжитель цепи ГРМ 170MM (жид. охл.) DOHC (CBB250)",
+      "compatible_models": [
+        "170MM",
+        "CBB250"
+      ],
+      "measured_specs": [
+        "170MM",
+        "DOHC"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-183",
+      "english_name": "Timing chain tensioner 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-184",
+      "english_name": "Timing chain tensioner 174MN-3 (CBS300)",
+      "russian_name": "Натяжитель цепи ГРМ 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-185",
+      "english_name": "Timing gear 170MM-2 (CB250) 177MM (NC250)",
+      "russian_name": "Шестерня ГРМ 170MM-2 (CB250) 177MM (NC250)",
+      "compatible_models": [
+        "170MM-2",
+        "177MM",
+        "CB250",
+        "NC250"
+      ],
+      "measured_specs": [
+        "170MM",
+        "177MM"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-186",
+      "english_name": "Timing Gear 174MN-3 (CBS300)",
+      "russian_name": "Шестерня ГРМ 174MN-3 (CBS300)",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-187",
+      "english_name": "Timing Valve Repair Kit 165FMM, 170FMM (CBB250)",
+      "russian_name": "Рем. комплект клапанов ГРМ 165FMM, 170FMM (CBB250)",
+      "compatible_models": [
+        "165FMM",
+        "170FMM",
+        "CBB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-188",
+      "english_name": "Timing Valve Repair Kit 165FMM, 170FMM (CBB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "165FMM",
+        "170FMM",
+        "CBB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-189",
+      "english_name": "Timing Valve Repair Kit 174MN-3 (CBS300)",
+      "russian_name": "",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-190",
+      "english_name": "VALVE (EXHAUST/INTAKE) 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-191",
+      "english_name": "Valve guides 169FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-192",
+      "english_name": "Valve guides 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-193",
+      "english_name": "Valves (inlet/outlet) 172FMM (CB250)",
+      "russian_name": "",
+      "compatible_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-194",
+      "english_name": "Valves (inlet/outlet) 194MQ (NC450)",
+      "russian_name": "",
+      "compatible_models": [
+        "194MQ",
+        "NC450"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-195",
+      "english_name": "Water cooling pipe 174MN-3 (CBS300) set 3 pcs",
+      "russian_name": "Патрубок водяного охлаждения 174MN-3 (CBS300) компл 3шt",
+      "compatible_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [
+        "3 pcs"
+      ],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-196",
+      "english_name": "Фиксатор копирного вала 162FMJ,164FML,166FML,166FMM,167FMM,170FMM (CGN/NT/CBN/CBB)",
+      "russian_name": "",
+      "compatible_models": [
+        "162FMJ",
+        "164FML",
+        "166FML",
+        "166FMM",
+        "167FMM",
+        "170FMM"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-197",
+      "english_name": "凸轮轴174mn-3(CBS300)",
+      "russian_name": "",
+      "compatible_models": [
+        "CBS300",
+        "174MN-3"
+      ],
+      "measured_specs": [],
+      "order_frequency": 1
+    },
+    {
+      "part_id": "CX-CB-198",
+      "english_name": "发动机垫片组（3个。)169FMM(CB250)D69,0",
+      "russian_name": "",
+      "compatible_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "D69,0",
+        "D69.0"
+      ],
+      "order_frequency": 1
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "CX-CB-001",
+      "system_group": "electrical-ignition",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 4,
+      "english_name": "Ignition coil with spark plug cap 172FMM (CB250)",
+      "russian_name": "Катушка зажигания со свечным колпачком 172FMM (CB250)",
+      "chinese_name": "",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-001.webp",
+      "image_bytes": 11978,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-002",
+      "system_group": "clutch-primary-drive",
+      "supply_scope": "parts-only",
+      "order_frequency": 4,
+      "english_name": "Overrunning clutch 174MN-3 (CBS300)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-002.webp",
+      "image_bytes": 41876,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-003",
+      "system_group": "electrical-ignition",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 4,
+      "english_name": "Switchboard 169FMM, 172FMM (CB250) 66x38x22 mm",
+      "russian_name": "Коммутатор 169FMM,172FMM (CB250)",
+      "chinese_name": "",
+      "engine_models": [
+        "169FMM",
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "66x38x22 mm"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-003.webp",
+      "image_bytes": 24932,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-004",
+      "system_group": "lubrication-cooling",
+      "supply_scope": "parts-only",
+      "order_frequency": 3,
+      "english_name": "Centrifugal oil filter 174MN-3 (CBS300)",
+      "russian_name": "Фильтр масляный центробежный 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-004.webp",
+      "image_bytes": 21570,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-005",
+      "system_group": "gaskets-seals-fasteners",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 3,
+      "english_name": "Cylinder studs (pins) 169MM (CB250) set 4pcs",
+      "russian_name": "Шпильки цилиндра 169MM (CB250) компл 4шt",
+      "chinese_name": "",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "169MM",
+        "4pcs",
+        "M8x236",
+        "M8x240"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-005.webp",
+      "image_bytes": 14420,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-006",
+      "system_group": "transmission-shifting",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 3,
+      "english_name": "electric starter gears set 169FMM (CB250)",
+      "russian_name": "Шестерни электростартера 169FMM (CB250)",
+      "chinese_name": "",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-006.webp",
+      "image_bytes": 18556,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-007",
+      "system_group": "electrical-ignition",
+      "supply_scope": "parts-only",
+      "order_frequency": 3,
+      "english_name": "Generator rotor (magnet) 164FML,166FML,167FMM,170FMM (CBB/NT)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "164FML",
+        "166FML",
+        "167FMM",
+        "170FMM"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-007.webp",
+      "image_bytes": 57850,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-008",
+      "system_group": "electrical-ignition",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 3,
+      "english_name": "Generator rotor (magnet) 169FMM (CB250)",
+      "russian_name": "Ротор генератора (магнит) 169FMM (CB250)",
+      "chinese_name": "",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-008.webp",
+      "image_bytes": 54672,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-009",
+      "system_group": "electrical-ignition",
+      "supply_scope": "parts-only",
+      "order_frequency": 3,
+      "english_name": "Generator rotor (magnet) 174MN-3 (CBS300)+Generator stator 174MN-3 (CBS300)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300",
+        "CG125"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-009.webp",
+      "image_bytes": 22330,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-010",
+      "system_group": "electrical-ignition",
+      "supply_scope": "parts-only",
+      "order_frequency": 3,
+      "english_name": "Generator stator 166FMM, 170FMM (NT250/CBB250)",
+      "russian_name": "Статор генератора 166FMM,170FMM (NT250/CBB250)",
+      "chinese_name": "",
+      "engine_models": [
+        "166FMM",
+        "170FMM",
+        "NT250",
+        "CBB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-010.webp",
+      "image_bytes": 28096,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-011",
+      "system_group": "lubrication-cooling",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 3,
+      "english_name": "Inlet pipe 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-011.webp",
+      "image_bytes": 28466,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-012",
+      "system_group": "electrical-ignition",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 3,
+      "english_name": "RECTIFIER 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-012.webp",
+      "image_bytes": 16396,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-013",
+      "system_group": "clutch-primary-drive",
+      "supply_scope": "parts-only",
+      "order_frequency": 2,
+      "english_name": "Clutch discs (plates) 174MN-3 (CBS300)",
+      "russian_name": "Диски сцепления 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-013.webp",
+      "image_bytes": 26276,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-014",
+      "system_group": "cylinder-piston-crankshaft",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 2,
+      "english_name": "crankshaft 169FMM CB250 piston diameter 17mm",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "17mm"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-014.webp",
+      "image_bytes": 3096,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-015",
+      "system_group": "cylinder-piston-crankshaft",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 2,
+      "english_name": "Crankshaft gear (timing) 169FML (CB200) 169FMM (CB250) 172FMM (CB250-F)",
+      "russian_name": "Шестерня коленвала (ГРМ) 169FML (CB200) 169FMM (CB250) 172FMM (CB250-F)",
+      "chinese_name": "",
+      "engine_models": [
+        "169FML",
+        "169FMM",
+        "172FMM",
+        "CB200",
+        "CB250",
+        "CB250-F"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-015.webp",
+      "image_bytes": 53494,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-016",
+      "system_group": "gaskets-seals-fasteners",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 2,
+      "english_name": "Cylinder studs 170MM-2 (CB250) set = 4 pieces",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "170MM-2",
+        "CB250"
+      ],
+      "measured_specs": [
+        "170MM"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-016.webp",
+      "image_bytes": 15248,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-017",
+      "system_group": "electrical-ignition",
+      "supply_scope": "parts-only",
+      "order_frequency": 2,
+      "english_name": "Gear Position Sensor 174MN-3 (CBS300)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-017.webp",
+      "image_bytes": 18202,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-018",
+      "system_group": "transmission-shifting",
+      "supply_scope": "parts-only",
+      "order_frequency": 2,
+      "english_name": "Gear Shift Shaft 174MN-3 (CBS300)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-018.webp",
+      "image_bytes": 12994,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-019",
+      "system_group": "transmission-shifting",
+      "supply_scope": "parts-only",
+      "order_frequency": 2,
+      "english_name": "Gearbox fork (right + left + central) 164FML, 166FML, 166FMM, 167FMM, 170FMM (CGN200/CBN/CBB/NT)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "164FML",
+        "166FML",
+        "166FMM",
+        "167FMM",
+        "170FMM",
+        "CGN200"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-019.webp",
+      "image_bytes": 15498,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-020",
+      "system_group": "electrical-ignition",
+      "supply_scope": "parts-only",
+      "order_frequency": 2,
+      "english_name": "Ignition assembled with flywheel ZS172FMM-5 (PR250), ZS172FMM-7 (CB250RL) 8 coils, 4 wires, DC",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "PR250",
+        "CB250RL",
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "4 wires",
+        "DC"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-020.webp",
+      "image_bytes": 19792,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-021",
+      "system_group": "electrical-ignition",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 2,
+      "english_name": "IGNITION COIL 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-021.webp",
+      "image_bytes": 22954,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-022",
+      "system_group": "electrical-ignition",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 2,
+      "english_name": "Ignition coil with spark plug cap 170MM-2 (CB250)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "170MM-2",
+        "CB250"
+      ],
+      "measured_specs": [
+        "170MM"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-022.webp",
+      "image_bytes": 15998,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-023",
+      "system_group": "electrical-ignition",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 2,
+      "english_name": "Ignition with flywheel 169FMM (CB250) AC (5 wires) 5线",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "5 wires",
+        "AC"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-023.webp",
+      "image_bytes": 20042,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-024",
+      "system_group": "lubrication-cooling",
+      "supply_scope": "parts-only",
+      "order_frequency": 2,
+      "english_name": "Inlet manifold (Intake pipe) 174MN-3 (CBS300)",
+      "russian_name": "Патрубок впускной 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-024.webp",
+      "image_bytes": 46380,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-025",
+      "system_group": "clutch-primary-drive",
+      "supply_scope": "parts-only",
+      "order_frequency": 2,
+      "english_name": "Inner clutch rod 164FML, 167FMM, 170FMM (NT/CBB250/CBB300)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "164FML",
+        "167FMM",
+        "170FMM",
+        "CBB250",
+        "CBB300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-025.webp",
+      "image_bytes": 13032,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-026",
+      "system_group": "transmission-shifting",
+      "supply_scope": "parts-only",
+      "order_frequency": 2,
+      "english_name": "Kickstarter 174MN-3 (CBS300)",
+      "russian_name": "Кикстартер 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-026.webp",
+      "image_bytes": 18366,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-027",
+      "system_group": "lubrication-cooling",
+      "supply_scope": "parts-only",
+      "order_frequency": 2,
+      "english_name": "Oil dipstick 174MN-3 (CBS300)",
+      "russian_name": "Щуп масляный 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-027.webp",
+      "image_bytes": 9196,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-028",
+      "system_group": "lubrication-cooling",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 2,
+      "english_name": "Oil filter, centrifugal assembly 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-028.webp",
+      "image_bytes": 39730,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-029",
+      "system_group": "lubrication-cooling",
+      "supply_scope": "parts-only",
+      "order_frequency": 2,
+      "english_name": "Oil pump 172FMM (CB250), 174MN-3 (CBS300)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "172FMM",
+        "174MN-3",
+        "CB250",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-029.webp",
+      "image_bytes": 21126,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-030",
+      "system_group": "cylinder-piston-crankshaft",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 2,
+      "english_name": "Piston rings 72.0mm 172FMM (CB250) (SET)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "72.0mm"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-030.webp",
+      "image_bytes": 11518,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-031",
+      "system_group": "electrical-ignition",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 2,
+      "english_name": "Relay regulator 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-031.webp",
+      "image_bytes": 11494,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-032",
+      "system_group": "crankcase-covers",
+      "supply_scope": "parts-only",
+      "order_frequency": 2,
+      "english_name": "Starter cover 174MN-3 (CBS300)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-032.webp",
+      "image_bytes": 30340,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-033",
+      "system_group": "transmission-shifting",
+      "supply_scope": "parts-only",
+      "order_frequency": 2,
+      "english_name": "Starter gear driven 174MN-3 (CBS300)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-033.webp",
+      "image_bytes": 45302,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-034",
+      "system_group": "electrical-ignition",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 2,
+      "english_name": "Switchboard 170MM-2 (CB250)",
+      "russian_name": "Коммутатор 170MM-2 (CB250)",
+      "chinese_name": "",
+      "engine_models": [
+        "170MM-2",
+        "CB250"
+      ],
+      "measured_specs": [
+        "170MM"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-034.webp",
+      "image_bytes": 24344,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-035",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 2,
+      "english_name": "Timing chain tensioner 169FMM (CB250), 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "169FMM",
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-035.webp",
+      "image_bytes": 15272,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-036",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "parts-only",
+      "order_frequency": 2,
+      "english_name": "Timing chain tensioner 174MN-3 (CBS300)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-036.webp",
+      "image_bytes": 36066,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-037",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 2,
+      "english_name": "Timing gear 169FMM (CB250)",
+      "russian_name": "Шестерня ГРМ 169FMM (CB250)",
+      "chinese_name": "",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-037.webp",
+      "image_bytes": 39936,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-038",
+      "system_group": "transmission-shifting",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "驱动链轮盖 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "驱动链轮盖 172FMM（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-038.webp",
+      "image_bytes": 13526,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-039",
+      "system_group": "cylinder-piston-crankshaft",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Balance Shaft 172FMM (CBB250)",
+      "russian_name": "",
+      "chinese_name": "平衡轴 172FMM（CBB250）",
+      "engine_models": [
+        "172FMM",
+        "CBB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-039.webp",
+      "image_bytes": 12236,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-040",
+      "system_group": "cylinder-piston-crankshaft",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Balance shaft 174MN-3 (CBS300)",
+      "russian_name": "Вал балансирный 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-040.webp",
+      "image_bytes": 10382,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-041",
+      "system_group": "transmission-shifting",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "C.D.I 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "电子点火器 169FMM（CB250）",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-041.webp",
+      "image_bytes": 12374,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-042",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "camshaft 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "凸轮轴 169FMM（CB250）",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-042.webp",
+      "image_bytes": 11696,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-043",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Camshaft 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "凸轮轴 172FMM（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-043.webp",
+      "image_bytes": 13344,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-044",
+      "system_group": "lubrication-cooling",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Carburetor 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "化油器 172FMM（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": false,
+      "image": null,
+      "image_bytes": 0,
+      "image_width": 0,
+      "image_height": 0
+    },
+    {
+      "part_id": "CX-CB-045",
+      "system_group": "lubrication-cooling",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Carburetor 174MN-3 (CBS300)",
+      "russian_name": "",
+      "chinese_name": "化油器 174MN - 3（CBS300）",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": false,
+      "image": null,
+      "image_bytes": 0,
+      "image_width": 0,
+      "image_height": 0
+    },
+    {
+      "part_id": "CX-CB-046",
+      "system_group": "lubrication-cooling",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Carburetor 194MQ (NC450)",
+      "russian_name": "",
+      "chinese_name": "化油器 194MQ（NC450）",
+      "engine_models": [
+        "194MQ",
+        "NC450"
+      ],
+      "measured_specs": [],
+      "has_photo": false,
+      "image": null,
+      "image_bytes": 0,
+      "image_width": 0,
+      "image_height": 0
+    },
+    {
+      "part_id": "CX-CB-047",
+      "system_group": "lubrication-cooling",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Carburetor Repair Kit 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "化油器维修套件 169FMM（CB250）",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": false,
+      "image": null,
+      "image_bytes": 0,
+      "image_width": 0,
+      "image_height": 0
+    },
+    {
+      "part_id": "CX-CB-048",
+      "system_group": "lubrication-cooling",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Centrifugal oil filter 174MN-3 (CBS300)",
+      "russian_name": "Фильтр масляный центробежный 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-048.webp",
+      "image_bytes": 19382,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-049",
+      "system_group": "clutch-primary-drive",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Clutch assembly 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "离合器总成 172FMM（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-049.webp",
+      "image_bytes": 16370,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-050",
+      "system_group": "clutch-primary-drive",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "CLUTCH ASSY 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "离合器总成 169FMM（CB250）",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-050.webp",
+      "image_bytes": 29038,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-051",
+      "system_group": "clutch-primary-drive",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Clutch discs (plates) 174MN-3 (CBS300)",
+      "russian_name": "Диски сцепления 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-051.webp",
+      "image_bytes": 13928,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-052",
+      "system_group": "clutch-primary-drive",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Clutch drum assembly 169FMM (CB250)",
+      "russian_name": "Барабан сцепления в сборе 169FMM (CB250)",
+      "chinese_name": "",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-052.webp",
+      "image_bytes": 25898,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-053",
+      "system_group": "clutch-primary-drive",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Clutch Drum Assy 174MN-3 (CBS300)",
+      "russian_name": "Барабан сцепления в сборе 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-053.webp",
+      "image_bytes": 23826,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-054",
+      "system_group": "clutch-primary-drive",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Clutch flag (on engine) 174MN-3 (CBS300)",
+      "russian_name": "Флажок сцепления (на двигателе) 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-054.webp",
+      "image_bytes": 10732,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-055",
+      "system_group": "clutch-primary-drive",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Clutch flag (on engine) 174MN-3 (CBS300)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-055.webp",
+      "image_bytes": 14674,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-056",
+      "system_group": "transmission-shifting",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Copy (follower) shaft 174MN-3 (CBS300) complete with forks",
+      "russian_name": "Копирный вал 174MN-3 (CBS300) в сборе с вилками",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-056.webp",
+      "image_bytes": 14556,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-057",
+      "system_group": "transmission-shifting",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Copy (follower) shaft 174MN-3 (CBS300) complete with forks",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-057.webp",
+      "image_bytes": 18010,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-058",
+      "system_group": "transmission-shifting",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Copy shaft (roller) lock (retainer) 162FMJ,164FML,166FML,166FMM,167FMM,170FMM (CGN/NT/CBN/CBB)",
+      "russian_name": "Фиксатор копирного вала 162FMJ,164FML,166FML,166FMM,167FMM,170FMM (CGN/NT/CBN/CBB)",
+      "chinese_name": "",
+      "engine_models": [
+        "162FMJ",
+        "164FML",
+        "166FML",
+        "166FMM",
+        "167FMM",
+        "170FMM"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-058.webp",
+      "image_bytes": 6370,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-059",
+      "system_group": "crankcase-covers",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Crankcase 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "曲轴箱 169FMM（CB250）",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-059.webp",
+      "image_bytes": 40152,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-060",
+      "system_group": "crankcase-covers",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "crankcase 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "曲轴箱 172FMM（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-060.webp",
+      "image_bytes": 25388,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-061",
+      "system_group": "crankcase-covers",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "crankcase 172FMM (CBB250) for balancer shaft",
+      "russian_name": "",
+      "chinese_name": "用于平衡轴的 172FMM 曲轴箱（CBB250）",
+      "engine_models": [
+        "172FMM",
+        "CBB250"
+      ],
+      "measured_specs": [],
+      "has_photo": false,
+      "image": null,
+      "image_bytes": 0,
+      "image_width": 0,
+      "image_height": 0
+    },
+    {
+      "part_id": "CX-CB-062",
+      "system_group": "crankcase-covers",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Crankcase cover left 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "左曲轴箱盖 172FMM（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-062.webp",
+      "image_bytes": 20326,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-063",
+      "system_group": "cylinder-piston-crankshaft",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "crankshaft 165FMM,166FMM CBB250 Piston diameter 15mm",
+      "russian_name": "Коленвал МОТО 165FMM,166FMM (CBB250,D65,5) (250cc)",
+      "chinese_name": "",
+      "engine_models": [
+        "165FMM",
+        "166FMM",
+        "CBB250"
+      ],
+      "measured_specs": [
+        "15mm",
+        "D65,5",
+        "250cc"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-063.webp",
+      "image_bytes": 8790,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-064",
+      "system_group": "cylinder-piston-crankshaft",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "crankshaft 169FMM CB250 piston diameter 17mm",
+      "russian_name": "",
+      "chinese_name": "曲轴 169FMM CB250 活塞直径 17mm",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "17mm"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-064.webp",
+      "image_bytes": 20412,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-065",
+      "system_group": "cylinder-piston-crankshaft",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Crankshaft 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "曲轴 172FMM（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-065.webp",
+      "image_bytes": 23776,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-066",
+      "system_group": "cylinder-piston-crankshaft",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Crankshaft 172FMM (CBB250) for balancer shaft",
+      "russian_name": "",
+      "chinese_name": "用于平衡轴的 172FMM 曲轴（CBB250）",
+      "engine_models": [
+        "172FMM",
+        "CBB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-066.webp",
+      "image_bytes": 16454,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-067",
+      "system_group": "cylinder-piston-crankshaft",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Crankshaft 172FMM (CBB250) for balancer shaft",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "172FMM",
+        "CBB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-067.webp",
+      "image_bytes": 23878,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-068",
+      "system_group": "cylinder-piston-crankshaft",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Crankshaft 172FMM (CBB250) for balancer shaft",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "172FMM",
+        "CBB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-068.webp",
+      "image_bytes": 16454,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-069",
+      "system_group": "cylinder-piston-crankshaft",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Crankshaft 194MQ (NC450)",
+      "russian_name": "",
+      "chinese_name": "曲轴 194MQ（NC450）",
+      "engine_models": [
+        "194MQ",
+        "NC450"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-069.webp",
+      "image_bytes": 17344,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-070",
+      "system_group": "cylinder-piston-crankshaft",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Crankshaft gear (timing) 174MN-3 (CBS300)",
+      "russian_name": "Шестерня коленвала (ГРМ) 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-070.webp",
+      "image_bytes": 19216,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-071",
+      "system_group": "cylinder-piston-crankshaft",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Crankshaft gear 170MM-2 (CB250)",
+      "russian_name": "Шестерня коленвала 170MM-2 (CB250)",
+      "chinese_name": "",
+      "engine_models": [
+        "170MM-2",
+        "CB250"
+      ],
+      "measured_specs": [
+        "170MM"
+      ],
+      "has_photo": false,
+      "image": null,
+      "image_bytes": 0,
+      "image_width": 0,
+      "image_height": 0
+    },
+    {
+      "part_id": "CX-CB-072",
+      "system_group": "cylinder-piston-crankshaft",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Crankshaft gear 170MM-2 (CB250)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "170MM-2",
+        "CB250"
+      ],
+      "measured_specs": [
+        "170MM"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-072.webp",
+      "image_bytes": 17908,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-073",
+      "system_group": "cylinder-piston-crankshaft",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Cylinder assy 174MN-3 (CBS300)",
+      "russian_name": "",
+      "chinese_name": "气缸总成 174MN - 3（CBS300）",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-073.webp",
+      "image_bytes": 14612,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-074",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Cylinder head assembly 172FMM (CB250) D72mm.(套 with camshaft)",
+      "russian_name": "",
+      "chinese_name": "气缸盖总成 172FMM（CB250）D72mm（与凸轮轴配套）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "D72mm"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-074.webp",
+      "image_bytes": 29900,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-075",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Cylinder Head Assembly 174MN-3 (CBS300)",
+      "russian_name": "",
+      "chinese_name": "气缸盖总成 174MN - 3（CBS300）",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-075.webp",
+      "image_bytes": 21796,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-076",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Cylinder head assembly 194MQ (NC450)",
+      "russian_name": "",
+      "chinese_name": "气缸盖总成 194MQ（NC450）",
+      "engine_models": [
+        "194MQ",
+        "NC450"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-076.webp",
+      "image_bytes": 26168,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-077",
+      "system_group": "crankcase-covers",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Cylinder head valve covers 174MN-3 (CBS300) set 2 pcs",
+      "russian_name": "Крышки клапана ГБЦ 174MN-3 (CBS300) компл 2шt",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [
+        "2 pcs"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-077.webp",
+      "image_bytes": 12444,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-078",
+      "system_group": "gaskets-seals-fasteners",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Cylinder studs (pins) 170MM-2 (CB250) set 4 pcs",
+      "russian_name": "Шпильки цилиндра 170MM-2 (CB250) компл 4шt",
+      "chinese_name": "",
+      "engine_models": [
+        "170MM-2",
+        "CB250"
+      ],
+      "measured_specs": [
+        "170MM",
+        "4 pcs"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-078.webp",
+      "image_bytes": 9854,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-079",
+      "system_group": "gaskets-seals-fasteners",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Cylinder studs 174MN (CBS300) set 4 pcs",
+      "russian_name": "Шпильки цилиндра 174MN (CBS300) компл 4шt",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN",
+        "CBS300"
+      ],
+      "measured_specs": [
+        "4 pcs"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-079.webp",
+      "image_bytes": 8540,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-080",
+      "system_group": "gaskets-seals-fasteners",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Cylinder studs 174MN (CBS300) set 4 pcs",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN",
+        "CBS300"
+      ],
+      "measured_specs": [
+        "4 pcs"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-080.webp",
+      "image_bytes": 18682,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-081",
+      "system_group": "cylinder-piston-crankshaft",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Cylinder-piston group assembly 172FMM D72.0 (CB250)",
+      "russian_name": "",
+      "chinese_name": "缸 - 活塞组总成 172FMM 直径 72.0（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "D72.0"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-081.webp",
+      "image_bytes": 15634,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-082",
+      "system_group": "cylinder-piston-crankshaft",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Cylinder-piston group assembly 194MQ (NC450)",
+      "russian_name": "",
+      "chinese_name": "缸 - 活塞组总成 194MQ（NC450）",
+      "engine_models": [
+        "194MQ",
+        "NC450"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-082.webp",
+      "image_bytes": 16634,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-083",
+      "system_group": "crankcase-covers",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Drive Sprocket Cover 174MN-3 (CBS300)",
+      "russian_name": "Крышка звезды ведущей 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-083.webp",
+      "image_bytes": 19124,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-084",
+      "system_group": "transmission-shifting",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Electric Starter Gears 172FMM",
+      "russian_name": "",
+      "chinese_name": "电启动齿轮 172FMM",
+      "engine_models": [
+        "172FMM"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-084.webp",
+      "image_bytes": 14786,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-085",
+      "system_group": "transmission-shifting",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "electric starter gears 套 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "电启动齿轮组 169FMM（CB250）",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-085.webp",
+      "image_bytes": 15526,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-086",
+      "system_group": "electrical-ignition",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Electric starter relay 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "电启动继电器 172FMM（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-086.webp",
+      "image_bytes": 11258,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-087",
+      "system_group": "complete-engine",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Engine 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "发动机 169FMM（CB250）",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-087.webp",
+      "image_bytes": 24476,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-088",
+      "system_group": "complete-engine",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Engine 172FMM (CB250) without balance shaft",
+      "russian_name": "",
+      "chinese_name": "不带平衡轴的 172FMM 发动机（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-088.webp",
+      "image_bytes": 24704,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-089",
+      "system_group": "complete-engine",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Engine 172FMM (CBB250) with balancer shaft",
+      "russian_name": "",
+      "chinese_name": "带平衡轴的 172FMM 发动机（CBB250）",
+      "engine_models": [
+        "172FMM",
+        "CBB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-089.webp",
+      "image_bytes": 27458,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-090",
+      "system_group": "complete-engine",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Engine Silent Block Kit 170MM (CBB250)",
+      "russian_name": "Набор сайленблоков двигателя 170MM (CBB250)",
+      "chinese_name": "",
+      "engine_models": [
+        "170MM",
+        "CBB250"
+      ],
+      "measured_specs": [
+        "170MM"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-090.webp",
+      "image_bytes": 14254,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-091",
+      "system_group": "gaskets-seals-fasteners",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Gasket 套 172FMM 72.0 (CB250)",
+      "russian_name": "",
+      "chinese_name": "垫片组 172FMM 72.0（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-091.webp",
+      "image_bytes": 13184,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-092",
+      "system_group": "gaskets-seals-fasteners",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Gasket 套 174MN-3 (CBS300)",
+      "russian_name": "",
+      "chinese_name": "垫片组 174MN - 3（CBS300）",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-092.webp",
+      "image_bytes": 18278,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-093",
+      "system_group": "gaskets-seals-fasteners",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Gasket 套 194MQ (NC450)",
+      "russian_name": "",
+      "chinese_name": "垫片组 194MQ（NC450）",
+      "engine_models": [
+        "194MQ",
+        "NC450"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-093.webp",
+      "image_bytes": 14736,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-094",
+      "system_group": "gaskets-seals-fasteners",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Gasket 套 CPG (3个s) 172FMM D72.0 (CB250)",
+      "russian_name": "",
+      "chinese_name": "CPG 垫片组（3 个）172FMM D72.0（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "D72.0"
+      ],
+      "has_photo": false,
+      "image": null,
+      "image_bytes": 0,
+      "image_width": 0,
+      "image_height": 0
+    },
+    {
+      "part_id": "CX-CB-095",
+      "system_group": "electrical-ignition",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Gear Position Sensor 174MN-3 (CBS300)",
+      "russian_name": "Датчик положения передач 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-095.webp",
+      "image_bytes": 10556,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-096",
+      "system_group": "transmission-shifting",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Gear Shift Shaft 174MN-3 (CBS300)",
+      "russian_name": "Вал переключения передач 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-096.webp",
+      "image_bytes": 11984,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-097",
+      "system_group": "transmission-shifting",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Gearbox 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "变速箱 169FMM（CB250）",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-097.webp",
+      "image_bytes": 19428,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-098",
+      "system_group": "transmission-shifting",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Gearbox 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "变速箱 172FMM（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-098.webp",
+      "image_bytes": 15214,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-099",
+      "system_group": "transmission-shifting",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Gearbox fork 1174MN-3 (CBS300)",
+      "russian_name": "Вилка КПП 1174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-099.webp",
+      "image_bytes": 8044,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-100",
+      "system_group": "transmission-shifting",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Gearbox fork 164FML,166FML,166FMM,167FMM,170FMM (CGN200/CBN/CBB/NT)",
+      "russian_name": "Вилка КПП 164FML,166FML,166FMM,167FMM,170FMM (CGN200/CBN/CBB/NT)",
+      "chinese_name": "",
+      "engine_models": [
+        "164FML",
+        "166FML",
+        "166FMM",
+        "167FMM",
+        "170FMM",
+        "CGN200"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-100.webp",
+      "image_bytes": 9174,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-101",
+      "system_group": "electrical-ignition",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Generator rotor (magnet) 164FML,166FML,167FMM,170FMM (CBB/NT)",
+      "russian_name": "Ротор генератора (магнит) 164FML,166FML,167FMM,170FMM (CBB/NT)",
+      "chinese_name": "",
+      "engine_models": [
+        "164FML",
+        "166FML",
+        "167FMM",
+        "170FMM"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-101.webp",
+      "image_bytes": 19306,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-102",
+      "system_group": "electrical-ignition",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Generator rotor (magnet) 174MN-3 (CBS300)",
+      "russian_name": "Ротор генератора (магнит) 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-102.webp",
+      "image_bytes": 15878,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-103",
+      "system_group": "electrical-ignition",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Generator stator 166FMM,170FMM (NT250/CBB250)",
+      "russian_name": "Статор генератора 166FMM,170FMM (NT250/CBB250)",
+      "chinese_name": "",
+      "engine_models": [
+        "166FMM",
+        "170FMM",
+        "NT250",
+        "CBB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-103.webp",
+      "image_bytes": 18930,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-104",
+      "system_group": "electrical-ignition",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Generator stator 174MN-3 (CBS300)",
+      "russian_name": "Статор генератора 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-104.webp",
+      "image_bytes": 21036,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-105",
+      "system_group": "transmission-shifting",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Gland kit 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "密封套件 172FMM（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-105.webp",
+      "image_bytes": 12480,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-106",
+      "system_group": "transmission-shifting",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Gland kit 194MQ (NC450)",
+      "russian_name": "",
+      "chinese_name": "密封套件 194MQ（NC450）",
+      "engine_models": [
+        "194MQ",
+        "NC450"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-106.webp",
+      "image_bytes": 13422,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-107",
+      "system_group": "crankcase-covers",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Head Cover 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "缸头盖 172FMM（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-107.webp",
+      "image_bytes": 22050,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-108",
+      "system_group": "electrical-ignition",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Ignition assembled with flywheel 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "带飞轮的点火装置总成 172FMM（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-108.webp",
+      "image_bytes": 19756,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-109",
+      "system_group": "electrical-ignition",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Ignition assembled with flywheel 174MN-3 (CBS300) // 带飞轮的点火组件 174MN-3 （CBS300）",
+      "russian_name": "",
+      "chinese_name": "带飞轮的点火装置总成 174MN - 3（CBS300）",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-109.webp",
+      "image_bytes": 23746,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-110",
+      "system_group": "electrical-ignition",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "IGNITION COIL 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "点火线圈 169FMM（CB250）",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-110.webp",
+      "image_bytes": 11690,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-111",
+      "system_group": "electrical-ignition",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "IGNITION COIL 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-111.webp",
+      "image_bytes": 11690,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-112",
+      "system_group": "electrical-ignition",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Ignition coil 170MM-2 (CB250)",
+      "russian_name": "Катушка зажигания 170MM-2 (CB250)",
+      "chinese_name": "",
+      "engine_models": [
+        "170MM-2",
+        "CB250"
+      ],
+      "measured_specs": [
+        "170MM"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-112.webp",
+      "image_bytes": 10574,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-113",
+      "system_group": "electrical-ignition",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Ignition coil with plug cap 174MN-3 (CBS300)",
+      "russian_name": "",
+      "chinese_name": "带火花塞帽的点火线圈 174MN - 3（CBS300）",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": false,
+      "image": null,
+      "image_bytes": 0,
+      "image_width": 0,
+      "image_height": 0
+    },
+    {
+      "part_id": "CX-CB-114",
+      "system_group": "electrical-ignition",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Ignition coil with spark plug cap 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "带火花塞帽的点火线圈 172FMM（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-114.webp",
+      "image_bytes": 10482,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-115",
+      "system_group": "electrical-ignition",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "ignition with flywheel 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "带飞轮的点火装置 169FMM（CB250）",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-115.webp",
+      "image_bytes": 18980,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-116",
+      "system_group": "lubrication-cooling",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Inlet manifold (Intake pipe) 174MN-3 (CBS300)",
+      "russian_name": "Патрубок впускной 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-116.webp",
+      "image_bytes": 16004,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-117",
+      "system_group": "lubrication-cooling",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "INLET PIPE 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "进气管 169FMM（CB250）",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-117.webp",
+      "image_bytes": 17894,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-118",
+      "system_group": "lubrication-cooling",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "INLET PIPE 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-118.webp",
+      "image_bytes": 17894,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-119",
+      "system_group": "lubrication-cooling",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Inlet pipe 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "进气管 172FMM（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-119.webp",
+      "image_bytes": 17554,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-120",
+      "system_group": "clutch-primary-drive",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Internal clutch rod 164FML,167FMM,170FMM (NT/CBB250/CBB300)",
+      "russian_name": "Шток сцепления внутренний 164FML,167FMM,170FMM (NT/CBB250/CBB300)",
+      "chinese_name": "",
+      "engine_models": [
+        "164FML",
+        "167FMM",
+        "170FMM",
+        "CBB250",
+        "CBB300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-120.webp",
+      "image_bytes": 13032,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-121",
+      "system_group": "transmission-shifting",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Kickstarter 174MN-3 (CBS300)",
+      "russian_name": "Кикстартер 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-121.webp",
+      "image_bytes": 12656,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-122",
+      "system_group": "transmission-shifting",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "kickstarter shaft assembly 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "启动轴总成 169FMM（CB250）",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-122.webp",
+      "image_bytes": 11552,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-123",
+      "system_group": "transmission-shifting",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "kickstarter shaft assembly 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-123.webp",
+      "image_bytes": 11552,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-124",
+      "system_group": "transmission-shifting",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Kickstarter shaft assembly 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-124.webp",
+      "image_bytes": 14002,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-125",
+      "system_group": "transmission-shifting",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Kickstarter shaft assembly 172FMM (CB250) 29T L=171mm",
+      "russian_name": "",
+      "chinese_name": "启动轴总成 172FMM（CB250）29T L=171mm",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "171mm",
+        "29T",
+        "L=171mm"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-125.webp",
+      "image_bytes": 12042,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-126",
+      "system_group": "transmission-shifting",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Kickstarter shaft assembly 174MN-3 (CBS300)",
+      "russian_name": "Вал кикстартера в сборе 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-126.webp",
+      "image_bytes": 19274,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-127",
+      "system_group": "crankcase-covers",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Left crankcase (carter) 174MN-3 (CBS300)",
+      "russian_name": "Картер левый 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-127.webp",
+      "image_bytes": 23570,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-128",
+      "system_group": "crankcase-covers",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Left crankcase cover 174MN-3 (CBS300)",
+      "russian_name": "Крышка картера левая 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-128.webp",
+      "image_bytes": 14288,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-129",
+      "system_group": "lubrication-cooling",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Oil dipstick 174MN-3 (CBS300)",
+      "russian_name": "Щуп масляный 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-129.webp",
+      "image_bytes": 4660,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-130",
+      "system_group": "lubrication-cooling",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "OIL FILTER 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "机油滤清器 169FMM（CB250）",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-130.webp",
+      "image_bytes": 11836,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-131",
+      "system_group": "lubrication-cooling",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Oil pump 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "油泵 169FMM（CB250）",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-131.webp",
+      "image_bytes": 23940,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-132",
+      "system_group": "lubrication-cooling",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Oil pump 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "油泵 172FMM（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-132.webp",
+      "image_bytes": 14686,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-133",
+      "system_group": "lubrication-cooling",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Oil pump 174MN-3 (CBS300)",
+      "russian_name": "Насос масляный 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-133.webp",
+      "image_bytes": 14726,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-134",
+      "system_group": "lubrication-cooling",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Oil pump gear 174MN-3 (CBS300)",
+      "russian_name": "Шестерня маслонасоса 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-134.webp",
+      "image_bytes": 19892,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-135",
+      "system_group": "gaskets-seals-fasteners",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Oil seal 162FMJ,164FML,166FML,166FMM,167FMM,170FMM(CGN/NT/CBN/CBB)",
+      "russian_name": "Колпачок маслосъемный 162FMJ,164FML,166FML,166FMM,167FMM,170FMM(CGN/NT/CBN/CBB)",
+      "chinese_name": "",
+      "engine_models": [
+        "162FMJ",
+        "164FML",
+        "166FML",
+        "166FMM",
+        "167FMM",
+        "170FMM"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-135.webp",
+      "image_bytes": 10302,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-136",
+      "system_group": "gaskets-seals-fasteners",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Oil seal 162FMJ,164FML,166FML,166FMM,167FMM,170FMM(CGN/NT/CBN/CBB)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "162FMJ",
+        "164FML",
+        "166FML",
+        "166FMM",
+        "167FMM",
+        "170FMM"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-136.webp",
+      "image_bytes": 10302,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-137",
+      "system_group": "gaskets-seals-fasteners",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Oil seal 套 174MN-3 (CBS300)",
+      "russian_name": "",
+      "chinese_name": "油封组 174MN - 3（CBS300）",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-137.webp",
+      "image_bytes": 19686,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-138",
+      "system_group": "clutch-primary-drive",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "overrunning clutch 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "超越离合器 169FMM（CB250）",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-138.webp",
+      "image_bytes": 22654,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-139",
+      "system_group": "clutch-primary-drive",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Overrunning clutch 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "超越离合器 172FMM（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-139.webp",
+      "image_bytes": 22236,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-140",
+      "system_group": "clutch-primary-drive",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Overrunning clutch 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-140.webp",
+      "image_bytes": 22236,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-141",
+      "system_group": "clutch-primary-drive",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Overrunning clutch 174MN-3 (CBS300)",
+      "russian_name": "Муфта обгонная 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-141.webp",
+      "image_bytes": 20156,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-142",
+      "system_group": "cylinder-piston-crankshaft",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Piston 172FMM assembly 72.0mm (CB250)",
+      "russian_name": "",
+      "chinese_name": "活塞 172FMM 总成 72.0mm（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "72.0mm"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-142.webp",
+      "image_bytes": 11778,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-143",
+      "system_group": "cylinder-piston-crankshaft",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Piston 174MN-3 assembly 74.0mm (CB300)",
+      "russian_name": "",
+      "chinese_name": "活塞 174MN - 3 总成 74.0mm（CB300）",
+      "engine_models": [
+        "174MN-3",
+        "CB300"
+      ],
+      "measured_specs": [
+        "74.0mm"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-143.webp",
+      "image_bytes": 11178,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-144",
+      "system_group": "cylinder-piston-crankshaft",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Piston 194MQ (NC450) assy 94.0mm",
+      "russian_name": "",
+      "chinese_name": "活塞 194MQ（NC450）总成 94.0mm",
+      "engine_models": [
+        "194MQ",
+        "NC450"
+      ],
+      "measured_specs": [
+        "94.0mm"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-144.webp",
+      "image_bytes": 9900,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-145",
+      "system_group": "cylinder-piston-crankshaft",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Piston rings 72.0mm 172FMM (CB250) (SET)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "72.0mm"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-145.webp",
+      "image_bytes": 8776,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-146",
+      "system_group": "cylinder-piston-crankshaft",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Piston rings 72.0mm 172FMM (CB250) (套)",
+      "russian_name": "",
+      "chinese_name": "活塞环 72.0mm 172FMM（CB250）（一套）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "72.0mm"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-146.webp",
+      "image_bytes": 8776,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-147",
+      "system_group": "cylinder-piston-crankshaft",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Piston rings 94.0mm 194MQ (NC450) (套)",
+      "russian_name": "",
+      "chinese_name": "活塞环 94.0mm 194MQ（NC450）（一套）",
+      "engine_models": [
+        "194MQ",
+        "NC450"
+      ],
+      "measured_specs": [
+        "94.0mm"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-147.webp",
+      "image_bytes": 8690,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-148",
+      "system_group": "electrical-ignition",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "RECTIFIER 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "整流器 169FMM（CB250）",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-148.webp",
+      "image_bytes": 9284,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-149",
+      "system_group": "electrical-ignition",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "RELAY 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "继电器 169FMM（CB250）",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-149.webp",
+      "image_bytes": 10252,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-150",
+      "system_group": "electrical-ignition",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Relay regulator 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "继电器调节器 172FMM（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-150.webp",
+      "image_bytes": 11470,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-151",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Repair kit for timing valves 174MN-3 (CBS300)",
+      "russian_name": "Рем. комплект клапанов ГРМ 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-151.webp",
+      "image_bytes": 17278,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-152",
+      "system_group": "crankcase-covers",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Right crankcase (carter) 174MN-3 (CBS300)",
+      "russian_name": "Картер правый 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-152.webp",
+      "image_bytes": 22208,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-153",
+      "system_group": "crankcase-covers",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Right crankcase cover 172FMM",
+      "russian_name": "",
+      "chinese_name": "右曲轴箱盖 172FMM",
+      "engine_models": [
+        "172FMM"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-153.webp",
+      "image_bytes": 16462,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-154",
+      "system_group": "crankcase-covers",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Right crankcase cover 174MN-3 (CBS300)",
+      "russian_name": "Крышка картера правая 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-154.webp",
+      "image_bytes": 17186,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-155",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "ROCKER ARM ASSEMBLY, VALVE 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "气门摇臂总成 169FMM（CB250）",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-155.webp",
+      "image_bytes": 19438,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-156",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Rocker arm axle 174MN-3 (CBS300) set 2 pcs",
+      "russian_name": "Ось коромысла 174MN-3 (CBS300) компл 2шt",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [
+        "2 pcs"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-156.webp",
+      "image_bytes": 5774,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-157",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Rocker arm axle 174MN-3 (CBS300) set 2 pcs",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [
+        "2 pcs"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-157.webp",
+      "image_bytes": 13836,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-158",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Rocker arm shafts (inlet + outlet) 170MM (CB250)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "170MM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "170MM"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-158.webp",
+      "image_bytes": 8460,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-159",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Rocker arms (2 个s.) 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "摇臂（2 个）172FMM（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-159.webp",
+      "image_bytes": 10240,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-160",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "rocker arms with axles(2 个s) 174MN-3 (CBS300)",
+      "russian_name": "",
+      "chinese_name": "带轴摇臂（2 个）174MN - 3（CBS300）",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-160.webp",
+      "image_bytes": 10632,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-161",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Rocker shaft 169FML (CB200) 169FMM (CB250) set 2 pcs",
+      "russian_name": "Вал коромысла 169FML (CB200) 169FMM (CB250) компл 2шt",
+      "chinese_name": "",
+      "engine_models": [
+        "169FML",
+        "169FMM",
+        "CB200",
+        "CB250"
+      ],
+      "measured_specs": [
+        "2 pcs"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-161.webp",
+      "image_bytes": 14260,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-162",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Rocker shafts (inlet + outlet) 170MM (CB250)",
+      "russian_name": "Валы коромысел (впуск+выпуск) 170MM (CB250)",
+      "chinese_name": "",
+      "engine_models": [
+        "170MM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "170MM"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-162.webp",
+      "image_bytes": 8622,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-163",
+      "system_group": "transmission-shifting",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Secondary shaft 174MN-3 (CB300) complete",
+      "russian_name": "Вал вторичный 174MN-3 (CB300) в сборе",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CB300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-163.webp",
+      "image_bytes": 16234,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-164",
+      "system_group": "gaskets-seals-fasteners",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Set of CPG gaskets (2 pcs.) 170FMM (CBB250)",
+      "russian_name": "Набор прокладок ЦПГ (2шt.) 170FMM (CBB250)",
+      "chinese_name": "",
+      "engine_models": [
+        "170FMM",
+        "CBB250"
+      ],
+      "measured_specs": [
+        "2 pcs"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-164.webp",
+      "image_bytes": 13998,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-165",
+      "system_group": "gaskets-seals-fasteners",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Set of cylinder-piston group gaskets (2 pcs) 167MM (liquid cooling) (CG250, for )",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "167MM",
+        "CG250"
+      ],
+      "measured_specs": [
+        "167MM",
+        "2 pcs"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-165.webp",
+      "image_bytes": 16936,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-166",
+      "system_group": "gaskets-seals-fasteners",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Set of gaskets for cylinder-piston group 170FMM (CBB250)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "170FMM",
+        "CBB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-166.webp",
+      "image_bytes": 16868,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-167",
+      "system_group": "complete-engine",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Set of silent blocks for engine 170MM (CBB250)",
+      "russian_name": "Набор сайленблоков двигателя 170MM (CBB250)",
+      "chinese_name": "",
+      "engine_models": [
+        "170MM",
+        "CBB250"
+      ],
+      "measured_specs": [
+        "170MM"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-167.webp",
+      "image_bytes": 11662,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-168",
+      "system_group": "crankcase-covers",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Starter cover (cap) 166FMM,170FMM (NT250/CBB250)",
+      "russian_name": "Крышка стартера 166FMM,170FMM (NT250/CBB250)",
+      "chinese_name": "",
+      "engine_models": [
+        "166FMM",
+        "170FMM",
+        "NT250",
+        "CBB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-168.webp",
+      "image_bytes": 11380,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-169",
+      "system_group": "crankcase-covers",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Starter cover 166FMM, 170FMM (NT250/CBB250)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "166FMM",
+        "170FMM",
+        "NT250",
+        "CBB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-169.webp",
+      "image_bytes": 27622,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-170",
+      "system_group": "crankcase-covers",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Starter cover 174MN-3 (CBS300)",
+      "russian_name": "Крышка стартера 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-170.webp",
+      "image_bytes": 17698,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-171",
+      "system_group": "transmission-shifting",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Starter gear driven 174MN-3 (CBS300)",
+      "russian_name": "Шестерня редуктора стартера ведомая 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-171.webp",
+      "image_bytes": 30336,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-172",
+      "system_group": "transmission-shifting",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Starter gear reducer double 174MN-3 (CBS300)",
+      "russian_name": "Шестерня редуктора стартера двойная 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-172.webp",
+      "image_bytes": 25534,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-173",
+      "system_group": "electrical-ignition",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Switch 170MM-2 (CB250)",
+      "russian_name": "Коммутатор 170MM-2 (CB250)",
+      "chinese_name": "",
+      "engine_models": [
+        "170MM-2",
+        "CB250"
+      ],
+      "measured_specs": [
+        "170MM"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-173.webp",
+      "image_bytes": 18306,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-174",
+      "system_group": "electrical-ignition",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Switchboard 172FMM (CB250) 66x38x22 mm",
+      "russian_name": "",
+      "chinese_name": "配电盘 172FMM（CB250）66x38x22 毫米",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "66x38x22 mm",
+        "66x38x22"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-174.webp",
+      "image_bytes": 13520,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-175",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "timing chain 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "正时链条 169FMM（CB250）",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-175.webp",
+      "image_bytes": 23816,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-176",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "timing chain 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "正时链条 172FMM（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-176.webp",
+      "image_bytes": 24804,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-177",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Timing chain guides 169FMM (CB250) (套)",
+      "russian_name": "",
+      "chinese_name": "正时链导板 169FMM（CB250）（一套）",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-177.webp",
+      "image_bytes": 9130,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-178",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Timing Chain Guides 172FMM (CB250) (套)",
+      "russian_name": "",
+      "chinese_name": "正时链导板 172FMM（CB250）（一套）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-178.webp",
+      "image_bytes": 9244,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-179",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Timing chain guides 174MN-3 (CBS300) (套)",
+      "russian_name": "",
+      "chinese_name": "正时链导板 174MN - 3（CBS300）（一套）",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": false,
+      "image": null,
+      "image_bytes": 0,
+      "image_width": 0,
+      "image_height": 0
+    },
+    {
+      "part_id": "CX-CB-180",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "timing chain tensioner 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "正时链条张紧器 169FMM（CB250）",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-180.webp",
+      "image_bytes": 11908,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-181",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "timing chain tensioner 170MM (air cooling) DOHC CBB250",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "170MM",
+        "CBB250"
+      ],
+      "measured_specs": [
+        "170MM",
+        "DOHC"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-181.webp",
+      "image_bytes": 21782,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-182",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Timing Chain Tensioner 170MM (liquid cooled) DOHC (CBB250) 正时链条张紧器",
+      "russian_name": "Натяжитель цепи ГРМ 170MM (жид. охл.) DOHC (CBB250)",
+      "chinese_name": "",
+      "engine_models": [
+        "170MM",
+        "CBB250"
+      ],
+      "measured_specs": [
+        "170MM",
+        "DOHC"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-182.webp",
+      "image_bytes": 18744,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-183",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Timing chain tensioner 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "正时链条张紧器 172FMM（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-183.webp",
+      "image_bytes": 8642,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-184",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Timing chain tensioner 174MN-3 (CBS300)",
+      "russian_name": "Натяжитель цепи ГРМ 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-184.webp",
+      "image_bytes": 17200,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-185",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Timing gear 170MM-2 (CB250) 177MM (NC250)",
+      "russian_name": "Шестерня ГРМ 170MM-2 (CB250) 177MM (NC250)",
+      "chinese_name": "",
+      "engine_models": [
+        "170MM-2",
+        "177MM",
+        "CB250",
+        "NC250"
+      ],
+      "measured_specs": [
+        "170MM",
+        "177MM"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-185.webp",
+      "image_bytes": 26354,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-186",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Timing Gear 174MN-3 (CBS300)",
+      "russian_name": "Шестерня ГРМ 174MN-3 (CBS300)",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-186.webp",
+      "image_bytes": 11530,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-187",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Timing Valve Repair Kit 165FMM, 170FMM (CBB250)",
+      "russian_name": "Рем. комплект клапанов ГРМ 165FMM, 170FMM (CBB250)",
+      "chinese_name": "",
+      "engine_models": [
+        "165FMM",
+        "170FMM",
+        "CBB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-187.webp",
+      "image_bytes": 17938,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-188",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Timing Valve Repair Kit 165FMM, 170FMM (CBB250)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "165FMM",
+        "170FMM",
+        "CBB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-188.webp",
+      "image_bytes": 19740,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-189",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Timing Valve Repair Kit 174MN-3 (CBS300)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-189.webp",
+      "image_bytes": 26760,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-190",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "VALVE (EXHAUST/INTAKE) 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "气门（排气 / 进气）169FMM（CB250）",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-190.webp",
+      "image_bytes": 16116,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-191",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Valve guides 169FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "气门导管 169FMM（CB250）",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-191.webp",
+      "image_bytes": 16552,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-192",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Valve guides 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "气门导管 172FMM（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": false,
+      "image": null,
+      "image_bytes": 0,
+      "image_width": 0,
+      "image_height": 0
+    },
+    {
+      "part_id": "CX-CB-193",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "Valves (inlet/outlet) 172FMM (CB250)",
+      "russian_name": "",
+      "chinese_name": "气门（进气 / 排气）172FMM（CB250）",
+      "engine_models": [
+        "172FMM",
+        "CB250"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-193.webp",
+      "image_bytes": 7258,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-194",
+      "system_group": "cylinder-head-valvetrain",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Valves (inlet/outlet) 194MQ (NC450)",
+      "russian_name": "",
+      "chinese_name": "气门（进气 / 排气）194MQ（NC450）",
+      "engine_models": [
+        "194MQ",
+        "NC450"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-194.webp",
+      "image_bytes": 6110,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-195",
+      "system_group": "lubrication-cooling",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Water cooling pipe 174MN-3 (CBS300) set 3 pcs",
+      "russian_name": "Патрубок водяного охлаждения 174MN-3 (CBS300) компл 3шt",
+      "chinese_name": "",
+      "engine_models": [
+        "174MN-3",
+        "CBS300"
+      ],
+      "measured_specs": [
+        "3 pcs"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-195.webp",
+      "image_bytes": 15644,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-196",
+      "system_group": "transmission-shifting",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "Фиксатор копирного вала 162FMJ,164FML,166FML,166FMM,167FMM,170FMM (CGN/NT/CBN/CBB)",
+      "russian_name": "",
+      "chinese_name": "",
+      "engine_models": [
+        "162FMJ",
+        "164FML",
+        "166FML",
+        "166FMM",
+        "167FMM",
+        "170FMM"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-196.webp",
+      "image_bytes": 29702,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-197",
+      "system_group": "transmission-shifting",
+      "supply_scope": "parts-only",
+      "order_frequency": 1,
+      "english_name": "凸轮轴174mn-3(CBS300)",
+      "russian_name": "",
+      "chinese_name": "凸轮轴 174mn - 3（CBS300）",
+      "engine_models": [
+        "CBS300",
+        "174MN-3"
+      ],
+      "measured_specs": [],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-197.webp",
+      "image_bytes": 13278,
+      "image_width": 800,
+      "image_height": 800
+    },
+    {
+      "part_id": "CX-CB-198",
+      "system_group": "transmission-shifting",
+      "supply_scope": "engines-and-parts",
+      "order_frequency": 1,
+      "english_name": "发动机垫片组（3个。)169FMM(CB250)D69,0",
+      "russian_name": "",
+      "chinese_name": "发动机垫片组（3 个）169FMM（CB250）D69.0",
+      "engine_models": [
+        "169FMM",
+        "CB250"
+      ],
+      "measured_specs": [
+        "D69,0",
+        "D69.0"
+      ],
+      "has_photo": true,
+      "image": "images/cb-enduro-parts/cx-cb-198.webp",
+      "image_bytes": 14630,
+      "image_width": 800,
+      "image_height": 800
+    }
+  ]
+}

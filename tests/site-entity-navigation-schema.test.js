@@ -138,7 +138,7 @@ function breadcrumbUrls(node) {
 const expectedPublicBtvCount = (JSON.parse(read('data/bajaj-tvs-catalog.json')).products || []).filter(p => p && p.public === true).length;
 const expectedFlagshipHwCount = (JSON.parse(read('data/hw-parts-catalog.json')).parts || []).filter(p => p && p.is_flagship_page === true).length;
 const expectedFlagshipEngineCount = (JSON.parse(read('data/flagship-engines.json')).engines || []).filter(e => e && e.published === true).length;
-const expectedCanonicalTotal = 155 + 6 * expectedPublicBtvCount + expectedFlagshipHwCount + 6 * expectedFlagshipEngineCount;
+const expectedCanonicalTotal = 167 + 6 * expectedPublicBtvCount + expectedFlagshipHwCount + 6 * expectedFlagshipEngineCount;
 
 test('sitemap manifest contains exactly the expected canonical source pages', () => {
   const pages = sitemapPages();
