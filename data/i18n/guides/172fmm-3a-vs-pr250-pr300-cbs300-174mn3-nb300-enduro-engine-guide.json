@@ -40,12 +40,12 @@
   ],
   "locales": {
     "ru": {
-      "title": "172FMM-3A vs PR250 (172FMM-5), PR300, CBS300 (174MN-3) и NB300: совместимость запчастей | CHIXIANG",
+      "title": "172FMM-3A vs PR250, PR300, CBS300 и NB300: запчасти | CHIXIANG",
       "description": "Инженерное сравнение эндуро-платформ для KAYO, BSE, Avantis, Regulmoto, GR, KEWS, Motoland, Racer: 172FMM-3A без балансвала vs PR250 172FMM-5, палец Ø15/Ø17 мм, CDI 66×38×22 мм, 62 SKU CBS300.",
       "h1": "172FMM-3A vs PR250 (172FMM-5) vs PR300 (175FMM-5) vs CBS300 (174MN-3) и NB300: гид по совместимости запчастей эндуро",
       "metaLine": "Обновлено: Декабрь 2026 · Каталог 198 SKU CB / Эндуро — CHIXIANG MOTOR",
       "verdictLabel": "Чёткий ответ и границы поставок",
-      "verdictHtml": "Хотя дилеры объединяют все эти моторы под вывеской «250/300 эндуро», <strong>172FMM-3A (CB250-F)</strong> и <strong>PR250 (172FMM-5)</strong> не взаимозаменяемы по картерам, коленвалу и статору из-за балансирного вала, а <strong>CBS300 (174MN-3)</strong> не делит низ картера с <strong>NB300 (174MN-5)</strong>. <strong>Граница поставок CHIXIANG:</strong> мы отгружаем <strong>двигатели в сборе + запчасти</strong> для <code>CB150 / CB200-C / CB250 / CB250-F (172FMM-3A) / CB300-F (175FMM-3A)</code> от <strong>MOQ 50 шт. FOB Гуанчжоу</strong> (~10 раб. дней), и <strong>ТОЛЬКО запчасти</strong> для <code>PR250 / PR300 / CBS300 (62 SKU) / NB300 / NC250 / NC450</code>.",
+      "verdictHtml": "Хотя дилеры объединяют все эти моторы под вывеской «250/300 эндуро», <strong>172FMM-3A (CB250-F)</strong> и <strong>PR250 (172FMM-5)</strong> не взаимозаменяемы по картерам, коленвалу и статору из-за балансирного вала, а <strong>CBS300 (174MN-3)</strong> не делит низ картера с <strong>NB300 (174MN-5)</strong>. <strong>Граница поставок CHIXIANG:</strong> мы отгружаем оптом из Китая <strong>двигатели в сборе + запчасти</strong> для <code>CB150 / CB200-C / CB250 / CB250-F (172FMM-3A) / CB300-F (175FMM-3A)</code> от <strong>MOQ 50 шт. FOB Гуанчжоу</strong> (~10 раб. дней), и <strong>ТОЛЬКО запчасти</strong> для <code>PR250 / PR300 / CBS300 (62 SKU) / NB300 / NC250 / NC450</code>.",
       "sections": [
         {
           "heading": "1. Сводная матрица платформ и границ поставки для РФ и СНГ",
@@ -95,7 +95,7 @@
                 "Водяное охлаждение · Эндуро 300cc",
                 "Вертикальный водяной OHC",
                 "<strong>ТОЛЬКО запчасти</strong> (<strong>62 SKU</strong> в наличии)",
-                "<a href=\"{cb-enduro-parts}#cx-cb-002\">Муфта (#cx-cb-002)</a> · <a href=\"{cb-enduro-parts}#cx-cb-009\">Магнето (#cx-cb-009)</a>"
+                "<a href=\"{cb-enduro-parts}#cx-cb-002\">Обгонная муфта стартера (#cx-cb-002)</a> · <a href=\"{cb-enduro-parts}#cx-cb-009\">Магнето (#cx-cb-009)</a>"
               ],
               [
                 "<strong>NB300 (174MN-5)</strong>",
@@ -117,7 +117,7 @@
         {
           "heading": "2. Карта критической взаимозаменяемости (прямые якоря SKU)",
           "paragraphs": [
-            "Более 70 % возвратов в сервисах эндуро происходят из-за четырёх типовых ошибок подбора деталей. Используйте проверенные SKU-карточки каталога <a href=\"{cb-enduro-parts}\">cb-enduro-engine-parts</a> для безошибочного заказа:"
+            "Большинство возвратов и пересорта в сервисах эндуро возникает из-за четырёх типовых ошибок подбора деталей. Используйте проверенные SKU-карточки каталога <a href=\"{cb-enduro-parts}\">cb-enduro-engine-parts</a> для безошибочного заказа:"
           ],
           "table": {
             "allowLinks": true,
@@ -132,7 +132,7 @@
                 "<strong>Поршневой палец Ø15 vs Ø17 мм</strong>",
                 "165FMM / 166FMM (CBB250, палец <strong>Ø15 мм</strong>): <a href=\"{cb-enduro-parts}#cx-cb-063\">#cx-cb-063</a>",
                 "169FMM / 172FMM (CB250, палец <strong>Ø17 мм</strong>): <a href=\"{cb-enduro-parts}#cx-cb-014\">#cx-cb-014</a> / <a href=\"{cb-enduro-parts}#cx-cb-064\">#cx-cb-064</a>",
-                "НУЛЕВАЯ взаимозаменяемость. Всегда замеряйте палец и ЦПГ Ø65,5 vs Ø69/72 мм перед отгрузкой."
+                "НУЛЕВАЯ взаимозаменяемость. Всегда замеряйте поршневой палец (Ø15 vs Ø17 мм) и диаметр цилиндра (Ø65,5 мм у 165/166FMM против 169FMM/172FMM Ø72 мм) перед заказом."
               ],
               [
                 "<strong>172FMM-3A vs PR250 (172FMM-5)</strong>",
@@ -217,12 +217,12 @@
       ]
     },
     "es": {
-      "title": "172FMM-3A vs PR250 (172FMM-5), PR300, CBS300 (174MN-3) y NB300: Guía de Repuestos Enduro | CHIXIANG",
+      "title": "172FMM-3A vs PR250, PR300, CBS300 y NB300: Refacciones | CHIXIANG",
       "description": "Comparativa de compatibilidad en repuestos y motores cadenilleros OHC 250/300: 172FMM-3A vs 172FMM-5 balanceador, perno de pistón Ø15 vs Ø17 mm, CDI 66×38×22 mm y 62 SKUs CBS300.",
       "h1": "172FMM-3A vs PR250 (172FMM-5) vs PR300 (175FMM-5) vs CBS300 (174MN-3) y NB300: Guía Enduro y Repuestos",
       "metaLine": "Actualizado: Diciembre 2026 · Catálogo Técnico de 198 SKUs CB / Enduro — CHIXIANG MOTOR",
       "verdictLabel": "Veredicto directo y alcance de suministro",
-      "verdictHtml": "Aunque muchos talleres llaman \"250/300 cadenillero\" a toda la gama off-road, <strong>172FMM-3A (CB250-F)</strong> y <strong>PR250 (172FMM-5)</strong> NO comparten cárter ni cigüeñal por el eje balanceador, y <strong>CBS300 (174MN-3)</strong> difiere de <strong>NB300 (174MN-5)</strong>. <strong>Alcance CHIXIANG:</strong> suministramos <strong>motores completos + repuestos</strong> para <code>CB150 / CB200-C / CB250 / CB250-F (172FMM-3A) / CB300-F (175FMM-3A)</code> desde <strong>MOQ 50 uds. FOB Guangzhou</strong> (~10 días hábiles), y <strong>SOLO repuestos</strong> para <code>PR250 / PR300 / CBS300 (62 SKUs) / NB300 / NC250 / NC450</code>.",
+      "verdictHtml": "Aunque muchos talleres llaman \"250/300 cadenillero\" a toda la gama off-road, <strong>172FMM-3A (CB250-F)</strong> y <strong>PR250 (172FMM-5)</strong> NO comparten cárter ni cigüeñal por el eje balanceador y la cadenilla / cadena de distribución, y <strong>CBS300 (174MN-3)</strong> difiere de <strong>NB300 (174MN-5)</strong>. <strong>Alcance CHIXIANG al por mayor (mayoreo):</strong> suministramos <strong>motores completos + repuestos y refacciones</strong> para <code>CB150 / CB200-C / CB250 / CB250-F (172FMM-3A) / CB300-F (175FMM-3A)</code> desde <strong>MOQ 50 uds. FOB Guangzhou</strong> (~10 días hábiles), y <strong>SOLO repuestos</strong> para <code>PR250 / PR300 / CBS300 (62 SKUs) / NB300 / NC250 / NC450</code>.",
       "sections": [
         {
           "heading": "1. Matriz técnica de plataformas Enduro y alcance de entrega",
@@ -313,7 +313,7 @@
               ],
               [
                 "<strong>172FMM-3A vs PR250 (172FMM-5)</strong>",
-                "172FMM-3A sin balanceador: <a href=\"{cb-enduro-parts}#cx-cb-044\">carburador (#cx-cb-044)</a>, <a href=\"{cb-enduro-parts}#cx-cb-065\">biela (#cx-cb-065)</a>",
+                "172FMM-3A sin balanceador: <a href=\"{cb-enduro-parts}#cx-cb-044\">carburador (#cx-cb-044)</a>, <a href=\"{cb-enduro-parts}#cx-cb-065\">cigüeñal y biela (#cx-cb-065)</a>",
                 "172FMM-5 PR250 con balanceador: <a href=\"{cb-enduro-parts}#cx-cb-020\">estator DC 8 bobinas (#cx-cb-020)</a>",
                 "Cigüeñal, cárter y encendido no cruzan; confirme distancia de espárragos de cilindro."
               ],
@@ -335,11 +335,11 @@
         {
           "heading": "3. Consolidación mixta de motores CB y refacciones enduro",
           "paragraphs": [
-            "Maximice rotación en distribuidoras de Colombia, Perú, Bolivia, Argentina y México combinando motores completos y repuestos de alta demanda:"
+            "Maximice rotación en distribuidoras de Colombia, Perú, Bolivia, Argentina y México combinando al por mayor (mayoreo) motores completos y repuestos y refacciones de alta demanda:"
           ],
           "bullets": [
             "<strong>Motores completos de rotación rápida:</strong> incluya <a href=\"{cb}\">CB250-F (172FMM-3A) y CB300-F (175FMM-3A)</a> en su lote mixto desde MOQ 50 unidades FOB Guangzhou (~10 días hábiles).",
-            "<strong>Refacciones / Repuestos de respaldo:</strong> sume cadenillas, juegos de empaquetaduras, los 62 SKUs verificados para <code>CBS300 (174MN-3)</code>, estatores <code>PR250</code> (<a href=\"{cb-enduro-parts}#cx-cb-020\">#cx-cb-020</a>) y piezas <code>NC450</code>."
+            "<strong>Refacciones / Repuestos de respaldo:</strong> sume kits de cadenilla / cadena de distribución, juegos de empaquetaduras, los 62 SKUs verificados para <code>CBS300 (174MN-3)</code>, estatores <code>PR250</code> (<a href=\"{cb-enduro-parts}#cx-cb-020\">#cx-cb-020</a>) y piezas <code>NC450</code>."
           ]
         }
       ],
@@ -394,12 +394,12 @@
       ]
     },
     "pt": {
-      "title": "172FMM-3A vs PR250 (172FMM-5), PR300, CBS300 (174MN-3) e NB300: Guia Trilha/Enduro | CHIXIANG",
+      "title": "172FMM-3A vs PR250, PR300, CBS300 e NB300: Peças Trilha | CHIXIANG",
       "description": "Comparativo de compatibilidade em peças OHC 250/300 para o mercado brasileiro (Santos / Paranaguá / Itajaí): 172FMM-3A vs 172FMM-5 com balanceiro, pino Ø15/Ø17 mm, CDI 66×38×22 mm e 62 SKUs CBS300.",
       "h1": "172FMM-3A vs PR250 (172FMM-5) vs PR300 (175FMM-5) vs CBS300 (174MN-3) e NB300: Guia Enduro e Peças",
       "metaLine": "Atualizado: Dezembro 2026 · Catálogo Técnico de 198 SKUs CB / Trilha — CHIXIANG MOTOR",
       "verdictLabel": "Resposta direta e limite de fornecimento",
-      "verdictHtml": "Embora muitos mecânicos chamem tudo de \"motor 250/300 de trilha\", <strong>172FMM-3A (CB250-F)</strong> e <strong>PR250 (172FMM-5)</strong> NÃO compartilham carcaça nem virabrequim por causa do eixo balanceiro, e o <strong>CBS300 (174MN-3)</strong> difere do <strong>NB300 (174MN-5)</strong>. <strong>Escopo CHIXIANG:</strong> fornecemos <strong>motores completos + peças</strong> para <code>CB150 / CB200-C / CB250 / CB250-F (172FMM-3A) / CB300-F (175FMM-3A)</code> com <strong>MOQ 50 unidades FOB Guangzhou</strong> (~10 dias úteis), e <strong>APENAS peças</strong> para <code>PR250 / PR300 / CBS300 (62 SKUs) / NB300 / NC250 / NC450</code>.",
+      "verdictHtml": "Embora muitos mecânicos chamem tudo de \"motor 250/300 de trilha\", <strong>172FMM-3A (CB250-F)</strong> e <strong>PR250 (172FMM-5)</strong> NÃO compartilham carcaça nem virabrequim por causa do eixo balanceiro, e o <strong>CBS300 (174MN-3)</strong> difere do <strong>NB300 (174MN-5)</strong>. <strong>Escopo CHIXIANG no atacado:</strong> fornecemos <strong>motores completos + peças</strong> para <code>CB150 / CB200-C / CB250 / CB250-F (172FMM-3A) / CB300-F (175FMM-3A)</code> com <strong>MOQ 50 unidades FOB Guangzhou</strong> (~10 dias úteis), e <strong>APENAS peças</strong> para <code>PR250 / PR300 / CBS300 (62 SKUs) / NB300 / NC250 / NC450</code>.",
       "sections": [
         {
           "heading": "1. Matriz de plataformas Trilha / Enduro e escopo de fornecimento",
@@ -486,7 +486,7 @@
                 "<strong>Pino do Pistão Ø15 vs Ø17 mm</strong>",
                 "165FMM / 166FMM (CBB250, pino <strong>Ø15 mm</strong>): <a href=\"{cb-enduro-parts}#cx-cb-063\">#cx-cb-063</a>",
                 "169FMM / 172FMM (CB250, pino <strong>Ø17 mm</strong>): <a href=\"{cb-enduro-parts}#cx-cb-014\">#cx-cb-014</a> / <a href=\"{cb-enduro-parts}#cx-cb-064\">#cx-cb-064</a>",
-                "Incompatível. Sempre confira pino do pistão antes de encomendar kit cilindro ou virabrequim."
+                "Incompatível. Sempre confira pino do pistão antes de fechar pedido no atacado de kit cilindro ou virabrequim."
               ],
               [
                 "<strong>172FMM-3A vs PR250 (172FMM-5)</strong>",
@@ -553,7 +553,7 @@
       ],
       "ctaCard": {
         "title": "Solicite cotação mista de motores CB e peças de trilha (198 SKUs)",
-        "body": "Envie os códigos desejados (CB250-F / CB300-F + peças CBS300 / PR250 / NC450) e porto brasileiro ou PALOP de destino.",
+        "body": "Envie os códigos desejados no atacado (CB250-F / CB300-F + peças CBS300 / PR250 / NC450) e porto brasileiro ou PALOP de destino.",
         "primaryBtn": "Cotar Motores e Peças Trilha",
         "secondaryBtn": "Ver Catálogo 198 SKUs"
       },
@@ -571,7 +571,7 @@
       ]
     },
     "en": {
-      "title": "172FMM-3A vs PR250 (172FMM-5) vs PR300 vs CBS300 (174MN-3) & NB300: Enduro Parts Guide | CHIXIANG",
+      "title": "172FMM-3A vs PR250, PR300, CBS300 & NB300 Enduro Parts | CHIXIANG",
       "description": "Engineering interchangeability guide for 250cc/300cc OHC & liquid-cooled enduro engines: 172FMM-3A vs 172FMM-5 balance shaft, Ø15 vs Ø17 mm piston pins, 66×38×22 mm CDI, and 62 CBS300 catalog SKUs.",
       "h1": "172FMM-3A vs PR250 (172FMM-5) vs PR300 (175FMM-5) vs CBS300 (174MN-3) & NB300: Enduro Engine & Parts Guide",
       "metaLine": "Updated: December 2026 · 198-SKU CB / Enduro Engineering Reference — CHIXIANG MOTOR",

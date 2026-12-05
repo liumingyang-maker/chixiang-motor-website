@@ -626,6 +626,12 @@ ${renderBrandCards(catalog, lang)}
   }
   const modelHubsHtml = renderModelHubsSection(catalog, lang, page.brand);
   if (modelHubsHtml) parts.push(modelHubsHtml);
+  if (page.mode === 'hub' && lang === 'en' && !IS_ISOLATED) {
+    const guideBox = renderFamilyGuideBox('btv', 'en', 'margin-top:0;');
+    if (guideBox) {
+      parts.push(`      <section class="section" id="technical-guides">\n        <div class="container">${guideBox}\n        </div>\n      </section>`);
+    }
+  }
   if (page.brand === 'bajaj' && !IS_ISOLATED) {
     const ct100Html = ct100Bom.renderCt100BomSection(root, mLang(lang), {
       escapeHtml,

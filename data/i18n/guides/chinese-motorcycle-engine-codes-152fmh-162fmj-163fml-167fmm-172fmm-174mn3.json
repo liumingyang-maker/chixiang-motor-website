@@ -41,12 +41,12 @@
   ],
   "locales": {
     "en": {
-      "title": "Chinese Motorcycle Engine Codes: 152FMH, 162FMJ, 163FML, 167FMM, 172FMM & 174MN-3 Guide | CHIXIANG MOTOR",
+      "title": "Chinese Engine Codes 152FMH, 163FML, 172FMM, 174MN-3 | CHIXIANG",
       "description": "Decode Chinese motorcycle engine codes (152FMH, 162FMJ, 163FML, 167FMM, 172FMM, 174MN-2/3/5), check bore × stroke actual displacement, avoid 250cc marketing traps, and source direct from Chongqing.",
       "h1": "Chinese Motorcycle Engine Codes Explained: 152FMH, 162FMJ, 163FML, 167FMM, 172FMM & 174MN-3 Identification Guide",
       "metaLine": "Updated: December 2026 · Chongqing Factory SSOT Code Cross-Reference — CHIXIANG MOTOR",
       "verdictLabel": "Direct Answer for Importers & Workshops",
-      "verdictHtml": "In Chinese GB/T 5363-style crankcase numbering, every code encodes cylinder count (<code>1</code>), horizontal layout (<code>P</code> when tilted 80°), exact piston bore in mm (e.g., <code>62</code> = 62.0 mm, <code>63</code> = 63.5 mm, <code>72</code> = 72.0 mm), air vs. water cooling (<code>F</code> vs omitted/special), motorcycle use (<code>M</code>), and stroke suffix (<code>H/I/J/K/L/M/N</code>). Same bore codes hide different crankshafts, balancers, and supply boundaries. CHIXIANG MOTOR supplies factory-tested complete engines in mixed lots from <strong>MOQ 50 units</strong> (<strong>~10 working days</strong>, <strong>FOB Guangzhou</strong>) alongside precision aftermarket spare parts.",
+      "verdictHtml": "In Chinese GB/T 725 crankcase numbering, every code encodes cylinder count (<code>1</code>), horizontal layout (<code>P</code> when tilted 80°), exact piston bore in mm (e.g., <code>62</code> = 62.0 mm, <code>63</code> = 63.5 mm, <code>72</code> = 72.0 mm), air vs. water cooling (<code>F</code> vs omitted/special), motorcycle use (<code>M</code>), and stroke suffix (<code>H/I/J/K/L/M/N</code>). Same bore codes hide different crankshafts, balancers, and supply boundaries. CHIXIANG MOTOR supplies factory-tested complete engines in mixed lots from <strong>MOQ 50 units</strong> (<strong>~10 working days</strong>, <strong>FOB Guangzhou</strong>) alongside precision aftermarket spare parts.",
       "sections": [
         {
           "heading": "1. Decoding Chinese Crankcase Code Anatomy (Left-to-Right Rule)",
@@ -282,12 +282,12 @@
       ]
     },
     "ru": {
-      "title": "Маркировка китайских двигателей: 152FMH, 162FMJ, 163FML, 167FMM, 172FMM и 174MN-3 | CHIXIANG",
+      "title": "Коды двигателей 152FMH, 163FML, 172FMM, 174MN-3 + расчёт | CHIXIANG",
       "description": "Полная расшифровка кодов картера мотоциклов и трициклов (152FMH, 162FMJ, 163FML, 167FMM, 172FMM-3A/5, 174MN-2/3/5), реальный объём по диаметру и ходу поршня и оптовые поставки от 50 шт.",
       "h1": "Расшифровка маркировки китайских двигателей: полный справочник 152FMH, 162FMJ, 163FML, 167FMM, 172FMM и 174MN-3",
       "metaLine": "Обновлено: Декабрь 2026 · Технический эталон завода CHIXIANG MOTOR (Чунцин)",
       "verdictLabel": "Прямой ответ для импортёров и сервисов",
-      "verdictHtml": "Заводской штамп по китайскому стандарту GB/T кодирует число цилиндров (<code>1</code>), горизонтальную компоновку (буква <code>P</code>), диаметр цилиндра в миллиметрах (<code>62</code> = 62,0 мм; <code>63</code> = 63,5 мм; <code>72</code> = 72,0 мм), тип охлаждения (<code>F</code> — воздушное, без <code>F</code> — водяное), назначение (<code>M</code>) и индекс хода поршня (<code>H–N</code>). Однако одинаковый префикс с разными суффиксами (<code>172FMM-3A</code> vs <code>172FMM-5</code> или <code>174MN-2</code> vs <code>174MN-3</code>) означает совершенно разные картеры. CHIXIANG MOTOR отгружает проверенные двигатели в сборе от <strong>MOQ 50 шт.</strong> в миксе (~<strong>10 раб. дней</strong>, <strong>FOB Гуанчжоу</strong> с подготовкой под ж/д и авто сборные грузы) и оригинальные запчасти.",
+      "verdictHtml": "Заводской штамп по китайскому стандарту GB/T 725 кодирует число цилиндров (<code>1</code>), горизонтальную компоновку (буква <code>P</code>), диаметр цилиндра в миллиметрах (<code>62</code> = 62,0 мм; <code>63</code> = 63,5 мм; <code>72</code> = 72,0 мм), тип охлаждения (<code>F</code> — воздушное, без <code>F</code> — водяное), назначение (<code>M</code>) и индекс хода поршня (<code>H–N</code>). Однако одинаковый префикс с разными суффиксами (<code>172FMM-3A</code> vs <code>172FMM-5</code> или <code>174MN-2</code> vs <code>174MN-3</code>) означает совершенно разные картеры. CHIXIANG MOTOR отгружает проверенные двигатели в сборе от <strong>MOQ 50 шт.</strong> в миксе (~<strong>10 раб. дней</strong>, <strong>FOB Гуанчжоу</strong> с подготовкой под ж/д и авто сборные грузы) и оригинальные запчасти.",
       "sections": [
         {
           "heading": "1. Как читать код на картере слева направо",
@@ -410,7 +410,7 @@
               ],
               [
                 "<strong>AC320 (175MN)</strong>",
-                "Квадроцикл ATV/UTV, водяной вариатор CVT",
+                "Квадроцикл ATV/UTV, жидкостное охлаждение, вариатор CVT",
                 "75,0 × 65,0 мм",
                 "287,2 см³ (17 кВт / 28 Н·м)",
                 "Двигатель + запчасти · <a href=\"{ac320}\">AC320</a>"
@@ -496,7 +496,7 @@
         },
         {
           "q": "Как отличить штанговый CG от цепного CB по маркировке на картере?",
-          "a": "У классических штанговых моторов CG коды обычно начинаются с 156FMI, 162FMJ, 162FMK, 163FML и 167FMM (высота короба 500 мм), а у цепных верхневальных CB/эндуро — с 165FMM, 169FMM, 172FMM, 175FMM, 174MN-3 (высота 452 мм)."
+          "a": "У классических штанговых моторов CG коды обычно начинаются с 156FMI, 162FMJ, 162FMK, 163FML и 167FMM (высота короба 500 мм), а у цепных верхневальных CB/эндуро — с 165FMM, 169FMM, 172FMM, 175FMM, 174MN-3 (высота экспортного короба CB — 452 мм против 500 мм у CG)."
         },
         {
           "q": "Какой минимальный оптовый заказ и как работает гарантия?",
@@ -523,12 +523,12 @@
       ]
     },
     "es": {
-      "title": "Códigos de Motores Chinos: 152FMH, 162FMJ, 163FML, 167FMM, 172FMM y 174MN-3 | CHIXIANG",
+      "title": "Códigos Motores Chinos: 152FMH, 163FML, 172FMM, 174MN-3 | CHIXIANG",
       "description": "Descifre los códigos de motores chinos (152FMH, 162FMJ, 163FML, 167FMM, 172FMM-3A/5, 174MN-2/3), calcule cilindrada real por diámetro × carrera y evite errores entre varilleros CG y cadenilleros CB.",
       "h1": "Cómo Leer Códigos de Motores Chinos: Guía 152FMH, 162FMJ, 163FML, 167FMM, 172FMM y 174MN-3",
       "metaLine": "Actualizado: Diciembre 2026 · Estándar Oficial de Fábrica CHIXIANG MOTOR",
       "verdictLabel": "Respuesta directa para importadores y talleres",
-      "verdictHtml": "El código grabado en el cárter chino indica cilindros (<code>1</code>), disposición horizontal (<code>P</code> en motos tipo Cub), diámetro del pistón en mm (<code>62</code> = 62.0 mm, <code>63</code> = 63.5 mm, <code>72</code> = 72.0 mm), enfriamiento por aire vs. agua (<code>F</code> vs ausencia de <code>F</code>), uso en moto (<code>M</code>) y rango de carrera (<code>H–N</code>). Códigos parecidos con sufijo distinto (<code>172FMM-3A</code> vs <code>172FMM-5</code> o <code>174MN-2</code> vs <code>174MN-3</code>) no comparten cárter ni cigüeñal. CHIXIANG MOTOR exporta motores probados al 100 % desde <strong>MOQ 50 unidades mixtas</strong> (~<strong>10 días hábiles</strong>, <strong>FOB Guangzhou</strong>) y repuestos OEM.",
+      "verdictHtml": "El código grabado en el cárter chino bajo la norma GB/T 725 indica cilindros (<code>1</code>), disposición horizontal (<code>P</code> en motos tipo Cub), diámetro del pistón en mm (<code>62</code> = 62.0 mm, <code>63</code> = 63.5 mm, <code>72</code> = 72.0 mm), enfriamiento por aire vs. agua (<code>F</code> vs ausencia de <code>F</code>), uso en moto (<code>M</code>) y rango de carrera (<code>H–N</code>). Códigos parecidos con sufijo distinto (<code>172FMM-3A</code> vs <code>172FMM-5</code> o <code>174MN-2</code> vs <code>174MN-3</code>) no comparten cárter ni cigüeñal. CHIXIANG MOTOR exporta motores probados al 100 % desde <strong>MOQ 50 unidades mixtas</strong> (~<strong>10 días hábiles</strong>, <strong>FOB Guangzhou</strong>) y repuestos OEM.",
       "sections": [
         {
           "heading": "1. Anatomía del código grabado en cárter (lectura de izquierda a derecha)",
@@ -757,12 +757,12 @@
       ]
     },
     "pt": {
-      "title": "Códigos de Motores Chineses: 152FMH, 162FMJ, 163FML, 167FMM, 172FMM e 174MN-3 | CHIXIANG",
+      "title": "Códigos Motores Chineses: 152FMH, 163FML, 172FMM, 174MN-3 | CHIXIANG",
       "description": "Entenda a nomenclatura de motores chineses (152FMH, 162FMJ, 163FML, 167FMM, 172FMM-3A/5, 174MN-2/3), calcule a cilindrada real por diâmetro × curso e compre direto de Chongqing.",
       "h1": "Códigos de Motores Chineses Explicados: Guia 152FMH, 162FMJ, 163FML, 167FMM, 172FMM e 174MN-3",
       "metaLine": "Atualizado: Dezembro 2026 · Referência Oficial de Engenharia CHIXIANG MOTOR",
       "verdictLabel": "Resposta direta para importadores e oficinas",
-      "verdictHtml": "Na gravação chinesa de carcaça, cada código informa número de cilindros (<code>1</code>), posição horizontal (<code>P</code>), diâmetro nominal do pistão em mm (<code>62</code> = 62,0 mm, <code>63</code> = 63,5 mm, <code>72</code> = 72,0 mm), refrigeração a ar vs água (<code>F</code> vs omissão), uso motociclístico (<code>M</code>) e faixa de curso (<code>H–N</code>). Sufixos diferentes no mesmo bloco (<code>172FMM-3A</code> vs <code>172FMM-5</code> ou <code>174MN-2</code> vs <code>174MN-3</code>) não são intercambiáveis. A CHIXIANG MOTOR fornece motores testados 100 % em bancada a partir de <strong>MOQ 50 unidades mistas</strong> (~<strong>10 dias úteis</strong>, <strong>FOB Guangzhou</strong>) e peças OEM.",
+      "verdictHtml": "Na gravação chinesa de carcaça sob o padrão GB/T 725, cada código informa número de cilindros (<code>1</code>), posição horizontal (<code>P</code>), diâmetro nominal do pistão em mm (<code>62</code> = 62,0 mm, <code>63</code> = 63,5 mm, <code>72</code> = 72,0 mm), refrigeração a ar vs água (<code>F</code> vs omissão), uso motociclístico (<code>M</code>) e faixa de curso (<code>H–N</code>). Sufixos diferentes no mesmo bloco (<code>172FMM-3A</code> vs <code>172FMM-5</code> ou <code>174MN-2</code> vs <code>174MN-3</code>) não são intercambiáveis. A CHIXIANG MOTOR fornece no atacado motores testados 100 % em bancada a partir de <strong>MOQ 50 unidades mistas</strong> (~<strong>10 dias úteis</strong>, <strong>FOB Guangzhou</strong>) e peças OEM.",
       "sections": [
         {
           "heading": "1. Anatomia do código gravado no bloco (da esquerda para a direita)",
@@ -822,28 +822,28 @@
               ],
               [
                 "<strong>CG150 (CX162FMJ)</strong>",
-                "Vareta Vertical OHV, Ar",
+                "Motor de vareta (OHV) vertical, Ar",
                 "62,0 × 49,5 mm",
                 "149 mL (classe 150 cc)",
                 "Motor Completo + Peças · <a href=\"{cg150}\">CG150</a>"
               ],
               [
                 "<strong>CG200 (CX163FML)</strong>",
-                "Vareta Vertical OHV (10 kW / 13,5 N·m)",
+                "Motor de vareta (OHV) vertical (10 kW / 13,5 N·m)",
                 "63,5 × 62,2 mm",
                 "197 mL (classe 200 cc)",
                 "Motor Completo + Peças · <a href=\"{cg200}\">CG200</a>"
               ],
               [
                 "<strong>CG250 (CX167FMM)</strong>",
-                "Vareta Vertical OHV, Ar",
+                "Motor de vareta (OHV) vertical, Ar",
                 "67,0 × 65,0 mm",
                 "229,5 mL (250 comercial)",
                 "Motor Completo + Peças · <a href=\"{cg}\">Linha CG</a>"
               ],
               [
                 "<strong>CG250SB (Água)</strong>",
-                "Vareta Vertical, Refrigeração a Água",
+                "Motor de vareta (OHV) vertical, Refrigeração a Água",
                 "70,0 × 64,0 mm",
                 "246,3 mL (11,5 kW / 19,5 N·m)",
                 "Motor Completo + Peças · <a href=\"{cg250sb}\">CG250SB</a>"
@@ -973,7 +973,7 @@
       ],
       "ctaCard": {
         "title": "Valide seus códigos de bloco diretamente com nossa engenharia",
-        "body": "Envie os códigos gravados e o mix desejado (a partir de 50 unidades FOB Guangzhou) para receber confirmação técnica e Proforma Invoice.",
+        "body": "Envie os códigos gravados e o mix desejado no atacado (a partir de 50 unidades FOB Guangzhou) para receber confirmação técnica e Proforma Invoice.",
         "primaryBtn": "Solicitar Cotação Técnica",
         "secondaryBtn": "Bancada 100 % Quente e Frio"
       },

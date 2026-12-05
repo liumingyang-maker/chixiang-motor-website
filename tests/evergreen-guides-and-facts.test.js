@@ -100,6 +100,11 @@ test('Step 2 Guides: 13 targeted pages exist with strict subset hreflang, static
       assert.ok(bc, `${rel}: BreadcrumbList schema required`);
       assert.ok(faq && Array.isArray(faq.mainEntity) && faq.mainEntity.length === 5, `${rel}: 5 FAQPage items required`);
 
+      // Verify <title> length <= 75 chars (60-75 golden window)
+      const titleMatch = html.match(/<title>([^<]+)<\/title>/i);
+      assert.ok(titleMatch, `${rel}: missing <title>`);
+      assert.ok(titleMatch[1].length <= 75, `${rel}: <title> length ${titleMatch[1].length} exceeds 75 chars (${titleMatch[1]})`);
+
       // Verify internal fragment anchors (#cx-cb-*, #cx-hz-*) resolve on target pages
       const bodyOnly = html.slice(html.indexOf('<main>'), html.indexOf('</main>'));
       for (const m of bodyOnly.matchAll(/href="([^"]+#(cx-(?:cb|hz)-[a-z0-9-]+))"/gi)) {
@@ -118,46 +123,117 @@ test('Guide 1 displacement calculator renders statically and computes exact swep
     const html = read(`${lang}/${calcSlug}.html`);
     assert.ok(html.includes('id="displacement-calculator"'));
     assert.ok(html.includes('src="/js/engine-displacement-calc.js"'));
-    assert.ok(html.includes('197.0'), `${lang}: static fallback 197.0 cc missing`);
+    assert.ok(html.includes('196.98'), `${lang}: static geometric 196.98 missing`);
+    assert.ok(html.includes(`data-calc-lang="${lang}"`), `${lang}: data-calc-lang missing`);
     for (const preset of ['162FMJ', '163FML', '172FMM', '175FMM', '174MN-2', '1P60FMJ']) {
       assert.ok(html.includes(`data-disp-preset="${preset}"`), `${lang}: missing preset ${preset}`);
     }
+    if (lang !== 'en') {
+      assert.doesNotMatch(html, /CG200 \/ CX163FML \(197\.0 cc · 200cc class\)/, `${lang}: English calculator default leaked`);
+    }
   }
 
-  // Exercise DOM script cleanly with lightweight mock elements
-  const makeEl = (val = '') => ({
-    value: val, textContent: '', listeners: {},
-    attrs: {},
-    getAttribute(k) { return this.attrs[k] || null; },
-    addEventListener(ev, fn) { this.listeners[ev] = fn; }
-  });
-  const form = makeEl(); form.attrs['data-unit-label'] = 'cc';
-  const bore = makeEl('63.5');
-  const stroke = makeEl('62.2');
-  const outCc = makeEl();
-  const outClass = makeEl();
-  const outFormula = makeEl();
-  const presets = ['172FMM', '174MN-2', '1P60FMJ'].map((p) => {
-    const btn = makeEl(); btn.attrs['data-disp-preset'] = p; return btn;
-  });
-  const map = { dispCalcForm: form, dispBore: bore, dispStroke: stroke, dispOutCc: outCc, dispOutClass: outClass, dispOutFormula: outFormula };
-  const ctx = {
-    document: {
-      readyState: 'complete',
-      getElementById: (id) => map[id] || null,
-      querySelectorAll: () => presets,
-      addEventListener: () => {}
-    },
-    Math
+  // Exercise DOM script cleanly across all 4 languages
+  const runCalc = (lang, unitLabel) => {
+    const makeEl = (val = '') => ({
+      value: val, textContent: '', listeners: {}, attrs: {},
+      getAttribute(k) { return this.attrs[k] || null; },
+      addEventListener(ev, fn) { this.listeners[ev] = fn; }
+    });
+    const form = makeEl();
+    form.attrs['data-unit-label'] = unitLabel;
+    form.attrs['data-calc-lang'] = lang;
+    const bore = makeEl('63.5');
+    const stroke = makeEl('62.2');
+    const outCc = makeEl();
+    const outClass = makeEl();
+    const outFormula = makeEl();
+    const presets = ['172FMM', '174MN-2', '1P60FMJ'].map((p) => {
+      const btn = makeEl(); btn.attrs['data-disp-preset'] = p; return btn;
+    });
+    const map = { dispCalcForm: form, dispBore: bore, dispStroke: stroke, dispOutCc: outCc, dispOutClass: outClass, dispOutFormula: outFormula };
+    const ctx = {
+      document: {
+        readyState: 'complete',
+        documentElement: { lang },
+        getElementById: (id) => map[id] || null,
+        querySelectorAll: () => presets,
+        addEventListener: () => {}
+      },
+      Math
+    };
+    vm.runInNewContext(read('js/engine-displacement-calc.js'), ctx);
+    return { outCc, outClass, outFormula, presets };
   };
-  vm.runInNewContext(read('js/engine-displacement-calc.js'), ctx);
-  assert.equal(outCc.textContent, '197.0 cc');
-  presets[0].listeners.click.call(presets[0]);
-  assert.equal(outCc.textContent, '250.0 cc');
-  presets[1].listeners.click.call(presets[1]);
-  assert.equal(outCc.textContent, '275.3 cc');
-  presets[2].listeners.click.call(presets[2]);
-  assert.equal(outCc.textContent, '149.9 cc');
+
+  const enRun = runCalc('en', 'cc');
+  assert.equal(enRun.outCc.textContent, '196.98 cc');
+  enRun.presets[0].listeners.click.call(enRun.presets[0]);
+  assert.equal(enRun.outCc.textContent, '249.99 cc');
+  assert.match(enRun.outClass.textContent, /249\.9 mL/);
+  enRun.presets[1].listeners.click.call(enRun.presets[1]);
+  assert.equal(enRun.outCc.textContent, '275.25 cc');
+  enRun.presets[2].listeners.click.call(enRun.presets[2]);
+  assert.equal(enRun.outCc.textContent, '149.85 cc');
+  assert.match(enRun.outClass.textContent, /149\.8 mL/);
+
+  for (const [lang, unit, expectedWord] of [
+    ['ru', 'см³', 'по каталогу'],
+    ['es', 'cc', 'catálogo'],
+    ['pt', 'cc', 'catálogo']
+  ]) {
+    const r = runCalc(lang, unit);
+    r.presets[0].listeners.click.call(r.presets[0]);
+    assert.ok(r.outClass.textContent.includes(expectedWord), `${lang}: preset label not localized`);
+    assert.doesNotMatch(r.outClass.textContent, /\bclass\b|commercial 300-class/i, `${lang}: English leak in JS preset`);
+  }
+});
+
+test('Audit P0/P1 invariants: FOB USD pricing, zero banned typos, 13/13 llms URLs & internal links', () => {
+  // 1. Guide 2 public USD FOB bands & non-defensive FAQ #1
+  const priceSlug = 'china-motorcycle-engine-wholesale-price-bom-cost-guide';
+  for (const lang of ['en', 'es', 'fr', 'ar', 'ru']) {
+    const html = read(`${lang}/${priceSlug}.html`);
+    for (const usd of ['USD 115', 'USD 120', 'USD 155', 'USD 190', 'USD 135']) {
+      assert.ok(html.includes(usd), `${lang}/${priceSlug}.html: missing ${usd}`);
+    }
+    assert.doesNotMatch(
+      html,
+      /Why won&#39;t CHIXIANG|Why won't CHIXIANG|Por qué no publican|Pourquoi n&#39;y a-t-il pas|Pourquoi n'y a-t-il pas|لماذا لا تنشر CHIXIANG|Почему на сайте не опубликован/i,
+      `${lang}/${priceSlug}.html: defensive FAQ #1 still present`
+    );
+  }
+
+  // 2. Sitewide zero banned typos / unverified figures
+  const allTargets = [
+    ...['en', 'fr', 'es', 'pt', 'ru', 'ar'].flatMap((d) => walkFiles(d, /\.html$/)),
+    'data/i18n/core-pages-locales.json',
+    ...fs.readdirSync(path.join(root, 'data', 'i18n', 'guides')).map((f) => `data/i18n/guides/${f}`)
+  ];
+  const bannedRe = /GB\/T\s*5363|Cotes exactas|مسامير البلي|\u041c\u041eQ|Более 70\s*%/;
+  for (const rel of allTargets) {
+    assert.doesNotMatch(read(rel), bannedRe, `${rel}: banned string detected`);
+  }
+
+  // 3. llms.txt & llms-full.txt contain all 13/13 targeted guide URLs
+  const llms = read('llms.txt');
+  const llmsFull = read('llms-full.txt');
+  for (const group of Object.values(TARGETED_GUIDE_ROUTES)) {
+    for (const relUrl of Object.values(group)) {
+      const fullUrl = `${ORIGIN}${relUrl}`;
+      assert.ok(llms.includes(fullUrl), `llms.txt missing ${fullUrl}`);
+      assert.ok(llmsFull.includes(fullUrl), `llms-full.txt missing ${fullUrl}`);
+    }
+  }
+
+  // 4. Internal guide links present on en/bajaj-tvs-engines-parts.html and ru/gorizontalnyj-dvigatel.html
+  const enBtv = read('en/bajaj-tvs-engines-parts.html');
+  assert.ok(enBtv.includes('/en/china-motorcycle-engine-wholesale-price-bom-cost-guide'));
+  assert.ok(enBtv.includes('/en/chinese-motorcycle-engine-codes-152fmh-162fmj-163fml-167fmm-172fmm-174mn3'));
+
+  const ruHoriz = read('ru/gorizontalnyj-dvigatel.html');
+  assert.ok(ruHoriz.includes('/ru/chinese-motorcycle-engine-codes-152fmh-162fmj-163fml-167fmm-172fmm-174mn3'));
+  assert.ok(ruHoriz.includes('/ru/china-motorcycle-engine-wholesale-price-bom-cost-guide'));
 });
 
 test('Modularity line-count limit keeps all new scripts <= 250 lines', () => {
