@@ -7,6 +7,7 @@ const {
   getFrameFaqs,
   getProductMountingPropertyPairs
 } = require('./lib/frame-mounting-module');
+const { renderFamilyGuideBox } = require('./lib/evergreen-guide-links');
 const root = path.join(__dirname, '..');
 const checkOnly = process.argv.includes('--check');
 const factFile = path.join(root, 'docs/geo-entity/fact-calibration/ENGINE_SPEC_MASTER.csv');
@@ -277,7 +278,7 @@ function renderCg(recordById, locale, language) {
         ${hwTable}
         <p style="margin-top:0.85rem;color:var(--text-secondary);line-height:1.7;">${escapeHtml(l.hwNote)}</p>${hwCatalogLink}
       </div>
-      ${renderFrameMountingSection({ mode: 'cg-hub', lang: language })}`;
+      ${renderFrameMountingSection({ mode: 'cg-hub', lang: language })}${renderFamilyGuideBox('cg', language)}`;
 }
 
 function renderCb(recordById, locale, language) {
@@ -318,7 +319,7 @@ function renderCb(recordById, locale, language) {
       </div>` : '';
   return `<div class="catalog-table-block" id="cb-specifications">
         ${table(l, [l.model, l.nominal, l.actual, l.maxPower, l.maxTorque, l.netWeight, l.packageDimensions, l.cooling, l.start, l.clutch, l.gears], rows)}
-      </div>${extHtml}`;
+      </div>${extHtml}${renderFamilyGuideBox('cb', language)}`;
 }
 
 function renderHorizontal(recordById, locale, language) {
@@ -360,7 +361,7 @@ function renderHorizontal(recordById, locale, language) {
         <p>${escapeHtml((cbHzLocales.hz_hub_upgrade[language] || cbHzLocales.hz_hub_upgrade.en).wd150Body)}</p>
         <p style="margin-top:0.85rem;"><a href="/${language}/horizontal-engine-parts" class="btn btn-accent">${escapeHtml((cbHzLocales.hz_hub_upgrade[language] || cbHzLocales.hz_hub_upgrade.en).ctaParts)}</a></p>
       </div>` : '')}
-      ${renderFrameMountingSection({ mode: 'horizontal', lang: language })}`;
+      ${renderFrameMountingSection({ mode: 'horizontal', lang: language })}${renderFamilyGuideBox('horizontal', language)}`;
 }
 
 function resolveFamilyFaqItems(locale, route) {

@@ -21,6 +21,7 @@ const {
   HREFLANG_MAP,
   LANG_DISPLAY_NAMES,
   ROUTE_GROUPS,
+  TARGETED_GUIDE_ROUTES,
   LOCALE_CHROME,
   escapeHtml,
   escapeAttr,
@@ -1003,7 +1004,7 @@ function main() {
 
   // 5. Sync sitemap.xml for all active 6-language roles and remove archived zh-cn URLs
   const urlsToEnsure = [];
-  for (const [role, group] of Object.entries(ROUTE_GROUPS)) {
+  for (const [role, group] of [...Object.entries(ROUTE_GROUPS), ...Object.entries(TARGETED_GUIDE_ROUTES)]) {
     const prio = role === 'home' ? '1.0' : (['products', 'cg', 'cb', 'horizontal', 'parts', 'btv-hub', 'hw300-water-cooled-engine'].includes(role) ? '0.8' : '0.7');
     for (const lang of LANGS) {
       if (group[lang]) urlsToEnsure.push([`${ORIGIN}${group[lang]}`, prio]);

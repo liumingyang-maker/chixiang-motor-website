@@ -123,6 +123,32 @@ for (const slug of GUIDE_SLUGS) {
   ROUTE_GROUPS[slug] = Object.fromEntries(LANGS.map((l) => [l, `/${l}/${slug}`]));
 }
 
+const TARGETED_GUIDE_ROUTES = {
+  'chinese-motorcycle-engine-codes-152fmh-162fmj-163fml-167fmm-172fmm-174mn3': {
+    en: '/en/chinese-motorcycle-engine-codes-152fmh-162fmj-163fml-167fmm-172fmm-174mn3',
+    ru: '/ru/chinese-motorcycle-engine-codes-152fmh-162fmj-163fml-167fmm-172fmm-174mn3',
+    es: '/es/chinese-motorcycle-engine-codes-152fmh-162fmj-163fml-167fmm-172fmm-174mn3',
+    pt: '/pt/chinese-motorcycle-engine-codes-152fmh-162fmj-163fml-167fmm-172fmm-174mn3'
+  },
+  'china-motorcycle-engine-wholesale-price-bom-cost-guide': {
+    en: '/en/china-motorcycle-engine-wholesale-price-bom-cost-guide',
+    es: '/es/china-motorcycle-engine-wholesale-price-bom-cost-guide',
+    fr: '/fr/china-motorcycle-engine-wholesale-price-bom-cost-guide',
+    ar: '/ar/china-motorcycle-engine-wholesale-price-bom-cost-guide',
+    ru: '/ru/china-motorcycle-engine-wholesale-price-bom-cost-guide'
+  },
+  '172fmm-3a-vs-pr250-pr300-cbs300-174mn3-nb300-enduro-engine-guide': {
+    en: '/en/172fmm-3a-vs-pr250-pr300-cbs300-174mn3-nb300-enduro-engine-guide',
+    ru: '/ru/172fmm-3a-vs-pr250-pr300-cbs300-174mn3-nb300-enduro-engine-guide',
+    es: '/es/172fmm-3a-vs-pr250-pr300-cbs300-174mn3-nb300-enduro-engine-guide',
+    pt: '/pt/172fmm-3a-vs-pr250-pr300-cbs300-174mn3-nb300-enduro-engine-guide'
+  }
+};
+
+function resolveRouteGroup(role) {
+  return ROUTE_GROUPS[role] || TARGETED_GUIDE_ROUTES[role] || null;
+}
+
 const LOCALE_CHROME = {
   en: {
     code: 'EN', dir: 'ltr',
@@ -319,7 +345,7 @@ function escapeAttr(value) {
 }
 
 function rolePath(role, lang) {
-  const group = ROUTE_GROUPS[role];
+  const group = resolveRouteGroup(role);
   if (!group) throw new Error(`Unknown matrix role: ${role}`);
   return group[lang] || group.en;
 }
@@ -329,7 +355,7 @@ function roleUrl(role, lang) {
 }
 
 function hreflangTagsHtml(role, indent = '  ') {
-  const group = ROUTE_GROUPS[role];
+  const group = resolveRouteGroup(role);
   if (!group) throw new Error(`Unknown matrix role for hreflang: ${role}`);
   const lines = [];
   for (const lang of LANGS) {
@@ -346,7 +372,7 @@ function waHref(lang, modelLabel) {
 }
 
 function langDropdownLinksHtml(role, activeLang, indent = '            ') {
-  const group = ROUTE_GROUPS[role] || ROUTE_GROUPS.home;
+  const group = resolveRouteGroup(role) || ROUTE_GROUPS.home;
   return LANGS.filter(l => group[l]).map(l => {
     const cls = l === activeLang ? ' class="active"' : '';
     return `${indent}<a href="${group[l]}" hreflang="${HREFLANG_MAP[l]}"${cls}>${LANG_DISPLAY_NAMES[l]}</a>`;
@@ -376,7 +402,8 @@ function renderMobileNav(lang, activeRole, quoteHref) {
     return `      <li><a href="${href}"${current}>${escapeHtml(label)}<span class="mnav-arrow">&rsaquo;</span></a></li>`;
   }).join('\n');
 
-  const langLinks = LANGS.map(l =>
+  const langGroup = resolveRouteGroup(activeRole) || ROUTE_GROUPS.home;
+  const langLinks = LANGS.filter(l => langGroup[l]).map(l =>
     `<a href="${rolePath(activeRole || 'home', l)}" hreflang="${HREFLANG_MAP[l]}">${LANG_DISPLAY_NAMES[l]}</a>`
   ).join('');
 
@@ -506,6 +533,8 @@ module.exports = {
   HREFLANG_MAP,
   LANG_DISPLAY_NAMES,
   ROUTE_GROUPS,
+  TARGETED_GUIDE_ROUTES,
+  resolveRouteGroup,
   LOCALE_CHROME,
   escapeHtml,
   escapeAttr,

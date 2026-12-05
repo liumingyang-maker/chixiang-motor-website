@@ -46,10 +46,12 @@ const allowedClasses = new Set(['FACT_FIX', 'OWNER_ENHANCEMENT', 'TRANSLATION_SY
 
 test('page matrix covers every canonical sitemap URL exactly once', () => {
   const rows = parseCsv(read('docs/geo-entity/phase-6-1b/PAGE_CHANGE_MATRIX.csv'));
+  const { TARGETED_GUIDE_ROUTES } = require('../scripts/i18n-matrix');
+  const targetedGuideCount = Object.values(TARGETED_GUIDE_ROUTES || {}).reduce((n, g) => n + Object.keys(g).length, 0);
   const publicBtvCount = (JSON.parse(read('data/bajaj-tvs-catalog.json')).products || []).filter(p => p && p.public === true).length;
   const flagshipHwCount = (JSON.parse(read('data/hw-parts-catalog.json')).parts || []).filter(p => p && p.is_flagship_page === true).length;
   const flagshipEngineCount = (JSON.parse(read('data/flagship-engines.json')).engines || []).filter(e => e && e.published === true).length;
-  const expectedCount = 167 + 6 * publicBtvCount + flagshipHwCount + 6 * flagshipEngineCount;
+  const expectedCount = 167 + 6 * publicBtvCount + flagshipHwCount + 6 * flagshipEngineCount + targetedGuideCount;
   assert.equal(rows.length, expectedCount);
   assert.equal(new Set(rows.map(row => row.url)).size, expectedCount);
   assert.deepEqual([...rows.map(row => row.url)].sort(), [...sitemapUrls].sort());

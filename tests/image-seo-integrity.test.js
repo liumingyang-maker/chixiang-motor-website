@@ -63,9 +63,9 @@ test('no unreferenced orphan files or old Chinese filename artifacts remain in r
   }
 });
 
-test('all 209 canonical HTML pages have zero broken images, zero empty alt, explicit dimensions, and valid og:image', () => {
+test('all 222 canonical HTML pages have zero broken images, zero empty alt, explicit dimensions, and valid og:image', () => {
   const canonical = getCanonicalEntries();
-  assert.equal(canonical.length, 209, 'expected 209 canonical URLs across 6 active export languages');
+  assert.equal(canonical.length, 222, 'expected 222 canonical URLs across 6 active export languages');
 
   const genericRe = /(auto-clutch-\d|factory-\d|-photo-\d|-render-\d|prod-\d|img-\d|主图|\.(png|jpg|jpeg)$)/i;
   const enBoiler = /Complete Engine Assembly|Clutch Cover &|Cylinder Fins &|Frame Mounting Interface|High-Capacity Sump|Coolant Routing Ports|External Reverse Interface/i;

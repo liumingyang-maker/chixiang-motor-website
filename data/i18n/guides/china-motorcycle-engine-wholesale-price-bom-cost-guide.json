@@ -1,0 +1,898 @@
+{
+  "slug": "china-motorcycle-engine-wholesale-price-bom-cost-guide",
+  "languages": ["en", "es", "fr", "ar", "ru"],
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "ogImage": "https://chixiangmotor.com/images/factory-showcase/chixiang-engine-hot-cold-bench-testing.webp",
+  "quoteInterest": "multiple",
+  "waModel": "Wholesale FOB Guangzhou BOM & Freight Quote (MOQ 50)",
+  "figures": [
+    {
+      "src": "/images/factory-showcase/chixiang-engine-hot-cold-bench-testing.webp",
+      "cover": true,
+      "alt": {
+        "en": "CHIXIANG MOTOR Chongqing factory 100% hot and cold bench testing before FOB Guangzhou shipment",
+        "es": "Fábrica CHIXIANG MOTOR en Chongqing realizando pruebas 100 % en banco frío y caliente antes de embarque FOB Guangzhou",
+        "fr": "Usine CHIXIANG MOTOR à Chongqing : test au banc chaud et froid à 100 % avant expédition FOB Guangzhou",
+        "ar": "مصنع CHIXIANG MOTOR في تشونغتشينغ: اختبار 100% بارد وساخن على المنصة قبل الشحن FOB قوانغتشو",
+        "ru": "Завод CHIXIANG MOTOR в Чунцине: 100 % холодные и горячие стендовые испытания перед отгрузкой FOB Гуанчжоу"
+      },
+      "caption": {
+        "en": "100% cold and hot bench testing verifies compression, shift engagement, oil pressure, and magneto output before crating.",
+        "es": "La prueba al 100 % en banco frío y caliente valida compresión, cambios, presión de aceite y salida de estator antes del empaque.",
+        "fr": "Le test au banc à froid et à chaud à 100 % contrôle compression, boîte de vitesses, étanchéité et magnéto avant mise en carton.",
+        "ar": "اختبار 100% بارد وساخن يفحص الانضغاط وتبديل الغيارات وضغط الزيت وكفاءة الملف قبل التعبئة.",
+        "ru": "100 % холодный и горячий стендовый контроль компрессии, КПП, герметичности и генератора перед упаковкой."
+      }
+    },
+    {
+      "src": "/images/cg-air-cooled/chixiang-cg150-cg200-ohv-air-cooled-engine-front-view.webp",
+      "alt": {
+        "en": "CHIXIANG CG150 and CG200 air-cooled complete replacement motorcycle engine assembly",
+        "es": "Motor completo varillero CHIXIANG CG150 y CG200 enfriado por aire",
+        "fr": "Moteur complet à tiges de culbuteurs CHIXIANG CG150 et CG200 refroidi par air",
+        "ar": "موتور كامل أسياخ CHIXIANG CG150 و CG200 تبريد هواء",
+        "ru": "Штанговый двигатель в сборе CHIXIANG CG150 и CG200 воздушного охлаждения"
+      },
+      "caption": {
+        "en": "Factory engine scope includes the core engine assembly plus factory stator/rotor; carburetors, CDI kits, and export palletizing are itemized transparently on the Proforma Invoice (PI).",
+        "es": "El alcance base incluye motor y estator/rotor de fábrica; carburador PZ, kit CDI y tarimas de exportación se detallan línea por línea en la Proforma Invoice (PI).",
+        "fr": "Le périmètre standard inclut le moteur complet et le stator/rotor usine ; carburateur PZ, kit CDI et palettes sont détaillés sur la facture proforma (PI).",
+        "ar": "يشمل المحرك الأساسي الإستاتور والحدافة؛ وتُدرج الكربراتير أو طقم CDI أو الطبليات بشفافية في فاتورة PI.",
+        "ru": "Базовая поставка включает собранный двигатель со статором и ротором; карбюратор PZ, CDI и паллеты фиксируются отдельно в счёте-проформе (PI)."
+      }
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "2026–2027 China Motorcycle Engine Wholesale Price & Internal BOM Cost Guide | CHIXIANG MOTOR",
+      "description": "How Chongqing motorcycle engine FOB Guangzhou wholesale pricing works: Standard vs Heavy-Duty BOM tier deltas (7–15%), accessory scope (PZ26–PZ30, CDI), MOQ 50 mixed loading, and container freight amortization.",
+      "h1": "2026–2027 China Motorcycle Engine Wholesale Price & Internal BOM Cost Guide",
+      "metaLine": "Updated: December 2026 · Transparent B2B Cost Engineering & Procurement Guide — CHIXIANG MOTOR",
+      "verdictLabel": "Executive Procurement Summary",
+      "verdictHtml": "Wholesale FOB Guangzhou motorcycle engine quotes vary primarily by <strong>internal Bill of Materials (BOM) specification tier</strong>, <strong>displacement and cooling architecture</strong>, <strong>ancillary accessory inclusions</strong>, and <strong>freight amortization</strong>—not arbitrary markups. Across comparable 150cc–300cc units in Chongqing, a <strong>7%–15% quote difference</strong> usually separates an economy market-standard BOM from a reinforced heavy-duty commercial BOM (upgraded bearings, heat-treated crank/clutch assemblies, full-copper stator windings, and 100% hot/cold bench testing). CHIXIANG MOTOR builds <strong>both specifications strictly to your signed Order BOM / PI</strong> from <strong>MOQ 50 mixed units</strong> in ~<strong>10 working days</strong>.",
+      "sections": [
+        {
+          "heading": "1. Primary Cost Drivers Across CHIXIANG Product Lines (FOB Guangzhou Reference)",
+          "paragraphs": [
+            "Rather than publishing misleading single-figure bait prices, B2B buyers budget total landed unit cost across five verifiable architecture buckets. All families combine freely inside a 50-unit mixed order:"
+          ],
+          "table": {
+            "allowLinks": true,
+            "headers": [
+              "Engine Category",
+              "Verified Key Models",
+              "Core BOM Cost Drivers",
+              "Standard Carton & Freight Profile"
+            ],
+            "rows": [
+              [
+                "<strong><a href=\"{horizontal}\">Horizontal Cub &amp; Pit-Bike (110–150cc)</a></strong>",
+                "CX152FMH-5B, CX152FMH-6 (107 mL), CX152FMH-5B (130), CX1P56FMJ, CX1P60FMJ",
+                "Clutch type (dual-clutch semi-auto vs manual), upper/lower starter, 8/12/18-coil stator, internal reverse (1+1 opt.)",
+                "Unified <strong>455 × 335 × 320 mm</strong> (0.04878 m³) · ~19–23 kg net · lowest per-unit ocean freight (~425 units/20GP)."
+              ],
+              [
+                "<strong><a href=\"{cg}\">CG Air-Cooled OHV (125–250cc)</a></strong>",
+                "CG125, <a href=\"{cg150}\">CG150</a>, CG175, <a href=\"{cg200}\">CG200</a> (10 kW), CG250",
+                "Displacement, balance-shaft option, gearbox pattern (international/rotary/reverse), full-copper coil grade",
+                "<strong>380 × 355 × 500 mm</strong> (0.06745 m³) · 31–32 kg net · up to ~384 units/20GP at 4 tiers."
+              ],
+              [
+                "<strong><a href=\"{hw300}\">CG Water &amp; HW Heavy Cargo (150–350cc)</a></strong>",
+                "<a href=\"{cg250sb}\">CG250SB</a> (246.3 mL), HW250, <a href=\"{hw300}\">HW300 174MN-2</a> (275.3 mL)",
+                "Fin-assisted water cylinder jacket, <strong>1.5 L sump</strong> (HW), <strong>20-roller clutch</strong>, high-output DC magneto, external reverse readiness",
+                "<strong>425 × 385 × 530 mm</strong> (0.08672 m³) · HW net 38–40.4 kg · combine with high-margin <a href=\"{hw-series}\">HW overhaul kits</a>."
+              ],
+              [
+                "<strong><a href=\"{cb}\">CB Chain-OHC &amp; Street/Trail (150–300cc)</a></strong>",
+                "CB150, CB200-C, CB250, CB250-F (172FMM-3A), CB300-F (175FMM-3A)",
+                "Silent cam-chain OHC head casting, compression target, AC vs DC stator matching, crank pin diameter",
+                "<strong>385 × 355 × 452 mm</strong> (~0.06178 m³) · 29–31 kg net · pair with <a href=\"{cb-enduro-parts}\">198 CB/PR/CBS300 spare SKUs</a>."
+              ],
+              [
+                "<strong><a href=\"{btv-bajaj}\">Bajaj Replacement Complete + Parts</a></strong>",
+                "<a href=\"{ct100}\">CT100 / BM100</a> (99.27 cc), <a href=\"{bm150}\">BM150</a> (144.8 cc), <a href=\"{re4s}\">RE 4S 200</a> (4F+1R)",
+                "OEM pattern crankcase die-casting tooling, 428-14T/15T sprocket option, RE petrol vs CNG/LPG head/valve spec",
+                "Mixed seamlessly with CG/CB/HW engines &amp; <a href=\"{btv-tvs}\">TVS aftermarket spare parts (parts only)</a>."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "2. Standard Spec vs Heavy-Duty Spec BOM: Where the 7%–15% Chongqing Price Gap Comes From",
+          "paragraphs": [
+            "Two Chongqing quotes for the same engine stamp (for example CG200 or 152FMH) often differ by <strong>7%–15%</strong>. CHIXIANG MOTOR manufactures <strong>both Market-Standard and Heavy-Duty Commercial builds</strong> strictly per your signed BOM—understanding the six line items below prevents paying high-spec money for economy internals:"
+          ],
+          "table": {
+            "allowLinks": true,
+            "headers": [
+              "Internal BOM Subsystem",
+              "Economy / Market-Standard Spec",
+              "CHIXIANG Heavy-Duty Commercial BOM",
+              "Field Impact for Fleet & Distributor Stock"
+            ],
+            "rows": [
+              [
+                "Main Crank &amp; Gearbox Bearings",
+                "Standard utility bearing grade suitable for light commuter usage",
+                "Precision low-clearance domestic top-tier grade (e.g., C&amp;U class) on high-load journals",
+                "Reduces early bearing rumble and radial play in daily moto-taxi &amp; cargo fleets."
+              ],
+              [
+                "Crankshaft, Rod &amp; Transmission Gears",
+                "Standard carbon-steel forging &amp; heat treatment profile",
+                "Upgraded alloy fatigue forging + deeper case hardening on mainshaft/countershaft gears",
+                "Prevents sheared dog teeth under overloaded tricycles and mountain climbs."
+              ],
+              [
+                "Clutch &amp; One-Way Starter System",
+                "Conventional paper/standard friction plates; 16-roller starter clutch in basic builds",
+                "Heat-resistant multi-plate friction discs; <strong>20-roller one-way starter clutch</strong> across HW (<a href=\"{clutch}\">see clutch guide</a>)",
+                "Eliminates starter slip on cold mornings and glazed plates in stop-start traffic."
+              ],
+              [
+                "Magneto Stator Windings",
+                "Mixed/lower-fill winding coils adequate for bare ignition",
+                "Full-copper high-fill stator coils (high-output DC magneto in HW; 8/12/18-coil matched)",
+                "Prevents charging drop and burnt coils when fleets run heavy LED lighting &amp; electric fans."
+              ],
+              [
+                "Crankcase ADC12 Casting &amp; Machining",
+                "Thinner wall sections &amp; wider bearing bore tolerances",
+                "Reinforced rib wall thickness &amp; CNC-finished bearing seats inspected per batch",
+                "Maintains gasket clamping pressure and oil sealing across rough unpaved roads."
+              ],
+              [
+                "Factory QC &amp; Bench Validation",
+                "Sampling cold leak check or spot-run only",
+                "<strong>100% pre-shipment cold &amp; hot bench testing</strong> + dual dyno/metallurgy labs (<a href=\"{evidence}\">Evidence Center</a>)",
+                "Catches gear-shift, compression, and oil-seal defects in Chongqing—before ocean freight."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "3. Accessory Scope, Palletization & Freight Amortization (50 vs 100 vs 300 Units)",
+          "paragraphs": [
+            "Never compare an engine FOB quote without confirming exactly what sits inside the export carton and how freight dilutes across container sizes (see our <a href=\"{loading}\">20GP / 40HQ container loading calculator</a>):"
+          ],
+          "bullets": [
+            "<strong>Base Unit vs Add-On Kit:</strong> Standard CHIXIANG complete engines ship with the assembled powertrain and factory stator/rotor coil. Optional add-ons—<code>PZ26 / PZ27 / PZ30</code> carburetor, intake pipe, kick/shift levers, CDI/rectifier/relay wiring kit, and <code>12-unit export palletizing</code>—are itemized transparently on the PI.",
+            "<strong>50 Units (LCL Trial Consolidation):</strong> Takes <strong>2.44 m³</strong> (Horizontal), <strong>3.37 m³</strong> (CG Air), or <strong>4.34 m³</strong> (HW Water). Highest per-unit sea freight ratio, so adding 1–2 CBM of dense wear spares (<a href=\"{cb-enduro-parts}\">gasket packs, cylinder kits, clutches</a>) slashes landed freight cost per dollar of inventory.",
+            "<strong>100–380+ Units (Full 20GP / 40HQ Optimization):</strong> Floor-loading complete engines upright (max 4–5 tiers) with high-margin spare parts filling upper cube avoids both 40HQ ~28.5 t overweight penalties and wasted cube—cutting ocean logistics overhead substantially per unit."
+          ]
+        }
+      ],
+      "regionalFieldBox": {
+        "title": "Regional Importer Checkpoints Before Requesting Your FOB PI",
+        "items": [
+          "Always lock your target market's balance between upfront FOB price and repeat-warranty protection (specify Market-Standard vs Heavy-Duty BOM explicitly per engine model).",
+          "In West Africa (Adjamé / Abidjan / Douala / Cotonou), Egypt (El-Tawfikeya / ACID CargoX), Latam (Callao SUNAT / Buenaventura DIAN), and CIS rail/truck consolidation, confirm whether carburetors/CDI travel in the same carton or separate parts cartons for tariff classification.",
+          "Contract / PI manufacturing-defect warranty covers verified engine serial numbers with next-container replacement, Credit Note, or agreed express courier."
+        ]
+      },
+      "faqTitle": "Wholesale Pricing & BOM Cost FAQs",
+      "faqs": [
+        {
+          "q": "Why won't CHIXIANG publish a single flat price per cc on the website?",
+          "a": "Because a bare 150cc horizontal engine without carburetor/levers shipped at market-standard bearing spec has a materially different BOM cost from a heavy-duty CG150 or CB150 complete with PZ27 carburetor, full-copper stator, CDI harness kit, and 12-unit palletization. We quote exact line-item FOB Guangzhou prices against your confirmed BOM in your Proforma Invoice."
+        },
+        {
+          "q": "Can I order Market-Standard BOM for budget dealers and Heavy-Duty BOM for fleet customers in one container?",
+          "a": "Yes. Starting from MOQ 50 complete engines, you can split configurations cleanly across SKUs on the same Proforma Invoice—for example economy 110cc commuter units alongside heavy-duty HW300 20-roller cargo engines."
+        },
+        {
+          "q": "Which standard accessories are included vs optional on a quoted unit?",
+          "a": "Base engines ship with the core assembly and factory magneto stator/rotor. Optional kick-starter lever, gearshift lever, intake manifold, PZ26/PZ27/PZ30 carburetor, CDI/regulator/relay kit, and heavy-duty palletizing are priced individually per Order BOM."
+        },
+        {
+          "q": "What is the fastest way to lower landed unit cost at MOQ 50–100?",
+          "a": "Consolidate high-margin overhaul spare parts (gasket kits, cylinder kits, clutches, crankcases) in the unused cubic space of LCL/FCL shipments—parts carry high workshop markup while adding almost zero container footprint."
+        },
+        {
+          "q": "How long is production lead time and how does quality protection work?",
+          "a": "Standard configurations ship in ~10 working days FOB Guangzhou with 100% cold and hot bench testing before crating. Manufacturing defects verified by stamped serial number and photo/video are settled per sales contract / PI via next-order replacement, Credit Note, or courier."
+        }
+      ],
+      "ctaCard": {
+        "title": "Get a Transparent Line-Item FOB Guangzhou BOM Quote",
+        "body": "Share your target engine codes, Standard vs Heavy-Duty BOM tier, required accessories (PZ carb / CDI), and destination port to receive a tailored Proforma Invoice.",
+        "primaryBtn": "Request Line-Item FOB Quote",
+        "secondaryBtn": "20GP / 40HQ Loading Calculator"
+      },
+      "relatedCards": [
+        {
+          "href": "{loading}",
+          "title": "20GP / 40HQ & LCL Engine + Spare Parts Loading Calculator",
+          "desc": "Compute exact carton CBM, upright tier limits, and freight efficiency for 50–700+ units."
+        },
+        {
+          "href": "{packaging}",
+          "title": "Export Carton Sizes, Accessory Scope & MOQ 50 Rules",
+          "desc": "Verified net vs gross carton dimensions and Proforma Invoice checklist."
+        }
+      ]
+    },
+    "es": {
+      "title": "Precios Mayoristas y Estructura BOM de Motores Chinos 2026–2027 | CHIXIANG MOTOR",
+      "description": "Cómo se calcula el precio FOB Guangzhou de motores de motocicleta desde Chongqing: diferencias BOM de 7 %–15 % (Estándar vs Reforzado), carburador PZ / CDI, MOQ 50 mixto y amortización de flete.",
+      "h1": "Guía de Precios Mayoristas y Costos Internos BOM de Motores Chinos (2026–2027)",
+      "metaLine": "Actualizado: Diciembre 2026 · Ingeniería de Costos B2B FOB Guangzhou — CHIXIANG MOTOR",
+      "verdictLabel": "Conclusión directa de compras B2B",
+      "verdictHtml": "La diferencia real en cotizaciones mayoristas de motores en China rara vez es margen arbitrario: entre el <strong>7 % y 15 % de variación FOB Guangzhou</strong> en un mismo código responde al nivel del <strong>BOM interno</strong> (calidad de rodamientos, dureza de cigüeñal/engranajes, bobinado 100 % cobre, discos de embrague y prueba al 100 % en banco frío/caliente), además de los accesorios incluidos en caja. CHIXIANG MOTOR fabrica <strong>ambas especificaciones según su Orden/PI</strong> desde <strong>MOQ 50 unidades mixtas</strong> en ~<strong>10 días hábiles</strong>.",
+      "sections": [
+        {
+          "heading": "1. Factores de costo FOB Guangzhou por arquitectura de motor",
+          "paragraphs": [
+            "Presupueste su costo puesto en puerto evaluando estos cinco segmentos productivos combinables dentro de un mismo contenedor desde 50 unidades:"
+          ],
+          "table": {
+            "allowLinks": true,
+            "headers": [
+              "Línea de Motor",
+              "Modelos Clave",
+              "Factores que Mueven el Costo BOM",
+              "Empaque y Eficiencia de Flete"
+            ],
+            "rows": [
+              [
+                "<strong><a href=\"{horizontal}\">Horizontales Cub / Pit-Bike (110–150 cc)</a></strong>",
+                "CX152FMH-5B, -6 (107 mL), Serie 130, CX1P56FMJ, CX1P60FMJ",
+                "Doble embrague semiautomático vs manual, arranque arriba/abajo, estator 8/12/18 bobinas, reversa 1+1",
+                "Caja unificada <strong>455 × 335 × 320 mm</strong> (0.04878 m³) · 19–23 kg neto · el menor flete marítimo por motor."
+              ],
+              [
+                "<strong><a href=\"{cg}\">CG Varilleros Aire (125–250 cc)</a></strong>",
+                "CG125, <a href=\"{cg150}\">CG150</a>, CG175, <a href=\"{cg200}\">CG200</a> (10 kW), CG250",
+                "Cilindrada, eje balanceador opcional, caja internacional vs rotativa/reversa, grado del cobre",
+                "<strong>380 × 355 × 500 mm</strong> (0.06745 m³) · 31–32 kg neto · hasta ~384 motores en 20GP."
+              ],
+              [
+                "<strong><a href=\"{hw300}\">CG Agua y Carguero HW (150–350 cc)</a></strong>",
+                "<a href=\"{cg250sb}\">CG250SB</a> (246.3 mL), HW250, <a href=\"{hw300}\">HW300 174MN-2</a> (275.3 mL)",
+                "Aletas + camisa de agua, cárter <strong>1.5 L</strong>, <strong>bendix de 20 rodillos</strong>, magneto DC alto rendimiento",
+                "<strong>425 × 385 × 530 mm</strong> (0.08672 m³) · 38–40.4 kg neto HW · combine con <a href=\"{hw-series}\">kits HW</a>."
+              ],
+              [
+                "<strong><a href=\"{cb}\">CB Cadenilleros OHC (150–300 cc)</a></strong>",
+                "CB150, CB200-C, CB250, CB250-F (172FMM-3A), CB300-F",
+                "Culata OHC con cadena silenciosa, estator AC/DC, cigüeñal perno Ø17 mm",
+                "<strong>385 × 355 × 452 mm</strong> (~0.06178 m³) · 29–31 kg neto · cruce con <a href=\"{cb-enduro-parts}\">198 SKUs CB/Enduro</a>."
+              ],
+              [
+                "<strong><a href=\"{btv-bajaj}\">Motores Bajaj + Repuestos Bajaj/TVS</a></strong>",
+                "<a href=\"{ct100}\">CT100/BM100</a>, <a href=\"{bm150}\">BM150</a>, <a href=\"{re4s}\">RE 4S 200</a> + <a href=\"{btv-tvs}\">TVS (solo repuestos)</a>",
+                "Moldes ADC12 OEM, piñón 428-14T/15T, versión gasolina vs GNV/GLP en 3 ruedas",
+                "Consolidación directa en el mismo pedido de 50 motores + repuestos de alta rotación."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "2. Especificación Estándar vs Comercial Reforzada: dónde está el 7 %–15 % de diferencia",
+          "paragraphs": [
+            "No compare precios sin auditar los componentes internos. CHIXIANG MOTOR ensambla tanto configuración estándar como reforzada comercial estrictamente conforme a su PI:"
+          ],
+          "table": {
+            "allowLinks": true,
+            "headers": [
+              "Subsistema del Motor",
+              "BOM Estándar de Mercado",
+              "BOM Comercial Reforzado CHIXIANG",
+              "Impacto en Postventa y Flotas"
+            ],
+            "rows": [
+              [
+                "Rodamientos de cigüeñal y caja",
+                "Grado utilitario estándar para uso liviano",
+                "Rodamientos nacionales de precisión (clase C&amp;U) en apoyos principales",
+                "Evita juego axial y ruido prematuro en mototaxis de trabajo diario."
+              ],
+              [
+                "Cigüeñal, biela y piñonería",
+                "Tratamiento térmico estándar en ejes y engranajes",
+                "Forja aleada reforzada + cementado profundo en ejes primario y secundario",
+                "Resiste sobrecarga en cargueros y pendientes andinas sin partir piñones."
+              ],
+              [
+                "Embrague y bendix de arranque",
+                "Discos convencionales y rueda libre básica de 16 rodillos",
+                "Discos de fricción reforzados + <strong>bendix de 20 rodillos</strong> en HW (<a href=\"{clutch}\">ver guía</a>)",
+                "Elimina patinaje del arranque eléctrico en climas fríos o paradas frecuentes."
+              ],
+              [
+                "Estator / Bobina de magneto",
+                "Bobinado estándar suficiente para encendido básico",
+                "Bobinado 100 % cobre de alta carga (magneto DC alto rendimiento / 8-12-18 bobinas)",
+                "Sostiene faros LED, ventilador de radiador y batería sin quemar bobinas."
+              ],
+              [
+                "Fundición ADC12 y Mecanizado",
+                "Paredes más delgadas y tolerancias amplias",
+                "Nervaduras reforzadas y alojamientos mecanizados CNC por lote",
+                "Previene fugas de aceite y torceduras en trocha y caminos sin asfalto."
+              ],
+              [
+                "Prueba de Calidad Pre-Embarque",
+                "Solo muestreo o revisión visual sin encendido",
+                "<strong>Prueba al 100 % en banco frío y caliente</strong> + 2 laboratorios (<a href=\"{evidence}\">Evidencia</a>)",
+                "Detecta fallas de compresión o caja en fábrica antes de pagar flete marítimo."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "3. Alcance de accesorios, tarimas y amortización de flete (50 vs 100 vs 300 uds.)",
+          "paragraphs": [
+            "Desglose cada cotización revisando accesorios periféricos y ocupación de contenedor con nuestra <a href=\"{loading}\">guía de carga 20GP / 40HQ</a>:"
+          ],
+          "bullets": [
+            "<strong>Motor base vs Kit completo:</strong> De serie entregamos el conjunto motor con estator/rotor de fábrica. Carburador (<code>PZ26 / PZ27 / PZ30</code>), tobera, palancas de arranque/cambio, CDI/regulador y empaque en tarima de 12 unidades se cotizan transparentemente según la PI.",
+            "<strong>Lotes de 50 unidades (LCL):</strong> Ocupan <strong>2.44 m³</strong> (Horizontal) a <strong>4.34 m³</strong> (HW Agua). Sumar 1–2 m³ de repuestos de alto margen (<a href=\"{cb-enduro-parts}\">empaquetaduras, cilindros, embragues</a>) diluye drásticamente el flete por dólar invertido.",
+            "<strong>Contenedores 20GP / 40HQ:</strong> Estibar motores en vertical (máx. 4–5 niveles) aprovechando el volumen superior con repuestos evita pagar exceso de peso (~28.5 t en 40HQ) y minimiza el costo puesto en almacén."
+          ]
+        }
+      ],
+      "regionalFieldBox": {
+        "title": "Consejos clave para importadores en Perú, Colombia, Ecuador y México",
+        "items": [
+          "Defina claramente en la PI si requiere carburador/CDI sueltos en cajas separadas o junto al motor para optimizar partida arancelaria ante SUNAT, DIAN o aduana local.",
+          "Exija listado de números de serie grabados (incluido en todos los envíos de CHIXIANG MOTOR) para trazabilidad aduanera y reclamos.",
+          "La garantía por defectos de fabricación se atiende conforme al contrato formal / PI con reposición en siguiente lote, nota de crédito o courier directo."
+        ]
+      },
+      "faqTitle": "Preguntas frecuentes sobre precios y BOM de motores",
+      "faqs": [
+        {
+          "q": "¿Por qué no publican un precio único cerrado por cc en la web?",
+          "a": "Porque el costo FOB cambia según el BOM interno (rodamientos, bobinado de cobre, bendix 20 rodillos), los accesorios opcionales (carburador PZ26/27/30, CDI, palancas) y el volumen mixto en contenedor. Cotizamos línea por línea en Proforma Invoice."
+        },
+        {
+          "q": "¿Se puede mezclar especificación Estándar y Reforzada en un mismo pedido de 50 unidades?",
+          "a": "Sí. Dentro del MOQ mixto de 50 motores puede combinar gamas económicas de rotación masiva con motores reforzados como CG200 o HW300 en el mismo embarque FOB Guangzhou."
+        },
+        {
+          "q": "¿Qué accesorios vienen incluidos y cuáles se solicitan aparte?",
+          "a": "El motor base incluye estator y rotor de fábrica. Carburador, tobera, palancas, kit CDI/regulador/relé y tarima de 12 unidades se detallan explícitamente en el BOM de su PI."
+        },
+        {
+          "q": "¿Cómo reducir el costo final puesto en almacén al importar 50–100 motores?",
+          "a": "Consolidando repuestos pesados o de alto margen (cárteres Bajaj/TVS, cilindros y juntas CB/Horizontal) dentro del espacio superior/trasero del envío sin disparar el flete."
+        },
+        {
+          "q": "¿Cuál es el tiempo de entrega y cómo opera la garantía?",
+          "a": "Las configuraciones regulares salen en ~10 días hábiles FOB Guangzhou tras prueba al 100 % en banco frío y caliente. Los defectos de fabricación validados por serie y foto/video se resuelven según contrato / PI."
+        }
+      ],
+      "ctaCard": {
+        "title": "Solicite cotización FOB Guangzhou desglosada por BOM",
+        "body": "Indíquenos sus códigos objetivo, nivel Estándar o Comercial Reforzado, accesorios (PZ/CDI) y puerto de llegada para emitir Factura Proforma detallada.",
+        "primaryBtn": "Solicitar Cotización BOM",
+        "secondaryBtn": "Calculadora 20GP / 40HQ"
+      },
+      "relatedCards": [
+        {
+          "href": "{loading}",
+          "title": "Guía de carga LCL y contenedor 20GP / 40HQ",
+          "desc": "Cálculo exacto de metros cúbicos, niveles de estiba y mezcla con repuestos."
+        },
+        {
+          "href": "{packaging}",
+          "title": "Dimensiones de embalaje y alcance estándar MOQ 50",
+          "desc": "Cotes exactas de cajas por serie y lista de documentos de exportación."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Prix de Gros & Structure Coût BOM Moteurs Moto Chine 2026–2027 | CHIXIANG MOTOR",
+      "description": "Comprendre les prix de gros FOB Guangzhou : écart de 7 % à 15 % selon le BOM interne (Standard vs Renforcé), accessoires PZ/CDI, MOQ 50 mixte et optimisation fret conteneur vers l'Afrique de l'Ouest.",
+      "h1": "Guide Prix de Gros & Structure Coût BOM Moteurs Moto en Chine (2026–2027)",
+      "metaLine": "Mis à jour : Décembre 2026 · Ingénierie Coûts Export B2B — CHIXIANG MOTOR",
+      "verdictLabel": "Réponse directe pour importateurs B2B",
+      "verdictHtml": "À cylindrée égale en Chine, un <strong>écart de prix FOB Guangzhou de 7 % à 15 %</strong> s'explique presque toujours par la qualité du <strong>BOM interne</strong> (classe des roulements, forge vilebrequin/pignons, bobinage 100 % cuivre, embrayage renforcé et test au banc chaud/froid à 100 %), ainsi que par les accessoires inclus en carton. CHIXIANG MOTOR assemble <strong>les deux niveaux exactement selon votre contrat / PI</strong> dès <strong>MOQ 50 moteurs mixtes</strong> sous ~<strong>10 jours ouvrables</strong>.",
+      "sections": [
+        {
+          "heading": "1. Facteurs de coût FOB Guangzhou par famille moteur",
+          "paragraphs": [
+            "Toutes les familles ci-dessous peuvent être panachées librement dans un même conteneur à partir de 50 moteurs complets :"
+          ],
+          "table": {
+            "allowLinks": true,
+            "headers": [
+              "Famille Moteur",
+              "Modèles Clés",
+              "Variables BOM Principales",
+              "Gabarit Carton & Fret Maritime"
+            ],
+            "rows": [
+              [
+                "<strong><a href=\"{horizontal}\">Horizontaux Cub / Jakarta (110–150 cm³)</a></strong>",
+                "CX152FMH-5B, -6 (107 mL), Série 130, CX1P56FMJ, CX1P60FMJ",
+                "Double embrayage semi-auto vs manuel, démarreur haut/bas, stator 8/12/18 bobines",
+                "Carton unifié <strong>455 × 335 × 320 mm</strong> (0,04878 m³) · 19–23 kg net · meilleur ratio fret/unité."
+              ],
+              [
+                "<strong><a href=\"{cg}\">CG Tiges de culbuteurs Air (125–250 cc)</a></strong>",
+                "CG125, <a href=\"{cg150}\">CG150</a>, CG175, <a href=\"{cg200}\">CG200</a> (10 kW), CG250",
+                "Cylindrée réelle, arbre d'équilibrage, boîte 5 vitesses (internationale/rotative/marche arrière), cuivre stator",
+                "<strong>380 × 355 × 500 mm</strong> (0,06745 m³) · 31–32 kg net · ~384 unités max en 20 pieds."
+              ],
+              [
+                "<strong><a href=\"{hw300}\">Tricycle à Eau &amp; Série Lourde HW</a></strong>",
+                "<a href=\"{cg250sb}\">CG250SB</a> (246,3 mL), HW250, <a href=\"{hw300}\">HW300 174MN-2</a> (275,3 mL)",
+                "Ailettes + chemise eau, carter <strong>1,5 L</strong>, <strong>roue libre 20 galets</strong>, magnéto CC haut rendement",
+                "<strong>425 × 385 × 530 mm</strong> (0,08672 m³) · 38–40,4 kg net HW · combinez avec <a href=\"{hw-series}\">kits HW</a>."
+              ],
+              [
+                "<strong><a href=\"{cb}\">CB Distribution par Chaîne OHC (150–300 cc)</a></strong>",
+                "CB150, CB200-C, CB250, CB250-F, CB300-F",
+                "Culasse OHC chaîne silencieuse, allumage AC vs DC, axe piston Ø17 mm",
+                "<strong>385 × 355 × 452 mm</strong> (~0,06178 m³) · 29–31 kg net · associez aux <a href=\"{cb-enduro-parts}\">198 pièces CB/Enduro</a>."
+              ],
+              [
+                "<strong><a href=\"{btv-bajaj}\">Moteurs Bajaj + Pièces Bajaj/TVS</a></strong>",
+                "<a href=\"{ct100}\">CT100/BM100</a>, <a href=\"{bm150}\">BM150</a>, <a href=\"{re4s}\">RE 4S 200</a> + <a href=\"{btv-tvs}\">TVS (pièces uniquement)</a>",
+                "Outillage carters ADC12 cotes OEM, pignon 428-14T/15T, version essence/GPL 3 roues",
+                "Chargement mixte direct avec vos moteurs CG, Jakarta et tricycles à eau."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "2. BOM Standard vs BOM Renforcé Commercial : d'où vient l'écart de 7 %–15 %",
+          "paragraphs": [
+            "CHIXIANG MOTOR fabrique la gamme standard comme la gamme commerciale renforcée selon votre commande. Vérifiez ces 6 postes avant de comparer deux cotations :"
+          ],
+          "table": {
+            "allowLinks": true,
+            "headers": [
+              "Composant Interne BOM",
+              "Spécification Standard Marché",
+              "BOM Commercial Renforcé CHIXIANG",
+              "Impact Atelier & Flottes Moto-Taxis"
+            ],
+            "rows": [
+              [
+                "Roulements de vilebrequin & boîte",
+                "Qualité courante adaptée à un usage léger",
+                "Roulements de précision faible jeu (classe C&amp;U) sur portées principales",
+                "Réduit l'usure prématurée et les jeux radiaux sur pistes non goudronnées."
+              ],
+              [
+                "Vilebrequin, bielle & pignons",
+                "Traitement thermique standard",
+                "Acier allié renforcé + cémentation profonde des arbres primaire/secondaire",
+                "Évite la casse de dents sous forte charge sur moto-cargo et tricycles."
+              ],
+              [
+                "Embrayage & roue libre démarreur",
+                "Disques standards ; roue libre 16 galets sur modèles basiques",
+                "Garnitures haute friction + <strong>roue libre 20 galets</strong> sur série HW (<a href=\"{clutch}\">voir comparatif</a>)",
+                "Supprime le patinage au démarrage électrique et préserve la cloche."
+              ],
+              [
+                "Bobines stator magnéto",
+                "Remplissage standard pour allumage simple",
+                "Bobinage 100 % cuivre haute densité (magnéto CC haut rendement HW / 8–18 bobines)",
+                "Maintient la charge batterie et phares LED sans surchauffe."
+              ],
+              [
+                "Fonderie ADC12 & Usinage CNC",
+                "Parois plus fines et tolérances larges",
+                "Nervures renforcées et alésages CNC contrôlés par lot",
+                "Garantit l'étanchéité carter et la rigidité sur routes dégradées."
+              ],
+              [
+                "Contrôle Banc Usine",
+                "Contrôle visuel ou par échantillonnage",
+                "<strong>Test au banc chaud et froid à 100 %</strong> + double laboratoire (<a href=\"{evidence}\">Preuves Qualité</a>)",
+                "Élimine les fuites d'huile et défauts de passage avant embarquement FOB Guangzhou."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "3. Périmètre accessoires, palettes 12 unités & amortissement fret",
+          "paragraphs": [
+            "Optimisez votre coût rendu entrepôt (Abidjan, Douala, Cotonou, Dakar) grâce à notre <a href=\"{loading}\">calculateur de chargement conteneur</a> :"
+          ],
+          "bullets": [
+            "<strong>Moteur nu vs kit périphérique :</strong> Nos moteurs complets incluent l'ensemble bloc + stator/rotor usine. Carburateur (<code>PZ26 / PZ27 / PZ30</code>), pipe, kick, sélecteur, CDI/régulateur et palettes 12 moteurs sont chiffrés séparément sur votre PI.",
+            "<strong>Lot mixte MOQ 50 (LCL) :</strong> Représente <strong>2,44 m³</strong> (Horizontal) à <strong>4,34 m³</strong> (HW). Ajouter 1–2 m³ de pièces d'usure (<a href=\"{cb-enduro-parts}\">pochettes de joints, kits cylindre, disques</a>) abaisse le coût logistique global.",
+            "<strong>Conteneurs 20GP / 40HQ :</strong> Empiler verticalement (4–5 niveaux max) et combler le volume haut avec des pièces détachées évite de dépasser la limite ~28,5 t du 40HQ tout en maximisant la marge nette."
+          ]
+        }
+      ],
+      "regionalFieldBox": {
+        "title": "Points pratiques pour l'import et le dédouanement en Afrique francophone",
+        "items": [
+          "Confirmez avec votre transitaire la coordination BSC / BESC dès la validation de la facture proforma et du relevé des numéros de série gravés.",
+          "Sur les marchés type Adjamé, Douala ou Dakar, distinguez clairement commande de flottes (BOM Renforcé) et pièces de rotation rapide pour optimiser votre trésorerie.",
+          "La garantie défauts de fabrication s'applique selon contrat / PI (numéro de série + photo/vidéo : remplacement au lot suivant, avoir Credit Note ou envoi express)."
+        ]
+      },
+      "faqTitle": "Questions fréquentes sur les prix usine et le BOM",
+      "faqs": [
+        {
+          "q": "Pourquoi n'y a-t-il pas de tarif unique fixe par cylindrée en ligne ?",
+          "a": "Le coût varie selon la configuration interne du BOM (roulements, bobinage cuivre, arbre d'équilibrage), les accessoires inclus (carburateur PZ26/27/30, CDI, leviers) et l'emballage carton ou palette. Nous remettons un devis chiffré ligne par ligne sur facture proforma."
+        },
+        {
+          "q": "Peut-on panacher moteurs standards et moteurs renforcés dans 50 unités ?",
+          "a": "Oui. Dès MOQ 50 moteurs complets FOB Guangzhou, vous pouvez mixer librement références économiques et séries renforcées comme le HW300 20 galets."
+        },
+        {
+          "q": "Que comprend le prix de base d'un moteur complet CHIXIANG ?",
+          "a": "Le bloc moteur complet avec stator/rotor d'allumage usine. Carburateur, pipe d'admission, kick, sélecteur et boîtier CDI/relais sont confirmés en option sur la PI."
+        },
+        {
+          "q": "Comment réduire le coût maritime à l'unité dès 50 à 100 unités ?",
+          "a": "Consolidez des pièces détachées à forte rotation (kits cylindres, demi-carters Bajaj/TVS, pochettes de joints) dans le volume résiduel du conteneur."
+        },
+        {
+          "q": "Quel est le délai de fabrication et la garantie appliquée ?",
+          "a": "Environ 10 jours ouvrables en configuration standard FOB Guangzhou après test 100 % au banc à froid et à chaud, avec garantie défauts de fabrication régie par le contrat / PI."
+        }
+      ],
+      "ctaCard": {
+        "title": "Recevez votre devis détaillé FOB Guangzhou par ligne BOM",
+        "body": "Indiquez vos codes moteurs, la qualité BOM souhaitée (Standard ou Renforcée), les accessoires PZ/CDI et votre port de destination.",
+        "primaryBtn": "Demander une Proforma BOM",
+        "secondaryBtn": "Calculateur 20GP / 40HQ"
+      },
+      "relatedCards": [
+        {
+          "href": "{loading}",
+          "title": "Calculateur chargement 20 pieds / 40HQ & LCL",
+          "desc": "Cubage exact, limites d'empilage vertical et plans mixtes moteurs + pièces."
+        },
+        {
+          "href": "{packaging}",
+          "title": "Cotes d'emballage, accessoires & règles MOQ 50",
+          "desc": "Spécifications cartons, poids nets vs bruts et suivi BESC."
+        }
+      ]
+    },
+    "ar": {
+      "title": "دليل أسعار الجملة وتكلفة مكونات BOM لمحركات الموتوسيكل الصينية 2026–2027 | CHIXIANG",
+      "description": "كيف يتحدد سعر المحرك جملة FOB قوانغتشو من تشونغتشينغ: فارق 7%–15% بين مواصفة السوق القياسية والتجارية المقواة، نطاق الكربراتير PZ و CDI، حاويات MOQ 50 المختلطة.",
+      "h1": "دليل أسعار الجملة وهيكل تكلفة مكونات BOM لمحركات الدراجات النارية الصينية (2026–2027)",
+      "metaLine": "محدّث: ديسمبر 2026 · دليل هندسة التكلفة والاستيراد المباشر — CHIXIANG MOTOR",
+      "verdictLabel": "الخلاصة الهندسية للمستوردين",
+      "verdictHtml": "تعود فروق أسعار محركات الموتوسيكل جملة من تشونغتشينغ — والتي تتراوح عادة بين <strong>7% و15%</strong> على شرط <strong>FOB قوانغتشو</strong> لنفس السعة — إلى مواصفة قائمة المكونات الداخلية (<strong>BOM</strong>) مثل درجة رمان البلي، معالجة الكرنك وتروس الجير، كثافة سلك النحاس بالإستاتور، كلتش أو فلام 20 بليه، واختبار المصنع 100% بارد وساخن، بالإضافة إلى الملحقات داخل الكرتونة. تصنّع <strong>CHIXIANG MOTOR</strong> المواصفتين وفق فاتورة <bdi dir=\"ltr\">PI</bdi> الموقعة ابتداءً من <strong>MOQ 50 محركاً مختلطاً</strong> خلال ~<strong>10 أيام عمل</strong>.",
+      "sections": [
+        {
+          "heading": "1. محددات التكلفة الرئيسية لكل فئة محركات (FOB قوانغتشو)",
+          "paragraphs": [
+            "يمكنك خلط أي من الفئات التالية بحرية داخل طلب واحد من 50 وحدة وأعلى مع قطع الغيار:"
+          ],
+          "table": {
+            "allowLinks": true,
+            "headers": [
+              "فئة المحرك",
+              "الطرازات الأساسية",
+              "عناصر التكلفة المؤثرة في BOM",
+              "مقاس الكرتونة وكفاءة الشحن"
+            ],
+            "rows": [
+              [
+                "<strong><a href=\"{horizontal}\">المحركات الأفقية 110–150 سي سي</a></strong>",
+                "CX152FMH-5B، CX152FMH-6 (107 مل)، فئة 130، CX1P56FMJ، CX1P60FMJ",
+                "دبل كلتش نصف أوتوماتيك مقابل يدوي، مارش علوي/سفلي، إستاتور 8/12/18 ملف، غيار رجوع اختياري",
+                "كرتونة موحدة <strong>455 × 335 × 320 مم</strong> (<bdi dir=\"ltr\">0.04878 m³</bdi>) · وزن صافي 19–23 كجم · أقل تكلفة شحن."
+              ],
+              [
+                "<strong><a href=\"{cg}\">محركات الأسياخ CG تبريد هواء (125–250)</a></strong>",
+                "CG125، <a href=\"{cg150}\">CG150</a>، CG175، <a href=\"{cg200}\">CG200</a> (10 كيلوواط)، CG250",
+                "السعة، خيار عمود التوازن (البلانسر)، ترتيب الجير، درجة نحاس الإستاتور",
+                "<strong>380 × 355 × 500 مم</strong> (<bdi dir=\"ltr\">0.06745 m³</bdi>) · وزن 31–32 كجم · ~384 وحدة في حاوية 20 قدم."
+              ],
+              [
+                "<strong><a href=\"{hw300}\">تروسيكل تبريد المياه CG و HW الثقيل</a></strong>",
+                "<a href=\"{cg250sb}\">CG250SB</a> (246.3 مل)، HW250، <a href=\"{hw300}\">HW300 174MN-2</a> (275.3 مل)",
+                "تبريد ماء + زعانف، كارتيرة <strong>1.5 لتر</strong>، <strong>فلام/كلاتش مارش 20 بليه</strong>، مغناطيس DC، توافق كرونة عكسي",
+                "<strong>425 × 385 × 530 مم</strong> (<bdi dir=\"ltr\">0.08672 m³</bdi>) · صافي HW 38–40.4 كجم · يُخلط مع <a href=\"{hw-series}\">أطقم HW</a>."
+              ],
+              [
+                "<strong><a href=\"{cb}\">محركات الكاتينة CB OHC (150–300)</a></strong>",
+                "CB150، CB200-C، CB250، CB250-F، CB300-F",
+                "سلندر ووش OHC بجنزير صامت، إشعال AC مقابل DC، بنز بستم Ø17 مم",
+                "<strong>385 × 355 × 452 مم</strong> (<bdi dir=\"ltr\">~0.06178 m³</bdi>) · 29–31 كجم · يدعم <a href=\"{cb-enduro-parts}\">198 صنف قطع CB</a>."
+              ],
+              [
+                "<strong><a href=\"{btv-bajaj}\">محركات باجاج كاملة + قطع غيار باجاج و TVS</a></strong>",
+                "<a href=\"{ct100}\">CT100</a>، <a href=\"{bm150}\">BM150</a>، <a href=\"{re4s}\">RE 4S 200</a> + <a href=\"{btv-tvs}\">TVS (قطع فقط)</a>",
+                "اسطمبات كارتيرة ADC12 مقاس OEM، ترس 428-14T/15T، مواصفة بنزين مقابل غاز",
+                "شحن مختلط في نفس الحاوية مع محركات CG والأفقية والتروسيكل."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "2. مواصفة السوق القياسية مقابل المواصفة التجارية المقواة: سر فرق الـ 7%–15%",
+          "paragraphs": [
+            "تصنّع CHIXIANG MOTOR المواصفتين بناءً على قائمة المكونات المعتمدة في طلبك. مراجعة البنود الستة التالية تحميك من المقارنة السعرية المضللة:"
+          ],
+          "table": {
+            "allowLinks": true,
+            "headers": [
+              "مكون BOM الداخلي",
+              "مواصفة السوق القياسية (الاقتصادية)",
+              "مواصفة CHIXIANG التجارية المقواة",
+              "الأثر التشغيلي على الموزع والأسطول"
+            ],
+            "rows": [
+              [
+                "رمان البلي للكرنك والجير",
+                "درجة تجارية قياسية للاستخدام الخفيف",
+                "رمان بلي عالي الدقة من فئات موثوقة (فئة C&amp;U) لأعمدة التحميل",
+                "يمنع الخشونة المبكرة وتآكل مسامير البلي تحت التشغيل المتواصل."
+              ],
+              [
+                "الكرنك والبييل وتروس الجير",
+                "صلب كربوني ومعالجة حرارية قياسية",
+                "سبيكة مطروقة عالية التحمل + تقسية سطحية أعمق لتروس الحركة",
+                "يمنع تكسر سنون الجير في تروسيكلات التحميل الشاق والمرتفعات."
+              ],
+              [
+                "الكلتش وفلام المارش",
+                "تيل كلتش عادي؛ فلام 16 بليه في الفئات الأساسية",
+                "أقراص احتكاك حرارية مقواة + <strong>فلام 20 بليه</strong> في فئة HW (<a href=\"{clutch}\">التفاصيل</a>)",
+                "يمنع تفويت المارش ويزيد عمر الدبرياج في الزحام المروري."
+              ],
+              [
+                "ملف الإستاتور (الكهرباء)",
+                "ملف قياسي يغطي الإشعال الأساسي فقط",
+                "أسلاك نحاس كامل عالية الكثافة (مغناطيس DC قوي في HW / 8–18 ملف)",
+                "يحمي من ضعف الشحن واحتراق الملف مع أحمال الإضاءة ومروحة الريداتير."
+              ],
+              [
+                "سباكة الكارتيرة ADC12",
+                "سمك جدار أخف وتفاوتات أوسع",
+                "تضليع مقوى وتشغيل CNC لمقاعد الرمان بلي مع فحص الدفعة",
+                "يحافظ على إحكام الجوانات ومنع تسييل الزيت في الطرق غير الممهدة."
+              ],
+              [
+                "اختبار الجودة قبل الشحن",
+                "فحص عشوائي أو فحص ظاهري فقط",
+                "<strong>اختبار 100% بارد وساخن على المنصة</strong> + مختبران (<a href=\"{evidence}\">مركز الأدلة</a>)",
+                "يكشف أعطال الانضغاط والغيارات وتسريب الزيت في المصنع قبل الشحن البحري."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "3. نطاق الملحقات، الطبليات وتوزيع تكلفة الشحن (50 مقابل 100 و300 وحدة)",
+          "paragraphs": [
+            "راجع حساب التحميل في <a href=\"{loading}\">دليل حاويات 20GP / 40HQ و LCL</a> قبل مقارنة العروض:"
+          ],
+          "bullets": [
+            "<strong>المحرك الأساسي مقابل طقم الإضافات:</strong> يُسلّم المحرك الأساسي مزوداً بالإستاتور والحدافة؛ أما كربراتير <code>PZ26 / PZ27 / PZ30</code>، الكوع، منافلة التشغيل، طقم CDI والمنظم، أو التغليف على طبليات 12 وحدة فيُحدد سعرها بوضوح في فاتورة PI.",
+            "<strong>طلبات 50 وحدة (شحن جزئي LCL):</strong> تشغل <strong>2.44 إلى 4.34 متر مكعب</strong>. إضافة 1–2 متر مكعب من قطع الغيار السريعة يخفض نصيب الوحدة من الشحن الجمركي والبحري.",
+            "<strong>حاويات 20 قدم و40 قدم:</strong> الرص الرأسي (بحد أقصى 4–5 طبقات) مع استغلال الفراغ العلوي لقطع الغيار يتجنب غرامات الوزن (~28.5 طن في 40HQ) ويرفع صافي ربح التاجر."
+          ]
+        }
+      ],
+      "regionalFieldBox": {
+        "title": "نقاط مراجعة للمستوردين في مصر (التوفيقية / CargoX ACID) وشمال وغرب أفريقيا",
+        "items": [
+          "حدد في فاتورة PI ما إذا كان الكربراتير و CDI يوضعان داخل كرتونة المحرك أم في كراتين قطع غيار منفصلة لتسريع البند الجمركي ونظام ACID / CargoX.",
+          "تزود CHIXIANG MOTOR كل شحنة بكشف الأرقام التسلسلية المحفورة للمحركات لتسهيل الإجراءات والضمان.",
+          "ضمان عيوب التصنيع يُنفذ حسب العقد / PI (بإرسال بديل في الطلب التالي، خصم رصيد Credit Note، أو شحن سريع متفق عليه)."
+        ]
+      },
+      "faqTitle": "الأسئلة الشائعة حول أسعار الجملة ومكونات BOM",
+      "faqs": [
+        {
+          "q": "لماذا لا تنشر CHIXIANG سعراً موحداً ثابتاً لكل سعة سي سي على الموقع؟",
+          "a": "لأن التكلفة الفعلية تتغير حسب درجة مكونات BOM (رمان البلي، النحاس الكامل، عمود التوازن)، شمول الكربراتير و CDI أو التغليف على طبليات. نُصدر عرض سعر تفصيلي لكل بند FOB قوانغتشو داخل فاتورة PI."
+        },
+        {
+          "q": "هل يمكن دمج محركات بمواصفة قياسية وأخرى مقواة في طلب واحد من 50 وحدة؟",
+          "a": "نعم، ابتداءً من MOQ 50 محركاً مختلطاً يمكنك الجمع بين موديلات اقتصادية وأخرى تجارية مقواة مثل تروسيكل HW300 20 بليه في نفس الحاوية."
+        },
+        {
+          "q": "ما الملحقات المشمولة مع المحرك القياسي وما الخيارات الإضافية؟",
+          "a": "يشمل المحرك الأساسي مجموعة الإستاتور والحدافة؛ وتُسعّر منافلة القدم، عصا الغيارات، الكربراتير PZ، وCDI والمنظم والطبليات بشكل منفصل وواضح في فاتورة PI."
+        },
+        {
+          "q": "كيف يخفض المستورد تكلفة الشحن للوحدة عند طلب 50–100 محرك؟",
+          "a": "بدمج قطع الغيار مرتفعة الهامش (أطقم البستم، فخذة الكارتيرة، الكلتش، أطقم الجوانات) في المساحة الفارغة العلوية من الحاوية أو الشحنة الجزئية."
+        },
+        {
+          "q": "ما مدة التجهيز وكيف يعمل ضمان عيوب التصنيع؟",
+          "a": "تُجهز المواصفات القياسية خلال ~10 أيام عمل FOB قوانغتشو بعد فحص 100% بارد وساخن، ويُطبق ضمان عيوب التصنيع الموثقة بالرقم التسلسلي والصور/الفيديو حسب شروط العقد / PI."
+        }
+      ],
+      "ctaCard": {
+        "title": "احصل على عرض سعر شفاف بنداً ببند FOB قوانغتشو",
+        "body": "أرسل أكواد المحركات المطلوبة، الفئة (قياسي أم تجاري مقوى)، الملحقات وميناء الوصول لاستلام فاتورة مبدئية دقيقة.",
+        "primaryBtn": "طلب عرض سعر تفصيلي",
+        "secondaryBtn": "حاسبة تحميل 20GP / 40HQ"
+      },
+      "relatedCards": [
+        {
+          "href": "{loading}",
+          "title": "دليل وحاسبة شحن حاويات 20 قدم و40 قدم (LCL / FCL)",
+          "desc": "حساب الأمتار المكعبة والحد الرأسي للكرتون وخطط خلط القطع."
+        },
+        {
+          "href": "{packaging}",
+          "title": "مقاسات التغليف القياسية ونطاق الملحقات وطلب MOQ 50",
+          "desc": "الأبعاد والأوزان الدقيقة لكل فئة ومستندات الجمارك."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Оптовые цены и структура себестоимости BOM китайских двигателей 2026–2027 | CHIXIANG",
+      "description": "Из чего складывается оптовая цена двигателя в Чунцине (FOB Гуанчжоу): разница в 7–15 % между стандартным и усиленным BOM, комплектация PZ/CDI, MOQ 50 в миксе и экономия на контейнере и сборном ж/д/авто грузе.",
+      "h1": "Оптовые цены и структура себестоимости BOM китайских мотоциклетных двигателей (2026–2027)",
+      "metaLine": "Обновлено: Декабрь 2026 · Прозрачная калькуляция B2B FOB Гуанчжоу — CHIXIANG MOTOR",
+      "verdictLabel": "Ключевой вывод для закупщиков",
+      "verdictHtml": "Разница в <strong>7 %–15 %</strong> между оптовыми прайсами разных фабрик Чунцина на один и тот же код (например CG200 или 152FMH) объясняется классом внутренних комплектующих <strong>BOM</strong> (подшипники, термообработка валов, медь в статоре, сцепление/обгонная муфта и 100 % горячий стенд), а также комплектом навесного оборудования и упаковкой. CHIXIANG MOTOR собирает <strong>обе спецификации строго по подписанному контракту / PI</strong> от <strong>MOQ 50 моторов</strong> в миксе за ~<strong>10 рабочих дней</strong>.",
+      "sections": [
+        {
+          "heading": "1. Ценообразующие факторы по ключевым сериям (FOB Гуанчжоу)",
+          "paragraphs": [
+            "Все пять платформ ниже можно комбинировать в одном смешанном заказе от 50 моторов с подготовкой под морской контейнер либо ж/д / автодоставку в СНГ:"
+          ],
+          "table": {
+            "allowLinks": true,
+            "headers": [
+              "Категория двигателей",
+              "Основные модели",
+              "Что определяет стоимость BOM",
+              "Тара и логистическая эффективность"
+            ],
+            "rows": [
+              [
+                "<strong><a href=\"{horizontal}\">Горизонтальные 110–150 см³ (Альфа/Питбайк)</a></strong>",
+                "CX152FMH-5B, -6 (107 мл), Серия 130, CX1P56FMJ, CX1P60FMJ",
+                "Полуавтомат vs механика, верхний/нижний стартер, статор 8/12/18 катушек, опция реверса 1+1",
+                "Единый короб <strong>455 × 335 × 320 мм</strong> (0,04878 м³) · 19–23 кг нетто · минимальная доля фрахта."
+              ],
+              [
+                "<strong><a href=\"{cg}\">Штанговые CG воздушные (125–250 см³)</a></strong>",
+                "CG125, <a href=\"{cg150}\">CG150</a>, CG175, <a href=\"{cg200}\">CG200</a> (10 кВт), CG250",
+                "Рабочий объём, наличие балансвала, схема КПП (международная/круговая/реверс), медь статора",
+                "<strong>380 × 355 × 500 мм</strong> (0,06745 м³) · 31–32 кг нетто · до ~384 шт. в 20GP."
+              ],
+              [
+                "<strong><a href=\"{hw300}\">Водяные трициклетные CG и HW (150–350)</a></strong>",
+                "<a href=\"{cg250sb}\">CG250SB</a> (246,3 мл), HW250, <a href=\"{hw300}\">HW300 174MN-2</a> (275,3 мл)",
+                "Рубашка с рёбрами, картер <strong>1,5 л</strong>, <strong>муфта 20 роликов</strong>, мощное магнето DC, выход под реверс",
+                "<strong>425 × 385 × 530 мм</strong> (0,08672 м³) · 38–40,4 кг нетто HW · выгодно догружать <a href=\"{hw-series}\">ремкомплектами</a>."
+              ],
+              [
+                "<strong><a href=\"{cb}\">Цепные CB OHC (150–300 см³)</a></strong>",
+                "CB150, CB200-C, CB250, CB250-F (172FMM-3A), CB300-F",
+                "Верхневальная ГБЦ с цепью ГРМ, зажигание AC/DC, усиленный коленвал под палец Ø17 мм",
+                "<strong>385 × 355 × 452 мм</strong> (~0,06178 м³) · 29–31 кг нетто · совместимо с <a href=\"{cb-enduro-parts}\">198 SKU CB/Эндуро</a>."
+              ],
+              [
+                "<strong><a href=\"{btv-bajaj}\">Аналоги Bajaj в сборе + запчасти Bajaj/TVS</a></strong>",
+                "<a href=\"{ct100}\">CT100</a>, <a href=\"{bm150}\">BM150</a>, <a href=\"{re4s}\">RE 4S 200</a> + <a href=\"{btv-tvs}\">TVS (только запчасти)</a>",
+                "Литьё картеров ADC12 по посадкам OEM, ведущая звезда 428-14T/15T, бензин/газ версия",
+                "Свободная консолидация в одном миксе с китайскими моторами и ходовыми деталями."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "2. Рыночный стандарт vs Усиленный коммерческий BOM: за что платят +7 %–15 %",
+          "paragraphs": [
+            "CHIXIANG MOTOR производит оба исполнения строго под требования счёта-проформы (PI). Понимание этих 6 позиций защищает закупщика от переплаты или скрытой экономии:"
+          ],
+          "table": {
+            "allowLinks": true,
+            "headers": [
+              "Узел в спецификации BOM",
+              "Базовый рыночный стандарт",
+              "Усиленный коммерческий BOM CHIXIANG",
+              "Эффект в эксплуатации и опте"
+            ],
+            "rows": [
+              [
+                "Коренные подшипники и КПП",
+                "Базовый ресурс под лёгкую эксплуатацию",
+                "Прецизионные подшипники повышенного ресурса (уровень C&amp;U)",
+                "Убирает ранний люфт и гул в парках курьеров и коммерческом прокате."
+              ],
+              [
+                "Коленвал, шатун и шестерни КПП",
+                "Типовая термообработка углеродистых сталей",
+                "Легированные поковки + углублённая цементация валов и зубьев",
+                "Защита от срыва шлицов и шестерён на тяжёлых трициклах."
+              ],
+              [
+                "Сцепление и обгонная муфта",
+                "Обычные диски; 16-роликовая муфта в простых сборках",
+                "Термостойкие фрикционы + <strong>муфта стартера на 20 роликов</strong> в HW (<a href=\"{clutch}\">сравнение</a>)",
+                "Предотвращает пробуксовку электростартера при холодном пуске."
+              ],
+              [
+                "Катушки статора магнето",
+                "Минимальное сечение провода под искру",
+                "Медная намотка повышенной плотности (высокопроизводительный статор HW DC / 8–18 катушек)",
+                "Держит стабильную зарядку АКБ и мощные LED-фары без перегрева."
+              ],
+              [
+                "Литьё картера ADC12 и ЧПУ",
+                "Тонкие стенки и широкие допуски посадок",
+                "Усиленные рёбра жёсткости и выборочный ЧПУ-контроль соосности",
+                "Надёжное прилегание прокладок без подтёков масла на бездорожье."
+              ],
+              [
+                "Стендовые испытания ОТК",
+                "Выборочная проверка или только осмотр",
+                "<strong>100 % холодный и горячий стендовый прогон</strong> + 2 лаборатории (<a href=\"{evidence}\">доказательная база</a>)",
+                "Отсекает брак компрессии и переключения ещё в Чунцине, до выезда из Китая."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "3. Базовая комплектация, паллетирование и амортизация логистики (50 vs 100 vs 300 шт.)",
+          "paragraphs": [
+            "Точно сравнивайте предложения по составу короба и объёму партии (см. <a href=\"{loading}\">калькулятор загрузки 20GP / 40HQ и LCL</a>):"
+          ],
+          "bullets": [
+            "<strong>Двигатель в сборе vs доп. оснастка:</strong> В базе мотор идёт со статором и ротором генератора. Карбюратор (<code>PZ26 / PZ27 / PZ30</code>), коллектор, лапка кикстартера и КПП, блок CDI/реле и упаковка на паллеты по 12 шт. прописываются отдельной строкой в PI.",
+            "<strong>Партия от 50 шт. (сборный груз LCL):</strong> Объём 50 моторов составляет <strong>2,44 м³</strong> (Горизонтальные) — <strong>4,34 м³</strong> (HW). Догрузка 1–2 м³ ликвидных запчастей (<a href=\"{cb-enduro-parts}\">прокладки, ЦПГ, диски сцепления</a>) заметно снижает долю доставки на рубль/доллар товара.",
+            "<strong>Полный контейнер 20GP / 40HQ:</strong> Вертикальная погрузка до 4–5 ярусов с заполнением верхнего пространства запчастями позволяет не превысить порог ~28,5 т на 40HQ и получить минимальную себестоимость на складе."
+          ]
+        }
+      ],
+      "regionalFieldBox": {
+        "title": "Рекомендации по логистике в РФ, Казахстан, Беларусь и Узбекистан",
+        "items": [
+          "Для сборных авто- и ж/д отправок из Китая (через Манчжурию/Забайкальск, Хоргос, Достык) уточняйте необходимость паллетирования по 12 шт. или усиленных коробов для перегрузок.",
+          "Каждая партия сопровождается ведомостью серийных номеров двигателей для прохождения таможенного оформления и учёта рекламаций.",
+          "Гарантия на производственный брак действует по официальному контракту / PI (по серийному номеру и фото/видео: замена в следующем заказе, Credit Note или согласованный экспресс)."
+        ]
+      },
+      "faqTitle": "Частые вопросы по оптовому ценообразованию и BOM",
+      "faqs": [
+        {
+          "q": "Почему на сайте не опубликован единый фиксированный прайс по кубатуре?",
+          "a": "Итоговая цена FOB зависит от уровня BOM (подшипники, медь статора, муфта 20 роликов), перечня навесного оборудования в PI (карбюратор PZ, CDI, рычаги) и выбранной тары. Мы предоставляем точную построчную калькуляцию в счёте-проформе."
+        },
+        {
+          "q": "Можно ли заказать в одной партии из 50 шт. стандартные и усиленные моторы?",
+          "a": "Да. При MOQ 50 моторов в миксе вы свободно комбинируете бюджетные модификации 110cc с тяжёлыми коммерческими моторами CG200 или HW300 20 роликов."
+        },
+        {
+          "q": "Что входит в стандартную поставку двигателя CHIXIANG?",
+          "a": "Собранный двигатель с заводским генератором (статор и ротор). Карбюратор PZ26/27/30, впускной патрубок, лапки, CDI/регулятор/реле и паллеты согласуются и фиксируются в счёте-проформе PI."
+        },
+        {
+          "q": "Как снизить стоимость доставки одной единицы при заказе 50–100 моторов?",
+          "a": "Заполняйте пустой объём паллеты или контейнера высокомаржинальными запчастями (ЦПГ, картеры Bajaj/TVS, комплекты прокладок) — они дают высокую наценку в рознице почти без роста габаритов."
+        },
+        {
+          "q": "Каковы сроки отгрузки и условия заводской гарантии?",
+          "a": "Стандартные конфигурации готовы к отгрузке примерно за 10 рабочих дней (FOB Гуанчжоу) после 100 % холодного и горячего теста. Урегулирование подтверждённого заводского брака выполняется строго по условиям контракта / PI."
+        }
+      ],
+      "ctaCard": {
+        "title": "Получите прозрачную построчную калькуляцию BOM и FOB",
+        "body": "Укажите коды нужных двигателей, исполнение BOM (Стандарт или Усиленный), комплектацию навесным и маршрут доставки.",
+        "primaryBtn": "Запросить расчёт BOM",
+        "secondaryBtn": "Калькулятор контейнера 20GP/40HQ"
+      },
+      "relatedCards": [
+        {
+          "href": "{loading}",
+          "title": "Калькулятор загрузки 20GP / 40HQ и сборного LCL",
+          "desc": "Точный кубаж по моделям, ограничения по ярусам и смешанные схемы с запчастями."
+        },
+        {
+          "href": "{packaging}",
+          "title": "Размеры коробов, комплектация и правила MOQ 50",
+          "desc": "Вес нетто/брутто, базовый состав поставки и пакет документов."
+        }
+      ]
+    }
+  }
+}

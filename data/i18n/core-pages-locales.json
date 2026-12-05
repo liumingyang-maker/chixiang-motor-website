@@ -305,6 +305,12 @@
       "ctaCard": "Lire le guide complet →",
       "guides": [
         {
+          "tag": "Prix FOB & Coût BOM",
+          "title": "Prix de gros & coût interne BOM moteurs moto Chine (2026–2027)",
+          "body": "Écart de 7 % à 15 % entre spécification standard et BOM renforcé commercial, accessoires PZ/CDI, palettes 12 unités et fret FOB Guangzhou.",
+          "role": "china-motorcycle-engine-wholesale-price-bom-cost-guide"
+        },
+        {
           "tag": "Calcul 20 pieds / 40HQ & LCL",
           "title": "Chargement conteneur 20 pieds / 40HQ & LCL : commande mixte moteurs et pièces détachées",
           "body": "CBM vérifié (50/100 moteurs), cotes horizontaux 455 × 335 × 320 mm, limite 4–5 niveaux, poids net vs brut et 3 plans mixtes rentables.",
@@ -683,6 +689,24 @@
       "ctaCard": "Leer guía completa →",
       "guides": [
         {
+          "tag": "Códigos Chinos + Calculadora",
+          "title": "Códigos de motores chinos: 152FMH, 162FMJ, 163FML, 167FMM, 172FMM y 174MN-3",
+          "body": "Decodificación exacta por diámetro × carrera, las 4 cilindradas reales llamadas 250cc y calculadora interactiva de desplazamiento.",
+          "role": "chinese-motorcycle-engine-codes-152fmh-162fmj-163fml-167fmm-172fmm-174mn3"
+        },
+        {
+          "tag": "Precios FOB y Costo BOM",
+          "title": "Precios mayoristas FOB Guangzhou y costos BOM internos (2026–2027)",
+          "body": "De dónde sale el diferencial 7 %–15 % entre BOM Estándar y Comercial Reforzado, carburadores PZ/CDI y optimización en 20GP/40HQ.",
+          "role": "china-motorcycle-engine-wholesale-price-bom-cost-guide"
+        },
+        {
+          "tag": "Guía Enduro 172FMM / CBS300",
+          "title": "172FMM-3A vs PR250 (172FMM-5), PR300, CBS300 (174MN-3) y NB300: repuestos enduro",
+          "body": "Eje balanceador vs sin balanceador, perno Ø15 vs Ø17 mm, CDI 66×38×22 mm, 62 SKUs CBS300 y enlaces al catálogo de 198 piezas.",
+          "role": "172fmm-3a-vs-pr250-pr300-cbs300-174mn3-nb300-enduro-engine-guide"
+        },
+        {
           "tag": "Cálculo 20GP / 40HQ y LCL",
           "title": "Guía de carga LCL y contenedor 20GP / 40HQ: motores y repuestos mixtos",
           "body": "Cubicaje verificado para 50/100 motores, caja unificada 455 × 335 × 320 mm en horizontales, tope de estiba y 3 planes sin sobrepeso.",
@@ -714,7 +738,7 @@
         },
         {
           "tag": "Bajaj Boxer / RE 4S & TVS",
-          "title": "Motores de reemplazo Bajaj y TVS: lista técnica OEM de 5 puntos",
+          "title": "Motores Bajaj y repuestos TVS (HLX/King): lista técnica OEM",
           "body": "Matriz de cruce Boxer CT100/BM150, Bajaj RE 4S (4F+1R gasolina/GNV) y TVS HLX/King 200 para consolidar en contenedor mixto.",
           "role": "bajaj-tvs-replacement-engine-fitment-checklist"
         },
@@ -725,7 +749,7 @@
           "role": "horizontal-motorcycle-engine-110cc-150cc-selection-guide"
         },
         {
-          "tag": "Auditoría y Garantía 60 d",
+          "tag": "Auditoría y Garantía Contrato/PI",
           "title": "Cómo verificar una fábrica en Chongqing: prueba 100 % en banco, dino y garantía",
           "body": "Flujo de control en 4 etapas, patentes CN221406869U / CN221435312U, ferias nacionales 2023–2026 (2T85 / 6T69 / 5T38) y protocolo flexible de garantía por contrato/PI.",
           "role": "chongqing-motorcycle-engine-factory-qa-dyno-testing-warranty"
@@ -1059,6 +1083,18 @@
       "ctaCard": "Ler guia completo →",
       "guides": [
         {
+          "tag": "Códigos & Calculadora CC",
+          "title": "Códigos de motores chineses: 152FMH, 162FMJ, 163FML, 167FMM, 172FMM e 174MN-3",
+          "body": "Leitura completa por diâmetro × curso, armadilhas dos 250cc comerciais e calculadora real de cilindrada em mm.",
+          "role": "chinese-motorcycle-engine-codes-152fmh-162fmj-163fml-167fmm-172fmm-174mn3"
+        },
+        {
+          "tag": "Guia Trilha 172FMM / CBS300",
+          "title": "172FMM-3A vs PR250 (172FMM-5), PR300, CBS300 (174MN-3) e NB300: peças enduro",
+          "body": "Comparativo de pino Ø15/Ø17 mm, balanceiro, módulo CDI 66×38×22 mm, 62 SKUs CBS300 e links diretos ao catálogo de 198 peças.",
+          "role": "172fmm-3a-vs-pr250-pr300-cbs300-174mn3-nb300-enduro-engine-guide"
+        },
+        {
           "tag": "Carga LCL & 20GP / 40HQ",
           "title": "Carregamento de contêiner 20GP / 40HQ & LCL: mistura de motores e peças",
           "body": "CBM verificado de 50/100 motores, caixa 455 × 335 × 320 mm nos horizontais, limite vertical de camadas e 3 planos sem excesso de peso.",
@@ -1090,7 +1126,7 @@
         },
         {
           "tag": "Bajaj Boxer & TVS HLX",
-          "title": "Motores de reposição Bajaj e TVS: checklist de compatibilidade OEM",
+          "title": "Motores Bajaj e peças TVS (HLX/King): checklist técnico OEM",
           "body": "Matriz Boxer CT100/BM150, RE 4S e TVS HLX 150 / King 200: pinhão, chicote, marcha ré 4F+1R e mistura no contêiner.",
           "role": "bajaj-tvs-replacement-engine-fitment-checklist"
         },
@@ -1101,7 +1137,7 @@
           "role": "horizontal-motorcycle-engine-110cc-150cc-selection-guide"
         },
         {
-          "tag": "Qualidade & Garantia 60 d",
+          "tag": "Qualidade & Garantia Contrato/PI",
           "title": "Como auditar uma fábrica em Chongqing: bancada 100 %, dinamômetro e garantia",
           "body": "Controle metalúrgico, 2 laboratórios, patentes CN221406869U / CN221435312U, feiras 2023–2026 (2T85 / 6T69 / 5T38) e garantia flexível conforme contrato/PI.",
           "role": "chongqing-motorcycle-engine-factory-qa-dyno-testing-warranty"
@@ -1427,6 +1463,24 @@
       "ctaCard": "Читать руководство полностью →",
       "guides": [
         {
+          "tag": "Коды и Калькулятор см³",
+          "title": "Расшифровка кодов китайских двигателей: 152FMH, 162FMJ, 163FML, 167FMM, 172FMM, 174MN-3",
+          "body": "Таблица завода по диаметру и ходу поршня, 4 реальных объёма под вывеской 250cc и интерактивный калькулятор кубатуры.",
+          "role": "chinese-motorcycle-engine-codes-152fmh-162fmj-163fml-167fmm-172fmm-174mn3"
+        },
+        {
+          "tag": "Оптовые цены и BOM",
+          "title": "Оптовые цены и структура себестоимости BOM двигателей из Китая (2026–2027)",
+          "body": "За что переплачивают 7–15 % между стандартным и усиленным BOM, навесное PZ/CDI, МОQ 50 в миксе и сборный ж/д/авто груз.",
+          "role": "china-motorcycle-engine-wholesale-price-bom-cost-guide"
+        },
+        {
+          "tag": "Эндуро 172FMM / CBS300",
+          "title": "172FMM-3A vs PR250 (172FMM-5), PR300, CBS300 (174MN-3) и NB300: запчасти эндуро",
+          "body": "Балансвал и палец Ø15/Ø17 мм для KAYO/BSE/Avantis/Regulmoto, CDI 66×38×22 мм, 62 SKU CBS300 и прямые ссылки на 198 SKU.",
+          "role": "172fmm-3a-vs-pr250-pr300-cbs300-174mn3-nb300-enduro-engine-guide"
+        },
+        {
           "tag": "Расчёт LCL и 20GP / 40HQ",
           "title": "Расчёт загрузки контейнеров 20GP / 40HQ и LCL: двигатели и запчасти в миксе",
           "body": "Точная кубатура 50/100 шт., единый короб 455 × 335 × 320 мм для горизонтальных, ярусы по высоте и 3 схемы загрузки без перегруза.",
@@ -1458,7 +1512,7 @@
         },
         {
           "tag": "Аналоги Bajaj & TVS",
-          "title": "Двигатели замены Bajaj и TVS: 5-пунктовый чек-лист OEM перед заказом",
+          "title": "Двигатели Bajaj и запчасти TVS (HLX/King): 5-пунктовый чек-лист OEM",
           "body": "Кросс-таблица Boxer CT100/BM150, RE 4S и TVS HLX 150 / King 200: шлицы, звёзды, жгут проводов и смешанный контейнер.",
           "role": "bajaj-tvs-replacement-engine-fitment-checklist"
         },
@@ -1794,6 +1848,12 @@
       "lead": "مراجع تقنية معتمدة لاختيار المحركات المناسبة، تقليل مخزون الصيانة، وفهم متطلبات الشحن المختلط من 50 وحدة والتخليص الجمركي.",
       "ctaCard": "اقرأ الدليل الكامل ←",
       "guides": [
+        {
+          "tag": "الأسعار وتكلفة BOM",
+          "title": "دليل أسعار الجملة وتكلفة مكونات BOM لمحركات الموتوسيكل الصينية (2026–2027)",
+          "body": "سر فارق 7%–15% بين المواصفة القياسية والمقواة (رمان بلي، فلام 20 بليه، نحاس الإستاتور)، وملحقات الكربراتير/CDI وخطط MOQ 50.",
+          "role": "china-motorcycle-engine-wholesale-price-bom-cost-guide"
+        },
         {
           "tag": "شحن 20GP / 40HQ و LCL",
           "title": "دليل حساب شحن LCL وحاويات 20 قدم / 40 قدم: خلط المحركات مع قطع الغيار",

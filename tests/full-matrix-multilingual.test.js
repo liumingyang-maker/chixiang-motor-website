@@ -33,7 +33,7 @@ test('all 34 standard roles x 6 languages = 204 matrix pages exist on disk and i
   const allLocs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
   const locs = allLocs.filter((u) => !u.endsWith('.pdf'));
   const pdfLocs = allLocs.filter((u) => u.endsWith('.pdf'));
-  assert.equal(locs.length, 209, 'total sitemap.xml canonical HTML URLs');
+  assert.equal(locs.length, 222, 'total sitemap.xml canonical HTML URLs');
   assert.equal(pdfLocs.length, 6, 'total sitemap.xml multilingual PDF catalog URLs');
   assert.ok(!allLocs.some((u) => u.includes('/zh-cn')), 'sitemap.xml must exclude hidden /zh-cn routes');
 

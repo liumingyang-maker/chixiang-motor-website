@@ -1,0 +1,994 @@
+{
+  "slug": "chinese-motorcycle-engine-codes-152fmh-162fmj-163fml-167fmm-172fmm-174mn3",
+  "languages": ["en", "ru", "es", "pt"],
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "ogImage": "https://chixiangmotor.com/images/cb-ohc/chixiang-cb150-cb200-cb250-ohc-chain-offroad-engine-front-view.webp",
+  "quoteInterest": "multiple",
+  "waModel": "CX Engine Code Cross-Reference Order (MOQ 50)",
+  "widget": "displacement-calculator",
+  "figures": [
+    {
+      "src": "/images/cb-ohc/chixiang-cb150-cb200-cb250-ohc-chain-offroad-engine-front-view.webp",
+      "alt": {
+        "en": "CHIXIANG CB series OHC chain-driven motorcycle engine assembly with stamped crankcase identification",
+        "ru": "Цепной верхневальный двигатель CHIXIANG серии CB (OHC) с заводской маркировкой картера",
+        "es": "Motor cadenillero CHIXIANG serie CB OHC con código de identificación en cárter",
+        "pt": "Motor OHC com corrente de comando CHIXIANG série CB com código de identificação no cárter"
+      },
+      "caption": {
+        "en": "CB250-F (172FMM-3A, 249.9 cc) and CB300-F (175FMM-3A, 271.3 cc) OHC engines ship as complete assemblies and spare parts.",
+        "ru": "Двигатели OHC серии CB250-F (172FMM-3A, 249,9 см³) и CB300-F (175FMM-3A, 271,3 см³) поставляются в сборе и по запчастям.",
+        "es": "Los motores OHC CB250-F (172FMM-3A, 249.9 cc) y CB300-F (175FMM-3A, 271.3 cc) se suministran completos y en repuestos.",
+        "pt": "Os motores OHC CB250-F (172FMM-3A, 249,9 cc) e CB300-F (175FMM-3A, 271,3 cc) são fornecidos completos e em peças."
+      }
+    },
+    {
+      "src": "/images/hw-water-cooled/chixiang-hw300-water-cooled-cargo-tricycle-engine-front-view.webp",
+      "alt": {
+        "en": "CHIXIANG HW300 174MN-2 275.3 mL water-cooled cargo tricycle engine vs 174MN-3 enduro boundary",
+        "ru": "Водяной двигатель CHIXIANG HW300 174MN-2 (275,3 мл) для грузового трицикла",
+        "es": "Motor carguero enfriado por agua CHIXIANG HW300 174MN-2 de 275.3 mL",
+        "pt": "Motor refrigerado a água para triciclo de carga CHIXIANG HW300 174MN-2 de 275,3 mL"
+      },
+      "caption": {
+        "en": "Crankcase prefix 174MN denotes ~74 mm bore liquid-cooled platforms, but 174MN-2 (HW300 cargo complete engine), 174MN-3 (CBS300 parts-only), and 174MN-5 (NB300 parts-only) do NOT share bottom-end castings.",
+        "ru": "Префикс 174MN указывает на жидкостное охлаждение и поршень ~74 мм, но 174MN-2 (трицикл HW300 в сборе), 174MN-3 (CBS300 только запчасти) и 174MN-5 (NB300) имеют разные картеры.",
+        "es": "El código 174MN identifica motores enfriados por agua de ~74 mm, pero 174MN-2 (carguero HW300 completo), 174MN-3 (CBS300 solo repuestos) y 174MN-5 (NB300) no comparten cárter.",
+        "pt": "O código 174MN indica motores a água de ~74 mm, mas 174MN-2 (triciclo HW300 completo), 174MN-3 (CBS300 apenas peças) e 174MN-5 (NB300) não compartilham carcaças."
+      }
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Chinese Motorcycle Engine Codes: 152FMH, 162FMJ, 163FML, 167FMM, 172FMM & 174MN-3 Guide | CHIXIANG MOTOR",
+      "description": "Decode Chinese motorcycle engine codes (152FMH, 162FMJ, 163FML, 167FMM, 172FMM, 174MN-2/3/5), check bore × stroke actual displacement, avoid 250cc marketing traps, and source direct from Chongqing.",
+      "h1": "Chinese Motorcycle Engine Codes Explained: 152FMH, 162FMJ, 163FML, 167FMM, 172FMM & 174MN-3 Identification Guide",
+      "metaLine": "Updated: December 2026 · Chongqing Factory SSOT Code Cross-Reference — CHIXIANG MOTOR",
+      "verdictLabel": "Direct Answer for Importers & Workshops",
+      "verdictHtml": "In Chinese GB/T 5363-style crankcase numbering, every code encodes cylinder count (<code>1</code>), horizontal layout (<code>P</code> when tilted 80°), exact piston bore in mm (e.g., <code>62</code> = 62.0 mm, <code>63</code> = 63.5 mm, <code>72</code> = 72.0 mm), air vs. water cooling (<code>F</code> vs omitted/special), motorcycle use (<code>M</code>), and stroke suffix (<code>H/I/J/K/L/M/N</code>). Same bore codes hide different crankshafts, balancers, and supply boundaries. CHIXIANG MOTOR supplies factory-tested complete engines in mixed lots from <strong>MOQ 50 units</strong> (<strong>~10 working days</strong>, <strong>FOB Guangzhou</strong>) alongside precision aftermarket spare parts.",
+      "sections": [
+        {
+          "heading": "1. Decoding Chinese Crankcase Code Anatomy (Left-to-Right Rule)",
+          "paragraphs": [
+            "Every stamped Chinese engine model follows an engineering matrix first codified under national nomenclature standards. Reading the stamp left-to-right prevents wrong piston kits, mismatched crankshaft pins, and costly container claims:"
+          ],
+          "bullets": [
+            "<strong>1st Character — Cylinder Count:</strong> <code>1</code> denotes single-cylinder architecture across virtually all utility, street, cub, cargo-tricycle, and enduro exports.",
+            "<strong>Optional <code>P</code> — Cylinder Inclination:</strong> Present in horizontal / underbone models (e.g., <a href=\"{horizontal}\">CX152FMH / CX1P60FMJ</a>), omitted in vertical <a href=\"{cg}\">CG pushrod</a>, <a href=\"{cb}\">CB chain-OHC</a>, and HW cargo families.",
+            "<strong>2 Digits — Bore Diameter (mm):</strong> Rounded nominal bore in millimeters (e.g., <code>52</code> = 52.4 mm, <code>62</code> = 62.0 mm, <code>63</code> = 63.5 mm, <code>67</code> = 67.0 mm, <code>72</code> = 72.0 mm, <code>74</code> = 74.0 mm, <code>75</code> = 75.0 mm).",
+            "<strong>Cooling &amp; Application Letters (<code>F</code> + <code>M</code>):</strong> <code>F</code> indicates air-cooling; absence of <code>F</code> before <code>M</code> indicates liquid cooling (as in <code>174MN</code>); <code>M</code> denotes motorcycle / ATV powertrains.",
+            "<strong>Final Stroke Letter &amp; Variant Suffix (<code>-3A</code>, <code>-5</code>, <code>-2</code>, <code>-3</code>):</strong> The letter (<code>H</code> to <code>N</code>) identifies stroke range, while the trailing suffix governs crankshaft pin diameter, balance shaft, oil filter housing, or external reverse gear compatibility—never assume compatibility across suffixes."
+          ]
+        },
+        {
+          "heading": "2. Master SSOT Model & Displacement Cross-Reference Table (110–450 cc)",
+          "paragraphs": [
+            "Use this factory-verified table (sourced directly from CHIXIANG production blueprints and our parts catalogs) to match crankcase stamps, bore × stroke, actual swept volume, and strict complete-engine vs. spare-parts supply scope:"
+          ],
+          "table": {
+            "allowLinks": true,
+            "headers": [
+              "CHIXIANG Model & Stamp",
+              "Architecture & Cooling",
+              "Bore × Stroke",
+              "Actual vs Nominal cc",
+              "Supply Boundary & Verified Link"
+            ],
+            "rows": [
+              [
+                "<strong>CX152FMH-5B / -6</strong> (1P52FMH)",
+                "Horizontal OHC 4-speed, Air-cooled",
+                "52.4 × 49.5 mm",
+                "106.7 / 107 mL (110 / 125-class)",
+                "Complete Engine + Parts · <a href=\"{horizontal}\">Horizontal Series</a>"
+              ],
+              [
+                "<strong>CX152FMH-5B (130)</strong> (Ref. 1P54FMI)",
+                "Horizontal OHC Wave 110 Bolt-On",
+                "54.0 × 54.0 mm",
+                "123.67 mL (130-series)",
+                "Complete Engine + Parts · <a href=\"{horizontal}\">Horizontal 130</a>"
+              ],
+              [
+                "<strong>CX1P56FMJ</strong> (Ref. YX140)",
+                "Horizontal Pit-Bike 4-speed, Air",
+                "56.0 × 57.0 mm",
+                "140 mL (140cc class)",
+                "Complete Engine + Parts · <a href=\"{horizontal}\">CX1P56FMJ Spec</a>"
+              ],
+              [
+                "<strong>CX1P60FMJ</strong> (Ref. W150-2)",
+                "Horizontal Air w/ Internal Head Oil Circuit",
+                "60.0 × 53.0 mm",
+                "149.8 mL (150cc class)",
+                "Complete Engine + Parts · <a href=\"{horizontal-parts}#cx-hz-011\">Ø60 Kit (#cx-hz-011)</a>"
+              ],
+              [
+                "<strong>CG150 (CX162FMJ)</strong>",
+                "CG Vertical OHV Pushrod, Air-cooled",
+                "62.0 × 49.5 mm",
+                "149 mL (150cc class)",
+                "Complete Engine + Parts · <a href=\"{cg150}\">CG150 Flagship</a>"
+              ],
+              [
+                "<strong>CG200 (CX163FML)</strong>",
+                "CG Vertical OHV, 10 kW / 13.5 N·m",
+                "63.5 × 62.2 mm",
+                "197 mL (200cc class)",
+                "Complete Engine + Parts · <a href=\"{cg200}\">CG200 Flagship</a>"
+              ],
+              [
+                "<strong>CG250 (CX167FMM)</strong>",
+                "CG Vertical OHV, Air-cooled",
+                "67.0 × 65.0 mm",
+                "229.5 mL (250cc commercial)",
+                "Complete Engine + Parts · <a href=\"{cg}\">CG Series</a>"
+              ],
+              [
+                "<strong>CG250SB (Water)</strong>",
+                "CG Vertical OHV, Water-cooled",
+                "70.0 × 64.0 mm",
+                "246.3 mL (11.5 kW / 19.5 N·m)",
+                "Complete Engine + Parts · <a href=\"{cg250sb}\">CG250SB Page</a>"
+              ],
+              [
+                "<strong>HW300 (174MN-2)</strong>",
+                "HW Cargo Water-cooled, 1.5 L Sump, 20-roller",
+                "74.0 × 64.0 mm",
+                "275.3 mL (300cc cargo class)",
+                "Complete Engine + Parts · <a href=\"{hw300}\">HW300 Flagship</a>"
+              ],
+              [
+                "<strong>CB250 (169FMM) &amp; CB250-F (172FMM-3A)</strong>",
+                "CB Vertical OHC Timing Chain, Air-cooled",
+                "169FMM: 223 mL · 72.0 × 61.4 mm (3A)",
+                "223 cc / 249.9 cc (250cc)",
+                "Complete Engine + Parts · <a href=\"{cb}\">CB Series</a>"
+              ],
+              [
+                "<strong>CB300-F (175FMM-3A)</strong>",
+                "CB Vertical OHC Air-cooled, Non-Balancer",
+                "75.0 × 61.4 mm",
+                "271.3 cc (300cc commercial)",
+                "Complete Engine + Parts · <a href=\"{cb}\">CB300-F Page</a>"
+              ],
+              [
+                "<strong>PR250 (172FMM-5) / PR300 (175FMM-5)</strong>",
+                "Enduro OHC Air-cooled w/ Balance Shaft",
+                "PR250: 72 mm bore class",
+                "250 / 300cc Enduro Class",
+                "Aftermarket Spare Parts ONLY · <a href=\"{cb-enduro-parts}#cx-cb-020\">PR250 Parts</a>"
+              ],
+              [
+                "<strong>CBS300 (174MN-3) &amp; NB300 (174MN-5)</strong>",
+                "Enduro Vertical Water-cooled",
+                "~74 mm bore class",
+                "300cc Enduro Water Class",
+                "Parts ONLY (62 CBS300 SKUs) · <a href=\"{cb-enduro-parts}#cx-cb-002\">CBS300 Parts</a>"
+              ],
+              [
+                "<strong>AC320 (175MN)</strong>",
+                "ATV / UTV Liquid-cooled CVT (L-H-N-R)",
+                "75.0 × 65.0 mm",
+                "287.2 cc (17 kW / 28 N·m)",
+                "Complete Engine + Parts · <a href=\"{ac320}\">AC320 Page</a>"
+              ],
+              [
+                "<strong>NC250 (177MM) &amp; NC450 (194MQ)</strong>",
+                "Liquid-cooled Racing / Enduro OHC",
+                "77 mm / 94 mm bore class",
+                "250 / 450cc Racing Class",
+                "Aftermarket Spare Parts ONLY · <a href=\"{cb-enduro-parts}#cx-cb-069\">NC450 Parts</a>"
+              ]
+            ]
+          },
+          "widget": "displacement-calculator"
+        },
+        {
+          "heading": "3. The Four \"250cc\" Displacements & Same-Stamp Compatibility Traps",
+          "paragraphs": [
+            "Why do two suppliers both quote a \"250cc engine\" with wildly different weight, pull, and piston sizes? Because four distinct engineering platforms share the 250cc marketing label:"
+          ],
+          "table": {
+            "allowLinks": true,
+            "headers": [
+              "Commercial Label",
+              "Crankcase Code",
+              "Actual Swept Volume",
+              "Critical Interchangeability Trap"
+            ],
+            "rows": [
+              [
+                "CB250 Air OHC",
+                "169FMM",
+                "<strong>223 cc</strong>",
+                "Uses Ø17 mm pin crank (<a href=\"{cb-enduro-parts}#cx-cb-014\">#cx-cb-014</a>); NOT compatible with Ø15 mm 165FMM/CBB250 (<a href=\"{cb-enduro-parts}#cx-cb-063\">#cx-cb-063</a>)."
+              ],
+              [
+                "CG250 Air OHV",
+                "CX167FMM",
+                "<strong>229.5 mL</strong> (67 × 65 mm)",
+                "Pushrod valvetrain; cannot swap cylinder heads or chains with OHC CB platforms."
+              ],
+              [
+                "CG250SB Water Cargo",
+                "CG250SB",
+                "<strong>246.3 mL</strong> (70 × 64 mm)",
+                "Cargo-tricycle water-cooled architecture; ~80% of HW300 parts belong to heavier HW family, not SB."
+              ],
+              [
+                "CB250-F / Enduro 250",
+                "172FMM-3A vs 172FMM-5",
+                "<strong>249.9 cc</strong> (72 × 61.4 mm)",
+                "172FMM-3A (no balancer) and 172FMM-5 PR250 (with balancer) use non-interchangeable crankcases and stators."
+              ]
+            ]
+          },
+          "bullets": [
+            "<strong>174MN Suffix Warning:</strong> <code>174MN-2</code> (<a href=\"{hw300}\">HW300 cargo-tricycle</a>, complete engines + <a href=\"{hw-series}\">HW parts</a>) is built for heavy cargo 5-speed + external reverse gearboxes; <code>174MN-3</code> (CBS300) and <code>174MN-5</code> (NB300) are dirt-bike water engines supported by CHIXIANG strictly as spare parts.",
+            "<strong>Horizontal 110/125/130 Check:</strong> <code>CX152FMH-6</code> is a 110cc-platform bored-out 125cc-class nominal model (<strong>107 mL</strong> actual), whereas <code>CX152FMH-5B (130)</code> is the true 54 × 54 mm (<strong>123.67 mL</strong>) direct bolt-on upgrade sharing standard <code>60.5/81</code> &amp; <code>170.5/26</code> mounts."
+          ]
+        }
+      ],
+      "regionalFieldBox": {
+        "title": "Workshop & Customs Code-Check Routine Before Ordering",
+        "items": [
+          "Photograph the stamped crankcase pad (e.g., <code>172FMM-3A</code>, <code>CX163FML</code>, <code>1P60FMJ</code>) AND measure piston-pin diameter (<code>Ø15 mm</code> vs <code>Ø17 mm</code>) plus stator wire count before finalizing parts BOMs.",
+          "Inspect our <a href=\"{cb-enduro-parts}\">198-SKU CB / Enduro Parts Catalog</a> and <a href=\"{horizontal-parts}\">26-SKU Horizontal Parts Catalog</a> to verify visual angles before consolidation.",
+          "All complete engines ship from Chongqing with engraved serial lists (~10 working days FOB Guangzhou, mixed MOQ 50 units; contract/PI warranty coverage)."
+        ]
+      },
+      "faqTitle": "Technical FAQs on Chinese Engine Codes",
+      "faqs": [
+        {
+          "q": "Is 172FMM the same engine as CB250 (169FMM) or PR250 (172FMM-5)?",
+          "a": "No. 169FMM (CB250) is 223 cc actual, 172FMM-3A (CB250-F) is 249.9 cc (72.0 × 61.4 mm) without an internal balance shaft, and 172FMM-5 (PR250) adds an internal balance shaft with different crankcases, crankshaft balance gear, and 8-coil DC stator (CX-CB-020). See our <a href=\"{enduro-compare}\">172FMM-3A vs PR250 / CBS300 guide</a>."
+        },
+        {
+          "q": "Why does 174MN appear on both the HW300 cargo engine and the CBS300 enduro dirt bike?",
+          "a": "Because 174MN only encodes a single-cylinder ~74 mm bore water-cooled layout. The trailing suffix separates entirely different engines: 174MN-2 is CHIXIANG's heavy-duty cargo-tricycle engine (275.3 mL, 1.5 L oil sump, 20-roller clutch), while 174MN-3 is the CBS300 dirt-bike platform (62 verified spare-part SKUs only) and 174MN-5 is NB300 (parts only)."
+        },
+        {
+          "q": "What does the 'P' in CX1P56FMJ and CX1P60FMJ mean?",
+          "a": "P stands for horizontal cylinder orientation (approx. 10° above horizontal) used in Wave/Cub underbones and pit bikes. CX1P60FMJ (149.8 mL, 60×53 mm) uses an internal cylinder-head oil circuit and requires no external oil radiator."
+        },
+        {
+          "q": "Can a 1P52FMH 110cc chassis take a 130cc engine without welding mounts?",
+          "a": "Yes. CHIXIANG's CX152FMH-5B (130) (123.67 mL / 54×54 mm, Ref. 1P54FMI) shares identical 2D lug coordinates (60.5 mm rear / 81 mm up; 170.5 mm rear / 26 mm down; 116.5 mm countershaft offset) for direct bolt-on fitment."
+        },
+        {
+          "q": "How do buyers verify whether a quoted 250cc engine is 223 cc, 229.5 cc, 246.3 cc, or 249.9 cc?",
+          "a": "Demand the exact bore × stroke millimeter pair on the Proforma Invoice and enter both numbers into our π × Bore² × Stroke ÷ 4,000 calculator above before paying a deposit."
+        }
+      ],
+      "ctaCard": {
+        "title": "Verify Your Engine Stamp & Mixed BOM List Direct with Engineering",
+        "body": "Send crankcase stamp photos, bore × stroke targets, and MOQ 50 model mix to receive confirmed BOM specifications and FOB Guangzhou / LCL freight schedule.",
+        "primaryBtn": "Request Engineering Quote",
+        "secondaryBtn": "Evidence & 100% Bench Testing"
+      },
+      "relatedCards": [
+        {
+          "href": "{enduro-compare}",
+          "title": "172FMM-3A vs PR250 vs CBS300 (174MN-3) Interchangeability Guide",
+          "desc": "Deep-dive on Ø15 vs Ø17 mm pins, 172FMM-5 balance shaft splits, and 62 CBS300 SKUs."
+        },
+        {
+          "href": "{price-bom}",
+          "title": "2026–2027 Wholesale Price & Internal BOM Cost Guide",
+          "desc": "Understand Standard vs Heavy-Duty BOM drivers and container freight amortization."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Маркировка китайских двигателей: 152FMH, 162FMJ, 163FML, 167FMM, 172FMM и 174MN-3 | CHIXIANG",
+      "description": "Полная расшифровка кодов картера мотоциклов и трициклов (152FMH, 162FMJ, 163FML, 167FMM, 172FMM-3A/5, 174MN-2/3/5), реальный объём по диаметру и ходу поршня и оптовые поставки от 50 шт.",
+      "h1": "Расшифровка маркировки китайских двигателей: полный справочник 152FMH, 162FMJ, 163FML, 167FMM, 172FMM и 174MN-3",
+      "metaLine": "Обновлено: Декабрь 2026 · Технический эталон завода CHIXIANG MOTOR (Чунцин)",
+      "verdictLabel": "Прямой ответ для импортёров и сервисов",
+      "verdictHtml": "Заводской штамп по китайскому стандарту GB/T кодирует число цилиндров (<code>1</code>), горизонтальную компоновку (буква <code>P</code>), диаметр цилиндра в миллиметрах (<code>62</code> = 62,0 мм; <code>63</code> = 63,5 мм; <code>72</code> = 72,0 мм), тип охлаждения (<code>F</code> — воздушное, без <code>F</code> — водяное), назначение (<code>M</code>) и индекс хода поршня (<code>H–N</code>). Однако одинаковый префикс с разными суффиксами (<code>172FMM-3A</code> vs <code>172FMM-5</code> или <code>174MN-2</code> vs <code>174MN-3</code>) означает совершенно разные картеры. CHIXIANG MOTOR отгружает проверенные двигатели в сборе от <strong>MOQ 50 шт.</strong> в миксе (~<strong>10 раб. дней</strong>, <strong>FOB Гуанчжоу</strong> с подготовкой под ж/д и авто сборные грузы) и оригинальные запчасти.",
+      "sections": [
+        {
+          "heading": "1. Как читать код на картере слева направо",
+          "paragraphs": [
+            "Чтобы не ошибиться при заказе ЦПГ, коленвала под палец 15/17 мм или двигателя целиком на замену под раму Альфа, Дельта, питбайка или эндуро, разбирайте маркировку по 5 позициям:"
+          ],
+          "bullets": [
+            "<strong>1-й символ (число цилиндров):</strong> <code>1</code> — одноцилиндровый мотор для большинства коммерческих мотоциклов, мопедов, эндуро и трициклов.",
+            "<strong>Буква <code>P</code> (компоновка):</strong> присутствует только у горизонтальных моторов типа Альфа / Cub (<a href=\"{horizontal}\">CX152FMH, CX1P56FMJ, CX1P60FMJ</a>); у вертикальных <a href=\"{cg}\">штанговых CG</a>, <a href=\"{cb}\">цепных CB</a> и грузовых HW буква <code>P</code> отсутствует.",
+            "<strong>Двузначное число (диаметр поршня в мм):</strong> округлённый диаметр цилиндра (<code>52</code> = 52,4 мм; <code>62</code> = 62,0 мм; <code>63</code> = 63,5 мм; <code>67</code> = 67,0 мм; <code>72</code> = 72,0 мм; <code>74</code> = 74,0 мм; <code>75</code> = 75,0 мм).",
+            "<strong><code>F</code> + <code>M</code> (охлаждение и класс):</strong> <code>F</code> — воздушное охлаждение, отсутствие <code>F</code> (например, <code>174MN</code>) — жидкостное охлаждение, <code>M</code> — мотоциклетный двигатель.",
+            "<strong>Буква хода поршня и цифровой суффикс (<code>-3A</code>, <code>-5</code>, <code>-2</code>, <code>-3</code>):</strong> определяет ход коленвала, наличие балансвала, посадочный диаметр поршневого пальца и крепление редуктора."
+          ]
+        },
+        {
+          "heading": "2. Эталонная сводная таблица кодов и границ поставки (110–450 см³)",
+          "paragraphs": [
+            "В таблице собраны фактические параметры завода CHIXIANG MOTOR с прямыми переходами в карточки моделей и каталоги запчастей:"
+          ],
+          "table": {
+            "allowLinks": true,
+            "headers": [
+              "Модель / Код картера",
+              "Архитектура и охлаждение",
+              "Диаметр × Ход",
+              "Реальный vs Номинальный объём",
+              "Формат поставки и ссылка"
+            ],
+            "rows": [
+              [
+                "<strong>CX152FMH-5B / -6</strong> (1P52FMH)",
+                "Горизонтальный OHC, полуавтомат/мех.",
+                "52,4 × 49,5 мм",
+                "106,7 / 107 мл (класс 110/125)",
+                "Двигатель в сборе + запчасти · <a href=\"{horizontal}\">Горизонтальные</a>"
+              ],
+              [
+                "<strong>CX152FMH-5B (130)</strong> (1P54FMI)",
+                "Горизонтальный OHC без переделки креплений",
+                "54,0 × 54,0 мм",
+                "123,67 мл (серия 130)",
+                "Двигатель в сборе + запчасти · <a href=\"{horizontal}\">Серия 130</a>"
+              ],
+              [
+                "<strong>CX1P56FMJ</strong> (ориентир YX140)",
+                "Горизонтальный 4-ступ. питбайк, воздух",
+                "56,0 × 57,0 мм",
+                "140 мл (класс 140 см³)",
+                "Двигатель в сборе + запчасти · <a href=\"{horizontal}\">CX1P56FMJ</a>"
+              ],
+              [
+                "<strong>CX1P60FMJ</strong> (ориентир W150-2)",
+                "Горизонтальный, внутренний маслоканал ГБЦ",
+                "60,0 × 53,0 мм",
+                "149,8 мл (класс 150 см³)",
+                "Двигатель + запчасти · <a href=\"{horizontal-parts}#cx-hz-011\">ЦПГ Ø60 (#cx-hz-011)</a>"
+              ],
+              [
+                "<strong>CG150 (CX162FMJ)</strong>",
+                "Штанговый OHV, воздушное охлаждение",
+                "62,0 × 49,5 мм",
+                "149 мл (класс 150 см³)",
+                "Двигатель + запчасти · <a href=\"{cg150}\">Карточка CG150</a>"
+              ],
+              [
+                "<strong>CG200 (CX163FML)</strong>",
+                "Штанговый OHV (10 кВт / 13,5 Н·м)",
+                "63,5 × 62,2 мм",
+                "197 мл (класс 200 см³)",
+                "Двигатель + запчасти · <a href=\"{cg200}\">Карточка CG200</a>"
+              ],
+              [
+                "<strong>CG250 (CX167FMM)</strong>",
+                "Штанговый OHV, воздушное охлаждение",
+                "67,0 × 65,0 мм",
+                "229,5 мл (коммерч. 250)",
+                "Двигатель + запчасти · <a href=\"{cg}\">Линейка CG</a>"
+              ],
+              [
+                "<strong>CG250SB (Водяной)</strong>",
+                "Вертикальный OHV, водяное охлаждение",
+                "70,0 × 64,0 мм",
+                "246,3 мл (11,5 кВт / 19,5 Н·м)",
+                "Двигатель + запчасти · <a href=\"{cg250sb}\">CG250SB</a>"
+              ],
+              [
+                "<strong>HW300 (174MN-2)</strong>",
+                "Водяной под трицикл: 1,5 л, муфта 20 рол.",
+                "74,0 × 64,0 мм",
+                "275,3 мл (класс 300 под реверс)",
+                "Двигатель + запчасти · <a href=\"{hw300}\">HW300 Флагман</a>"
+              ],
+              [
+                "<strong>CB250 (169FMM) и CB250-F (172FMM-3A)</strong>",
+                "Цепной верхневальный OHC, воздушный",
+                "169FMM: 223 мл · 72,0 × 61,4 мм (3A)",
+                "223 / 249,9 см³ (250cc)",
+                "Двигатель + запчасти · <a href=\"{cb}\">Цепные CB</a>"
+              ],
+              [
+                "<strong>CB300-F (175FMM-3A)</strong>",
+                "Цепной OHC воздух (без балансвала)",
+                "75,0 × 61,4 мм",
+                "271,3 см³ (коммерч. 300cc)",
+                "Двигатель + запчасти · <a href=\"{cb}\">CB300-F</a>"
+              ],
+              [
+                "<strong>PR250 (172FMM-5) / PR300 (175FMM-5)</strong>",
+                "Эндуро OHC с балансирным валом",
+                "Класс 72 / 75 мм",
+                "Класс 250 / 300 эндуро",
+                "ТОЛЬКО запчасти · <a href=\"{cb-enduro-parts}#cx-cb-020\">PR250</a>"
+              ],
+              [
+                "<strong>CBS300 (174MN-3) и NB300 (174MN-5)</strong>",
+                "Эндуро вертикальный водяного охлаждения",
+                "Класс ~74 мм",
+                "Класс 300cc эндуро",
+                "ТОЛЬКО запчасти (62 поз. CBS300) · <a href=\"{cb-enduro-parts}#cx-cb-002\">Каталог</a>"
+              ],
+              [
+                "<strong>AC320 (175MN)</strong>",
+                "Квадроцикл ATV/UTV, водяной вариатор CVT",
+                "75,0 × 65,0 мм",
+                "287,2 см³ (17 кВт / 28 Н·м)",
+                "Двигатель + запчасти · <a href=\"{ac320}\">AC320</a>"
+              ],
+              [
+                "<strong>NC250 (177MM) и NC450 (194MQ)</strong>",
+                "Спортивный/эндуро водяной OHC",
+                "Класс 77 / 94 мм",
+                "Класс 250 / 450 см³",
+                "ТОЛЬКО запчасти · <a href=\"{cb-enduro-parts}#cx-cb-069\">NC450</a>"
+              ]
+            ]
+          },
+          "widget": "displacement-calculator"
+        },
+        {
+          "heading": "3. Четыре разных объёма под вывеской «250cc» и ловушки одинаковых кодов",
+          "paragraphs": [
+            "На рынке РФ и СНГ покупатели часто удивляются разбросу тяги и цены между разными моторами с наклейкой «250 кубов». Фактически под ней продаются 4 разные конструкции:"
+          ],
+          "table": {
+            "allowLinks": true,
+            "headers": [
+              "Коммерческое название",
+              "Код маркировки",
+              "Реальный рабочий объём",
+              "Критическая несовместимость"
+            ],
+            "rows": [
+              [
+                "CB250 (ранний/стандарт)",
+                "169FMM",
+                "<strong>223 см³</strong>",
+                "Коленвал под палец Ø17 мм (<a href=\"{cb-enduro-parts}#cx-cb-014\">#cx-cb-014</a>); несовместим с CBB250 Ø15 мм (<a href=\"{cb-enduro-parts}#cx-cb-063\">#cx-cb-063</a>)."
+              ],
+              [
+                "CG250 Штанговый",
+                "CX167FMM",
+                "<strong>229,5 мл</strong> (67 × 65 мм)",
+                "Привод толкателями (штангами); ГБЦ и привод ГРМ не подходят на цепные CB."
+              ],
+              [
+                "CG250SB Водяной",
+                "CG250SB",
+                "<strong>246,3 мл</strong> (70 × 64 мм)",
+                "Стандартный водяной трициклетный картер; до ~80 % деталей тяжёлых HW250/HW300 уникальны."
+              ],
+              [
+                "CB250-F / PR250 Эндуро",
+                "172FMM-3A vs 172FMM-5",
+                "<strong>249,9 см³</strong> (72 × 61,4 мм)",
+                "172FMM-3A (без балансвала) и 172FMM-5 PR250 (с балансвалом) несовместимы по картеру и статору."
+              ]
+            ]
+          },
+          "bullets": [
+            "<strong>Путаница вокруг 174MN:</strong> код <code>174MN-2</code> — это грузовой двигатель трицикла <a href=\"{hw300}\">HW300</a> (1,5 л масла, муфта 20 роликов, выход под внешний реверс-редуктор, поставляется в сборе и по <a href=\"{hw-series}\">запчастям HW</a>), тогда как <code>174MN-3</code> (CBS300) и <code>174MN-5</code> (NB300) — кросс-эндуро моторы, по которым поставляются только запчасти.",
+            "<strong>Альфа / Дельта / 130 кубов:</strong> модель <code>CX152FMH-6</code> — расточенная версия на 110-й базе (реальные <strong>107 мл</strong>, класс 125), а <code>CX152FMH-5B (130)</code> — честные <strong>123,67 мл</strong> (54×54 мм), встающие в родные уши 60,5/81 и 170,5/26 мм без сварки."
+          ]
+        }
+      ],
+      "regionalFieldBox": {
+        "title": "Практика приёмки для сервисов и дистрибьюторов в РФ и СНГ",
+        "items": [
+          "Перед заказом ЦПГ и коленвалов обязательно сверяйте штамп на картере, диаметр поршневого пальца (<code>Ø15 мм</code> или <code>Ø17 мм</code>) и число катушек/проводов статора магнето по фото из <a href=\"{cb-enduro-parts}\">каталога 198 SKU CB/Эндуро</a>.",
+          "Для мопедов Альфа/Дельта помните: по коду <code>1P39FMB</code> (70cc база) мы поставляем только запчасти (пример: правая крышка <a href=\"{horizontal-parts}#cx-hz-020\">#cx-hz-020</a>), а целые моторы — на базе <code>1P52FMH / CX152FMH</code>, <code>CX1P56FMJ</code> и <code>CX1P60FMJ</code>.",
+          "Отгрузки в РФ, Казахстан, Беларусь и Узбекистан формируются в сборных контейнерах от 50 моторов (FOB Гуанчжоу, ~10 раб. дней, с реестром серийных номеров для таможни и авто/ж/д логистики)."
+        ]
+      },
+      "faqTitle": "Частые вопросы по расшифровке кодов двигателей",
+      "faqs": [
+        {
+          "q": "Взаимозаменяемы ли детали между 172FMM-3A (CB250-F) и 172FMM-5 (PR250)?",
+          "a": "Нет по низу мотора и электрике. 172FMM-5 (PR250) оснащён балансирным валом, поэтому картер, коленвал, шестерни балансира и 8-катушечный генератор DC (CX-CB-020) не подходят на безбалансирный 172FMM-3A. Подробный разбор смотрите в нашем <a href=\"{enduro-compare}\">сравнении 172FMM-3A vs PR250 / CBS300</a>."
+        },
+        {
+          "q": "Чем 174MN-2 (HW300) отличается от 174MN-3 (CBS300) и 174MN-5 (NB300)?",
+          "a": "174MN-2 — это грузовой водяной двигатель CHIXIANG HW300 (275,3 мл, 74×64 мм, 1,5 л масла, муфта 20 роликов, внешний реверс), поставляемый в сборе и запчастями. 174MN-3 (CBS300, 62 SKU в каталоге) и 174MN-5 (NB300) — спортивные эндуро-платформы, по которым мы поставляем только запчасти."
+        },
+        {
+          "q": "Как определить реальный объём по диаметру цилиндра и ходу поршня?",
+          "a": "Используйте формулу V = π × D² × S ÷ 4000 или встроенный калькулятор выше: например, 63,5 × 62,2 мм на CG200 дают 197,0 мл, а 72 × 61,4 мм на 172FMM-3A — ровно 249,9 см³."
+        },
+        {
+          "q": "Как отличить штанговый CG от цепного CB по маркировке на картере?",
+          "a": "У классических штанговых моторов CG коды обычно начинаются с 156FMI, 162FMJ, 162FMK, 163FML и 167FMM (высота короба 500 мм), а у цепных верхневальных CB/эндуро — с 165FMM, 169FMM, 172FMM, 175FMM, 174MN-3 (высота 452 мм)."
+        },
+        {
+          "q": "Какой минимальный оптовый заказ и как работает гарантия?",
+          "a": "Стандартный MOQ — 50 двигателей с возможностью микса разных моделей и запчастей в одном контейнере FOB Гуанчжоу (~10 рабочих дней). Заводской брак по серийному номеру и фото/видео урегулируется строго по контракту / PI (замена в следующем заказе, Credit Note или экспресс-доставка)."
+        }
+      ],
+      "ctaCard": {
+        "title": "Сверьте коды моторов перед формированием партии",
+        "body": "Отправьте список кодов двигателей, фото маркировки картера и нужные запчасти (Ø15/Ø17 мм, число катушек), чтобы получить проверенную спецификацию BOM и расчёт доставки.",
+        "primaryBtn": "Получить расчёт под заказ",
+        "secondaryBtn": "Проверка на стенде 100 %"
+      },
+      "relatedCards": [
+        {
+          "href": "{enduro-compare}",
+          "title": "172FMM-3A vs PR250 vs CBS300 (174MN-3) и NB300: совместимость запчастей",
+          "desc": "Как не ошибиться с пальцем 15/17 мм, коммутатором 66×38×22 мм и 62 позициями CBS300."
+        },
+        {
+          "href": "{price-bom}",
+          "title": "Оптовые цены и структура себестоимости BOM двигателей 2026–2027",
+          "desc": "Почему прайсы в Чунцине отличаются на 7–15 % и как экономить на логистике."
+        }
+      ]
+    },
+    "es": {
+      "title": "Códigos de Motores Chinos: 152FMH, 162FMJ, 163FML, 167FMM, 172FMM y 174MN-3 | CHIXIANG",
+      "description": "Descifre los códigos de motores chinos (152FMH, 162FMJ, 163FML, 167FMM, 172FMM-3A/5, 174MN-2/3), calcule cilindrada real por diámetro × carrera y evite errores entre varilleros CG y cadenilleros CB.",
+      "h1": "Cómo Leer Códigos de Motores Chinos: Guía 152FMH, 162FMJ, 163FML, 167FMM, 172FMM y 174MN-3",
+      "metaLine": "Actualizado: Diciembre 2026 · Estándar Oficial de Fábrica CHIXIANG MOTOR",
+      "verdictLabel": "Respuesta directa para importadores y talleres",
+      "verdictHtml": "El código grabado en el cárter chino indica cilindros (<code>1</code>), disposición horizontal (<code>P</code> en motos tipo Cub), diámetro del pistón en mm (<code>62</code> = 62.0 mm, <code>63</code> = 63.5 mm, <code>72</code> = 72.0 mm), enfriamiento por aire vs. agua (<code>F</code> vs ausencia de <code>F</code>), uso en moto (<code>M</code>) y rango de carrera (<code>H–N</code>). Códigos parecidos con sufijo distinto (<code>172FMM-3A</code> vs <code>172FMM-5</code> o <code>174MN-2</code> vs <code>174MN-3</code>) no comparten cárter ni cigüeñal. CHIXIANG MOTOR exporta motores probados al 100 % desde <strong>MOQ 50 unidades mixtas</strong> (~<strong>10 días hábiles</strong>, <strong>FOB Guangzhou</strong>) y repuestos OEM.",
+      "sections": [
+        {
+          "heading": "1. Anatomía del código grabado en cárter (lectura de izquierda a derecha)",
+          "paragraphs": [
+            "Dominar las 5 posiciones del código evita importar kits de cilindro incorrectos o ejes de cigüeñal incompatibles entre motos varilleras, cadenilleras y cargueros:"
+          ],
+          "bullets": [
+            "<strong>Posición 1 (Cilindros):</strong> <code>1</code> = monocilíndrico (estándar en motos de trabajo, Cub, enduro y trimotos cargueras).",
+            "<strong>Letra <code>P</code> (Inclinación):</strong> indica motor horizontal (<a href=\"{horizontal}\">CX152FMH / CX1P60FMJ</a>); los verticales <a href=\"{cg}\">CG varilleros</a>, <a href=\"{cb}\">CB cadenilleros</a> y HW cargueros no llevan <code>P</code>.",
+            "<strong>Dos dígitos (Diámetro de pistón en mm):</strong> valor nominal redondeado (<code>52</code> = 52.4 mm, <code>62</code> = 62.0 mm, <code>63</code> = 63.5 mm, <code>67</code> = 67.0 mm, <code>72</code> = 72.0 mm, <code>74</code> = 74.0 mm, <code>75</code> = 75.0 mm).",
+            "<strong><code>F</code> + <code>M</code> (Enfriamiento y aplicación):</strong> <code>F</code> = enfriado por aire; sin <code>F</code> (ej. <code>174MN</code>) = enfriado por agua; <code>M</code> = motocicleta/cuatrimoto.",
+            "<strong>Letra final + sufijo (<code>-3A</code>, <code>-5</code>, <code>-2</code>, <code>-3</code>):</strong> define la carrera y cambios internos clave (eje balanceador, diámetro de pasador/perno, estator y caja para reversa)."
+          ]
+        },
+        {
+          "heading": "2. Tabla maestra oficial (SSOT) de códigos, medidas reales y alcance",
+          "paragraphs": [
+            "Tabla verificada con los planos de producción de CHIXIANG MOTOR para distinguir motores completos de plataformas exclusivas de repuestos:"
+          ],
+          "table": {
+            "allowLinks": true,
+            "headers": [
+              "Modelo y Código",
+              "Arquitectura",
+              "Diámetro × Carrera",
+              "Cilindrada Real vs Comercial",
+              "Suministro y Enlace Directo"
+            ],
+            "rows": [
+              [
+                "<strong>CX152FMH-5B / -6</strong> (1P52FMH)",
+                "Horizontal OHC 4 vel., Aire",
+                "52.4 × 49.5 mm",
+                "106.7 / 107 mL (clase 110/125)",
+                "Motor Completo + Repuestos · <a href=\"{horizontal}\">Horizontales</a>"
+              ],
+              [
+                "<strong>CX152FMH-5B (130)</strong> (Ref. 1P54FMI)",
+                "Horizontal OHC upgrade directo Wave 110",
+                "54.0 × 54.0 mm",
+                "123.67 mL (serie 130)",
+                "Motor Completo + Repuestos · <a href=\"{horizontal}\">Serie 130</a>"
+              ],
+              [
+                "<strong>CX1P56FMJ</strong> (Ref. YX140)",
+                "Horizontal Pit-Bike 4 vel., Aire",
+                "56.0 × 57.0 mm",
+                "140 mL (clase 140 cc)",
+                "Motor Completo + Repuestos · <a href=\"{horizontal}\">CX1P56FMJ</a>"
+              ],
+              [
+                "<strong>CX1P60FMJ</strong> (Ref. W150-2)",
+                "Horizontal con circuito de aceite interno en culata",
+                "60.0 × 53.0 mm",
+                "149.8 mL (clase 150 cc)",
+                "Motor + Repuestos · <a href=\"{horizontal-parts}#cx-hz-011\">Kit Ø60 (#cx-hz-011)</a>"
+              ],
+              [
+                "<strong>CG150 (CX162FMJ)</strong>",
+                "Varillero Vertical OHV, Aire",
+                "62.0 × 49.5 mm",
+                "149 mL (clase 150 cc)",
+                "Motor Completo + Repuestos · <a href=\"{cg150}\">CG150</a>"
+              ],
+              [
+                "<strong>CG200 (CX163FML)</strong>",
+                "Varillero Vertical OHV (10 kW / 13.5 N·m)",
+                "63.5 × 62.2 mm",
+                "197 mL (clase 200 cc)",
+                "Motor Completo + Repuestos · <a href=\"{cg200}\">CG200</a>"
+              ],
+              [
+                "<strong>CG250 (CX167FMM)</strong>",
+                "Varillero Vertical OHV, Aire",
+                "67.0 × 65.0 mm",
+                "229.5 mL (250 comercial)",
+                "Motor Completo + Repuestos · <a href=\"{cg}\">Serie CG</a>"
+              ],
+              [
+                "<strong>CG250SB (Agua)</strong>",
+                "Varillero Vertical, Enfriado por Agua",
+                "70.0 × 64.0 mm",
+                "246.3 mL (11.5 kW / 19.5 N·m)",
+                "Motor Completo + Repuestos · <a href=\"{cg250sb}\">CG250SB</a>"
+              ],
+              [
+                "<strong>HW300 (174MN-2)</strong>",
+                "Carguero Agua: cárter 1.5 L, bendix 20 rodillos",
+                "74.0 × 64.0 mm",
+                "275.3 mL (clase 300 carguero)",
+                "Motor Completo + Repuestos · <a href=\"{hw300}\">HW300</a>"
+              ],
+              [
+                "<strong>CB250 (169FMM) y CB250-F (172FMM-3A)</strong>",
+                "Cadenillero OHC, Enfriado por Aire",
+                "169FMM: 223 mL · 72.0 × 61.4 mm (3A)",
+                "223 / 249.9 cc (250 cc)",
+                "Motor Completo + Repuestos · <a href=\"{cb}\">Serie CB</a>"
+              ],
+              [
+                "<strong>CB300-F (175FMM-3A)</strong>",
+                "Cadenillero OHC Aire sin balanceador",
+                "75.0 × 61.4 mm",
+                "271.3 cc (300 comercial)",
+                "Motor Completo + Repuestos · <a href=\"{cb}\">CB300-F</a>"
+              ],
+              [
+                "<strong>PR250 (172FMM-5) / PR300 (175FMM-5)</strong>",
+                "Cadenillero Enduro con eje balanceador",
+                "Clase 72 / 75 mm",
+                "Clase 250 / 300 Enduro",
+                "SOLO Repuestos · <a href=\"{cb-enduro-parts}#cx-cb-020\">Repuestos PR250</a>"
+              ],
+              [
+                "<strong>CBS300 (174MN-3) y NB300 (174MN-5)</strong>",
+                "Enduro Vertical Enfriado por Agua",
+                "Clase ~74 mm",
+                "Clase 300 Enduro Agua",
+                "SOLO Repuestos (62 SKUs CBS300) · <a href=\"{cb-enduro-parts}#cx-cb-002\">Ver Catálogo</a>"
+              ],
+              [
+                "<strong>AC320 (175MN)</strong>",
+                "ATV / UTV Agua CVT (L-H-N-R)",
+                "75.0 × 65.0 mm",
+                "287.2 cc (17 kW / 28 N·m)",
+                "Motor Completo + Repuestos · <a href=\"{ac320}\">AC320</a>"
+              ]
+            ]
+          },
+          "widget": "displacement-calculator"
+        },
+        {
+          "heading": "3. Las cuatro cilindradas reales bajo el nombre \"250cc\" y errores críticos de cruce",
+          "paragraphs": [
+            "En Colombia, Perú, Ecuador y México, cuatro plataformas mecánicas distintas se comercializan genéricamente como \"250\", generando errores graves en talleres cuando se mezclan repuestos sin validar el código:"
+          ],
+          "table": {
+            "allowLinks": true,
+            "headers": [
+              "Nombre Comercial",
+              "Código de Cárter",
+              "Cilindrada Real",
+              "Regla de Incompatibilidad en Taller"
+            ],
+            "rows": [
+              [
+                "CB250 Cadenillero clásico",
+                "169FMM",
+                "<strong>223 cc</strong>",
+                "Usa cigüeñal con perno Ø17 mm (<a href=\"{cb-enduro-parts}#cx-cb-014\">#cx-cb-014</a>); NO cruza con CBB250 perno Ø15 mm (<a href=\"{cb-enduro-parts}#cx-cb-063\">#cx-cb-063</a>)."
+              ],
+              [
+                "CG250 Varillero Aire",
+                "CX167FMM",
+                "<strong>229.5 mL</strong> (67 × 65 mm)",
+                "Distribución por varillas; culata y piñones no son intercambiables con cadenilleros CB."
+              ],
+              [
+                "CG250SB Agua Carguero",
+                "CG250SB",
+                "<strong>246.3 mL</strong> (70 × 64 mm)",
+                "Arquitectura estándar para motocarro; distinto a la familia reforzada HW (~80 % común entre HW250/HW300)."
+              ],
+              [
+                "CB250-F / Enduro 250",
+                "172FMM-3A vs 172FMM-5",
+                "<strong>249.9 cc</strong> (72 × 61.4 mm)",
+                "172FMM-3A (sin balanceador) y 172FMM-5 PR250 (con balanceador) tienen cárter y estator incompatibles."
+              ]
+            ]
+          },
+          "bullets": [
+            "<strong>Código 174MN en trimoto vs enduro:</strong> <code>174MN-2</code> (<a href=\"{hw300}\">HW300 carguero</a>, motores completos + <a href=\"{hw-series}\">repuestos HW</a>) es motor de trabajo pesado con 1.5 L de aceite y caja compatible con reversa externa; <code>174MN-3</code> (CBS300) y <code>174MN-5</code> (NB300) son plataformas enduro atendidas solo en repuestos.",
+            "<strong>Horizontal 110 vs 125 vs 130:</strong> <code>CX152FMH-6</code> es base 110 rectificada a clase nominal 125 (<strong>107 mL</strong> reales), mientras <code>CX152FMH-5B (130)</code> entrega <strong>123.67 mL</strong> reales (54×54 mm) con montaje directo sin soldar."
+          ]
+        }
+      ],
+      "regionalFieldBox": {
+        "title": "Lista de verificación para importadores Latam (SUNAT / DIAN / Aduanas)",
+        "items": [
+          "Confirme código exacto del bloque, diámetro de pasador/bulón de pistón (<code>Ø15 mm</code> vs <code>Ø17 mm</code>) y pines del estator antes de cerrar BOM en nuestro <a href=\"{cb-enduro-parts}\">catálogo CB/Enduro de 198 SKUs</a>.",
+          "Los motores completos se entregan con número de serie grabado y listado en factura/packing para registro en aduana (MOQ 50 unidades mixtas, ~10 días hábiles FOB Guangzhou).",
+          "La garantía por defectos de fabricación se ejecuta conforme al contrato formal / Proforma Invoice (PI) mediante reposición, nota de crédito o courier acordado."
+        ]
+      },
+      "faqTitle": "Preguntas frecuentes sobre códigos de motores chinos",
+      "faqs": [
+        {
+          "q": "¿Un pistón o cigüeñal de 172FMM-3A sirve en un PR250 (172FMM-5)?",
+          "a": "No a nivel de cigüeñal y cárter. El 172FMM-5 (PR250) incorpora eje balanceador interno y un estator DC de 8 bobinas y 4 cables (CX-CB-020), distintos al 172FMM-3A. Revise nuestra <a href=\"{enduro-compare}\">comparativa técnica 172FMM-3A vs PR250 / CBS300</a>."
+        },
+        {
+          "q": "¿Por qué el carguero HW300 y la moto CBS300 comparten el código 174MN?",
+          "a": "174MN solo describe un cilindro enfriado por agua de ~74 mm de diámetro. El sufijo separa dos motores totalmente distintos: 174MN-2 es el motor completo HW300 para motocarro (275.3 mL, 1.5 L aceite, 20 rodillos), mientras 174MN-3 (CBS300) y 174MN-5 (NB300) son motores enduro para los que suministramos solo repuestos."
+        },
+        {
+          "q": "¿Cómo verifico si un motor 250 trae realmente 223 cc, 229.5 cc o 249.9 cc?",
+          "a": "Exija diámetro × carrera en milímetros dentro de la Proforma Invoice y calcúlelo con V = π × Diámetro² × Carrera ÷ 4,000 en la herramienta interactiva de esta página."
+        },
+        {
+          "q": "¿Qué significa la letra P en CX1P56FMJ y CX1P60FMJ?",
+          "a": "Indica motor horizontal (cilindro inclinado ~10°), usado en motos tipo Wave/Cub y pit bikes. El CX1P60FMJ (149.8 mL, 60×53 mm) refrigera la culata mediante circuito interno de aceite sin radiador externo."
+        },
+        {
+          "q": "¿El 130 horizontal entra directo en chasis Wave 110 / 1P52FMH sin cortar el marco?",
+          "a": "Sí. Nuestro CX152FMH-5B (130) (123.67 mL, Ref. 1P54FMI) conserva exactamente las coordenadas de anclaje 60.5 mm atrás / 81 mm arriba y 170.5 mm atrás / 26 mm abajo."
+        }
+      ],
+      "ctaCard": {
+        "title": "Valide sus códigos de cárter directamente con ingeniería",
+        "body": "Envíe fotografías de códigos grabados o su lista mixta de motores y repuestos (MOQ 50 unidades FOB Guangzhou) para recibir hoja técnica confirmada y PI.",
+        "primaryBtn": "Solicitar Cotización Técnica",
+        "secondaryBtn": "Pruebas 100 % en Banco"
+      },
+      "relatedCards": [
+        {
+          "href": "{enduro-compare}",
+          "title": "172FMM-3A vs PR250 vs CBS300 (174MN-3): guía de repuestos enduro",
+          "desc": "Diferencias entre pasador Ø15/17 mm, CDI 66×38×22 mm y 62 SKUs CBS300."
+        },
+        {
+          "href": "{price-bom}",
+          "title": "Guía de precios mayoristas FOB y estructura BOM 2026–2027",
+          "desc": "Por qué varían las cotizaciones en Chongqing entre especificación estándar y reforzada."
+        }
+      ]
+    },
+    "pt": {
+      "title": "Códigos de Motores Chineses: 152FMH, 162FMJ, 163FML, 167FMM, 172FMM e 174MN-3 | CHIXIANG",
+      "description": "Entenda a nomenclatura de motores chineses (152FMH, 162FMJ, 163FML, 167FMM, 172FMM-3A/5, 174MN-2/3), calcule a cilindrada real por diâmetro × curso e compre direto de Chongqing.",
+      "h1": "Códigos de Motores Chineses Explicados: Guia 152FMH, 162FMJ, 163FML, 167FMM, 172FMM e 174MN-3",
+      "metaLine": "Atualizado: Dezembro 2026 · Referência Oficial de Engenharia CHIXIANG MOTOR",
+      "verdictLabel": "Resposta direta para importadores e oficinas",
+      "verdictHtml": "Na gravação chinesa de carcaça, cada código informa número de cilindros (<code>1</code>), posição horizontal (<code>P</code>), diâmetro nominal do pistão em mm (<code>62</code> = 62,0 mm, <code>63</code> = 63,5 mm, <code>72</code> = 72,0 mm), refrigeração a ar vs água (<code>F</code> vs omissão), uso motociclístico (<code>M</code>) e faixa de curso (<code>H–N</code>). Sufixos diferentes no mesmo bloco (<code>172FMM-3A</code> vs <code>172FMM-5</code> ou <code>174MN-2</code> vs <code>174MN-3</code>) não são intercambiáveis. A CHIXIANG MOTOR fornece motores testados 100 % em bancada a partir de <strong>MOQ 50 unidades mistas</strong> (~<strong>10 dias úteis</strong>, <strong>FOB Guangzhou</strong>) e peças OEM.",
+      "sections": [
+        {
+          "heading": "1. Anatomia do código gravado no bloco (da esquerda para a direita)",
+          "paragraphs": [
+            "Ler corretamente os 5 elementos do código evita compras erradas de kit cilindro, virabrequim e junta entre motores vareta CG, corrente OHC CB e triciclos refrigerados a água:"
+          ],
+          "bullets": [
+            "<strong>1º Dígito (Cilindros):</strong> <code>1</code> indica monocilíndrico para motos de trabalho, motonetas, trilha/enduro e triciclos de carga.",
+            "<strong>Letra opcional <code>P</code> (Posição):</strong> presente apenas nos horizontais tipo Cub (<a href=\"{horizontal}\">CX152FMH / CX1P60FMJ</a>); ausente nos verticais <a href=\"{cg}\">CG vareta</a>, <a href=\"{cb}\">CB corrente</a> e HW.",
+            "<strong>Dois dígitos (Diâmetro em mm):</strong> medida nominal aproximada (<code>52</code> = 52,4 mm, <code>62</code> = 62,0 mm, <code>63</code> = 63,5 mm, <code>67</code> = 67,0 mm, <code>72</code> = 72,0 mm, <code>74</code> = 74,0 mm, <code>75</code> = 75,0 mm).",
+            "<strong><code>F</code> + <code>M</code> (Refrigeração):</strong> <code>F</code> = refrigeração a ar; sem <code>F</code> (como <code>174MN</code>) = refrigeração líquida (água); <code>M</code> = motorização para motocicleta.",
+            "<strong>Letra de curso e sufixo (<code>-3A</code>, <code>-5</code>, <code>-2</code>, <code>-3</code>):</strong> define curso do virabrequim, presença de eixo balanceiro, pino de pistão e encaixe de caixa de ré."
+          ]
+        },
+        {
+          "heading": "2. Tabela mestra oficial (SSOT) de códigos, medidas e escopo",
+          "paragraphs": [
+            "Consulte a tabela consolidada direto dos desenhos de fabricação da CHIXIANG MOTOR:"
+          ],
+          "table": {
+            "allowLinks": true,
+            "headers": [
+              "Modelo e Código",
+              "Arquitetura",
+              "Diâmetro × Curso",
+              "Cilindrada Real vs Classe",
+              "Escopo e Link Direto"
+            ],
+            "rows": [
+              [
+                "<strong>CX152FMH-5B / -6</strong> (1P52FMH)",
+                "Horizontal OHC 4 marchas, Ar",
+                "52,4 × 49,5 mm",
+                "106,7 / 107 mL (classe 110/125)",
+                "Motor Completo + Peças · <a href=\"{horizontal}\">Horizontais</a>"
+              ],
+              [
+                "<strong>CX152FMH-5B (130)</strong> (Ref. 1P54FMI)",
+                "Horizontal OHC encaixe direto Wave 110",
+                "54,0 × 54,0 mm",
+                "123,67 mL (série 130)",
+                "Motor Completo + Peças · <a href=\"{horizontal}\">Série 130</a>"
+              ],
+              [
+                "<strong>CX1P56FMJ</strong> (Ref. YX140)",
+                "Horizontal Pit-Bike 4 marchas, Ar",
+                "56,0 × 57,0 mm",
+                "140 mL (classe 140 cc)",
+                "Motor Completo + Peças · <a href=\"{horizontal}\">CX1P56FMJ</a>"
+              ],
+              [
+                "<strong>CX1P60FMJ</strong> (Ref. W150-2)",
+                "Horizontal com circuito interno de óleo no cabeçote",
+                "60,0 × 53,0 mm",
+                "149,8 mL (classe 150 cc)",
+                "Motor + Peças · <a href=\"{horizontal-parts}#cx-hz-011\">Kit Ø60 (#cx-hz-011)</a>"
+              ],
+              [
+                "<strong>CG150 (CX162FMJ)</strong>",
+                "Vareta Vertical OHV, Ar",
+                "62,0 × 49,5 mm",
+                "149 mL (classe 150 cc)",
+                "Motor Completo + Peças · <a href=\"{cg150}\">CG150</a>"
+              ],
+              [
+                "<strong>CG200 (CX163FML)</strong>",
+                "Vareta Vertical OHV (10 kW / 13,5 N·m)",
+                "63,5 × 62,2 mm",
+                "197 mL (classe 200 cc)",
+                "Motor Completo + Peças · <a href=\"{cg200}\">CG200</a>"
+              ],
+              [
+                "<strong>CG250 (CX167FMM)</strong>",
+                "Vareta Vertical OHV, Ar",
+                "67,0 × 65,0 mm",
+                "229,5 mL (250 comercial)",
+                "Motor Completo + Peças · <a href=\"{cg}\">Linha CG</a>"
+              ],
+              [
+                "<strong>CG250SB (Água)</strong>",
+                "Vareta Vertical, Refrigeração a Água",
+                "70,0 × 64,0 mm",
+                "246,3 mL (11,5 kW / 19,5 N·m)",
+                "Motor Completo + Peças · <a href=\"{cg250sb}\">CG250SB</a>"
+              ],
+              [
+                "<strong>HW300 (174MN-2)</strong>",
+                "Triciclo Água: cárter 1,5 L, placa 20 roletes",
+                "74,0 × 64,0 mm",
+                "275,3 mL (classe 300 triciclo)",
+                "Motor Completo + Peças · <a href=\"{hw300}\">HW300</a>"
+              ],
+              [
+                "<strong>CB250 (169FMM) e CB250-F (172FMM-3A)</strong>",
+                "Corrente de Comando OHC, Ar",
+                "169FMM: 223 mL · 72,0 × 61,4 mm (3A)",
+                "223 / 249,9 cc (250 cc)",
+                "Motor Completo + Peças · <a href=\"{cb}\">Linha CB</a>"
+              ],
+              [
+                "<strong>CB300-F (175FMM-3A)</strong>",
+                "Corrente OHC Ar sem balanceiro",
+                "75,0 × 61,4 mm",
+                "271,3 cc (300 comercial)",
+                "Motor Completo + Peças · <a href=\"{cb}\">CB300-F</a>"
+              ],
+              [
+                "<strong>PR250 (172FMM-5) / PR300 (175FMM-5)</strong>",
+                "Trilha OHC com eixo balanceiro",
+                "Classe 72 / 75 mm",
+                "Classe 250 / 300 Trilha",
+                "APENAS Peças · <a href=\"{cb-enduro-parts}#cx-cb-020\">Peças PR250</a>"
+              ],
+              [
+                "<strong>CBS300 (174MN-3) e NB300 (174MN-5)</strong>",
+                "Trilha Vertical Refrigeração a Água",
+                "Classe ~74 mm",
+                "Classe 300 Água Enduro",
+                "APENAS Peças (62 SKUs CBS300) · <a href=\"{cb-enduro-parts}#cx-cb-002\">Ver Catálogo</a>"
+              ],
+              [
+                "<strong>AC320 (175MN)</strong>",
+                "Quadriciclo ATV/UTV Água CVT (L-H-N-R)",
+                "75,0 × 65,0 mm",
+                "287,2 cc (17 kW / 28 N·m)",
+                "Motor Completo + Peças · <a href=\"{ac320}\">AC320</a>"
+              ]
+            ]
+          },
+          "widget": "displacement-calculator"
+        },
+        {
+          "heading": "3. As quatro cilindradas reais chamadas de \"250cc\" e armadilhas de código",
+          "paragraphs": [
+            "No mercado de reposição, quatro motores mecanicamente distintos usam o rótulo comercial \"250\", exigindo conferência técnica antes de fechar pedido:"
+          ],
+          "table": {
+            "allowLinks": true,
+            "headers": [
+              "Rótulo Comercial",
+              "Código do Bloco",
+              "Cilindrada Real",
+              "Restrição Crítica de Intercambiabilidade"
+            ],
+            "rows": [
+              [
+                "CB250 Corrente clássico",
+                "169FMM",
+                "<strong>223 cc</strong>",
+                "Virabrequim para pino Ø17 mm (<a href=\"{cb-enduro-parts}#cx-cb-014\">#cx-cb-014</a>); incompatível com CBB250 pino Ø15 mm (<a href=\"{cb-enduro-parts}#cx-cb-063\">#cx-cb-063</a>)."
+              ],
+              [
+                "CG250 Vareta Ar",
+                "CX167FMM",
+                "<strong>229,5 mL</strong> (67 × 65 mm)",
+                "Comando no bloco com varetas; cabeçote e distribuição não servem nos motores CB OHC."
+              ],
+              [
+                "CG250SB Água Triciclo",
+                "CG250SB",
+                "<strong>246,3 mL</strong> (70 × 64 mm)",
+                "Série padrão a água; distinta da linha reforçada HW250/HW300 (~80 % comum apenas dentro da linha HW)."
+              ],
+              [
+                "CB250-F / Enduro 250",
+                "172FMM-3A vs 172FMM-5",
+                "<strong>249,9 cc</strong> (72 × 61,4 mm)",
+                "172FMM-3A (sem balanceiro) e 172FMM-5 PR250 (com balanceiro) não compartilham carcaça nem estator."
+              ]
+            ]
+          },
+          "bullets": [
+            "<strong>Separação 174MN (Triciclo vs Trilha):</strong> <code>174MN-2</code> (<a href=\"{hw300}\">HW300 triciclo</a>, motores completos + <a href=\"{hw-series}\">peças HW</a>) é projeto de carga pesada com cárter de 1,5 L e saída para caixa de ré externa; <code>174MN-3</code> (CBS300) e <code>174MN-5</code> (NB300) são plataformas off-road com fornecimento exclusivo de peças.",
+            "<strong>Linha Horizontal 110 / 125 / 130:</strong> <code>CX152FMH-6</code> é um modelo nominal 125 construído na base 110 (<strong>107 mL</strong> reais), enquanto <code>CX152FMH-5B (130)</code> entrega <strong>123,67 mL</strong> (54×54 mm) com encaixe direto sem adaptações."
+          ]
+        }
+      ],
+      "regionalFieldBox": {
+        "title": "Rotina de conferência antes de embarque (Santos / Paranaguá / Luanda / Maputo)",
+        "items": [
+          "Solicite foto da gravação do bloco, confirme o pino do pistão (<code>Ø15 mm</code> vs <code>Ø17 mm</code>) e valide o estator no <a href=\"{cb-enduro-parts}\">catálogo de 198 SKUs CB/Enduro</a>.",
+          "Todos os motores completos saem com lista de numeração de série gravada (~10 dias úteis FOB Guangzhou, MOQ 50 unidades mistas; garantia contra defeitos de fabricação conforme contrato/PI).",
+          "Para mercados PALOP, listagens de numeração auxiliam o despachante local nos processos CNCA / ARCCLA."
+        ]
+      },
+      "faqTitle": "Perguntas frequentes sobre códigos de motores chineses",
+      "faqs": [
+        {
+          "q": "Virabrequim e carcaça do 172FMM-3A servem no PR250 (172FMM-5)?",
+          "a": "Não. O 172FMM-5 (PR250) utiliza eixo balanceiro interno e estator DC de 8 bobinas e 4 fios (CX-CB-020), diferentes do 172FMM-3A sem balanceiro. Veja o comparativo no nosso <a href=\"{enduro-compare}\">guia de intercambiabilidade 172FMM-3A vs PR250 / CBS300</a>."
+        },
+        {
+          "q": "Qual a diferença entre 174MN-2 (HW300) e 174MN-3 (CBS300)?",
+          "a": "174MN-2 é o motor completo HW300 para triciclos de carga (275,3 mL, 1,5 L de óleo, 20 roletes e caixa de ré externa). 174MN-3 (CBS300, 62 SKUs em catálogo) e 174MN-5 (NB300) são motores off-road fornecidos apenas em peças de reposição."
+        },
+        {
+          "q": "Como conferir se um motor 250 é realmente 223 cc, 229,5 cc ou 249,9 cc?",
+          "a": "Peça o par Diâmetro × Curso (mm) na Fatura Proforma e aplique V = π × Diâmetro² × Curso ÷ 4.000 na calculadora interativa acima."
+        },
+        {
+          "q": "O que significa a letra P em CX1P56FMJ e CX1P60FMJ?",
+          "a": "Indica motor horizontal (cilindro inclinado ~10°) usado em motonetas tipo Wave/Cub e pit bikes. O CX1P60FMJ (149,8 mL, 60×53 mm) possui circuito interno de óleo no cabeçote sem radiador externo."
+        },
+        {
+          "q": "O motor horizontal 130 encaixa direto em quadros Wave 110 / 1P52FMH?",
+          "a": "Sim. O CX152FMH-5B (130) (123,67 mL, Ref. 1P54FMI) mantém exatamente os pontos de fixação 60,5 mm atrás / 81 mm acima e 170,5 mm atrás / 26 mm abaixo."
+        }
+      ],
+      "ctaCard": {
+        "title": "Valide seus códigos de bloco diretamente com nossa engenharia",
+        "body": "Envie os códigos gravados e o mix desejado (a partir de 50 unidades FOB Guangzhou) para receber confirmação técnica e Proforma Invoice.",
+        "primaryBtn": "Solicitar Cotação Técnica",
+        "secondaryBtn": "Bancada 100 % Quente e Frio"
+      },
+      "relatedCards": [
+        {
+          "href": "{enduro-compare}",
+          "title": "172FMM-3A vs PR250 vs CBS300 (174MN-3): guia de peças enduro",
+          "desc": "Diferenças de pino Ø15/17 mm, CDI 66×38×22 mm e 62 SKUs do CBS300."
+        },
+        {
+          "href": "{loading}",
+          "title": "Guia de carga LCL & contêiner 20GP / 40HQ (MOQ 50 misto)",
+          "desc": "Cubagem exata por caixa, limite de empilhamento vertical e planos com peças."
+        }
+      ]
+    }
+  }
+}

@@ -13,6 +13,7 @@ const { officialSameAs } = require('./site-entity-manifest');
 const { applyToHtml } = require('./apply-site-entity-schema');
 const imgSeo = require('./lib/image-seo-helper');
 const ct100Bom = require('./lib/ct100-bom-renderer');
+const { renderFamilyGuideBox } = require('./lib/evergreen-guide-links');
 const {
   ORIGIN,
   LANGS,
@@ -794,7 +795,7 @@ ${procCards}
         <a href="${escapeAttr(quoteHref)}" class="btn btn-accent btn-lg">${escapeHtml(ui.contactProc)}</a>
         <a href="${escapeAttr(waUrl)}" class="btn btn-primary btn-lg" target="_blank" rel="noopener">${escapeHtml(chrome.waLabel)}</a>
       </div>
-      <p data-commercial-benchmark style="margin-top:1.5rem;padding:0.9rem 1.15rem;border-radius:8px;background:var(--bg-secondary);border:1px solid var(--border-color);color:var(--text-secondary);font-size:0.9rem;line-height:1.6;">${escapeHtml(ui.termsLine)}</p>
+      <p data-commercial-benchmark style="margin-top:1.5rem;padding:0.9rem 1.15rem;border-radius:8px;background:var(--bg-secondary);border:1px solid var(--border-color);color:var(--text-secondary);font-size:0.9rem;line-height:1.6;">${escapeHtml(ui.termsLine)}</p>${lang !== 'zh' && page.mode === 'hub' ? renderFamilyGuideBox('btv', lang, 'margin-top:1.25rem;max-width:780px;margin-left:auto;margin-right:auto;') : ''}
       <p style="margin-top:1rem;font-size:0.85rem;color:var(--text-muted);max-width:760px;margin-left:auto;margin-right:auto;">${escapeHtml(ui.disclaimer)}</p>
     </div></section>
   </main>

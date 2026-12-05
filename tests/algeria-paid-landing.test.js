@@ -86,10 +86,12 @@ test('the paid page stays outside the SEO Foundation contract', () => {
   assert.ok(!/ads/.test(read('robots.txt')), 'robots.txt must stay open so noindex can be read');
   const manifest = loadManifest(root);
   assert.ok(manifest.every((entry) => !/ads/.test(entry.pathname)), 'manifest must not classify the paid page');
+  const { TARGETED_GUIDE_ROUTES } = require('../scripts/i18n-matrix');
+  const targetedGuideCount = Object.values(TARGETED_GUIDE_ROUTES || {}).reduce((n, g) => n + Object.keys(g).length, 0);
   const publicBtvCount = (JSON.parse(read('data/bajaj-tvs-catalog.json')).products || []).filter((p) => p && p.public === true).length;
   const flagshipHwCount = (JSON.parse(read('data/hw-parts-catalog.json')).parts || []).filter((p) => p && p.is_flagship_page === true).length;
   const flagshipEngineCount = (JSON.parse(read('data/flagship-engines.json')).engines || []).filter((e) => e && e.published === true).length;
-  assert.equal(manifest.length, 167 + 6 * publicBtvCount + flagshipHwCount + 6 * flagshipEngineCount, 'the governed sitemap set matches full 6-language matrix + regional guides');
+  assert.equal(manifest.length, 167 + 6 * publicBtvCount + flagshipHwCount + 6 * flagshipEngineCount + targetedGuideCount, 'the governed sitemap set matches full 6-language matrix + regional guides');
 });
 
 test('no organic page links to the paid page yet', () => {

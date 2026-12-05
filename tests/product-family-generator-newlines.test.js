@@ -58,6 +58,7 @@ function runGenerator(files, { checkOnly = false } = {}) {
     ['node:crypto', require('node:crypto')],
     ['./product-family-owner-manifest', { routes, schemaOnlyRoutes, locales }],
     ['./lib/frame-mounting-module', require(path.join(root, 'scripts', 'lib', 'frame-mounting-module'))],
+    ['./lib/evergreen-guide-links', require(path.join(root, 'scripts', 'lib', 'evergreen-guide-links'))],
     ['../data/i18n/cb-hz-parts-locales.json', require(path.join(root, 'data', 'i18n', 'cb-hz-parts-locales.json'))]
   ]);
   const controlledRequire = request => {

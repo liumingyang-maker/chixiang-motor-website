@@ -460,7 +460,7 @@ ${renderNav({ activeHref: '/fr/', quoteHref: '/fr/contact', langLinks })}
             <div class="card-img">${imgSeo.renderCardImg('images/bajaj-tvs/bajaj-boxer-ct100-bm100-clutch-side.webp', 'fr')}</div>
             <div class="card-info">
               <h3>Moteurs &amp; Pièces Bajaj / TVS</h3>
-              <p class="series-list">Bajaj Boxer BM150, CT100, RE 4S et TVS HLX 125/150 &amp; King 200 (adaptables)<br>Moteurs complets et pièces détachées à références OEM d'identification</p>
+              <p class="series-list">Moteurs complets Bajaj (CT100, BM150, RE 4S) &amp; pièces moteur adaptables Bajaj / TVS HLX 125/150 / King 200<br>(Gamme TVS : pièces de rechange uniquement ; références OEM d'identification)</p>
             </div>
           </a>
           <a href="/fr/bajaj-tvs-engines-parts/bajaj-boxer-bm150-complete-engine" class="btn btn-accent btn-sm card-quote-btn">Fiche Boxer BM150</a>

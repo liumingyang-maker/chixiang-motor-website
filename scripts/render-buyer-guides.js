@@ -13,12 +13,15 @@ const path = require('node:path');
 const { officialSameAs } = require('./site-entity-manifest');
 const { applyToHtml } = require('./apply-site-entity-schema');
 const imgSeo = require('./lib/image-seo-helper');
+const { renderDisplacementCalculator } = require('./lib/displacement-calc-html');
 const {
   ORIGIN,
   LANGS,
   HREFLANG_MAP,
   LANG_DISPLAY_NAMES,
   ROUTE_GROUPS,
+  TARGETED_GUIDE_ROUTES,
+  resolveRouteGroup,
   LOCALE_CHROME,
   escapeHtml,
   escapeAttr,
@@ -46,7 +49,7 @@ const GUIDE_UI = {
 };
 
 function stripBdi(str) {
-  return String(str ?? '').replace(/<\/?bdi\b[^>]*>/gi, '');
+  return String(str ?? '').replace(/<[^>]+>/g, '');
 }
 
 function escapeTextAllowBdi(str) {
@@ -69,10 +72,13 @@ function expandLinks(htmlFragment, lang) {
       king200: 'btv-tvs',
       loading: '20gp-40hq-motorcycle-engine-container-loading-guide',
       clutch: 'hw300-20-roller-vs-16-roller-starter-clutch',
-      packaging: 'motorcycle-engine-export-packaging-moq-50-mixed-loading-guide'
+      packaging: 'motorcycle-engine-export-packaging-moq-50-mixed-loading-guide',
+      'engine-codes': 'chinese-motorcycle-engine-codes-152fmh-162fmj-163fml-167fmm-172fmm-174mn3',
+      'price-bom': 'china-motorcycle-engine-wholesale-price-bom-cost-guide',
+      'enduro-compare': '172fmm-3a-vs-pr250-pr300-cbs300-174mn3-nb300-enduro-engine-guide'
     };
     const role = aliases[key] || key;
-    return ROUTE_GROUPS[role] ? rolePath(role, lang) : full;
+    return resolveRouteGroup(role) ? rolePath(role, lang) : full;
   });
 }
 
@@ -135,7 +141,7 @@ function renderGuideHtml(guide, lang) {
         author: { '@id': `${ORIGIN}/#organization` },
         publisher: { '@id': `${ORIGIN}/#organization` },
         datePublished: guide.datePublished || '2026-11-19',
-        dateModified: TODAY,
+        dateModified: guide.dateModified || TODAY,
         proficiencyLevel: 'Engineering & B2B Procurement',
         mainEntityOfPage: { '@id': `${canonical}#webpage` }
       }
@@ -170,9 +176,10 @@ function renderGuideHtml(guide, lang) {
     }
     if (sec.table && sec.table.headers && sec.table.rows) {
       const ths = sec.table.headers.map((h) => `<th>${escapeTextAllowBdi(h)}</th>`).join('');
+      const formatCell = sec.table.allowLinks ? (c) => expandLinks(c, lang) : (c) => escapeTextAllowBdi(c);
       const trs = sec.table.rows.map((row) => {
         const [first, ...rest] = row;
-        return `              <tr><th scope="row">${escapeTextAllowBdi(first)}</th>${rest.map((c) => `<td>${escapeTextAllowBdi(c)}</td>`).join('')}</tr>`;
+        return `              <tr><th scope="row">${formatCell(first)}</th>${rest.map((c) => `<td>${formatCell(c)}</td>`).join('')}</tr>`;
       }).join('\n');
       parts.push(`        <div class="responsive-table-wrap" tabindex="0" style="margin:1.5rem 0;">
           <table class="specs-table catalog-spec-table">
@@ -182,6 +189,9 @@ ${trs}
             </tbody>
           </table>
         </div>`);
+    }
+    if (sec.widget === 'displacement-calculator') {
+      parts.push(renderDisplacementCalculator(lang));
     }
     for (const sub of sec.subheadings || []) {
       if (sub.h3) parts.push(`        <h3 style="font-size:1.15rem;margin-top:1.5rem;margin-bottom:0.65rem;">${escapeTextAllowBdi(sub.h3)}</h3>`);
@@ -295,7 +305,7 @@ ${ctaBoxHtml}${relatedCardsHtml}
       </div>
     </section>
   </main>
-${renderFooter(lang, waUrl, quoteHref)}
+${renderFooter(lang, waUrl, quoteHref, guide.widget === 'displacement-calculator' ? ['/js/engine-displacement-calc.js'] : (guide.extraScripts || []))}
 </body>
 </html>
 `;
@@ -382,15 +392,21 @@ function main() {
 
   for (const gf of guideFiles) {
     const guide = JSON.parse(fs.readFileSync(path.join(guidesDir, gf), 'utf8'));
-    const enNext = syncEnglishGuidePage(guide);
-    const enAbs = path.join(root, 'en', `${guide.slug}.html`);
-    const enCur = fs.existsSync(enAbs) ? fs.readFileSync(enAbs, 'utf8') : '';
-    if (enCur !== enNext) {
-      changes.push(`en/${guide.slug}.html`);
-      if (!checkOnly) fs.writeFileSync(enAbs, enNext, 'utf8');
+    const targetLangs = Array.isArray(guide.languages) && guide.languages.length
+      ? guide.languages
+      : ['en', 'fr', 'es', 'pt', 'ru', 'ar'];
+
+    if (targetLangs.includes('en')) {
+      const enNext = syncEnglishGuidePage(guide);
+      const enAbs = path.join(root, 'en', `${guide.slug}.html`);
+      const enCur = fs.existsSync(enAbs) ? fs.readFileSync(enAbs, 'utf8') : '';
+      if (enCur !== enNext) {
+        changes.push(`en/${guide.slug}.html`);
+        if (!checkOnly) fs.writeFileSync(enAbs, enNext, 'utf8');
+      }
     }
 
-    for (const lang of ['fr', 'es', 'pt', 'ru', 'ar']) {
+    for (const lang of targetLangs.filter((l) => l !== 'en')) {
       if (!guide.locales || !guide.locales[lang]) {
         throw new Error(`Guide ${guide.slug} missing locale ${lang}`);
       }

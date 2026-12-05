@@ -12,6 +12,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { officialSameAs } = require('./site-entity-manifest');
 const { applyToHtml } = require('./apply-site-entity-schema');
+const { getAvailableFamilyLinks } = require('./lib/evergreen-guide-links');
 const {
   ORIGIN,
   ORG_ID,
@@ -430,7 +431,7 @@ ${navHtml}
           </div>
           <div class="cta-actions" style="margin-top:1.25rem;justify-content:flex-start;gap:.75rem;flex-wrap:wrap;">
             <a href="${hubHref}" class="btn btn-accent">${escapeHtml(copy.backHubText)}</a>
-            <a href="${evHref}" class="btn btn-outline">${escapeHtml(copy.evidenceLinkText)}</a>
+            <a href="${evHref}" class="btn btn-outline">${escapeHtml(copy.evidenceLinkText)}</a>${!isZh ? getAvailableFamilyLinks(kind === 'cb' ? 'cb-enduro-parts' : 'horizontal', lang).map((g) => `\n            <a href="${escapeAttr(g.href)}" class="btn btn-outline">${escapeHtml(g.title)} &rarr;</a>`).join('') : ''}
           </div>
         </div>
       </div>

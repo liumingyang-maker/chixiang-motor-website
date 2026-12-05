@@ -160,10 +160,12 @@ test('the Worker entry point is untouched while its source stops being an asset'
 
 test('this hardening touches no governed Foundation file', () => {
   const sitemap = read('sitemap.xml');
+  const { TARGETED_GUIDE_ROUTES } = require('../scripts/i18n-matrix');
+  const targetedGuideCount = Object.values(TARGETED_GUIDE_ROUTES || {}).reduce((n, g) => n + Object.keys(g).length, 0);
   const publicBtvCount = (JSON.parse(read('data/bajaj-tvs-catalog.json')).products || []).filter((p) => p && p.public === true).length;
   const flagshipHwCount = (JSON.parse(read('data/hw-parts-catalog.json')).parts || []).filter((p) => p && p.is_flagship_page === true).length;
   const flagshipEngineCount = (JSON.parse(read('data/flagship-engines.json')).engines || []).filter((e) => e && e.published === true).length;
-  const expectedCanonical = 167 + 6 * publicBtvCount + flagshipHwCount + 6 * flagshipEngineCount;
+  const expectedCanonical = 167 + 6 * publicBtvCount + flagshipHwCount + 6 * flagshipEngineCount + targetedGuideCount;
   const allLocs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
   const htmlLocs = allLocs.filter((u) => !u.endsWith('.pdf'));
   const pdfLocs = allLocs.filter((u) => u.endsWith('.pdf'));
