@@ -429,10 +429,10 @@ function renderNavbar(lang, activeRole, activeKey, quoteHref) {
   const c = LOCALE_CHROME[lang] || LOCALE_CHROME.en;
   const activeAttr = key => (key === activeKey ? ' class="active"' : '');
   const partsActive = activeKey === 'parts' ? ' class="active"' : '';
-  return `  <nav class="navbar">
+  return `  <nav class="navbar" aria-label="${escapeAttr(c.navAria)}">
     <div class="container">
       <a href="${rolePath('home', lang)}" class="nav-logo"><span class="logo-icon"><img src="/images/logo.webp" alt="CHIXIANG MOTOR" width="36" height="36" decoding="async"></span><span class="logo-text">CHIXIANG MOTOR</span></a>
-      <ul class="nav-links" role="navigation" aria-label="${escapeAttr(c.navAria)}">
+      <ul class="nav-links">
         <li><a href="${rolePath('home', lang)}"${activeAttr('home')}>${escapeHtml(c.nav.home)}</a></li>
         <li><a href="${rolePath('products', lang)}"${activeAttr('products')}>${escapeHtml(c.nav.products)}</a></li>
         <li class="nav-item-dropdown">

@@ -223,10 +223,10 @@ ${mobileLinks}
     </ul>
   </div>
 
-  <nav class="navbar">
+  <nav class="navbar" aria-label="Navigation principale">
     <div class="container">
       <a href="/fr/" class="nav-logo"><span class="logo-icon"><img src="/images/logo.webp" alt="CHIXIANG MOTOR" width="36" height="36" decoding="async"></span><span class="logo-text">CHIXIANG MOTOR</span></a>
-      <ul class="nav-links" role="navigation" aria-label="Navigation principale">
+      <ul class="nav-links">
 ${desktopLinks}
       </ul>
       <div class="nav-right">

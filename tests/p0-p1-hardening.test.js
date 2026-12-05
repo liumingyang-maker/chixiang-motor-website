@@ -87,7 +87,7 @@ test('all 16 public English pages enforce unified nav, footer, entity schema, an
   for (const rel of PUBLIC_EN_PAGES) {
     const html = read(rel);
 
-    const navMatch = html.match(/<nav class="navbar">[\s\S]*?<\/nav>/);
+    const navMatch = html.match(/<nav\b[^>]*class="navbar"[^>]*>[\s\S]*?<\/nav>/);
     assert.ok(navMatch, `${rel}: missing .navbar`);
     assert.ok(navMatch[0].includes('href="/en/engine-parts"'), `${rel}: navbar missing Engine Parts`);
     assert.ok(navMatch[0].includes('href="/en/engine-parts/hw-series"'), `${rel}: navbar missing HW200-HW350 Parts`);

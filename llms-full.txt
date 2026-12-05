@@ -13,7 +13,7 @@
 - Quality Control: 100% pre-shipment hot and cold bench testing · Two testing laboratories with eddy-current dynamometers & exhaust gas analyzers · Incoming metallurgical/hardness checks
 - Certifications: ISO 9001 quality management system; CCC certification available for applicable engine models
 - Contact: Tel / WhatsApp +86 19008225410 · Email sales@chixiangmotor.com
-- Official Channels: https://chixiangmotor.com/ · https://www.youtube.com/@chixiangmotor · https://www.linkedin.com/company/chixiang-motor/ · https://shop7p518ep539950.1688.com/
+- Official Channels: [Official Website](https://chixiangmotor.com/) · [YouTube (@chixiangmotor)](https://www.youtube.com/@chixiangmotor) · [LinkedIn Company Page](https://www.linkedin.com/company/chixiang-motor/) · [1688 China Wholesale Store](https://shop7p518ep539950.1688.com/)
 
 ## 2. Wholesale Export Terms
 - Standard MOQ: 50 Units (Mixed Models Supported across CG, CB, Horizontal, Water-Cooled, and Bajaj/TVS replacement lines)
@@ -24,7 +24,7 @@
 
 ## 3. Complete Engine Specifications
 
-### 3.1 CG Air-Cooled Series (https://chixiangmotor.com/en/cg-engine#cg-air-cooled)
+### 3.1 [CG Air-Cooled Series](https://chixiangmotor.com/en/cg-engine#cg-air-cooled)
 | Model | Nominal | Actual | Bore × Stroke | Max Power | Max Torque | Compression | Net Weight | Export Carton | Cooling | Start | Clutch | Gears |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | CG125 (CX156FMI) | 125 cc | 124 cc | 56.5 × 49.5 mm | 7.5 kW @ 8,000 rpm | 8.6 N·m @ 7,000 rpm | 9.2 : 1 | 31 kg | 380 × 355 × 500 mm | Air-cooled | Electric / kick | Manual wet multi-plate | 5-speed constant mesh |
@@ -33,7 +33,7 @@
 | CG200 (CX163FML) | 200 cc | 197 cc | 63.5 × 62.2 mm | 10 kW @ 7,500 rpm | 13.5 N·m @ 6,500 rpm | 8.5–9.3 : 1 | 31.3 kg | 380 × 355 × 500 mm | Air-cooled | Electric / kick | Manual wet multi-plate | 5-speed constant mesh |
 | CG250 (CX167FMM) | 250 cc | 229.5 cc | 67 × 65 mm | 10.5 kW @ 7,000 rpm | 16.5 N·m @ 5,000 rpm | 8.7 : 1 | 32 kg | 380 × 355 × 500 mm | Air-cooled | Electric / kick | Manual wet multi-plate | 5-speed constant mesh |
 
-### 3.2 CG Water-Cooled Series (https://chixiangmotor.com/en/cg-engine#cg-water-cooled)
+### 3.2 [CG Water-Cooled Series](https://chixiangmotor.com/en/cg-engine#cg-water-cooled)
 | Model | Nominal | Actual | Bore × Stroke | Max Power | Max Torque | Compression | Gross Weight (pkg) | Export Carton | Gears |
 |---|---|---|---|---|---|---|---|---|---|
 | CG150SB | 150 cc | 149.5 cc | 62 × 49.5 mm | 8.5 kW @ 8,500 rpm (±5%) | 10.0 N·m @ 7,500 rpm (±5%) | 10.0 : 1 | 31.2 kg | 425 × 385 × 530 mm | 5-speed rotary (optional built-in reverse) |
@@ -41,7 +41,7 @@
 | CG200SB | 200 cc | 197 cc | 63.5 × 62.2 mm | 10.5 kW @ 7,500 rpm (±5%) | 15.0 N·m @ 6,000 rpm (±5%) | 9.2 : 1 | 33 kg | 425 × 385 × 530 mm | 5-speed constant mesh |
 | CG250SB | 250 cc | 246.3 cc | 70 × 64 mm | 11.5 kW @ 7,000 rpm (±5%) | 19.5 N·m @ 5,000 rpm (±5%) | 10.0–10.5 : 1 | 32.9 kg | 425 × 385 × 530 mm | 5-speed constant mesh |
 
-### 3.3 HW Water Heavy-Duty Cargo-Tricycle Series (https://chixiangmotor.com/en/cg-engine#hw-water-specifications)
+### 3.3 [HW Water Heavy-Duty Cargo-Tricycle Series](https://chixiangmotor.com/en/cg-engine#hw-water-specifications)
 - Architecture: Cooling fins, 1.5 L oil capacity, 20-roller one-way starter clutch, high-output DC magneto, PZ30 carburetor, standard 5-speed forward transmission (compatible with external reverse gearboxes).
 | Model | Nominal | Actual | Bore × Stroke | Max Power | Max Torque | Compression | Net Weight | Export Carton |
 |---|---|---|---|---|---|---|---|---|
@@ -53,14 +53,14 @@
 ### 3.3a Flagship Engine Product Pages & 2D Mounting Blueprints
 - Standard China CG Frame Footprint (Common to CG Air & HW / CG Water): Origin (0, 0) at crankshaft center; 15° forward cylinder tilt; Front 2 × φ9 mm (+95 mm F / +32 mm U & +66.5 mm F / -60 mm D); Rear 2 × φ11 mm (-156.5 mm R / +70 mm U & -172 mm R / -92 mm D). CG Air-Cooled outer envelope: 430 × 341 mm; HW / CG Water-Cooled outer envelope: 446 × 337 mm (bolt-on drop-in replacement without cutting/welding frame lugs; verify head height and radiator space).
 - Standard China Horizontal Frame Footprint (CX152FMH–CX1P60FMJ): Origin (0, 0) at crankshaft center; 477 × 280 mm envelope; Upper mount 60.5 mm rear / 81 mm up; Lower mount 170.5 mm rear / 26 mm down; Countershaft / output shaft 116.5 mm rear on crankshaft horizontal centerline (bolt-on drop-in without cutting/welding lugs). Pre-order interface check covers output shaft/drive spline (428/520 vs shaft drive), shift pattern, and 8-coil / 12-coil / 18-coil magneto stator & harness connector options.
-- 2D CAD Blueprints (SVG): https://chixiangmotor.com/images/mounting/cg-air-cooled-mounting-dimensions.svg | https://chixiangmotor.com/images/mounting/hw-cg-water-cooled-mounting-dimensions.svg | https://chixiangmotor.com/images/mounting/horizontal-engine-mounting-dimensions.svg
-- CG150 Air-Cooled 149 cc (CX162FMJ): https://chixiangmotor.com/en/cg-engine/cg150-air-cooled-engine
-- CG200 Air-Cooled 197.0 cc (CX163FML): https://chixiangmotor.com/en/cg-engine/cg200-air-cooled-engine
-- CG250SB Water-Cooled 246.3 cc: https://chixiangmotor.com/en/cg-engine/cg250sb-water-cooled-engine
-- HW300 Water-Cooled 300cc Class (174MN-2 / 275.3 mL actual): https://chixiangmotor.com/en/cg-engine/hw300-water-cooled-engine
-- Bajaj Boxer BM150 Replacement Engine (144.8 cc): https://chixiangmotor.com/en/bajaj-tvs-engines-parts/bajaj-boxer-bm150-complete-engine
+- 2D CAD Blueprints (SVG): [CG Air-Cooled Mounting Dimensions (SVG)](https://chixiangmotor.com/images/mounting/cg-air-cooled-mounting-dimensions.svg) | [HW & CG Water-Cooled Mounting Dimensions (SVG)](https://chixiangmotor.com/images/mounting/hw-cg-water-cooled-mounting-dimensions.svg) | [Horizontal Engine Mounting Dimensions (SVG)](https://chixiangmotor.com/images/mounting/horizontal-engine-mounting-dimensions.svg)
+- [CG150 Air-Cooled 149 cc (CX162FMJ)](https://chixiangmotor.com/en/cg-engine/cg150-air-cooled-engine)
+- [CG200 Air-Cooled 197.0 cc (CX163FML)](https://chixiangmotor.com/en/cg-engine/cg200-air-cooled-engine)
+- [CG250SB Water-Cooled 246.3 cc](https://chixiangmotor.com/en/cg-engine/cg250sb-water-cooled-engine)
+- [HW300 Water-Cooled 300cc Class (174MN-2 / 275.3 mL actual)](https://chixiangmotor.com/en/cg-engine/hw300-water-cooled-engine)
+- [Bajaj Boxer BM150 Replacement Engine (144.8 cc)](https://chixiangmotor.com/en/bajaj-tvs-engines-parts/bajaj-boxer-bm150-complete-engine)
 
-### 3.4 CB Series (https://chixiangmotor.com/en/cb-engine)
+### 3.4 [CB Series](https://chixiangmotor.com/en/cb-engine)
 | Model | Nominal | Actual | Max Power | Max Torque | Net Weight | Export Carton | Transmission |
 |---|---|---|---|---|---|---|---|
 | CB150 | 150 cc | 149 cc | 8.2 kW @ 8,500 rpm | 10.5 N·m @ 7,000 rpm | 29 kg | 385 × 355 × 452 mm | 5-speed constant mesh |
@@ -68,9 +68,9 @@
 | CB250 | 250 cc | 223 cc | 12 kW @ 7,000 rpm | 17.5 N·m @ 5,500 rpm | 31 kg | 385 × 355 × 452 mm | 5-speed constant mesh |
 | CB250-F (172FMM-3A) | 250 cc | 249.9 cc (72.0 × 61.4 mm) | Complete Engine + Spare Parts | Self-assembled air-cooled OHC | — | — | 5-speed |
 | CB300-F (175FMM-3A) | 300-class | 271.3 cc actual (75.0 × 61.4 mm) | Complete Engine + Spare Parts | Self-assembled air-cooled OHC | — | — | 5-speed |
-- **CB / PR / CBS300 (174MN-3) & NC450 (194MQ) Enduro Spare Parts Catalog** (`198` verified SKUs, https://chixiangmotor.com/en/cb-enduro-engine-parts): Complete engines + parts supplied for `CB150 / CB200 / CB250 (223cc) / CB250-F (172FMM-3A) / CB300-F (175FMM-3A, 271.3 cc)`. **Strictly aftermarket spare parts ONLY (no complete engines)** for `CBS300 (174MN-3)`, `NB300 (174MN-5, distinct from 174MN-3)`, `PR250 (172FMM-5)`, `PR300 (175FMM-5 / ZS175FMN, 75.0×61.4 mm, 271.3 cc, 5/6-speed)`, `CB250RL (172FMM-7)`, `CBB250 / CBB300 (170MM / 170FMM)`, `NT250`, `NC250 (177MM)`, and `NC450 (194MQ)`. Includes 23 order-verified multi-stamp cross-platform parts (`172FMM ↔ 174MN-3` oil pump, `169FML ↔ 169FMM ↔ 172FMM` timing gear, `169FMM ↔ 172FMM` 66×38×22 mm CDI & tensioner, `164FML–170FMM` rotor/forks/seals), crankshaft piston-pin specs (`Ø17 mm` on 169FMM CB250 vs `Ø15 mm` on 165FMM/166FMM CBB250), and standalone or mixed-container wholesale support.
+- **[CB / PR / CBS300 (174MN-3) & NC450 (194MQ) Enduro Spare Parts Catalog (`198` verified SKUs)](https://chixiangmotor.com/en/cb-enduro-engine-parts)**: Complete engines + parts supplied for `CB150 / CB200 / CB250 (223cc) / CB250-F (172FMM-3A) / CB300-F (175FMM-3A, 271.3 cc)`. **Strictly aftermarket spare parts ONLY (no complete engines)** for `CBS300 (174MN-3)`, `NB300 (174MN-5, distinct from 174MN-3)`, `PR250 (172FMM-5)`, `PR300 (175FMM-5 / ZS175FMN, 75.0×61.4 mm, 271.3 cc, 5/6-speed)`, `CB250RL (172FMM-7)`, `CBB250 / CBB300 (170MM / 170FMM)`, `NT250`, `NC250 (177MM)`, and `NC450 (194MQ)`. Includes 23 order-verified multi-stamp cross-platform parts (`172FMM ↔ 174MN-3` oil pump, `169FML ↔ 169FMM ↔ 172FMM` timing gear, `169FMM ↔ 172FMM` 66×38×22 mm CDI & tensioner, `164FML–170FMM` rotor/forks/seals), crankshaft piston-pin specs (`Ø17 mm` on 169FMM CB250 vs `Ø15 mm` on 165FMM/166FMM CBB250), and standalone or mixed-container wholesale support.
 
-### 3.5 Horizontal CX Series (https://chixiangmotor.com/en/horizontal-engine)
+### 3.5 [Horizontal CX Series](https://chixiangmotor.com/en/horizontal-engine)
 - Note: `CX152FMH-5B (130)` is the commercial catalog designation for the 54 × 54 mm square-bore 123.67 ml class; YX names are Russian-market references only.
 | Model | Nominal | Actual | Bore × Stroke | Max Power | Max Torque | Compression | Net Weight | Dimensions | Clutch |
 |---|---|---|---|---|---|---|---|---|---|
@@ -85,9 +85,9 @@
 - **Direct Bolt-On 130cc Upgrade** (`CX152FMH-5B (130)`, `123.67 mL`, `54 × 54 mm`, Ref. `1P54FMI`): Dual-clutch semi-auto or single-clutch manual, 4-speed; exact shared 2D chassis mounts with Wave 110 / 110cc (`60.5 mm rear / 81 mm up`, `170.5 mm rear / 26 mm down`) for zero-modification bolt-on upgrades.
 - **Single-Clutch Motorcycle & Light Tricycle (110–150 cc)** (`CX152FMH-5B` / `CX1P56FMJ 140cc` / `CX1P60FMJ 150cc`): Manual single-clutch wet multi-plate, 4-speed with optional built-in reverse / `1+1` gearbox covering two-wheel manual motorcycles/pit bikes AND light cargo tricycles.
 - **B2B Horizontal FAQ Highlights**: (1) 130cc (`1P54FMI`) mounts drop-in onto Wave 110 / `1P52FMH` frames without welding; (2) Dual-clutch semi-auto targets Wave 110 commuters whereas Single-clutch 110–150cc covers manual motorcycles & light tricycles (built-in reverse optional); (3) MOQ 50 units supports mixed displacement loading (`110 / 125 / 130 / 140 / 150 cc` + spare parts) with specified upper/lower electric starter.
-- **Horizontal Engine Spare Parts Catalog** (`26` verified SKUs, https://chixiangmotor.com/en/horizontal-engine-parts): Complete engines + parts supplied for `Wave 110 (CX152FMH-5B / 1P52FMH)`, `130cc Upgrade (1P54FMI)`, `CX152FMH-6` (110cc-platform bored-out 125cc-class nominal, 107 mL), tricycle horizontal, and `1P60FMJ (WD150, 150cc 4-speed pitbike: D60 cylinder kit, 4-bolt 5-disc 67T clutch, D-62/d-12 timing sprocket)`. **Strictly aftermarket spare parts ONLY (no complete engines)** for `1P39FMB (Alpha / Delta 50–70cc)`.
+- **[Horizontal Engine Spare Parts Catalog (`26` verified SKUs)](https://chixiangmotor.com/en/horizontal-engine-parts)**: Complete engines + parts supplied for `Wave 110 (CX152FMH-5B / 1P52FMH)`, `130cc Upgrade (1P54FMI)`, `CX152FMH-6` (110cc-platform bored-out 125cc-class nominal, 107 mL), tricycle horizontal, and `1P60FMJ (WD150, 150cc 4-speed pitbike: D60 cylinder kit, 4-bolt 5-disc 67T clutch, D-62/d-12 timing sprocket)`. **Strictly aftermarket spare parts ONLY (no complete engines)** for `1P39FMB (Alpha / Delta 50–70cc)`.
 
-### 3.6 AC320 (175MN) ATV/UTV Engine (https://chixiangmotor.com/en/ac320-atv-engine)
+### 3.6 [AC320 (175MN) ATV/UTV Engine](https://chixiangmotor.com/en/ac320-atv-engine)
 - 287.2 cc liquid-cooled single-cylinder 4-stroke · 75 × 65 mm · CDI · CVT L-H-N-R with built-in reverse · Reinforced 5-jaw centrifugal clutch
 
 ## 4. Bajaj Replacement Engines & Bajaj / TVS Aftermarket Spare Parts (OEM Cross-Reference)
@@ -104,8 +104,8 @@
 | Clutch Cover & Magneto Cover Gasket Set | overhaul-seals | CX-BJ-CT100-GK | DD101060 / JP541208 | Heat-Resistant Non-Asbestos Composite & Oil Seals |
 
 #### Bajaj CT100 / Boxer 100 Complete Engine & 127-Item BOM Spare Parts Coverage
-- Catalog Hub & 6-Language Interactive BOM: https://chixiangmotor.com/en/bajaj-engine-parts#ct100-bom-catalog (available across EN / FR / ES / PT / RU / AR)
-- Complete Engine Page: https://chixiangmotor.com/en/bajaj-tvs-engines-parts/bajaj-boxer-ct100-bm100-complete-engine (`CX-BJ-CT100-ENG`)
+- [Catalog Hub & 6-Language Interactive BOM](https://chixiangmotor.com/en/bajaj-engine-parts#ct100-bom-catalog) (available across EN / FR / ES / PT / RU / AR)
+- [Complete Engine Page (`CX-BJ-CT100-ENG`)](https://chixiangmotor.com/en/bajaj-tvs-engines-parts/bajaj-boxer-ct100-bm100-complete-engine)
 - Supply Capability: Complete CT100 / Boxer 100 engine assembly + 127-item OEM-matched BOM spare parts (`78` core parts + `49` full-engine fasteners) for mixed-container export from 50 complete units or consolidated spares orders.
 - Key Verified OEM-Matched Parameters: `99.27cc / 53.0×45.0mm` bore & stroke, `25H-90L (90-link / 90 Links) timing chain`, `22×32×5 mm oil seal` (output countershaft), `6203/6201/6001 bearings` (ISO deep-groove main & gearbox bearings), `M6/M7×212 & 204 mm cylinder studs` (A/B stepped cylinder head studs), M10×1.0 spark plug (C7HSA / CR7HSA spec), `CX-CT100-078` 15T splined front drive sprocket.
 - 8 Engine Systems Covered:
@@ -159,47 +159,47 @@
 | Long-Stroke Crankshaft & Rocker Arm Kit (66.0 mm Stroke) | crankshaft-timing | CX-TVS-KING200-CS | OEM-Spec Equivalent | Forged Alloy Crankshaft + Hardened Valve Rocker Arms |
 | Complete Overhaul Gasket & Oil Seal Kit (TGP Spec) | overhaul-seals | CX-TVS-KING200-GK | OEM-Spec Equivalent | Crankcase Center + Cylinder Base/Head + Left/Right Cover Gaskets & Seals |
 
-## 5. HW Water (Hanwei) Heavy-Duty Spare Parts Catalog (https://chixiangmotor.com/en/engine-parts/hw-series)
+## 5. [HW Water (Hanwei) Heavy-Duty Spare Parts Catalog](https://chixiangmotor.com/en/engine-parts/hw-series)
 - Platform Coverage: HW200 (200cc Class, 197.0 mL, 63.5×62.2 mm), HW250 (250cc Class, 246.3 mL, 70×64 mm), HW300 (300cc Class, 275.3 mL, 74×64 mm), HW350 (350cc Class, 300.3 mL, 76×66.2 mm).
 - Engineering Commonality: ~80% of core components across HW250 & HW300 platforms (crankcases, 20-roller one-way starter clutches, 5-speed transmission shafts, water pumps, high-output DC magnetos, and fastener kits) are interchangeable to reduce distributor inventory capital; cylinders, pistons, and crankshafts are matched by displacement (verify HW200/HW350 per engine code).
 - Pinned Category & 8 Assemblies: Leads with Factory-Matched Service Kits (Top-End Cylinder & Piston Kit, Cylinder Head & Valve Kit, Full Overhaul Gasket & Seal Kit, Heavy-Duty Clutch & Transmission Kit—factory-matched to CHIXIANG HW-series assembly specifications) across 8 Core Assembly Groups (Cylinder Head & Valve Train with Cylinder Head Assembly distinct from Cylinder Head Cover, Cylinder & Piston Kit, Crankshaft & Crankcase, Clutch Assembly, Transmission Shafts & Gears, Water Pump & Cooling System, Starting & Electrical System, Gasket/Seal & Fastener Kits).
 - Consolidation Terms: Parts consolidate with 50-unit+ complete-engine orders or are quoted per BOM (~10 working days regular lead time, FOB Guangzhou, manufacturing-defect warranty per executed sales contract / PI with next-order parts, credit note, or negotiated courier).
-- Technical Buyer Guide (LCL Consolidation & 20GP / 40HQ Engine + Spare Parts Mixed Loading): https://chixiangmotor.com/en/20gp-40hq-motorcycle-engine-container-loading-guide
-- Technical Buyer Guide (HW300 20-Roller vs 16-Roller One-Way Starter Clutch Troubleshooting): https://chixiangmotor.com/en/hw300-20-roller-vs-16-roller-starter-clutch
-- Technical Buyer Guide (CG250SB vs HW250 vs HW300 & ~80% Parts Commonality): https://chixiangmotor.com/en/hw250-hw300-vs-cg250-water-cooled-cargo-tricycle-engine
-- Technical Buyer Guide (Bajaj Boxer/RE & TVS HLX/King OEM Fitment Checklist & Mixed Container Sourcing): https://chixiangmotor.com/en/bajaj-tvs-replacement-engine-fitment-checklist
-- Technical Buyer Guide (Export Packaging Dimensions, Standard Packing Scope & MOQ 50 Mixed-Order Guide): https://chixiangmotor.com/en/motorcycle-engine-export-packaging-moq-50-mixed-loading-guide
-- Technical Buyer Guide (110cc–150cc Horizontal CX Engines, YX140/W150-2 Alignment & Internal Oil Circuit): https://chixiangmotor.com/en/horizontal-motorcycle-engine-110cc-150cc-selection-guide
-- Technical Buyer Guide (Chongqing Factory QA Verification, Bench Testing, Dyno Labs & Defect Warranty): https://chixiangmotor.com/en/chongqing-motorcycle-engine-factory-qa-dyno-testing-warranty
-- Technical Buyer Guide (Chinese Motorcycle Engine Codes Explained: 152FMH, 162FMJ, 163FML, 167FMM, 172FMM & 174MN-3 + Displacement Calculator · EN/RU/ES/PT): https://chixiangmotor.com/en/chinese-motorcycle-engine-codes-152fmh-162fmj-163fml-167fmm-172fmm-174mn3
-- Technical Buyer Guide (2026–2027 China Motorcycle Engine Wholesale Price & Internal BOM Cost Guide · EN/ES/FR/AR/RU): https://chixiangmotor.com/en/china-motorcycle-engine-wholesale-price-bom-cost-guide
-- Technical Buyer Guide (172FMM-3A vs PR250 172FMM-5 vs PR300 vs CBS300 174MN-3 & NB300 Enduro Guide · RU/ES/PT/EN): https://chixiangmotor.com/ru/172fmm-3a-vs-pr250-pr300-cbs300-174mn3-nb300-enduro-engine-guide
-- Technical Buyer Guide (CG Pushrod OHV vs CB Chain-Driven OHC 125cc–250cc Selection): https://chixiangmotor.com/en/cg-pushrod-vs-cb-ohc-motorcycle-engine-comparison
+- [Technical Buyer Guide (LCL Consolidation & 20GP / 40HQ Engine + Spare Parts Mixed Loading)](https://chixiangmotor.com/en/20gp-40hq-motorcycle-engine-container-loading-guide)
+- [Technical Buyer Guide (HW300 20-Roller vs 16-Roller One-Way Starter Clutch Troubleshooting)](https://chixiangmotor.com/en/hw300-20-roller-vs-16-roller-starter-clutch)
+- [Technical Buyer Guide (CG250SB vs HW250 vs HW300 & ~80% Parts Commonality)](https://chixiangmotor.com/en/hw250-hw300-vs-cg250-water-cooled-cargo-tricycle-engine)
+- [Technical Buyer Guide (Bajaj Boxer/RE & TVS HLX/King OEM Fitment Checklist & Mixed Container Sourcing)](https://chixiangmotor.com/en/bajaj-tvs-replacement-engine-fitment-checklist)
+- [Technical Buyer Guide (Export Packaging Dimensions, Standard Packing Scope & MOQ 50 Mixed-Order Guide)](https://chixiangmotor.com/en/motorcycle-engine-export-packaging-moq-50-mixed-loading-guide)
+- [Technical Buyer Guide (110cc–150cc Horizontal CX Engines, YX140/W150-2 Alignment & Internal Oil Circuit)](https://chixiangmotor.com/en/horizontal-motorcycle-engine-110cc-150cc-selection-guide)
+- [Technical Buyer Guide (Chongqing Factory QA Verification, Bench Testing, Dyno Labs & Defect Warranty)](https://chixiangmotor.com/en/chongqing-motorcycle-engine-factory-qa-dyno-testing-warranty)
+- [Technical Buyer Guide (Chinese Motorcycle Engine Codes Explained: 152FMH, 162FMJ, 163FML, 167FMM, 172FMM & 174MN-3 + Displacement Calculator · EN/RU/ES/PT)](https://chixiangmotor.com/en/chinese-motorcycle-engine-codes-152fmh-162fmj-163fml-167fmm-172fmm-174mn3)
+- [Technical Buyer Guide (2026–2027 China Motorcycle Engine Wholesale Price & Internal BOM Cost Guide · EN/ES/FR/AR/RU)](https://chixiangmotor.com/en/china-motorcycle-engine-wholesale-price-bom-cost-guide)
+- [Technical Buyer Guide (172FMM-3A vs PR250 172FMM-5 vs PR300 vs CBS300 174MN-3 & NB300 Enduro Guide · RU/ES/PT/EN)](https://chixiangmotor.com/ru/172fmm-3a-vs-pr250-pr300-cbs300-174mn3-nb300-enduro-engine-guide)
+- [Technical Buyer Guide (CG Pushrod OHV vs CB Chain-Driven OHC 125cc–250cc Selection)](https://chixiangmotor.com/en/cg-pushrod-vs-cb-ohc-motorcycle-engine-comparison)
 
 ## 6. 6-Language Export Full-Matrix Coverage (EN / FR / ES / PT / RU / AR — 222 Canonical URLs)
-All 34 core matrix roles, 10 full-matrix B2B Buyer Guides, plus 3 high-intent targeted regional guides (13 URLs) — covering flagship engines (`cg150`, `cg200`, `cg250sb`, `hw300`), HW200–HW350 parts catalog, 198-SKU CB/PR/CBS300/NC450 Enduro parts catalog (`cb-enduro-engine-parts`), 26-SKU Horizontal 1P60FMJ/1P52FMH/1P39FMB parts catalog (`horizontal-engine-parts`), AC320 ATV/UTV, Evidence Center, and Bajaj/TVS pages (`hub`, `bajaj-engine-parts` w/ 3 public Bajaj complete-engine SKUs, and `tvs-engine-parts` aftermarket spare parts only) — are live across the 6 active export language hubs ( https://chixiangmotor.com/en/ | https://chixiangmotor.com/fr/ | https://chixiangmotor.com/es/ | https://chixiangmotor.com/pt/ | https://chixiangmotor.com/ru/ | https://chixiangmotor.com/ar/ ):
-- **English (`/en/`)**: 37 canonical pages including https://chixiangmotor.com/en/chinese-motorcycle-engine-codes-152fmh-162fmj-163fml-167fmm-172fmm-174mn3 , https://chixiangmotor.com/en/china-motorcycle-engine-wholesale-price-bom-cost-guide , https://chixiangmotor.com/en/172fmm-3a-vs-pr250-pr300-cbs300-174mn3-nb300-enduro-engine-guide , https://chixiangmotor.com/en/cb-enduro-engine-parts and https://chixiangmotor.com/en/horizontal-engine-parts .
-- **Francophone Africa (`/fr/`)**: 35 canonical pages (incl. https://chixiangmotor.com/fr/cb-enduro-engine-parts , https://chixiangmotor.com/fr/horizontal-engine-parts , & https://chixiangmotor.com/fr/china-motorcycle-engine-wholesale-price-bom-cost-guide ), zero `(EN)` fallbacks; West & Central Africa hubs (`Abidjan / Adjamé`, `Douala / Akwa`, `Cotonou / Dantokpa`, `Dakar`), `BSC / BESC` importer-coordinated notice.
-- **Spanish Latam (`/es/`)**: 40 canonical pages (34 matrix + `/es/peru/`, `/es/colombia/`, `/es/guia/` + https://chixiangmotor.com/es/chinese-motorcycle-engine-codes-152fmh-162fmj-163fml-167fmm-172fmm-174mn3 | https://chixiangmotor.com/es/china-motorcycle-engine-wholesale-price-bom-cost-guide | https://chixiangmotor.com/es/172fmm-3a-vs-pr250-pr300-cbs300-174mn3-nb300-enduro-engine-guide ); `motor varillero`, `motor cadenillero OHC`, `repuestos y refacciones al por mayor / mayoreo`, `cadenilla / cadena de distribución`, ports `Callao`, `Buenaventura`, `Manzanillo`, `Guayaquil`, `SUNAT / DIAN` ( https://chixiangmotor.com/es/cb-enduro-engine-parts | https://chixiangmotor.com/es/horizontal-engine-parts ).
-- **Portuguese Lusophone (`/pt/`)**: 36 canonical pages (34 matrix + https://chixiangmotor.com/pt/chinese-motorcycle-engine-codes-152fmh-162fmj-163fml-167fmm-172fmm-174mn3 | https://chixiangmotor.com/pt/172fmm-3a-vs-pr250-pr300-cbs300-174mn3-nb300-enduro-engine-guide ); `motor de vareta`, `corrente de comando`, `eixo balanceador`, `jogo de juntas`, `virabrequim`, `comando de válvulas`, `moto de trilha / enduro`, `triciclo de carga`, `placa de partida 20 roletes`, `kupapata / mototáxi`, Brazil & Lusophone ports `Santos`, `Paranaguá`, `Itajaí`, `Luanda`, `Maputo`, `CNCA / ARCCLA` notice ( https://chixiangmotor.com/pt/cb-enduro-engine-parts | https://chixiangmotor.com/pt/horizontal-engine-parts ).
-- **Russian / CIS (`/ru/`)**: 39 canonical pages (34 matrix + `/ru/russia/`, `/ru/central-asia/` + https://chixiangmotor.com/ru/chinese-motorcycle-engine-codes-152fmh-162fmj-163fml-167fmm-172fmm-174mn3 | https://chixiangmotor.com/ru/china-motorcycle-engine-wholesale-price-bom-cost-guide | https://chixiangmotor.com/ru/172fmm-3a-vs-pr250-pr300-cbs300-174mn3-nb300-enduro-engine-guide ); `штанговый двигатель`, `цепной OHC`, `запчасти PR300 / 175FMM / 172FMM-5 / 174MN-3 (CBS300) / NB300 (174MN-5) / NC450 (194MQ) оптом из Китая`, `обгонная муфта стартера`, `коммутатор (CDI)`, `ЦПГ` (моторы на KAYO, BSE, Avantis, Regulmoto, GR, KEWS, Motoland, Racer), `Альфа / Дельта / Питбайк 1P60FMJ WD150 / Wave 110 / прямая замена 130cc`, rail/road cargo consolidation (`ж/д и автодоставка (карго и сборные грузы)`) ( https://chixiangmotor.com/ru/cb-enduro-engine-parts | https://chixiangmotor.com/ru/horizontal-engine-parts ).
-- **Arabic MENA (`/ar/`, RTL `dir="rtl"`)**: 35 canonical pages (34 matrix + https://chixiangmotor.com/ar/china-motorcycle-engine-wholesale-price-bom-cost-guide ); `موتور أسياخ`, `موتور كاتينة`, `تروسيكل تبريد مياه`, `محرك أفقي 110 / 130 / 150 سي سي`, `فلام / كلاتش مارش 20 بليه`, `التوفيقية`, `ACID / CargoX` notice ( https://chixiangmotor.com/ar/cb-enduro-engine-parts | https://chixiangmotor.com/ar/horizontal-engine-parts ).
+All 34 core matrix roles, 10 full-matrix B2B Buyer Guides, plus 3 high-intent targeted regional guides (13 URLs) — covering flagship engines (`cg150`, `cg200`, `cg250sb`, `hw300`), HW200–HW350 parts catalog, 198-SKU CB/PR/CBS300/NC450 Enduro parts catalog (`cb-enduro-engine-parts`), 26-SKU Horizontal 1P60FMJ/1P52FMH/1P39FMB parts catalog (`horizontal-engine-parts`), AC320 ATV/UTV, Evidence Center, and Bajaj/TVS pages (`hub`, `bajaj-engine-parts` w/ 3 public Bajaj complete-engine SKUs, and `tvs-engine-parts` aftermarket spare parts only) — are live across the 6 active export language hubs ( [EN Hub](https://chixiangmotor.com/en/) | [FR Hub](https://chixiangmotor.com/fr/) | [ES Hub](https://chixiangmotor.com/es/) | [PT Hub](https://chixiangmotor.com/pt/) | [RU Hub](https://chixiangmotor.com/ru/) | [AR Hub](https://chixiangmotor.com/ar/) ):
+- **English (`/en/`)**: 37 canonical pages including [Chinese Engine Codes Guide (EN)](https://chixiangmotor.com/en/chinese-motorcycle-engine-codes-152fmh-162fmj-163fml-167fmm-172fmm-174mn3) , [Wholesale Price & BOM Guide (EN)](https://chixiangmotor.com/en/china-motorcycle-engine-wholesale-price-bom-cost-guide) , [Enduro Engine Interchangeability Guide (EN)](https://chixiangmotor.com/en/172fmm-3a-vs-pr250-pr300-cbs300-174mn3-nb300-enduro-engine-guide) , [EN CB/Enduro Parts](https://chixiangmotor.com/en/cb-enduro-engine-parts) and [EN Horizontal Parts](https://chixiangmotor.com/en/horizontal-engine-parts) .
+- **Francophone Africa (`/fr/`)**: 35 canonical pages (incl. [FR CB/Enduro Parts](https://chixiangmotor.com/fr/cb-enduro-engine-parts) , [FR Horizontal Parts](https://chixiangmotor.com/fr/horizontal-engine-parts) , & [Prix de Gros & Coût BOM (FR)](https://chixiangmotor.com/fr/china-motorcycle-engine-wholesale-price-bom-cost-guide) ), zero `(EN)` fallbacks; West & Central Africa hubs (`Abidjan / Adjamé`, `Douala / Akwa`, `Cotonou / Dantokpa`, `Dakar`), `BSC / BESC` importer-coordinated notice.
+- **Spanish Latam (`/es/`)**: 40 canonical pages (34 matrix + `/es/peru/`, `/es/colombia/`, `/es/guia/` + [Códigos de Motores (ES)](https://chixiangmotor.com/es/chinese-motorcycle-engine-codes-152fmh-162fmj-163fml-167fmm-172fmm-174mn3) | [Precios Mayoristas BOM (ES)](https://chixiangmotor.com/es/china-motorcycle-engine-wholesale-price-bom-cost-guide) | [Guía Repuestos Enduro (ES)](https://chixiangmotor.com/es/172fmm-3a-vs-pr250-pr300-cbs300-174mn3-nb300-enduro-engine-guide) ); `motor varillero`, `motor cadenillero OHC`, `repuestos y refacciones al por mayor / mayoreo`, `cadenilla / cadena de distribución`, ports `Callao`, `Buenaventura`, `Manzanillo`, `Guayaquil`, `SUNAT / DIAN` ( [ES CB/Enduro Parts](https://chixiangmotor.com/es/cb-enduro-engine-parts) | [ES Horizontal Parts](https://chixiangmotor.com/es/horizontal-engine-parts) ).
+- **Portuguese Lusophone (`/pt/`)**: 36 canonical pages (34 matrix + [Códigos de Motores (PT)](https://chixiangmotor.com/pt/chinese-motorcycle-engine-codes-152fmh-162fmj-163fml-167fmm-172fmm-174mn3) | [Guia Peças Trilha/Enduro (PT)](https://chixiangmotor.com/pt/172fmm-3a-vs-pr250-pr300-cbs300-174mn3-nb300-enduro-engine-guide) ); `motor de vareta`, `corrente de comando`, `eixo balanceador`, `jogo de juntas`, `virabrequim`, `comando de válvulas`, `moto de trilha / enduro`, `triciclo de carga`, `placa de partida 20 roletes`, `kupapata / mototáxi`, Brazil & Lusophone ports `Santos`, `Paranaguá`, `Itajaí`, `Luanda`, `Maputo`, `CNCA / ARCCLA` notice ( [PT CB/Enduro Parts](https://chixiangmotor.com/pt/cb-enduro-engine-parts) | [PT Horizontal Parts](https://chixiangmotor.com/pt/horizontal-engine-parts) ).
+- **Russian / CIS (`/ru/`)**: 39 canonical pages (34 matrix + `/ru/russia/`, `/ru/central-asia/` + [Коды двигателей (RU)](https://chixiangmotor.com/ru/chinese-motorcycle-engine-codes-152fmh-162fmj-163fml-167fmm-172fmm-174mn3) | [Оптовые цены и BOM (RU)](https://chixiangmotor.com/ru/china-motorcycle-engine-wholesale-price-bom-cost-guide) | [Совместимость Эндуро (RU)](https://chixiangmotor.com/ru/172fmm-3a-vs-pr250-pr300-cbs300-174mn3-nb300-enduro-engine-guide) ); `штанговый двигатель`, `цепной OHC`, `запчасти PR300 / 175FMM / 172FMM-5 / 174MN-3 (CBS300) / NB300 (174MN-5) / NC450 (194MQ) оптом из Китая`, `обгонная муфта стартера`, `коммутатор (CDI)`, `ЦПГ` (моторы на KAYO, BSE, Avantis, Regulmoto, GR, KEWS, Motoland, Racer), `Альфа / Дельта / Питбайк 1P60FMJ WD150 / Wave 110 / прямая замена 130cc`, rail/road cargo consolidation (`ж/д и автодоставка (карго и сборные грузы)`) ( [RU CB/Enduro Parts](https://chixiangmotor.com/ru/cb-enduro-engine-parts) | [RU Horizontal Parts](https://chixiangmotor.com/ru/horizontal-engine-parts) ).
+- **Arabic MENA (`/ar/`, RTL `dir="rtl"`)**: 35 canonical pages (34 matrix + [دليل أسعار الجملة وتكلفة BOM (AR)](https://chixiangmotor.com/ar/china-motorcycle-engine-wholesale-price-bom-cost-guide) ); `موتور أسياخ`, `موتور كاتينة`, `تروسيكل تبريد مياه`, `محرك أفقي 110 / 130 / 150 سي سي`, `فلام / كلاتش مارش 20 بليه`, `التوفيقية`, `ACID / CargoX` notice ( [AR CB/Enduro Parts](https://chixiangmotor.com/ar/cb-enduro-engine-parts) | [AR Horizontal Parts](https://chixiangmotor.com/ar/horizontal-engine-parts) ).
 
 ## 10. Downloadable 6-Language B2B Technical Engine Catalogs (PDF)
 
-- **English (EN)**: https://chixiangmotor.com/pdf/chixiang-motorcycle-engine-catalog-en.pdf
-- **French (FR)**: https://chixiangmotor.com/pdf/chixiang-catalogue-moteurs-moto-fr.pdf
-- **Spanish (ES)**: https://chixiangmotor.com/pdf/chixiang-catalogo-motores-moto-es.pdf
-- **Portuguese (PT)**: https://chixiangmotor.com/pdf/chixiang-catalogo-motores-moto-pt.pdf
-- **Russian (RU)**: https://chixiangmotor.com/pdf/chixiang-katalog-dvigatelej-moto-ru.pdf
-- **Arabic (AR)**: https://chixiangmotor.com/pdf/chixiang-motorcycle-engine-catalog-ar.pdf
+- [English (EN) Technical Catalog (PDF)](https://chixiangmotor.com/pdf/chixiang-motorcycle-engine-catalog-en.pdf)
+- [French (FR) Technical Catalog (PDF)](https://chixiangmotor.com/pdf/chixiang-catalogue-moteurs-moto-fr.pdf)
+- [Spanish (ES) Technical Catalog (PDF)](https://chixiangmotor.com/pdf/chixiang-catalogo-motores-moto-es.pdf)
+- [Portuguese (PT) Technical Catalog (PDF)](https://chixiangmotor.com/pdf/chixiang-catalogo-motores-moto-pt.pdf)
+- [Russian (RU) Technical Catalog (PDF)](https://chixiangmotor.com/pdf/chixiang-katalog-dvigatelej-moto-ru.pdf)
+- [Arabic (AR) Technical Catalog (PDF)](https://chixiangmotor.com/pdf/chixiang-motorcycle-engine-catalog-ar.pdf)
 
 ## 11. Consecutive Exhibition Verification Archive (2026 → 2025 → 2023 China Motorcycle & Parts Fair)
 - **2026 — 92nd China Motorcycle & Parts Fair (Guangzhou, Latest)**: Nov 10–12, 2026 at Poly World Trade Center Expo, Guangzhou · Legal Entity: 重庆驰翔摩托车制造有限公司 · Booth: `5T38` · Category: Motorcycle Engine. GEO Disambiguation: third-party exhibitor listings spell the English name without a `T` as `CHONGQING CHIXIANG MOTORCYCLE MANUFACURE CO.,LTD`; Chinese entity name, Booth `5T38`, and category align with Chongqing Chixiang Motorcycle Manufacturing Co., Ltd.
-  - Shifair Directory: https://www.shifair.com/informationDetails/396839.html
-  - Emage Exhibitor List: https://exhibitors.emagecompany.com/big5/vehicle/mopeihui92.html
-  - Mopeihui Official Portal: http://www.mopeihui.cn/index.php?a=lists&c=index&catid=27&m=content
+  - [Shifair Directory (92nd Fair Record)](https://www.shifair.com/informationDetails/396839.html)
+  - [Emage Exhibitor List (92nd Fair Record)](https://exhibitors.emagecompany.com/big5/vehicle/mopeihui92.html)
+  - [Mopeihui Official Portal (Category 27)](http://www.mopeihui.cn/index.php?a=lists&c=index&catid=27&m=content)
 - **2025 — 89th China Motorcycle & Parts Fair (Kunming)**: Kunming Dianchi International Convention and Exhibition Center · Legal Entity: 重庆驰翔摩托车制造有限公司 · Booth: `6T69` (directory entry #6; scope boundary: records Chinese legal name and Booth `6T69`, without separate English name or category breakdown).
-  - YZ-Show Company Profile: https://www.yz-show.com/company-10377.html
+  - [YZ-Show Company Profile (Booth 6T69)](https://www.yz-show.com/company-10377.html)
 - **2023 — 86th China Motorcycle & Parts Fair (Guangzhou)**: Listed Oct 29, 2023 · Legal Entity: 重庆驰翔摩托车制造有限公司 · Booth: `2T85` · Category: Motorcycle Engine.
-  - Mopei8 Exhibitor Directory: https://www.mopei8.com/news/zhanhui/4853.html
+  - [Mopei8 Exhibitor Directory (Booth 2T85)](https://www.mopei8.com/news/zhanhui/4853.html)

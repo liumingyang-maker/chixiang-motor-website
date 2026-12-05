@@ -215,7 +215,7 @@ function renderCatalogCss() {
 }
 
 function renderZhHeader(activeSlug) {
-  return `  <nav class="navbar"><div class="container">
+  return `  <nav class="navbar" aria-label="主导航"><div class="container">
     <a href="/zh-cn/" class="nav-logo"><span class="logo-icon"><img src="/images/logo.webp" alt="CHIXIANG MOTOR" width="36" height="36" decoding="async"></span><span class="logo-text">CHIXIANG MOTOR</span></a>
     <ul class="nav-links">
       <li><a href="/zh-cn/">首页</a></li>

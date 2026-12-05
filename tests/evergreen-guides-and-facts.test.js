@@ -236,6 +236,29 @@ test('Audit P0/P1 invariants: FOB USD pricing, zero banned typos, 13/13 llms URL
   assert.ok(ruHoriz.includes('/ru/china-motorcycle-engine-wholesale-price-bom-cost-guide'));
 });
 
+test('Agentic Browsing fixes: zero <ul role="navigation"> sitewide & Markdown links in llms*.txt', () => {
+  const htmlFiles = [
+    ...['en', 'fr', 'es', 'pt', 'ru', 'ar', 'zh-cn', 'images/factory-showcase'].flatMap((d) => walkFiles(d, /\.html$/))
+  ];
+  for (const rel of htmlFiles) {
+    const html = read(rel);
+    assert.doesNotMatch(html, /<ul\b[^>]*\brole=["']navigation["']/i, `${rel}: invalid role="navigation" on <ul>`);
+    if (html.includes('<nav class="navbar"')) {
+      assert.match(html, /<nav\b[^>]*class="navbar"[^>]*\baria-label=["'][^"']+["'][^>]*>/i, `${rel}: <nav class="navbar"> missing aria-label`);
+    }
+  }
+
+  for (const llmsFile of ['llms.txt', 'llms-full.txt']) {
+    const txt = read(llmsFile);
+    assert.match(txt, /^# CHIXIANG MOTOR/m, `${llmsFile}: missing top # H1 heading`);
+    const mdLinks = [...txt.matchAll(/\[[^\]]+\]\(https:\/\/chixiangmotor\.com\/[^)]*\)/g)];
+    assert.ok(mdLinks.length >= 20, `${llmsFile}: expected Markdown links [Title](https://...)`);
+    // Ensure zero bare/unlinked http(s):// URLs remain outside Markdown link targets ](url)
+    const strippedMdTargets = txt.replace(/\]\(https?:\/\/[^)\s]+\)/g, ']()');
+    assert.doesNotMatch(strippedMdTargets, /https?:\/\//i, `${llmsFile}: bare unlinked URL remains`);
+  }
+});
+
 test('Modularity line-count limit keeps all new scripts <= 250 lines', () => {
   for (const rel of [
     'js/engine-displacement-calc.js',
